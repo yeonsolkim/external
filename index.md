@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Home
+seo_title: "External — Yeonsol Kim"
 index_page: true
 ---
 
