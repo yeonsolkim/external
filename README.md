@@ -1,12 +1,12 @@
 # External
 
 [![Build & Deploy](https://img.shields.io/github/actions/workflow/status/yeonsolkim/external/pages.yml?branch=main&label=Build%20%26%20Deploy&labelColor=2f3e4a)](https://github.com/yeonsolkim/external/actions/workflows/pages.yml)
-[![Notes License: CC BY-NC-SA 4.0](https://img.shields.io/badge/Notes%20License-CC%20BY--NC--SA%204.0-5b5bd6?labelColor=2f3e4a)](https://yeonsolkim.com/license/)
+[![Content License: CC BY-NC-SA 4.0](https://img.shields.io/badge/Content%20License-CC%20BY--NC--SA%204.0-5b5bd6?labelColor=2f3e4a)](https://yeonsolkim.com/license/)
 [![Code License: MIT](https://img.shields.io/badge/Code%20License-MIT-567482?labelColor=2f3e4a)](LICENSE)
 
-Undergraduate mathematics as I understand it: notes with my own interpretations
-and views, published at [yeonsolkim.com](https://yeonsolkim.com/), a Jekyll site
-typeset like a LaTeX PDF.
+Undergraduate mathematics as I understand it: expository articles with my own
+interpretations and views, published at [yeonsolkim.com](https://yeonsolkim.com/),
+a Jekyll site typeset like a LaTeX PDF.
 
 ## Development Notes
 
@@ -658,7 +658,7 @@ the narration does; `scripts/book/README.md` has the rest.
 
 ## License
 
-The notes in `_posts`, with their figures and audio narration, are licensed
+The articles in `_posts`, with their figures and audio narration, are licensed
 under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/);
 the License page (`pages/license.md`, served at `/license/`) gives the terms
 readers see. The code that builds the site is under the MIT License
