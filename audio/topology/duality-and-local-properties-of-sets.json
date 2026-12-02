@@ -1,0 +1,392 @@
+{
+  "url": "/topology/duality-and-local-properties-of-sets/",
+  "title": "1.2 Duality and Local Properties of Sets",
+  "lang": "en",
+  "guid": "https://yeonsolkim.com/topology/duality-and-local-properties-of-sets/",
+  "description": "The axioms of a topology single out a particular collection of subsets of a set X, namely the open sets.",
+  "published_at": "2026-11-24T15:00:00+00:00",
+  "audio": "https://audio.yeonsolkim.com/o/2fa2992745cdcf9ef6348e880bb898da147fcdd866504196854e995350d7a666.mp3",
+  "stable": "https://audio.yeonsolkim.com/topology/duality-and-local-properties-of-sets.mp3",
+  "chapters_url": "https://audio.yeonsolkim.com/topology/duality-and-local-properties-of-sets.chapters.json",
+  "duration": 828.325,
+  "bytes": 13255494,
+  "voice": "cedar",
+  "page_key": "2fa2992745cdcf9ef6348e880bb898da147fcdd866504196854e995350d7a666",
+  "skeleton_hash": "3721c66f60bb4d00c80c0aab624d349318794963d220f4c84ed3da3ef6794d81",
+  "generated": "2026-12-02",
+  "podcast": true,
+  "sections": [
+    {
+      "id": "par-closed-sets-and-the-duality-principle",
+      "title": "Closed sets and the duality principle",
+      "kind": "paragraph",
+      "level": 2,
+      "start": 0.0,
+      "duration": 33.959,
+      "source": "f2e965eaba8f25c7a4145da11db5693ed8ea6393f548929871864154bab3fb9c",
+      "audio": "d49970007023376264cb836d5c9edd995d4827ca7a9859027b8c341fad42aaef",
+      "parent": null,
+      "proves": null,
+      "span": 291.524
+    },
+    {
+      "id": "definition-1-2-1",
+      "title": "Definition 1.2.1",
+      "kind": "definition",
+      "level": 3,
+      "start": 35.159,
+      "duration": 10.493,
+      "source": "795b93ce3796bb38304d35ff88c28acce1a7ae880059a67766d508d702cc86ea",
+      "audio": "cb11fdd6e42690d5a06803c2c5aa52ae4956fdfb7ae81d4e270c2d7111b3461e",
+      "parent": "par-closed-sets-and-the-duality-principle",
+      "proves": null
+    },
+    {
+      "id": "proposition-1-2-2",
+      "title": "Proposition 1.2.2",
+      "kind": "proposition",
+      "level": 3,
+      "start": 46.853,
+      "duration": 32.374,
+      "source": "5d8f87565c778e012c461f8768afc0efd3cc1db241342e67469c332dee51654e",
+      "audio": "7db50c11d76bbdc89f282be9acd114ed9d7a9da1be638c189fcba74578d4b21d",
+      "parent": "par-closed-sets-and-the-duality-principle",
+      "proves": null
+    },
+    {
+      "id": "proof-proposition-1-2-2",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 3,
+      "start": 80.427,
+      "duration": 34.451,
+      "source": "29dc98f70b6a1a0f437e41db7bb909c78f92b71fee9ce61fd894cd315b0ab0a1",
+      "audio": "abdd2039b998c35509c7e8c7b0bf6b3ae3d4cd19eff34cc87997e263e612757e",
+      "parent": "par-closed-sets-and-the-duality-principle",
+      "proves": "proposition-1-2-2"
+    },
+    {
+      "id": "theorem-1-2-3",
+      "title": "Theorem 1.2.3 (Duality principle)",
+      "kind": "theorem",
+      "level": 3,
+      "start": 116.078,
+      "duration": 39.962,
+      "source": "af3f300c77d21bed4dc15d5991b54198d73d3bdfd3ef5cef35bf1b887956b77f",
+      "audio": "8682c2f8327eebad12dae0ff1941a2d4ebf3c30751f56d1e238f980d63339114",
+      "parent": "par-closed-sets-and-the-duality-principle",
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-1-2-3",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 3,
+      "start": 157.241,
+      "duration": 96.974,
+      "source": "89f3415942529cf4ba889658fdc6240bdd048ad95ffab258518bacfd0a3c5a6e",
+      "audio": "fffea1c2b4fa27332d6258d18feea1231dfcd0db085863f6d66b59898f1b6f7a",
+      "parent": "par-closed-sets-and-the-duality-principle",
+      "proves": "theorem-1-2-3"
+    },
+    {
+      "id": "corollary-1-2-4",
+      "title": "Corollary 1.2.4",
+      "kind": "corollary",
+      "level": 3,
+      "start": 255.415,
+      "duration": 24.929,
+      "source": "df415431e140e22690630148449bd9a603f2b18bf6ef48672af31d4a6394c5e6",
+      "audio": "495e9ed4de4b9687b5daf6a64aba37ba8edf51e38b1ea616c928e7e00fd57e48",
+      "parent": "par-closed-sets-and-the-duality-principle",
+      "proves": null
+    },
+    {
+      "id": "proof-corollary-1-2-4",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 3,
+      "start": 281.544,
+      "duration": 9.98,
+      "source": "772e525063335a72c7657d78a4c9f181a15ccc119f9e88e84e7f7e77175622d6",
+      "audio": "ba7fea6e8587ab7bfa0f356ceadfb47bd50e7352518b0e20a7b034cf358ef2d7",
+      "parent": "par-closed-sets-and-the-duality-principle",
+      "proves": "corollary-1-2-4"
+    },
+    {
+      "id": "par-local-equivalence-of-sets",
+      "title": "Local equivalence of sets",
+      "kind": "paragraph",
+      "level": 2,
+      "start": 292.723,
+      "duration": 30.17,
+      "source": "756b7978887699288c4e4389576edf10642d0f2543936e881f5936a6ef23a1d8",
+      "audio": "5aa37705b361e0f3a9a042ff7a022eab89b3b3ce2fbde85d327eb7f92cd80fa7",
+      "parent": null,
+      "proves": null,
+      "span": 207.19
+    },
+    {
+      "id": "definition-1-2-5",
+      "title": "Definition 1.2.5",
+      "kind": "definition",
+      "level": 3,
+      "start": 324.093,
+      "duration": 30.527,
+      "source": "121919301c9cafb30a79d86aabe35e2cdaefada607afbe88cdd198f26ba6a166",
+      "audio": "033d43885b48ccbac8f07b3a90bac2d1ce7774a0c423e4ecb2f2f3a947fb461c",
+      "parent": "par-local-equivalence-of-sets",
+      "proves": null
+    },
+    {
+      "id": "theorem-1-2-6",
+      "title": "Theorem 1.2.6",
+      "kind": "theorem",
+      "level": 3,
+      "start": 355.82,
+      "duration": 19.275,
+      "source": "9689f962f84027f0bbb1838345041e1576241a3f74d76298eeac43fa332db116",
+      "audio": "c103695047e0ac99060f1fd0678bdaca0db90eb0f1e777850bacf98e8a2ce901",
+      "parent": "par-local-equivalence-of-sets",
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-1-2-6",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 3,
+      "start": 376.295,
+      "duration": 123.618,
+      "source": "30e4ccf953ccdf6f02384cdcab57dfb95e37e544578758e9a0badd331388c922",
+      "audio": "42884d183d43513c59f1ca6a4f0a6c44c9e6e13e609342720dea6678e07c4475",
+      "parent": "par-local-equivalence-of-sets",
+      "proves": "theorem-1-2-6"
+    },
+    {
+      "id": "par-interior-and-closure",
+      "title": "Interior and closure",
+      "kind": "paragraph",
+      "level": 2,
+      "start": 501.113,
+      "duration": 22.927,
+      "source": "5665a4607222b322d152dc3a2887c95c388173570dcb116184bb6da9bf658256",
+      "audio": "b09351976b8b3b862ecf090947abb0a2e3f8f62e27182d30edc9a2b4df2209ae",
+      "parent": null,
+      "proves": null,
+      "span": 220.624
+    },
+    {
+      "id": "definition-1-2-7",
+      "title": "Definition 1.2.7",
+      "kind": "definition",
+      "level": 3,
+      "start": 525.24,
+      "duration": 19.572,
+      "source": "afddcc3a64985167ba78bb5573e1121ad33e0a90f3a347735b4924a79c0cff1f",
+      "audio": "2785d4a71da49e704cf2c5de3e200d8c5b096c23dc75340e1570658224b67ba9",
+      "parent": "par-interior-and-closure",
+      "proves": null
+    },
+    {
+      "id": "prose-after-definition-1-2-7",
+      "title": "It immediately follows from definitions that … is open and…",
+      "kind": "prose",
+      "level": 3,
+      "start": 546.012,
+      "duration": 18.958,
+      "source": "34b6de31ad76e7679e78699b9a78dc1991eeaef36a50504a5e22b2ad598edcd7",
+      "audio": "2f5dafb9eb460e113bd8e11acbd078abe8ff0f855e0d6fa5d42215bbd2b5ba67",
+      "parent": "par-interior-and-closure",
+      "proves": null
+    },
+    {
+      "id": "theorem-1-2-8",
+      "title": "Theorem 1.2.8",
+      "kind": "theorem",
+      "level": 3,
+      "start": 566.17,
+      "duration": 18.007,
+      "source": "7329b9f1f5e80dc12bae88c9ed000ce65b73b571ad74e1993938fac7650a6650",
+      "audio": "a90de66f61dc0b5daff1326bd103096293d09b1b92a4ae08d281eef23f5c85d8",
+      "parent": "par-interior-and-closure",
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-1-2-8",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 3,
+      "start": 585.376,
+      "duration": 56.574,
+      "source": "bbe85c73ac33508e5e65ba26186cd0b45dee69ad73f03fae29787aed9b24652d",
+      "audio": "1b2e1a09139903c686209ed35254359702fc390b3e691c8a75ccb738739cd248",
+      "parent": "par-interior-and-closure",
+      "proves": "theorem-1-2-8"
+    },
+    {
+      "id": "prose-after-proof-theorem-1-2-8",
+      "title": "Thus an interior point of … is a point at which … locally…",
+      "kind": "prose",
+      "level": 3,
+      "start": 643.15,
+      "duration": 42.804,
+      "source": "7f57e7f12478d26526259731d56979f2043b86c6873d6f1f2fd00850aec2eaf7",
+      "audio": "6679a88b4aa456eeefd41ade3249423ab83615e27439ce3a6f16a8ac5188a19a",
+      "parent": "par-interior-and-closure",
+      "proves": null
+    },
+    {
+      "id": "example-1-2-9",
+      "title": "Example 1.2.9",
+      "kind": "example",
+      "level": 3,
+      "start": 687.154,
+      "duration": 34.583,
+      "source": "8454dc37e03f21e8855819452636806e9a2af1ed98cc2cf2ea77ef0786a555e5",
+      "audio": "63bed1bf041289101ac4d69e017169eee5df34439ad4f45c682e30ad9bc48d58",
+      "parent": "par-interior-and-closure",
+      "proves": null
+    },
+    {
+      "id": "par-limit-points-and-isolated-points",
+      "title": "Limit points and isolated points",
+      "kind": "paragraph",
+      "level": 2,
+      "start": 722.937,
+      "duration": 30.917,
+      "source": "098afe6740ac7432bd1561a148026b54f84d32585cfda94e87044a42167a3bda",
+      "audio": "3b5368dbd37efecbe11a2620e1f6910673a52c429bd388dc82fdc128223068d2",
+      "parent": null,
+      "proves": null,
+      "span": 105.388
+    },
+    {
+      "id": "definition-1-2-10",
+      "title": "Definition 1.2.10",
+      "kind": "definition",
+      "level": 3,
+      "start": 755.054,
+      "duration": 23.093,
+      "source": "a9925178c5d26b0d0b5538e769cec0491c4ca9776a9cb4361a9150fc9163f29c",
+      "audio": "8f97a02f5ce8d95fb82be3133b782212ccfb0ea176acf48d08d84b2d35c3434a",
+      "parent": "par-limit-points-and-isolated-points",
+      "proves": null
+    },
+    {
+      "id": "proposition-1-2-11",
+      "title": "Proposition 1.2.11",
+      "kind": "proposition",
+      "level": 3,
+      "start": 779.347,
+      "duration": 15.678,
+      "source": "e33098b40ccdb1d0c0df9edc498f32058fe34a2a43856f8c257dbab7759d2918",
+      "audio": "ce3d71bf6f2c05922a03b40c7a301020417c0d0c82bf431651918fd315c21c2b",
+      "parent": "par-limit-points-and-isolated-points",
+      "proves": null
+    },
+    {
+      "id": "proof-proposition-1-2-11",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 3,
+      "start": 796.225,
+      "duration": 32.1,
+      "source": "34640763fbd635625e79c4b2a5a30cf63ad24e393ae508c91b4b406c9d6df2aa",
+      "audio": "a20c3cb1156aacb74756ef4cdd0148674ccded969ffbb3f2cd2e24a484a79d9b",
+      "parent": "par-limit-points-and-isolated-points",
+      "proves": "proposition-1-2-11"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "par-closed-sets-and-the-duality-principle",
+      "title": "Closed sets and the duality principle",
+      "start": 0.0,
+      "end": 35.159
+    },
+    {
+      "id": "definition-1-2-1",
+      "title": "Definition 1.2.1",
+      "start": 35.159,
+      "end": 46.853
+    },
+    {
+      "id": "proposition-1-2-2",
+      "title": "Proposition 1.2.2",
+      "start": 46.853,
+      "end": 116.078
+    },
+    {
+      "id": "theorem-1-2-3",
+      "title": "Theorem 1.2.3 (Duality principle)",
+      "start": 116.078,
+      "end": 255.415
+    },
+    {
+      "id": "corollary-1-2-4",
+      "title": "Corollary 1.2.4",
+      "start": 255.415,
+      "end": 292.723
+    },
+    {
+      "id": "par-local-equivalence-of-sets",
+      "title": "Local equivalence of sets",
+      "start": 292.723,
+      "end": 324.093
+    },
+    {
+      "id": "definition-1-2-5",
+      "title": "Definition 1.2.5",
+      "start": 324.093,
+      "end": 355.82
+    },
+    {
+      "id": "theorem-1-2-6",
+      "title": "Theorem 1.2.6",
+      "start": 355.82,
+      "end": 501.113
+    },
+    {
+      "id": "par-interior-and-closure",
+      "title": "Interior and closure",
+      "start": 501.113,
+      "end": 525.24
+    },
+    {
+      "id": "definition-1-2-7",
+      "title": "Definition 1.2.7",
+      "start": 525.24,
+      "end": 566.17
+    },
+    {
+      "id": "theorem-1-2-8",
+      "title": "Theorem 1.2.8",
+      "start": 566.17,
+      "end": 687.154
+    },
+    {
+      "id": "example-1-2-9",
+      "title": "Example 1.2.9",
+      "start": 687.154,
+      "end": 722.937
+    },
+    {
+      "id": "par-limit-points-and-isolated-points",
+      "title": "Limit points and isolated points",
+      "start": 722.937,
+      "end": 755.054
+    },
+    {
+      "id": "definition-1-2-10",
+      "title": "Definition 1.2.10",
+      "start": 755.054,
+      "end": 779.347
+    },
+    {
+      "id": "proposition-1-2-11",
+      "title": "Proposition 1.2.11",
+      "start": 779.347,
+      "end": 828.325
+    }
+  ]
+}

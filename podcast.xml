@@ -10,7 +10,29 @@
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <itunes:category text="Science"/>
-<lastBuildDate>Wed, 18 Nov 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+<item>
+<title>1.2 Duality and Local Properties of Sets</title>
+<link>https://yeonsolkim.com/topology/duality-and-local-properties-of-sets/</link>
+<guid isPermaLink="true">https://yeonsolkim.com/topology/duality-and-local-properties-of-sets/</guid>
+<pubDate>Tue, 24 Nov 2026 15:00:00 +0000</pubDate>
+<description>The axioms of a topology single out a particular collection of subsets of a set X, namely the open sets. Read the page at https://yeonsolkim.com/topology/duality-and-local-properties-of-sets/</description>
+<enclosure url="https://audio.yeonsolkim.com/topology/duality-and-local-properties-of-sets.mp3" length="13255494" type="audio/mpeg"/>
+<itunes:duration>0:13:48</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<podcast:chapters url="https://audio.yeonsolkim.com/topology/duality-and-local-properties-of-sets.chapters.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>1.1 Topological Spaces</title>
+<link>https://yeonsolkim.com/topology/topological-spaces/</link>
+<guid isPermaLink="true">https://yeonsolkim.com/topology/topological-spaces/</guid>
+<pubDate>Fri, 20 Nov 2026 15:00:00 +0000</pubDate>
+<description>A topology 𝒯 on X is a collection of admissible regions in X. Read the page at https://yeonsolkim.com/topology/topological-spaces/</description>
+<enclosure url="https://audio.yeonsolkim.com/topology/topological-spaces.mp3" length="16846148" type="audio/mpeg"/>
+<itunes:duration>0:17:33</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<podcast:chapters url="https://audio.yeonsolkim.com/topology/topological-spaces.chapters.json" type="application/json+chapters"/>
+</item>
 <item>
 <title>3.2 The Dimension Function</title>
 <link>https://yeonsolkim.com/linear-algebra/the-dimension-function/</link>
