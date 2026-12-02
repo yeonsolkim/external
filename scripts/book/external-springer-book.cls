@@ -143,10 +143,10 @@
   \begingroup\small\raggedright\setlength{\parskip}{.8\baselineskip}%
     Copyright \textcopyright\ \ext@years\ \ext@author
 
-    Typeset from the \ext@title\ notes on \emph{\ext@site},\\
+    Typeset from the \ext@title\ articles on \emph{\ext@site},\\
     \url{\ext@url}, where they keep being revised.
 
-    Licensed, like the notes, under the Creative Commons\\
+    Licensed, like the articles, under the Creative Commons\\
     Attribution-NonCommercial-ShareAlike 4.0 International License\\
     (CC~BY-NC-SA~4.0), \url{https://creativecommons.org/licenses/by-nc-sa/4.0/}.
 
