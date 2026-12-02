@@ -365,9 +365,9 @@
       gap.getBoundingClientRect().top >= rects[rects.length - 1].bottom;
   }
 
-  // amsthm keeps the space after a head (\thm@headsep) in the head's box, so it never begins a
-  // line. A gap the line breaks before would indent the next line; it ends the label's line
-  // instead (post.css).
+  // In LaTeX the space after a head never begins a line: \newtheorem keeps it (\labelsep) in
+  // the head's box, and amsthm's (\thm@headsep) is glue, which TeX drops at a break. A gap the
+  // line breaks before would indent the next line; it ends the label's line instead (post.css).
   function settleLabelGaps(postBody) {
     var gaps = Array.prototype.slice.call(postBody.querySelectorAll('.math-label-gap'));
 

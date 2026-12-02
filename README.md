@@ -465,6 +465,14 @@ changes the `<h1>` or the post body.
   (`assets/css/post.css`). The build drops a space before the span, as `\qed`'s
   `\unskip` does (`_plugins/post_entry_breaks.rb`), so a space there or none
   sets the same.
+- The QED symbol is amsthm's `\openbox`: a square of 0.4pt rules, about as tall
+  as a capital, on the baseline; a subproof's is the same box filled. Posts keep
+  writing `\square` and `\blacksquare`, in the QED span or in the `\tag*{…}` of
+  a display that ends a proof, and `assets/js/mathjax-config.js` swaps them as
+  MathJax reads them. It draws the box's rules after MathJax typesets it, and
+  keeps the original symbol, hidden, so that a screen reader still names it.
+  The rules take the stroke the site gives math glyphs (`--math-blacker`), so
+  that they weigh against the math and the text as `\openbox`'s do in LaTeX.
 - Justified text is broken into lines as TeX breaks a paragraph
   (`assets/js/line-breaking.js`), not a line at a time as the browser does,
   which leaves wide spaces on a line that a formula or a long word just fails

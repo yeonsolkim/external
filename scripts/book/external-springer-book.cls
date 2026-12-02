@@ -70,12 +70,24 @@
      \ifx\ext@kind\ext@italichead\def\ext@style{remark}\fi}%
    \IfNoValueTF{#3}{\begin{ext@\ext@style}}{\begin{ext@\ext@style}[#3]}}
   {\end{ext@\ext@style}}
-\renewcommand\qedsymbol{\ensuremath{\square}}
+% A proof ends in amsthm's \openbox and a subproof in the same box filled, as on the site.
+% newtxmath takes the name \openbox for a smaller glyph of its own, so amsthm's definition is
+% kept here under another. Rules are no text, so each box also sets its symbol, smashed and
+% invisible, for the PDF's text to read as □ or ■.
+\RequirePackage{pdfrender}
+\newcommand*\ext@qedtext[1]{\rlap{\smash{\pdfrender{TextRenderingMode=Invisible}$#1$}}}
+\newcommand*\ext@openbox{\leavevmode\hbox to.77778em{\hfil\ext@qedtext\square
+  \vrule\vbox to.675em{\hrule width.6em\vfil\hrule}\vrule\hfil}}
+\newcommand*\ext@filledbox{\leavevmode\hbox to.77778em{\hfil\ext@qedtext\blacksquare
+  \vrule width\dimexpr.6em+.8pt\relax height.675em depth\z@\hfil}}
+\renewcommand\qedsymbol{\ext@openbox}
 \newcommand\noqed{\renewcommand\qedsymbol{}}
 \NewDocumentEnvironment{subproof}{O{Subproof}}
-  {\begin{proof}[#1]\renewcommand\qedsymbol{\ensuremath{\blacksquare}}}
+  {\begin{proof}[#1]\renewcommand\qedsymbol{\ext@filledbox}}
   {\end{proof}}
-\newcommand\qedsymbolhere[1]{{\renewcommand\qedsymbol{\ensuremath{#1}}\qed}}
+% The writer passes the post's own symbol, \square or \blacksquare.
+\newcommand\qedsymbolhere[1]{{%
+  \ifx#1\blacksquare\let\qedsymbol\ext@filledbox\else\let\qedsymbol\ext@openbox\fi\qed}}
 \newcommand\unitlabel[1]{\phantomsection\label{#1}}
 
 %% The writer's list options encode source labels and start values. Retain that

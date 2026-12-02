@@ -30,9 +30,10 @@
   var EX_HYPHEN_PENALTY = 50;
   var REL_PENALTY = 500;
   var BIN_OP_PENALTY = 700;
-  /* amsthm sets a statement's label in a box, which no line breaks. A label wider than the
-     column has to break somewhere, so its spaces and dashes are breakpoints, but at a cost
-     that only a label too long for one line pays. */
+  /* A statement's label is set in a box, which no line breaks, as LaTeX's own \newtheorem
+     sets its head and amsthm a proof's (post.css). A label wider than the column has to break
+     somewhere, so its spaces and dashes are breakpoints, but at a cost that only a label too
+     long for one line pays. */
   var LABEL_PENALTY = 5000;
   var ADJ_DEMERITS = 10000;
   var DOUBLE_HYPHEN_DEMERITS = 10000;
@@ -68,12 +69,12 @@
   var LETTERS = /\p{L}+/gu;
   var REPLACED = /^(img|svg|video|audio|canvas|iframe|object|embed|input|button|select|textarea)$/i;
   var BLOCKS = 'p, li, ul, ol, dl, blockquote, div, section, table, pre, figure, h1, h2, h3, h4, h5, h6';
-  /* A statement's label and a proof's marker, which amsthm sets in a box. A run-in heading is
-     not one: LaTeX sets the title of a run-in \paragraph or \subsection as text of the
-     paragraph, and so does the book, so its spaces stretch and shrink with the line's, and a
-     line may end at any of them, or after the heading, as anywhere else. Boxed, a heading too
-     wide to share its line with the next word was set alone on it, leaving the rest of the
-     line empty. */
+  /* A statement's label and a proof's marker, boxed as LaTeX's own \newtheorem and amsthm's
+     proof box their heads. A run-in heading is not one: LaTeX sets the title of a run-in
+     \paragraph or \subsection as text of the paragraph, and so does the book, so its spaces
+     stretch and shrink with the line's, and a line may end at any of them, or after the
+     heading, as anywhere else. Boxed, a heading too wide to share its line with the next word
+     was set alone on it, leaving the rest of the line empty. */
   var LABELS = '.math-label-anchor:not(.doc-heading), .math-proof-marker';
   var UNHYPHENATED = 'code, kbd, samp, ' + LABELS;
   var INSERTED = '.typeset-break, .typeset-hyphen, .typeset-fill';
@@ -557,8 +558,10 @@
           breakAt: { before: node }
         });
       } else if (node.classList.contains('math-label-gap')) {
-        // amsthm never breaks after a statement's label; a line too narrow for the label
-        // and what follows it may, setting the label alone on its line.
+        // As after LaTeX's \box\@labels (\penalty\z@), a line may end right after a
+        // statement's label, its gap staying in the label's box at the end of the line. Such
+        // a line cannot stretch, so its badness keeps it to a line too narrow for the label
+        // and what follows it (LABEL_LINE_BADNESS).
         elementBox(node);
         addBreakable({
           type: 'penalty',

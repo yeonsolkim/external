@@ -600,6 +600,75 @@
     }
   }
 
+  /* A proof ends in amsthm's \openbox, a subproof in the same box filled. The posts write
+     \square and \blacksquare, in a proof's QED span or in the tag of a display that ends one;
+     there, and only there, they are swapped as MathJax reads them for a phantom that holds the
+     box's place, 0.77778em by 0.675em on the baseline, which drawQedBox fills in. Over it,
+     smashed and hidden, lies the symbol the post wrote, so that a screen reader still hears
+     "white medium square": rules would be read as "empty". Not a macro: the posts never write
+     it, so the book (scripts/book/site-macros.tex) needs none. */
+  function qedBox(symbol, filled) {
+    return '\\class{qed-box' + (filled ? ' qed-box--filled' : '') + '}{\\mathord{' +
+      '\\rlap{\\smash{\\class{qed-glyph}{' + symbol + '}}}\\phantom{\\rule{0.77778em}{0.675em}}}}';
+  }
+
+  function qedSymbols(tex) {
+    return tex.replace(/\\(black)?square(?![a-zA-Z])/g, function (symbol, black) {
+      return qedBox(symbol, !!black);
+    });
+  }
+
+  function setQedSymbols(args) {
+    var math = args.math;
+    var node = math.start && math.start.node;
+    var element = node && (node.nodeType === Node.ELEMENT_NODE ? node : node.parentNode);
+
+    if (element && element.closest && element.closest('.qed')) {
+      math.math = qedSymbols(math.math);
+    } else if (math.display) {
+      math.math = math.math.replace(/\\tag\*\{[^{}]*\}/g, qedSymbols);
+    }
+  }
+
+  /* MathJax draws nothing of a phantom, so the QED box's rules go into it once the formula is
+     typeset, in the phantom's own units (thousandths of an em, y up), as \openbox sets them:
+     \hbox to.77778em{\hfil\vrule\vbox to.675em{\hrule width.6em\vfil\hrule}\vrule\hfil}, the
+     rules TeX's 0.4pt at 10pt. They take the text's colour, as the formula's glyphs do, and
+     the glyphs' stroke (post.css). */
+  var QED_RULES = [[48.9, 0, 40, 675], [88.9, 0, 600, 40], [88.9, 635, 600, 40], [688.9, 0, 40, 675]];
+  var QED_FILL = [[48.9, 0, 680, 675]];
+
+  function drawQedBox(math) {
+    var root = math.typesetRoot;
+
+    if (!root || !root.querySelectorAll) {
+      return;
+    }
+
+    root.querySelectorAll('.qed-box').forEach(function (box) {
+      var phantom = box.querySelector('[data-mml-node="mphantom"]');
+      var glyph = box.querySelector('.qed-glyph');
+
+      if (!phantom || phantom.firstChild) {
+        return;
+      }
+
+      (box.classList.contains('qed-box--filled') ? QED_FILL : QED_RULES).forEach(function (rule) {
+        var rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+
+        rect.setAttribute('x', rule[0]);
+        rect.setAttribute('y', rule[1]);
+        rect.setAttribute('width', rule[2]);
+        rect.setAttribute('height', rule[3]);
+        phantom.appendChild(rect);
+      });
+
+      if (glyph) {
+        glyph.setAttribute('display', 'none');
+      }
+    });
+  }
+
   window.MathJax = {
     loader: {
       load: ['[tex]/mathtools', '[tex]/unicode', '[tex]/html']
@@ -641,10 +710,29 @@
           },
           italicizeTextInItalicSentences,
           false
+        ],
+        // After typeset (150), which makes the formula's SVG.
+        qedBox: [
+          155,
+          function (doc) {
+            for (var math of doc.math) {
+              drawQedBox(math);
+            }
+          },
+          drawQedBox,
+          false
         ]
       }
     },
     startup: {
+      ready() {
+        MathJax.startup.defaultReady();
+        MathJax.startup.input.forEach(function (jax) {
+          if (jax.name === 'TeX') {
+            jax.preFilters.add(setQedSymbols);
+          }
+        });
+      },
       pageReady() {
         return Promise.all([normalizeInlineMathWhenReady(), loadWhiteStar()]).then(function () {
           return MathJax.startup.defaultPageReady();
