@@ -171,6 +171,29 @@ end
 check("any other index lists what is directly under it") do
   S.category_description(algebra.first(2), posts) == "Algebra: Linear Algebra."
 end
+others = ["1. Mathematics", "6. Others"]
+check("an index of Others lists other articles on the level above") do
+  S.category_description(others, [Post.new({ "title" => "The 62nd Putnam", "category_path" => others }, "/putnam/"),
+                                  Post.new({ "title" => "Manifolds", "category_path" => others }, "/manifolds/")]) ==
+    "Other articles on Mathematics: Manifolds and The 62nd Putnam."
+end
+check("with nothing named above, just other articles") do
+  S.category_description(["9. Others"], [Post.new({ "title" => "Essays", "category_path" => ["9. Others"] }, "/essays/")]) ==
+    "Other articles: Essays."
+end
+
+Doc = Struct.new(:data, :site)
+Site = Struct.new(:config)
+check("a post with no sentence to quote says where it belongs") do
+  S.fallback_description(Doc.new({ "title" => "2. Subspaces",
+                                   "category_path" => ["1. Mathematics", "5. Topology", "1. Topological Spaces"] },
+                                 Site.new({ "author" => "Yeonsol Kim" }))) ==
+    "Subspaces, from Yeonsol Kim's articles on Topology."
+end
+check("with no author, the articles; under Others, the level above") do
+  S.fallback_description(Doc.new({ "title" => "Manifolds", "category_path" => others }, Site.new({}))) ==
+    "Manifolds, from the articles on Mathematics."
+end
 
 puts "seo tag"
 class SeoFilters

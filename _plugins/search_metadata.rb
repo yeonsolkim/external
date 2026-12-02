@@ -310,8 +310,8 @@ module ExternalSearchMetadata
     name = bare_title(document.data["title"])
     subject = post_subject(document.data["category_path"])
     author = document.site.config["author"].to_s.strip
-    notes = author.empty? ? "the notes" : "#{author}'s notes"
-    subject && subject != name ? "#{name}, from #{notes} on #{subject}." : "#{name}, from #{notes}."
+    articles = author.empty? ? "the articles" : "#{author}'s articles"
+    subject && subject != name ? "#{name}, from #{articles} on #{subject}." : "#{name}, from #{articles}."
   end
 
   # "A", "A and B", "A, B, and C"; semicolons between items that hold commas.
@@ -345,7 +345,7 @@ module ExternalSearchMetadata
     name = path.last.to_s
     lead = if name.match?(GENERIC_LABEL)
              parent = named(path[0...-1])
-             parent ? "Other #{parent} notes" : "Notes"
+             parent ? "Other articles on #{parent}" : "Other articles"
            else
              name
            end
