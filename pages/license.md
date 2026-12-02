@@ -2,14 +2,14 @@
 layout: page
 title: License
 permalink: /license/
-description: "Terms for reusing the notes on this site: CC BY-NC-SA 4.0."
+description: "Terms for reusing the articles on this site: CC BY-NC-SA 4.0."
 ---
 
-Except where otherwise noted, the notes on this site are © {% include copyright_years.html %} Yeonsol Kim and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0). This covers their text and figures and the audio narration made from them.
+Except where otherwise noted, the articles on this site are © {% include copyright_years.html %} Yeonsol Kim and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0). This covers their text and figures and the audio narration made from them.
 
-In short, you may copy, share and adapt the notes, for example in your own notes or in teaching, provided that
+In short, you may copy, share and adapt the articles, for example in your own notes or in teaching, provided that
 
-- you credit the author, link to the note and to the license, and indicate any changes you made;
+- you credit the author, link to the article and to the license, and indicate any changes you made;
 - you do not use them for commercial purposes; and
 - you share anything you make from them under the same license.
 
@@ -17,13 +17,13 @@ This summary does not replace the [legal text of the license](https://creativeco
 
 ## Giving credit
 
-A credit names the note, the author, the source and the license, with links where possible. For example:
+A credit names the article, the author, the source and the license, with links where possible. For example:
 
 > "Perfect Sets" by Yeonsol Kim, from *External*, licensed under CC BY-NC-SA 4.0.
 
-## Citing a note
+## Citing an article
 
-To cite a note in a paper or thesis, treat it as a web page: give the author, title, site, address and the date you accessed it. In BibTeX, for example:
+To cite an article in a paper or thesis, treat it as a web page: give the author, title, site, address and the date you accessed it. In BibTeX, for example:
 
 ```
 @misc{kim-perfect-sets,
