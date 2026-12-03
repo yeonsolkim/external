@@ -475,6 +475,7 @@
     if (!isOverflowing) {
       element.classList.remove('scroll-fade');
       element.removeAttribute('data-clipped');
+      element.removeAttribute('data-overlay-scrollbar');
     } else if (typeof window.watchScrollFade === 'function') {
       window.watchScrollFade(element);
     }

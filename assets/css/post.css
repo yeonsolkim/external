@@ -172,6 +172,16 @@ article.post > .post-body > :first-child {
   word-break: normal;
 }
 
+/* An overlay scrollbar's strip (.scroll-fade in style.scss) comes out of the block's
+   bottom padding. */
+.post-body pre code.scroll-fade[data-overlay-scrollbar] {
+  padding-bottom: var(--scroll-fade-overlay-scrollbar);
+  margin-bottom: var(
+    --scroll-fade-overlay-margin,
+    calc(-1 * var(--scroll-fade-overlay-scrollbar))
+  );
+}
+
 /*
  * hyperref with colorlinks and allcolors=blue: every link is set in blue — a URL, a \ref's
  * number (main.js links only the number, as Theorem~\ref{…} does), a footnote's mark.
@@ -229,6 +239,15 @@ padding: 0;
 overflow-x: auto;
 overflow-y: hidden;
 text-align: center;
+}
+
+/* An overlay scrollbar's strip (.scroll-fade in style.scss) comes out of the margin below. */
+.post-body .commutative-diagram.scroll-fade[data-overlay-scrollbar] {
+padding-bottom: var(--scroll-fade-overlay-scrollbar);
+margin-bottom: var(
+  --scroll-fade-overlay-margin,
+  calc(0.7rem - var(--scroll-fade-overlay-scrollbar))
+);
 }
 
 /*
@@ -841,6 +860,17 @@ margin-top: 0.5em !important;
 .post-body .MathJax_Display.math-overflowing {
 overflow-x: auto;
 -webkit-overflow-scrolling: touch;
+}
+
+/* An overlay scrollbar's strip (.scroll-fade in style.scss) comes out of the margin below
+   (margin: 1rem 0 0.7rem above). */
+.post-body mjx-container[display="true"].scroll-fade[data-overlay-scrollbar],
+.post-body .MathJax_Display.scroll-fade[data-overlay-scrollbar] {
+padding-bottom: var(--scroll-fade-overlay-scrollbar);
+margin-bottom: var(
+  --scroll-fade-overlay-margin,
+  calc(0.7rem - var(--scroll-fade-overlay-scrollbar))
+);
 }
 
 .post-body mjx-container[display="true"][width="full"] {

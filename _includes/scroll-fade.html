@@ -3,33 +3,150 @@
    * Sideways scrollers keep the browser's own scrollbar and fade out on a side with content
    * scrolled out of view (.scroll-fade in style.scss). watchScrollFade(element) adds that class
    * and keeps the element's data-clipped ("start", "end", or both) in step with its scroll
-   * position, its size, and the site font arriving, and --scroll-fade-scrollbar with the room
-   * its scrollbar takes, which the fade leaves whole. The breadcrumb and code blocks are
-   * watched from the page's own markup; main.js watches the tables it wraps, and
-   * mathjax-config.js display math and commutative diagrams wider than the column.
+   * position, its size, the site font arriving, and the scrollbars changing kind (the probe
+   * below); with it --scroll-fade-scrollbar, the room its scrollbar takes, and
+   * data-overlay-scrollbar, set when the scrollbar is drawn over the content instead and gets
+   * a strip below it (placeStrips). The breadcrumb and code blocks are watched from the page's
+   * own markup; main.js watches the tables it wraps, and mathjax-config.js display math and
+   * commutative diagrams wider than the column.
    */
   (function () {
     var watched = new Set();
+    var unplaced = new Set();
+    var placeFrame = 0;
+    var probe = null;
+    var probeWidth = -1;
     var resizeObserver = typeof window.ResizeObserver === 'function'
       ? new window.ResizeObserver(function (entries) {
           entries.forEach(function (entry) {
-            update(entry.target);
+            if (entry.target !== probe) {
+              update(entry.target, true);
+              return;
+            }
+
+            // The first report gives the width to compare with.
+            if (probeWidth >= 0 && entry.contentRect.width !== probeWidth) {
+              watched.forEach(function (element) {
+                update(element, true);
+              });
+            }
+
+            probeWidth = entry.contentRect.width;
           });
         })
       : null;
 
-    function update(element) {
+    // The first box laid out after the element: a later sibling, or a later sibling of an
+    // ancestor, in the flow and not empty.
+    function nextBox(element) {
+      var node;
+      var next;
+      var style;
+
+      for (node = element; node && node !== document.body; node = node.parentElement) {
+        for (next = node.nextElementSibling; next; next = next.nextElementSibling) {
+          style = window.getComputedStyle(next);
+
+          if (style.position !== 'absolute' && style.position !== 'fixed' &&
+              next.getBoundingClientRect().height > 0) {
+            return next;
+          }
+        }
+      }
+
+      return null;
+    }
+
+    function spaceBelow(item) {
+      return item.below.getBoundingClientRect().top - item.element.getBoundingClientRect().bottom;
+    }
+
+    /*
+     * The strip an overlay scrollbar gets is padding below the content (style.scss), and the
+     * scroller's bottom margin gives back as much, so that the page stays where it was. Where
+     * the scroller's own margin made the space below it, that margin less the strip does it,
+     * as style.scss and post.css have it. Where a larger margin next to it did (the next
+     * unit's top margin, after an equation that ends a unit), the scroller's margin collapses
+     * into that one and changes nothing until it is negative, when the two add up. So the
+     * space below each scroller is measured without the strip, and with it and no margin of
+     * the scroller's own, and --scroll-fade-overlay-margin set to what gives the space back:
+     * three layouts for all the scrollers marked since the last frame. Where that does not
+     * bring the page back, the stylesheets' margin stays.
+     */
+    function placeStrips() {
+      var items = [];
+
+      placeFrame = 0;
+      unplaced.forEach(function (element) {
+        if (element.isConnected && element.hasAttribute('data-overlay-scrollbar')) {
+          items.push({ element: element });
+        }
+      });
+      unplaced.clear();
+
+      items.forEach(function (item) {
+        item.element.removeAttribute('data-overlay-scrollbar');
+      });
+      items.forEach(function (item) {
+        item.below = nextBox(item.element);
+        item.margin = parseFloat(window.getComputedStyle(item.element).marginBottom);
+        item.space = item.below ? spaceBelow(item) : 0;
+      });
+
+      items.forEach(function (item) {
+        item.element.setAttribute('data-overlay-scrollbar', '');
+
+        if (item.below) {
+          item.element.style.setProperty('--scroll-fade-overlay-margin', '0px');
+        } else {
+          item.element.style.removeProperty('--scroll-fade-overlay-margin');
+        }
+      });
+      items = items.filter(function (item) {
+        var strip;
+        var bare;
+
+        if (!item.below) {
+          return false;
+        }
+
+        strip = parseFloat(window.getComputedStyle(item.element).paddingBottom);
+        bare = spaceBelow(item);
+        item.target = item.space - strip;
+        item.value = item.target < bare ? item.target - bare : item.margin - strip;
+        return true;
+      });
+
+      items.forEach(function (item) {
+        item.element.style.setProperty('--scroll-fade-overlay-margin', item.value + 'px');
+      });
+      items.forEach(function (item) {
+        if (Math.abs(spaceBelow(item) - item.target) > 0.5) {
+          item.element.style.removeProperty('--scroll-fade-overlay-margin');
+        }
+      });
+    }
+
+    function update(element, relayout) {
       var overflowX = window.getComputedStyle(element).overflowX;
       var hidden = element.scrollWidth - element.clientWidth;
       var scrollbar = 0;
+      var overlay = false;
       var clipped = [];
       var value;
 
       // A table's wrapper scrolls only at phone widths; wider, it lets its table show.
       if (overflowX === 'auto' || overflowX === 'scroll') {
         // The strip from the top of a scrollbar with room of its own down to the bottom
-        // border; a scrollbar drawn over the content, as on a phone, takes none.
+        // border; rounding can leave a pixel where there is none. A scrollbar drawn over the
+        // content instead (a phone's; a Mac's with a trackpad) takes no room, so a scroller
+        // whose content is wider than it is marked to get a strip for it (style.scss).
         scrollbar = element.offsetHeight - element.clientTop - element.clientHeight;
+
+        if (scrollbar <= 1) {
+          scrollbar = 0;
+          overlay = hidden > 1;
+        }
 
         if (element.scrollLeft > 1) {
           clipped.push('start');
@@ -48,16 +165,33 @@
         element.setAttribute('data-clipped', value);
       }
 
-      if (scrollbar <= 0) {
+      if (!scrollbar) {
         element.style.removeProperty('--scroll-fade-scrollbar');
       } else if (element.style.getPropertyValue('--scroll-fade-scrollbar') !== scrollbar + 'px') {
         element.style.setProperty('--scroll-fade-scrollbar', scrollbar + 'px');
+      }
+
+      if (overlay !== element.hasAttribute('data-overlay-scrollbar')) {
+        element.toggleAttribute('data-overlay-scrollbar', overlay);
+        relayout = true;
+      }
+
+      // The margin under the strip waits for the frame's layout, for all marked at once.
+      if (!overlay) {
+        unplaced.delete(element);
+        element.style.removeProperty('--scroll-fade-overlay-margin');
+      } else if (relayout) {
+        unplaced.add(element);
+
+        if (!placeFrame) {
+          placeFrame = window.requestAnimationFrame(placeStrips);
+        }
       }
     }
 
     window.watchScrollFade = function (element) {
       element.classList.add('scroll-fade');
-      update(element);
+      update(element, true);
 
       if (watched.has(element)) {
         return;
@@ -68,9 +202,10 @@
         update(element);
       }, { passive: true });
 
-      // The border box, which also changes when the room the scrollbar takes does.
+      // The content box: the strip an overlay scrollbar gets is padding, so marking a scroller
+      // for it from a callback does not make the observer report the scroller again.
       if (resizeObserver) {
-        resizeObserver.observe(element, { box: 'border-box' });
+        resizeObserver.observe(element);
       }
     };
 
@@ -78,12 +213,27 @@
     // swap can change how wide a scroller's content is without resizing the scroller.
     if (document.fonts && typeof document.fonts.addEventListener === 'function') {
       document.fonts.addEventListener('loadingdone', function () {
-        watched.forEach(update);
+        watched.forEach(function (element) {
+          update(element, true);
+        });
       });
     }
 
     document.addEventListener('DOMContentLoaded', function () {
       document.querySelectorAll('.post-body pre > code').forEach(window.watchScrollFade);
+
+      // A Mac set to show scroll bars by what is connected switches every scrollbar between
+      // one drawn over the content and one with room of its own as a mouse comes and goes,
+      // which need not resize any scroller's content box. It resizes that of a box that always
+      // scrolls, kept out of sight: its scrollbar's room comes out of it.
+      if (resizeObserver) {
+        probe = document.createElement('div');
+        probe.setAttribute('aria-hidden', 'true');
+        probe.style.cssText = 'position: fixed; top: 0; left: 0; width: 50px; height: 50px; ' +
+          'overflow: scroll; visibility: hidden; pointer-events: none;';
+        document.body.appendChild(probe);
+        resizeObserver.observe(probe);
+      }
     });
   }());
 </script>
