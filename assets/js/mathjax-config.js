@@ -469,8 +469,8 @@
 
   var displayMathOverflowFrame = 0;
 
-  // watchScrollFade comes from _includes/scroll-fade.html: an overflowing block hides its
-  // scrollbar and fades out on a side with content scrolled out of view, as the breadcrumb does.
+  // watchScrollFade comes from _includes/scroll-fade.html: an overflowing block fades out on a
+  // side with content scrolled out of view, as the breadcrumb does.
   function setScrollFade(element, isOverflowing) {
     if (!isOverflowing) {
       element.classList.remove('scroll-fade');

@@ -1,11 +1,12 @@
 <script>
   /*
-   * Sideways scrollers hide their scrollbar and fade out on a side with content scrolled out
-   * of view (.scroll-fade in style.scss). watchScrollFade(element) adds that class and keeps
-   * the element's data-clipped ("start", "end", or both) in step with its scroll position, its
-   * size, and the site font arriving. The breadcrumb and code blocks are watched from the
-   * page's own markup; main.js watches the tables it wraps, and mathjax-config.js display
-   * math and commutative diagrams wider than the column.
+   * Sideways scrollers keep the browser's own scrollbar and fade out on a side with content
+   * scrolled out of view (.scroll-fade in style.scss). watchScrollFade(element) adds that class
+   * and keeps the element's data-clipped ("start", "end", or both) in step with its scroll
+   * position, its size, and the site font arriving, and --scroll-fade-scrollbar with the room
+   * its scrollbar takes, which the fade leaves whole. The breadcrumb and code blocks are
+   * watched from the page's own markup; main.js watches the tables it wraps, and
+   * mathjax-config.js display math and commutative diagrams wider than the column.
    */
   (function () {
     var watched = new Set();
@@ -20,11 +21,16 @@
     function update(element) {
       var overflowX = window.getComputedStyle(element).overflowX;
       var hidden = element.scrollWidth - element.clientWidth;
+      var scrollbar = 0;
       var clipped = [];
       var value;
 
       // A table's wrapper scrolls only at phone widths; wider, it lets its table show.
       if (overflowX === 'auto' || overflowX === 'scroll') {
+        // The strip from the top of a scrollbar with room of its own down to the bottom
+        // border; a scrollbar drawn over the content, as on a phone, takes none.
+        scrollbar = element.offsetHeight - element.clientTop - element.clientHeight;
+
         if (element.scrollLeft > 1) {
           clipped.push('start');
         }
@@ -41,6 +47,12 @@
       } else if (element.getAttribute('data-clipped') !== value) {
         element.setAttribute('data-clipped', value);
       }
+
+      if (scrollbar <= 0) {
+        element.style.removeProperty('--scroll-fade-scrollbar');
+      } else if (element.style.getPropertyValue('--scroll-fade-scrollbar') !== scrollbar + 'px') {
+        element.style.setProperty('--scroll-fade-scrollbar', scrollbar + 'px');
+      }
     }
 
     window.watchScrollFade = function (element) {
@@ -56,8 +68,9 @@
         update(element);
       }, { passive: true });
 
+      // The border box, which also changes when the room the scrollbar takes does.
       if (resizeObserver) {
-        resizeObserver.observe(element);
+        resizeObserver.observe(element, { box: 'border-box' });
       }
     };
 

@@ -569,9 +569,11 @@ changes the `<h1>` or the post body.
 - `_includes/scroll-fade.html` defines `watchScrollFade` for every sideways
   scroller: the breadcrumb and code blocks (watched from the page's markup),
   tables (`main.js`, which wraps them), and display math and commutative
-  diagrams wider than the column (`mathjax-config.js`). Such a scroller shows
-  no scrollbar; a side with content scrolled out of view fades out instead
-  (`.scroll-fade` in `style.scss`).
+  diagrams wider than the column (`mathjax-config.js`). Such a scroller keeps
+  the browser's own scrollbar (on phones and a Mac with a trackpad, shown only
+  while scrolling), and a side with content scrolled out of view fades out as
+  well (`.scroll-fade` in `style.scss`). A scrollbar that takes room of its own
+  below the content, as on Windows, stays clear of the fade.
 - `_includes/comments.html` contains the Giscus comment embed used by
   `_layouts/post.html`.
 - `_includes/head.html` is not currently included by the active layout. Check
