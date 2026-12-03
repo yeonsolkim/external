@@ -353,14 +353,28 @@ main.main-content,
   --scroll-fade-start: 0px;
   --scroll-fade-end: 0px;
   --scroll-fade-scrollbar: 0px;
+  --scroll-fade-overlay-scrollbar: 0.6rem;
   overscroll-behavior-x: contain;
   scroll-padding-inline: var(--scroll-fade-width);
 }
 
-/* The second layer keeps a scrollbar with room of its own below the content (as on
-   Windows, or a Mac set to always show them) out of the fade, arrows and all;
-   watchScrollFade sets --scroll-fade-scrollbar to the height of its strip. One drawn
-   over the content, as on a phone, takes no room and fades with the content under it. */
+/* A scrollbar drawn over the content (a phone's; a Mac's with a trackpad) takes no room
+   of its own and would cover the last line. watchScrollFade marks such a scroller
+   data-overlay-scrollbar, and it gets a strip of padding below its content for the bar:
+   0.6rem holds a phone's or a resting Mac's, and fits in the space below the tightest
+   scroller, the breadcrumb on a phone. Each kind gives back as much of its bottom margin,
+   next to the rule that sets it, so the strip comes out of space already there and the
+   page does not move. Where a larger margin next to the scroller makes that space, as the
+   next unit's does after an equation that ends a unit, watchScrollFade works out the
+   margin that does it instead (--scroll-fade-overlay-margin). */
+.scroll-fade[data-overlay-scrollbar] {
+  --scroll-fade-scrollbar: var(--scroll-fade-overlay-scrollbar);
+}
+
+/* The second layer keeps the scrollbar's strip out of the fade: a scrollbar with room of
+   its own below the content (as on Windows, or a Mac set to always show them), arrows and
+   all, whose height watchScrollFade sets in --scroll-fade-scrollbar, or the strip an
+   overlay scrollbar gets (above). */
 .scroll-fade[data-clipped] {
   mask-image:
     linear-gradient(
@@ -413,6 +427,15 @@ main.main-content,
   list-style: none;
   overflow-x: auto;
   overflow-y: hidden;
+}
+
+/* An overlay scrollbar's strip (.scroll-fade above) comes out of the nav's bottom padding. */
+.breadcrumb-list.scroll-fade[data-overlay-scrollbar] {
+  padding-bottom: var(--scroll-fade-overlay-scrollbar);
+  margin-bottom: var(
+    --scroll-fade-overlay-margin,
+    calc(-1 * var(--scroll-fade-overlay-scrollbar))
+  );
 }
 
 .breadcrumb-item {
@@ -496,6 +519,15 @@ blockquote mjx-container {
   width: 80%;
   max-width: 80%;
   margin: 1.5rem auto;
+}
+
+/* An overlay scrollbar's strip (.scroll-fade) comes out of the margin below. */
+.main-content .post-table-scroll.scroll-fade[data-overlay-scrollbar] {
+  padding-bottom: var(--scroll-fade-overlay-scrollbar);
+  margin-bottom: var(
+    --scroll-fade-overlay-margin,
+    calc(1.5rem - var(--scroll-fade-overlay-scrollbar))
+  );
 }
 
 .main-content .post-table-scroll:focus-visible {

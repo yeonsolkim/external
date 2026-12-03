@@ -573,7 +573,14 @@ changes the `<h1>` or the post body.
   the browser's own scrollbar (on phones and a Mac with a trackpad, shown only
   while scrolling), and a side with content scrolled out of view fades out as
   well (`.scroll-fade` in `style.scss`). A scrollbar that takes room of its own
-  below the content, as on Windows, stays clear of the fade.
+  below the content, as on Windows, stays clear of the fade. One drawn over the
+  content instead, as on a phone, would cover the last line, so such a scroller
+  gets a strip of padding below its content for the bar and gives back as much of
+  its bottom margin, next to the rule that sets it (`style.scss`, `post.css`):
+  the strip comes out of space already there, and the page does not move. Where
+  a larger margin next to the scroller makes that space (the next unit's, after
+  an equation that ends a unit), `watchScrollFade` measures it and sets the
+  margin that gives the strip back.
 - `_includes/comments.html` contains the Giscus comment embed used by
   `_layouts/post.html`.
 - `_includes/head.html` is not currently included by the active layout. Check
