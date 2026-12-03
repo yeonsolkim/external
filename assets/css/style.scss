@@ -340,33 +340,40 @@ main.main-content,
 }
 
 /* Sideways scrollers: the breadcrumb, code blocks, and tables, display math and
-   commutative diagrams wider than the column. None shows a scrollbar; instead, a
-   side with content scrolled out of view fades out, so the cut reads as "more
-   this way". watchScrollFade (_includes/scroll-fade.html) adds the class and
-   keeps data-clipped in step with the scroll position. scroll-padding keeps a
-   keyboard-focused link clear of the fade. Swiping past either end does not turn
-   into the browser's back/forward gesture. */
+   commutative diagrams wider than the column. Each keeps the browser's own
+   scrollbar, which phones and a Mac with a trackpad show only while scrolling,
+   and a side with content scrolled out of view fades out as well, so the cut
+   reads as "more this way" while no scrollbar shows. watchScrollFade
+   (_includes/scroll-fade.html) adds the class and keeps data-clipped in step
+   with the scroll position. scroll-padding keeps a keyboard-focused link clear
+   of the fade. Swiping past either end does not turn into the browser's
+   back/forward gesture. */
 .scroll-fade {
   --scroll-fade-width: 1.5rem;
   --scroll-fade-start: 0px;
   --scroll-fade-end: 0px;
+  --scroll-fade-scrollbar: 0px;
   overscroll-behavior-x: contain;
   scroll-padding-inline: var(--scroll-fade-width);
-  scrollbar-width: none;
 }
 
-.scroll-fade::-webkit-scrollbar {
-  display: none;
-}
-
+/* The second layer keeps a scrollbar with room of its own below the content (as on
+   Windows, or a Mac set to always show them) out of the fade, arrows and all;
+   watchScrollFade sets --scroll-fade-scrollbar to the height of its strip. One drawn
+   over the content, as on a phone, takes no room and fades with the content under it. */
 .scroll-fade[data-clipped] {
-  mask-image: linear-gradient(
-    to right,
-    transparent,
-    #000 var(--scroll-fade-start),
-    #000 calc(100% - var(--scroll-fade-end)),
-    transparent
-  );
+  mask-image:
+    linear-gradient(
+      to right,
+      transparent,
+      #000 var(--scroll-fade-start),
+      #000 calc(100% - var(--scroll-fade-end)),
+      transparent
+    ),
+    linear-gradient(#000, #000);
+  mask-position: left top, left bottom;
+  mask-size: 100% 100%, 100% var(--scroll-fade-scrollbar);
+  mask-repeat: no-repeat;
 }
 
 .scroll-fade[data-clipped~="start"] {
