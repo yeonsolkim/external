@@ -2,11 +2,11 @@
   "url": "/topology/topological-spaces/",
   "title": "1.1 Topological Spaces",
   "lang": "en",
-  "hash": "ecc51075b3acbd5e36544aea5594696783a557c63f5aad2025070dd147e798b9",
+  "hash": "0fa45aafc530dcc961fd011ded552358afc7b9a35754ec4f087bb125ae6bd111",
   "skeleton": 4,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "sections": [
     {
       "id": "par-topologies-and-bases",
@@ -169,13 +169,13 @@
       "title": "Definition 1.1.6",
       "kind": "definition",
       "level": 3,
-      "source": "e2803b947da7079bd5b90b8b2b6c67f6f72dce187736d41f73160892b352c892",
+      "source": "30b19c518b34b8b379efcacbf9fe0ca9ad5e3edc10472e0295f5825a83374819",
       "skip": null,
       "file": "definition-1-1-6.md",
       "current": true,
       "edited": false,
-      "words": 111,
-      "math": 11
+      "words": 131,
+      "math": 13
     },
     {
       "id": "proposition-1-1-7",
@@ -221,13 +221,13 @@
       "title": "Definition 1.1.8",
       "kind": "definition",
       "level": 3,
-      "source": "ce1eb3a9331a30a291daa82300913a9ed0b27f682376bb05417fe203084519c2",
+      "source": "ab771f4697bfc8c14e4e2459414f28a4648f774b24f4ea4503764635dd6bd6d9",
       "skip": null,
       "file": "definition-1-1-8.md",
       "current": true,
       "edited": false,
-      "words": 84,
-      "math": 9
+      "words": 72,
+      "math": 8
     },
     {
       "id": "prose-after-definition-1-1-8",

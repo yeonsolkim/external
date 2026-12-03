@@ -5,15 +5,15 @@
   "guid": "https://yeonsolkim.com/topology/duality-and-local-properties-of-sets/",
   "description": "The axioms of a topology single out a particular collection of subsets of a set X, namely the open sets.",
   "published_at": "2026-11-24T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/2fa2992745cdcf9ef6348e880bb898da147fcdd866504196854e995350d7a666.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/373f41f5d4cb8d3cd52c170bc99f3aa5c899ab0ba182c3adf43139cbabb3188f.mp3",
   "stable": "https://audio.yeonsolkim.com/topology/duality-and-local-properties-of-sets.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/topology/duality-and-local-properties-of-sets.chapters.json",
-  "duration": 828.325,
-  "bytes": 13255494,
+  "duration": 807.06,
+  "bytes": 12915275,
   "voice": "cedar",
-  "page_key": "2fa2992745cdcf9ef6348e880bb898da147fcdd866504196854e995350d7a666",
-  "skeleton_hash": "3721c66f60bb4d00c80c0aab624d349318794963d220f4c84ed3da3ef6794d81",
-  "generated": "2026-12-02",
+  "page_key": "373f41f5d4cb8d3cd52c170bc99f3aa5c899ab0ba182c3adf43139cbabb3188f",
+  "skeleton_hash": "900577d275b7c25e4326444a63c52742219ca8df9f6c0c869eb21ae1c3c36f26",
+  "generated": "2026-12-03",
   "podcast": true,
   "sections": [
     {
@@ -119,22 +119,34 @@
       "kind": "paragraph",
       "level": 2,
       "start": 292.723,
-      "duration": 30.17,
-      "source": "756b7978887699288c4e4389576edf10642d0f2543936e881f5936a6ef23a1d8",
-      "audio": "5aa37705b361e0f3a9a042ff7a022eab89b3b3ce2fbde85d327eb7f92cd80fa7",
+      "duration": 30.234,
+      "source": "3d9b7a2567294cb013c6ee2589a88563356077418d80c86baed8ab6037b5c641",
+      "audio": "2b345f90fbbf652d42aac377f0d1218630e411f87aaed1406e0afb62d45810a3",
       "parent": null,
       "proves": null,
-      "span": 207.19
+      "span": 192.565
     },
     {
       "id": "definition-1-2-5",
       "title": "Definition 1.2.5",
       "kind": "definition",
       "level": 3,
-      "start": 324.093,
-      "duration": 30.527,
-      "source": "121919301c9cafb30a79d86aabe35e2cdaefada607afbe88cdd198f26ba6a166",
-      "audio": "033d43885b48ccbac8f07b3a90bac2d1ce7774a0c423e4ecb2f2f3a947fb461c",
+      "start": 324.158,
+      "duration": 17.355,
+      "source": "4bb8e44a36abc9dc64dbf7b4f25c70ea3c05a09ad89303ff513bce427a0296f7",
+      "audio": "36aba06bc2c2939240948e22b2a8afd8215b36116eb9c12744ddaf7f1857bc46",
+      "parent": "par-local-equivalence-of-sets",
+      "proves": null
+    },
+    {
+      "id": "prose-after-definition-1-2-5",
+      "title": "The relation … is reflexive because … is a neighborhood of…",
+      "kind": "prose",
+      "level": 3,
+      "start": 342.713,
+      "duration": 36.174,
+      "source": "3e9276de08e03b45591379d292a6eeb6eb7bd734e7fee6d7c9a4a9c9c9b431bc",
+      "audio": "1796ecb27533638b7a9d05e86d72f5201a3fb8120b3a598323eb3d829a455199",
       "parent": "par-local-equivalence-of-sets",
       "proves": null
     },
@@ -143,10 +155,10 @@
       "title": "Theorem 1.2.6",
       "kind": "theorem",
       "level": 3,
-      "start": 355.82,
-      "duration": 19.275,
-      "source": "9689f962f84027f0bbb1838345041e1576241a3f74d76298eeac43fa332db116",
-      "audio": "c103695047e0ac99060f1fd0678bdaca0db90eb0f1e777850bacf98e8a2ce901",
+      "start": 380.087,
+      "duration": 34.087,
+      "source": "de5b1b66e5d98d5117deb87f119017076f2933871637bbc9450dfe8f62b47244",
+      "audio": "0e9a451a1aa8ce5669b1748f71cb97f7d8071075946e3306ab9dc55019730233",
       "parent": "par-local-equivalence-of-sets",
       "proves": null
     },
@@ -155,10 +167,10 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 376.295,
-      "duration": 123.618,
-      "source": "30e4ccf953ccdf6f02384cdcab57dfb95e37e544578758e9a0badd331388c922",
-      "audio": "42884d183d43513c59f1ca6a4f0a6c44c9e6e13e609342720dea6678e07c4475",
+      "start": 415.374,
+      "duration": 69.914,
+      "source": "1f9adde76f4336b655e4f705373df46254ac3b341906aa4e9ae2002e037907ee",
+      "audio": "689285fc3d7b9f8766e42ecd7d08d6e9050e4811387a3254940d7ca2a947cb68",
       "parent": "par-local-equivalence-of-sets",
       "proves": "theorem-1-2-6"
     },
@@ -167,20 +179,20 @@
       "title": "Interior and closure",
       "kind": "paragraph",
       "level": 2,
-      "start": 501.113,
+      "start": 486.488,
       "duration": 22.927,
       "source": "5665a4607222b322d152dc3a2887c95c388173570dcb116184bb6da9bf658256",
       "audio": "b09351976b8b3b862ecf090947abb0a2e3f8f62e27182d30edc9a2b4df2209ae",
       "parent": null,
       "proves": null,
-      "span": 220.624
+      "span": 213.983
     },
     {
       "id": "definition-1-2-7",
       "title": "Definition 1.2.7",
       "kind": "definition",
       "level": 3,
-      "start": 525.24,
+      "start": 510.615,
       "duration": 19.572,
       "source": "afddcc3a64985167ba78bb5573e1121ad33e0a90f3a347735b4924a79c0cff1f",
       "audio": "2785d4a71da49e704cf2c5de3e200d8c5b096c23dc75340e1570658224b67ba9",
@@ -192,7 +204,7 @@
       "title": "It immediately follows from definitions that … is open and…",
       "kind": "prose",
       "level": 3,
-      "start": 546.012,
+      "start": 531.387,
       "duration": 18.958,
       "source": "34b6de31ad76e7679e78699b9a78dc1991eeaef36a50504a5e22b2ad598edcd7",
       "audio": "2f5dafb9eb460e113bd8e11acbd078abe8ff0f855e0d6fa5d42215bbd2b5ba67",
@@ -204,7 +216,7 @@
       "title": "Theorem 1.2.8",
       "kind": "theorem",
       "level": 3,
-      "start": 566.17,
+      "start": 551.545,
       "duration": 18.007,
       "source": "7329b9f1f5e80dc12bae88c9ed000ce65b73b571ad74e1993938fac7650a6650",
       "audio": "a90de66f61dc0b5daff1326bd103096293d09b1b92a4ae08d281eef23f5c85d8",
@@ -216,10 +228,10 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 585.376,
-      "duration": 56.574,
-      "source": "bbe85c73ac33508e5e65ba26186cd0b45dee69ad73f03fae29787aed9b24652d",
-      "audio": "1b2e1a09139903c686209ed35254359702fc390b3e691c8a75ccb738739cd248",
+      "start": 570.752,
+      "duration": 58.25,
+      "source": "f68c27c93f233dbb07dc8129d4f4b762dc1104fcff6bb602b03d2fc45949d243",
+      "audio": "78feec3ddaa958db5659730d5a28c0334f4d4b830a2b28f20a2d93a99d6d3c5c",
       "parent": "par-interior-and-closure",
       "proves": "theorem-1-2-8"
     },
@@ -228,7 +240,7 @@
       "title": "Thus an interior point of … is a point at which … locally…",
       "kind": "prose",
       "level": 3,
-      "start": 643.15,
+      "start": 630.201,
       "duration": 42.804,
       "source": "7f57e7f12478d26526259731d56979f2043b86c6873d6f1f2fd00850aec2eaf7",
       "audio": "6679a88b4aa456eeefd41ade3249423ab83615e27439ce3a6f16a8ac5188a19a",
@@ -240,10 +252,10 @@
       "title": "Example 1.2.9",
       "kind": "example",
       "level": 3,
-      "start": 687.154,
-      "duration": 34.583,
-      "source": "8454dc37e03f21e8855819452636806e9a2af1ed98cc2cf2ea77ef0786a555e5",
-      "audio": "63bed1bf041289101ac4d69e017169eee5df34439ad4f45c682e30ad9bc48d58",
+      "start": 674.205,
+      "duration": 26.266,
+      "source": "818348c1840d56c985e6084279296a081f0735c6f4c912eb1b999d41395fa84e",
+      "audio": "f7a4b554c89f76d1d4066f2691e9b51d22b14bee530f16564264f89d73978b1f",
       "parent": "par-interior-and-closure",
       "proves": null
     },
@@ -252,7 +264,7 @@
       "title": "Limit points and isolated points",
       "kind": "paragraph",
       "level": 2,
-      "start": 722.937,
+      "start": 701.672,
       "duration": 30.917,
       "source": "098afe6740ac7432bd1561a148026b54f84d32585cfda94e87044a42167a3bda",
       "audio": "3b5368dbd37efecbe11a2620e1f6910673a52c429bd388dc82fdc128223068d2",
@@ -265,7 +277,7 @@
       "title": "Definition 1.2.10",
       "kind": "definition",
       "level": 3,
-      "start": 755.054,
+      "start": 733.789,
       "duration": 23.093,
       "source": "a9925178c5d26b0d0b5538e769cec0491c4ca9776a9cb4361a9150fc9163f29c",
       "audio": "8f97a02f5ce8d95fb82be3133b782212ccfb0ea176acf48d08d84b2d35c3434a",
@@ -277,7 +289,7 @@
       "title": "Proposition 1.2.11",
       "kind": "proposition",
       "level": 3,
-      "start": 779.347,
+      "start": 758.082,
       "duration": 15.678,
       "source": "e33098b40ccdb1d0c0df9edc498f32058fe34a2a43856f8c257dbab7759d2918",
       "audio": "ce3d71bf6f2c05922a03b40c7a301020417c0d0c82bf431651918fd315c21c2b",
@@ -289,7 +301,7 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 796.225,
+      "start": 774.96,
       "duration": 32.1,
       "source": "34640763fbd635625e79c4b2a5a30cf63ad24e393ae508c91b4b406c9d6df2aa",
       "audio": "a20c3cb1156aacb74756ef4cdd0148674ccded969ffbb3f2cd2e24a484a79d9b",
@@ -332,61 +344,61 @@
       "id": "par-local-equivalence-of-sets",
       "title": "Local equivalence of sets",
       "start": 292.723,
-      "end": 324.093
+      "end": 324.158
     },
     {
       "id": "definition-1-2-5",
       "title": "Definition 1.2.5",
-      "start": 324.093,
-      "end": 355.82
+      "start": 324.158,
+      "end": 380.087
     },
     {
       "id": "theorem-1-2-6",
       "title": "Theorem 1.2.6",
-      "start": 355.82,
-      "end": 501.113
+      "start": 380.087,
+      "end": 486.488
     },
     {
       "id": "par-interior-and-closure",
       "title": "Interior and closure",
-      "start": 501.113,
-      "end": 525.24
+      "start": 486.488,
+      "end": 510.615
     },
     {
       "id": "definition-1-2-7",
       "title": "Definition 1.2.7",
-      "start": 525.24,
-      "end": 566.17
+      "start": 510.615,
+      "end": 551.545
     },
     {
       "id": "theorem-1-2-8",
       "title": "Theorem 1.2.8",
-      "start": 566.17,
-      "end": 687.154
+      "start": 551.545,
+      "end": 674.205
     },
     {
       "id": "example-1-2-9",
       "title": "Example 1.2.9",
-      "start": 687.154,
-      "end": 722.937
+      "start": 674.205,
+      "end": 701.672
     },
     {
       "id": "par-limit-points-and-isolated-points",
       "title": "Limit points and isolated points",
-      "start": 722.937,
-      "end": 755.054
+      "start": 701.672,
+      "end": 733.789
     },
     {
       "id": "definition-1-2-10",
       "title": "Definition 1.2.10",
-      "start": 755.054,
-      "end": 779.347
+      "start": 733.789,
+      "end": 758.082
     },
     {
       "id": "proposition-1-2-11",
       "title": "Proposition 1.2.11",
-      "start": 779.347,
-      "end": 828.325
+      "start": 758.082,
+      "end": 807.06
     }
   ]
 }

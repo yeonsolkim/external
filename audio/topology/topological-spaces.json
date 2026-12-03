@@ -5,15 +5,15 @@
   "guid": "https://yeonsolkim.com/topology/topological-spaces/",
   "description": "A topology 𝒯 on X is a collection of admissible regions in X.",
   "published_at": "2026-11-20T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/2e2a9cbc9f8170d816af3695174343daa410714ae905dea53a1217007af09403.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/680c4e9b69a11cd77d4517c5abc6e24d918c038b79e17c613eadd415fef070d5.mp3",
   "stable": "https://audio.yeonsolkim.com/topology/topological-spaces.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/topology/topological-spaces.chapters.json",
-  "duration": 1052.722,
-  "bytes": 16846148,
+  "duration": 1048.704,
+  "bytes": 16781782,
   "voice": "cedar",
-  "page_key": "2e2a9cbc9f8170d816af3695174343daa410714ae905dea53a1217007af09403",
-  "skeleton_hash": "ecc51075b3acbd5e36544aea5594696783a557c63f5aad2025070dd147e798b9",
-  "generated": "2026-12-02",
+  "page_key": "680c4e9b69a11cd77d4517c5abc6e24d918c038b79e17c613eadd415fef070d5",
+  "skeleton_hash": "0fa45aafc530dcc961fd011ded552358afc7b9a35754ec4f087bb125ae6bd111",
+  "generated": "2026-12-03",
   "podcast": true,
   "sections": [
     {
@@ -160,7 +160,7 @@
       "audio": "70f2b294510b3ff4ac73da8a443d558cb965990da1ff0ee401a1096fe747977e",
       "parent": null,
       "proves": null,
-      "span": 273.218
+      "span": 269.2
     },
     {
       "id": "definition-1-1-6",
@@ -168,9 +168,9 @@
       "kind": "definition",
       "level": 3,
       "start": 420.455,
-      "duration": 29.049,
-      "source": "e2803b947da7079bd5b90b8b2b6c67f6f72dce187736d41f73160892b352c892",
-      "audio": "9bbcec4b95198ce549c823075238c0d8c0f01123505d4aeb78496a56e11be1c6",
+      "duration": 30.477,
+      "source": "30b19c518b34b8b379efcacbf9fe0ca9ad5e3edc10472e0295f5825a83374819",
+      "audio": "a35e31f124a6506c2f7ac282e8a5ac327e21a609f953f41560542cefc81c6eaa",
       "parent": "par-neighborhoods-and-local-bases",
       "proves": null
     },
@@ -179,7 +179,7 @@
       "title": "Proposition 1.1.7",
       "kind": "proposition",
       "level": 3,
-      "start": 450.704,
+      "start": 452.132,
       "duration": 13.646,
       "source": "4e64808943fd3be28fc6a8b34b48d486d43e51dcaed808b128d5c434a8e73e1a",
       "audio": "e05463a4b53a5830d795e256491dc4114f866cd6979da8ef2ba5c7c62e22b7cc",
@@ -191,7 +191,7 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 465.55,
+      "start": 466.978,
       "duration": 22.899,
       "source": "cc763b87ab88721e847f15a4259b93b9de8f9bb74e9c86c0eee49550d63b2a67",
       "audio": "31459cb8500546af1620e1db5a795b04b1bbc6326b014e260e22c93b309c209b",
@@ -203,7 +203,7 @@
       "title": "Recoverability thus follows from the local interpretation:…",
       "kind": "prose",
       "level": 3,
-      "start": 489.649,
+      "start": 491.077,
       "duration": 27.133,
       "source": "70abcd5be590c89b1512d98d7f2520f026b68cbfc4f9996f301ac7b8ade31398",
       "audio": "5b4546fc94a684d345dd2154ec601c2d68cb74431a4318070e059f28782b41ec",
@@ -215,10 +215,10 @@
       "title": "Definition 1.1.8",
       "kind": "definition",
       "level": 3,
-      "start": 517.983,
-      "duration": 23.248,
-      "source": "ce1eb3a9331a30a291daa82300913a9ed0b27f682376bb05417fe203084519c2",
-      "audio": "c5488cfd97329b0f0f6af8856412c4be7b403feb14903318d96691bb2bd4d901",
+      "start": 519.411,
+      "duration": 17.803,
+      "source": "ab771f4697bfc8c14e4e2459414f28a4648f774b24f4ea4503764635dd6bd6d9",
+      "audio": "e83f516386f40ba41da7b983977e472119d317c4a810b00b515a9c902e8880fc",
       "parent": "par-neighborhoods-and-local-bases",
       "proves": null
     },
@@ -227,7 +227,7 @@
       "title": "Although the neighborhood system at a single point…",
       "kind": "prose",
       "level": 3,
-      "start": 542.431,
+      "start": 538.413,
       "duration": 22.009,
       "source": "87b0f56e23f897c6fc3339195bf584e100c9dd478bcbcb045ad813d66734a512",
       "audio": "9c65166bd7ab5653fde0919e0dd96b729ac4195dcd8fbc7bf9ce797fa37eb95d",
@@ -239,7 +239,7 @@
       "title": "Theorem 1.1.9",
       "kind": "theorem",
       "level": 3,
-      "start": 565.64,
+      "start": 561.622,
       "duration": 23.625,
       "source": "e7d8b00c65316f77e1f059f8f69e391206e305965dab07589ced3f28ae5322b7",
       "audio": "68583679cc613b81fe5814bc4d9bfa4acd50165ff3e1a52712b506e08753b643",
@@ -251,7 +251,7 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 590.465,
+      "start": 586.447,
       "duration": 49.539,
       "source": "ae1c4d308e8c8982518344d99097375a900f3bef49cc6449703de9e4ea61a55e",
       "audio": "e855f5c0459017542dee3fa533f5ed0369674cd6f2a7c56a4e0de92a1b25a253",
@@ -263,7 +263,7 @@
       "title": "An overview",
       "kind": "paragraph",
       "level": 2,
-      "start": 641.203,
+      "start": 637.185,
       "duration": 36.008,
       "source": "2133a64b58e9b1d45115a933926e5f507a673b7976fd810fa08a3e42f22afda8",
       "audio": "91926ecde9e51f629ba4da93b8c8bd5991a5b42119139ecf3ed64de14bb18e97",
@@ -275,7 +275,7 @@
       "title": "Comparison of topologies",
       "kind": "paragraph",
       "level": 2,
-      "start": 678.411,
+      "start": 674.393,
       "duration": 20.203,
       "source": "7c163962cb1da5e7c9f0e48fb031a483dc580171acea839257beed2043434ced",
       "audio": "14966cc62b309beea3d5907a00563a1e1fff7c57092dab1d02a7b5b5f70d6bee",
@@ -288,7 +288,7 @@
       "title": "Definition 1.1.10",
       "kind": "definition",
       "level": 3,
-      "start": 699.814,
+      "start": 695.796,
       "duration": 30.347,
       "source": "27bb2491c948e648b9aaf4de1b2d93c48c6b81f99c187d7f1b5cf4a0c3ae38fa",
       "audio": "a0bde78b9f2d6cf743ba81595ec611a020c3fcaa49a10a121092f64f20e5555d",
@@ -300,7 +300,7 @@
       "title": "Example 1.1.11",
       "kind": "example",
       "level": 3,
-      "start": 731.36,
+      "start": 727.342,
       "duration": 11.647,
       "source": "e3c76dc8c2d5c1ebeee63cf3c587a215f64fab1f305882b96f22ab640639e21c",
       "audio": "d8d9b639cb556ce5268a4cbb1458c9c2ae017162d1ae70b0938f3f9ec4007278",
@@ -312,7 +312,7 @@
       "title": "When topologies are specified by their bases rather than by…",
       "kind": "prose",
       "level": 3,
-      "start": 744.208,
+      "start": 740.19,
       "duration": 18.069,
       "source": "ec87788220d8c150ab56cbc9eefcc4ea4217cb1f27812b4f5dd99c557fc4e770",
       "audio": "0cc085efa47603f35eaf12dfaebffecc0656158585f5daec0c417ed53d4d2423",
@@ -324,7 +324,7 @@
       "title": "Proposition 1.1.12",
       "kind": "proposition",
       "level": 3,
-      "start": 763.476,
+      "start": 759.459,
       "duration": 19.595,
       "source": "8ac00f73355831c72383cac6e17d7dd2437609a1fa357592f0c971a01238c06f",
       "audio": "57795cb06cca7bcf86600882bf5ecb7598a6588f57323fcb3381e799645000cd",
@@ -336,7 +336,7 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 784.272,
+      "start": 780.254,
       "duration": 69.148,
       "source": "970297261b9e1039442b88b9a7a23866e8003af10ce0da257f9fe8f8e3578574",
       "audio": "cee4b23c774e1ff33ad12ec1c11719c0309fe418f7857b7eaf648bcdf436ba59",
@@ -348,7 +348,7 @@
       "title": "Set inclusion imposes a partial order on the set of all…",
       "kind": "prose",
       "level": 3,
-      "start": 854.62,
+      "start": 850.602,
       "duration": 12.719,
       "source": "112f15b75a0126faf707265f9b98d77064b0e341c4de859163dffc76b5ffda68",
       "audio": "127d858b7eb3794a8ad08cb8ac8594e44770b476fd3307f70ab77fb084013008",
@@ -360,7 +360,7 @@
       "title": "Definition 1.1.13",
       "kind": "definition",
       "level": 3,
-      "start": 868.539,
+      "start": 864.521,
       "duration": 11.498,
       "source": "dd50a58d010ca19043c02af1fd23c1442f450c440dd1d917262b0ba57cec8373",
       "audio": "e81f3019c3897e7dd477829b22d8fbb50db018595531f4ddc31f47bb0a9768f9",
@@ -372,7 +372,7 @@
       "title": "Theorem 1.1.14",
       "kind": "theorem",
       "level": 3,
-      "start": 881.237,
+      "start": 877.219,
       "duration": 37.139,
       "source": "1273844d90d5ea3e2c417489c07c1581711be5dac48592fabea866bb44196087",
       "audio": "d783692963f0916e5bcbcd850b5822cc134b862ed2ac2672d94c582f74470699",
@@ -384,7 +384,7 @@
       "title": "Subspaces",
       "kind": "paragraph",
       "level": 2,
-      "start": 919.576,
+      "start": 915.558,
       "duration": 23.979,
       "source": "5e234ad72bde8a8766ed741107886b24919c07a1e8ec01b1438e5052d69ee17a",
       "audio": "ef209dac50a0f236e1fcb2fd5bbe6cd90974d6c51961a44f907c8f23aa8cbc79",
@@ -397,7 +397,7 @@
       "title": "Definition 1.1.15",
       "kind": "definition",
       "level": 3,
-      "start": 944.755,
+      "start": 940.737,
       "duration": 21.72,
       "source": "76d7af364d5b29592112f026e969e02102851b0a572048f58c5ef2ae243af91b",
       "audio": "92d7da6491d78bb03600a88c71cfa3c3640dc2eccb47729c51836a3134e9785c",
@@ -409,7 +409,7 @@
       "title": "Proposition 1.1.16",
       "kind": "proposition",
       "level": 3,
-      "start": 967.675,
+      "start": 963.657,
       "duration": 18.346,
       "source": "1ce668380e46bdd2719770119d28ed3933e49e3173234213dbaae85dcf57e105",
       "audio": "775e530cee39747b4916b2d08190ddd6f600438d7fd8d9c28bb4bf13650eb375",
@@ -421,7 +421,7 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 987.221,
+      "start": 983.203,
       "duration": 39.966,
       "source": "13fb6f102245a1a83864ad7fec0dd39d73e937a1cff607811b36fcabf5da5cc5",
       "audio": "69e49f6ae58f714fe22ca7563d8522b5a2278d0634e2b4e7d78479b3e0c945ab",
@@ -433,7 +433,7 @@
       "title": "Proposition 1.1.17",
       "kind": "proposition",
       "level": 3,
-      "start": 1028.386,
+      "start": 1024.368,
       "duration": 10.542,
       "source": "ee282a733f6ab27ea2d4d4d87d57af0c392bbb492fc8f422e9b981bd36ac82bb",
       "audio": "eb84f4e26e9bcb1930a629ab0c4f4ad410605249e4e86bfcbaa8f3c35973cb83",
@@ -445,7 +445,7 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 1040.128,
+      "start": 1036.11,
       "duration": 12.594,
       "source": "e317d7072cf72bab015cac8cb146111f3cf8bed12cfca17b60767b9825189740",
       "audio": "c1455b00c636a0e15f73cb83c262f9affbc5b423d5bec31b88132b24e67eb65b",
@@ -500,91 +500,91 @@
       "id": "definition-1-1-6",
       "title": "Definition 1.1.6",
       "start": 420.455,
-      "end": 450.704
+      "end": 452.132
     },
     {
       "id": "proposition-1-1-7",
       "title": "Proposition 1.1.7",
-      "start": 450.704,
-      "end": 517.983
+      "start": 452.132,
+      "end": 519.411
     },
     {
       "id": "definition-1-1-8",
       "title": "Definition 1.1.8",
-      "start": 517.983,
-      "end": 565.64
+      "start": 519.411,
+      "end": 561.622
     },
     {
       "id": "theorem-1-1-9",
       "title": "Theorem 1.1.9",
-      "start": 565.64,
-      "end": 641.203
+      "start": 561.622,
+      "end": 637.185
     },
     {
       "id": "par-an-overview",
       "title": "An overview",
-      "start": 641.203,
-      "end": 678.411
+      "start": 637.185,
+      "end": 674.393
     },
     {
       "id": "par-comparison-of-topologies",
       "title": "Comparison of topologies",
-      "start": 678.411,
-      "end": 699.814
+      "start": 674.393,
+      "end": 695.796
     },
     {
       "id": "definition-1-1-10",
       "title": "Definition 1.1.10",
-      "start": 699.814,
-      "end": 731.36
+      "start": 695.796,
+      "end": 727.342
     },
     {
       "id": "example-1-1-11",
       "title": "Example 1.1.11",
-      "start": 731.36,
-      "end": 763.476
+      "start": 727.342,
+      "end": 759.459
     },
     {
       "id": "proposition-1-1-12",
       "title": "Proposition 1.1.12",
-      "start": 763.476,
-      "end": 868.539
+      "start": 759.459,
+      "end": 864.521
     },
     {
       "id": "definition-1-1-13",
       "title": "Definition 1.1.13",
-      "start": 868.539,
-      "end": 881.237
+      "start": 864.521,
+      "end": 877.219
     },
     {
       "id": "theorem-1-1-14",
       "title": "Theorem 1.1.14",
-      "start": 881.237,
-      "end": 919.576
+      "start": 877.219,
+      "end": 915.558
     },
     {
       "id": "par-subspaces",
       "title": "Subspaces",
-      "start": 919.576,
-      "end": 944.755
+      "start": 915.558,
+      "end": 940.737
     },
     {
       "id": "definition-1-1-15",
       "title": "Definition 1.1.15",
-      "start": 944.755,
-      "end": 967.675
+      "start": 940.737,
+      "end": 963.657
     },
     {
       "id": "proposition-1-1-16",
       "title": "Proposition 1.1.16",
-      "start": 967.675,
-      "end": 1028.386
+      "start": 963.657,
+      "end": 1024.368
     },
     {
       "id": "proposition-1-1-17",
       "title": "Proposition 1.1.17",
-      "start": 1028.386,
-      "end": 1052.722
+      "start": 1024.368,
+      "end": 1048.704
     }
   ]
 }

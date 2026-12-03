@@ -2,11 +2,11 @@
   "url": "/topology/duality-and-local-properties-of-sets/",
   "title": "1.2 Duality and Local Properties of Sets",
   "lang": "en",
-  "hash": "3721c66f60bb4d00c80c0aab624d349318794963d220f4c84ed3da3ef6794d81",
+  "hash": "900577d275b7c25e4326444a63c52742219ca8df9f6c0c869eb21ae1c3c36f26",
   "skeleton": 4,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "sections": [
     {
       "id": "par-closed-sets-and-the-duality-principle",
@@ -117,12 +117,12 @@
       "title": "Local equivalence of sets",
       "kind": "paragraph",
       "level": 2,
-      "source": "756b7978887699288c4e4389576edf10642d0f2543936e881f5936a6ef23a1d8",
+      "source": "3d9b7a2567294cb013c6ee2589a88563356077418d80c86baed8ab6037b5c641",
       "skip": null,
       "file": "par-local-equivalence-of-sets.md",
       "current": true,
       "edited": false,
-      "words": 94,
+      "words": 96,
       "math": 3
     },
     {
@@ -130,39 +130,52 @@
       "title": "Definition 1.2.5",
       "kind": "definition",
       "level": 3,
-      "source": "121919301c9cafb30a79d86aabe35e2cdaefada607afbe88cdd198f26ba6a166",
+      "source": "4bb8e44a36abc9dc64dbf7b4f25c70ea3c05a09ad89303ff513bce427a0296f7",
       "skip": null,
       "file": "definition-1-2-5.md",
       "current": true,
       "edited": false,
-      "words": 70,
+      "words": 45,
       "math": 3
+    },
+    {
+      "id": "prose-after-definition-1-2-5",
+      "title": "The relation … is reflexive because … is a neighborhood of…",
+      "kind": "prose",
+      "level": 3,
+      "source": "3e9276de08e03b45591379d292a6eeb6eb7bd734e7fee6d7c9a4a9c9c9b431bc",
+      "skip": null,
+      "file": "prose-after-definition-1-2-5.md",
+      "current": true,
+      "edited": false,
+      "words": 129,
+      "math": 16
     },
     {
       "id": "theorem-1-2-6",
       "title": "Theorem 1.2.6",
       "kind": "theorem",
       "level": 3,
-      "source": "9689f962f84027f0bbb1838345041e1576241a3f74d76298eeac43fa332db116",
+      "source": "de5b1b66e5d98d5117deb87f119017076f2933871637bbc9450dfe8f62b47244",
       "skip": null,
       "file": "theorem-1-2-6.md",
       "current": true,
       "edited": false,
-      "words": 45,
-      "math": 4
+      "words": 70,
+      "math": 6
     },
     {
       "id": "proof-theorem-1-2-6",
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "source": "30e4ccf953ccdf6f02384cdcab57dfb95e37e544578758e9a0badd331388c922",
+      "source": "1f9adde76f4336b655e4f705373df46254ac3b341906aa4e9ae2002e037907ee",
       "skip": null,
       "file": "proof-theorem-1-2-6.md",
       "current": true,
       "edited": false,
-      "words": 200,
-      "math": 15
+      "words": 116,
+      "math": 10
     },
     {
       "id": "par-interior-and-closure",
@@ -221,13 +234,13 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "source": "bbe85c73ac33508e5e65ba26186cd0b45dee69ad73f03fae29787aed9b24652d",
+      "source": "f68c27c93f233dbb07dc8129d4f4b762dc1104fcff6bb602b03d2fc45949d243",
       "skip": null,
       "file": "proof-theorem-1-2-8.md",
       "current": true,
       "edited": false,
-      "words": 136,
-      "math": 13
+      "words": 128,
+      "math": 14
     },
     {
       "id": "prose-after-proof-theorem-1-2-8",
@@ -247,13 +260,13 @@
       "title": "Example 1.2.9",
       "kind": "example",
       "level": 3,
-      "source": "8454dc37e03f21e8855819452636806e9a2af1ed98cc2cf2ea77ef0786a555e5",
+      "source": "818348c1840d56c985e6084279296a081f0735c6f4c912eb1b999d41395fa84e",
       "skip": null,
       "file": "example-1-2-9.md",
       "current": true,
       "edited": false,
-      "words": 99,
-      "math": 11
+      "words": 69,
+      "math": 8
     },
     {
       "id": "par-limit-points-and-isolated-points",

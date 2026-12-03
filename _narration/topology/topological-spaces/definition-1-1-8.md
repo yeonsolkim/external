@@ -4,13 +4,13 @@ title: Definition 1.1.8
 kind: definition
 document: 1.1 Topological Spaces
 url: /topology/topological-spaces/
-source: ce1eb3a9331a30a291daa82300913a9ed0b27f682376bb05417fe203084519c2
+source: ab771f4697bfc8c14e4e2459414f28a4648f774b24f4ea4503764635dd6bd6d9
 skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-12-02
-body: b1549aad7662daa598cc655d62cccf593308cda95edd0bc39a3aaf9b251ae1a3
-words: 67
+generated: 2026-12-03
+body: 63e6d70ed1e716e2e41215bece3ad3d4cf06c7a3e669ad95eafec202ec963641
+words: 51
 ---
 
-Definition 1.1.8. Let X, T, be a topological space. Fix x in X and define T x equals the set of U in the topology T such that x belongs to U. A subcollection B x of T x is called a local basis at x if, for every N in N of x, there exists B in B x such that B is contained in N.
+Definition 1.1.8. Let X, with the topology T, be a topological space. Given x in X, a subcollection B x of T x is called a local basis at x if, for every N in N of x, there exists B in B x such that B is contained in N.

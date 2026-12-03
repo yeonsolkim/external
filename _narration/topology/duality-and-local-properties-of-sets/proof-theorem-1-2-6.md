@@ -4,19 +4,15 @@ title: Proof
 kind: proof
 document: 1.2 Duality and Local Properties of Sets
 url: /topology/duality-and-local-properties-of-sets/
-source: 30e4ccf953ccdf6f02384cdcab57dfb95e37e544578758e9a0badd331388c922
+source: 1f9adde76f4336b655e4f705373df46254ac3b341906aa4e9ae2002e037907ee
 skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-12-02
-body: b942b1a4349da52f9e0ba9c17b55a4af774d90b0605314081f223f07e8ed60d7
-words: 390
+generated: 2026-12-03
+body: bb967bddde2f0c674a880e13105624f6ca97406903df25d8770e7c7b78d22fa4
+words: 200
 ---
 
-Proof. Define a ternary predicate phi by, phi of S one, S two, S three, if and only if there exists U in the topology T such that S three is contained in U and S one intersect U equals S two intersect U.
+Proof. Choose N one and N two in neighborhoods of x such that S intersect N one equals S prime intersect N one, and T intersect N two equals T prime intersect N two. Put N equals N one intersect N two. Then N belongs to neighborhoods of x, and restricting the two equalities to N gives S intersect N equals S prime intersect N, and T intersect N equals T prime intersect N. Hence, the quantity S union T, intersect N, equals the quantity S intersect N, union the quantity T intersect N, which equals the quantity S prime union T prime, intersect N; the quantity S intersect T, intersect N, equals the quantity S intersect N, intersect the quantity T intersect N, which equals the quantity S prime intersect T prime, intersect N; the quantity S set minus T, intersect N, equals the quantity S intersect N, set minus the quantity T intersect N, which equals the quantity S prime set minus T prime, intersect N; and S complement intersect N, equals N set minus the quantity S intersect N, which equals S prime complement intersect N.
 
-Then its dual is the predicate phi dual such that, phi dual of S one, S two, S three, if and only if there exists F in C such that F is contained in S three and S one union F equals S two union F.
-
-Let x belong to X and let S and T be subsets of X. By Definition 1.2.5, we have, S is locally equivalent at x to T if and only if phi of S, T, the singleton x, and S is dually locally equivalent at x to T if and only if phi dual of S, T, the singleton x complement.
-
-Since S intersect U equals T intersect U if and only if S union U complement equals T union U complement for all U contained in X, S is locally equivalent at x to T if and only if phi of S, T, the singleton x, which is equivalent to there exists U in the topology T such that the singleton x is contained in U and S intersect U equals T intersect U, which is equivalent to there exists U in the topology T such that the singleton x is contained in U and S union U complement equals T union U complement, which is equivalent to there exists F in C such that F is contained in the singleton x complement and S union F equals T union F, which is equivalent to phi dual of S, T, the singleton x complement, which is equivalent to S is dually locally equivalent at x to T, proving that the relation locally equivalent at x is self-dual. The duality principle now gives, S is locally equivalent at x to T if and only if phi of S, T, the singleton x, which is equivalent to phi dual of S complement, T complement, the singleton x complement, which is equivalent to S complement is dually locally equivalent at x to T complement, which is equivalent to S complement is locally equivalent at x to T complement. This completes the proof.
+Thus N witnesses all four local equivalences. This completes the proof.

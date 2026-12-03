@@ -4,13 +4,13 @@ title: Example 1.2.9
 kind: example
 document: 1.2 Duality and Local Properties of Sets
 url: /topology/duality-and-local-properties-of-sets/
-source: 8454dc37e03f21e8855819452636806e9a2af1ed98cc2cf2ea77ef0786a555e5
+source: 818348c1840d56c985e6084279296a081f0735c6f4c912eb1b999d41395fa84e
 skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-12-02
-body: ea4b96984fe3a3a35ed1dc2f897b048253fda3f8401ee5db2064ee37547b8545
-words: 106
+generated: 2026-12-03
+body: 35f9def7cd8e5c386479fc6e098fc4da3e604ba900ec04321919f93ede3bf108
+words: 84
 ---
 
-Example 1.2.9. Let X be a set of three distinct points x, y, and z. If X is a topological space with the topology T equal to the collection consisting of the empty set, the singleton x, the set consisting of x and y, the set consisting of x and z, and the set consisting of x, y, and z, then the singleton x is not closed. Indeed, y is a closure point of the singleton x, but is not in the singleton x. Hence the closure of the singleton x is not contained in the singleton x, so that the singleton x is not closed.
+Example 1.2.9. Let X equal the set x, y, z consist of three distinct points and give it the topology T equal to the collection consisting of the empty set, singleton x, the set x and y, the set x and z, and X. Every neighborhood of y contains the set x and y and therefore meets singleton x. It follows that y belongs to the closure of singleton x. Since y does not belong to singleton x, the singleton x is not closed.
