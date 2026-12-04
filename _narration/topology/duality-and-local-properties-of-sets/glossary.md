@@ -1,31 +1,32 @@
 ---
 document: 1.2 Duality and Local Properties of Sets
 url: /topology/duality-and-local-properties-of-sets/
-source: f1be505d72cc0ccd06e3209da32a2f3cc046dbe29062a2d633c7e0643ce20e71
+source: 6a2d3c7bb4714b4ce03985fddc95c19aeaf7f1e5764638c70c65d9f23e3eb90f
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-12-03
-body: 3329a04961189d43740bbec4a80968a68d567fc8e52bd099be62fa8cc9c7ba2c
+generated: 2026-12-04
+body: 17986d51c35df5822f1f21310f5105680a948602169c82e453b94663e6e8f70d
 ---
 
-\mathcal T — T (the topology; say "topology T" where the letter alone could be unclear)
-\mathcal C — C (the collection of closed subsets; say "closed-set collection C" where needed)
+\mathcal T — the topology T (the collection of open sets; say role word where the set variable T also occurs)
+\mathcal C — the closed sets C (the collection of closed subsets; say role word where needed)
+\mathcal C_X — the closed sets of X (closed subsets of the space X)
+\mathcal C_Y — the closed sets of Y (closed subsets of the subspace Y)
 \mathcal P(X) — the power set of X
-S^c — S complement (complement in X)
-c — c (the complementation map; say "map c" where it could be confused with complement notation)
+S^c — S complement (complement in the ambient space)
+c — c (the complementation map; say “the map c” where it could be confused with superscript complement)
 \operatorname{id}_{\mathcal P(X)} — the identity on the power set of X
 \varphi^\partial — phi dual (the dual formula)
 \psi^\partial — psi dual (the dual formula)
-{}^\partial — dual (superscript indicating dualization)
-\mathfrak X — structure X (distinguish from the space X)
-\mathfrak X^\partial — structure X dual
+\mathfrak X — the structure X (the poset structure; say role word to distinguish from the space X)
+\mathfrak X^\partial — the dual structure X (the dual poset structure)
 \vDash — satisfies
-\psi[s] — psi under s (formula evaluated under the assignment s)
-\xrightarrow{\cong} — isomorphically to
-\mathcal N(x) — neighborhoods of x
+\xrightarrow{\cong} — is isomorphic to
 \sim_x — locally equivalent at x
-\not\sim_x — not locally equivalent at x
-\operatorname{int}S — the interior of S (in the sentence defining the notation, say "int S")
-\operatorname{cl}S — the closure of S (in the sentence defining the notation, say "cl S")
-\{x\} — singleton x (the one-point set containing x)
-S' — S prime (the derived set of S; say "derived set of S" when the role matters)
+\mathcal N(x) — the neighborhoods of x
+\operatorname{int}S — the interior of S (notation introduced; in the defining sentence, say “int S”)
+\operatorname{cl}S — the closure of S (notation introduced; in the defining sentence, say “cl S”)
+\operatorname{cl}_Y S — the closure of S in Y
+\operatorname{cl}_X S — the closure of S in X
+S' — S prime (the derived set of S, the set of limit points)
+\{x\} — the singleton x (especially in the definition of isolated and limit points)

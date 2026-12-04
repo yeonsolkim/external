@@ -4,13 +4,13 @@ title: Proposition 1.2.2
 kind: proposition
 document: 1.2 Duality and Local Properties of Sets
 url: /topology/duality-and-local-properties-of-sets/
-source: 5d8f87565c778e012c461f8768afc0efd3cc1db241342e67469c332dee51654e
+source: 5d4a38cd5155a49093663493b14b0d9087c823d9cb01a6c8d8bd18b3432e68c0
 skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-12-02
-body: 9f151ab8fc69783baf38a347a244efe8567c976564157c708d79c14c2ae3765a
-words: 88
+generated: 2026-12-04
+body: 288867516bbd59aedadcdbd62ad5f5855ef347dc1393917fdcabd2edf437165a
+words: 39
 ---
 
-Proposition 1.2.2. Let X and the topology T be a topological space, and let C be the collection of all closed subsets of X. The complementation map, c from the power set of X to the power set of X, S maps to S complement, is an order anti-isomorphism satisfying c of the topology T equals C and c of C equals the topology T. In particular, its restriction to the topology T is an order anti-isomorphism between the topology T and C, both ordered by set inclusion.
+Proposition 1.2.2. Let Y be a subspace of a topological space X. A subset F of Y is closed in Y if and only if G intersect Y equals F for some G in the closed sets of X.

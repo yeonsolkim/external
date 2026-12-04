@@ -4,15 +4,13 @@ title: Proof
 kind: proof
 document: 1.2 Duality and Local Properties of Sets
 url: /topology/duality-and-local-properties-of-sets/
-source: 29dc98f70b6a1a0f437e41db7bb909c78f92b71fee9ce61fd894cd315b0ab0a1
+source: 346fdb7d94c9140f74ac01839605624c75cbc8dcf1aa6eaa1a544b97c1e1af0e
 skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-12-02
-body: df349d6e5ed6bfcf4a030c08e2a7529cc074e8fa627249c39dd19e3edd1a1c79
-words: 103
+generated: 2026-12-04
+body: 7f64d9edb46d3fbc969a8d9d2b150ea145493b680b88df59dab83ec29d014380
+words: 126
 ---
 
-Proof. Since c composed with c equals the identity on the power set of X, the map c is a bijection. Moreover, for any S and T in the power set of X, S is contained in T if and only if T complement is contained in S complement, if and only if c of T is contained in c of S.
-
-Thus the map c is an order anti-isomorphism. By Definition 1.2.1, c of the topology T equals C; applying c once more gives c of C equals the topology T. The assertion concerning the restriction follows immediately. This completes the proof.
+Proof. Since Y is a topological space, F belongs to the closed sets of Y if and only if Y minus F belongs to the topology T sub Y. By Definition 1.1.15, Y minus F belongs to the topology T sub Y if and only if there exists U belonging to the topology T sub X such that U intersect Y equals Y minus F. Since U intersect Y equals Y minus F if and only if U complement intersect Y equals F, and U complement belongs to the closed sets of X, F belongs to the closed sets of Y if and only if there exists G belonging to the closed sets of X such that G intersect Y equals F. This completes the proof.
