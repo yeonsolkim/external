@@ -404,6 +404,25 @@ changes the `<h1>` or the post body.
   `assets/fonts/new-computer-modern`.
 - MathJax uses its `mathjax-newcm` output font so formulas match the site's
   New Computer Modern text without changing the existing SVG renderer.
+- A tap or a click on a formula does nothing. MathJax 4's expression explorer,
+  which would box the part tapped in blue and make every formula a stop for the
+  Tab key, is off, with the enrichment behind it and behind MathJax's speech
+  (`menuOptions` in `assets/js/mathjax-config.js`; with the menu component
+  loaded, `enableExplorer` alone changes nothing). A screen reader reads the
+  MathML that MathJax hides in each formula instead, as under MathJax 3.
+- A formula in a line breaks where TeX breaks one (The TeXbook, chapter 18):
+  after a relation or a binary operator on its outer level, which ends the
+  line, with the space after it dropped. It does not break after its last
+  item, before a relation, inside braces or `\left…\right`, at a space such as
+  `\quad` or `\,`, or after a `-` or `\ast` with nothing on its left to
+  operate on, which TeX counts as an ordinary symbol: `$(\ast)$` stays whole.
+  An author's `\allowbreak`, `\nobreak`, `\goodbreak` and `\break` are kept,
+  and `\whitestar`, `\mathbin{…}` and `\mathrel{…}` break as operators do.
+  MathJax's own breaks, before every operator it read as binary or relational
+  and at every space, are replaced in `assets/js/mathjax-config.js`, which also
+  keeps the space after an operator that a line may end with, a space MathJax
+  lost. Unlike TeX's, the arrow of `\implies` and `\iff` does not break:
+  MathJax cannot drop the `\;` after it at a break.
 - `assets/js/mathjax-config.js` prepares math before MathJax runs. It handles
   raw `$...$` fallback normalization, list items containing display math,
   ordered-list marker prefixes, mobile math scrolling, and MathJax startup
@@ -429,8 +448,7 @@ changes the `<h1>` or the post body.
   `\textrm{...}` come out italic, while `\textup{...}`, `\textnormal{...}`,
   operator names, and equation tags stay upright. MathJax would draw them
   upright, so `assets/js/mathjax-config.js` gives them TeX's text italic
-  (`-tex-mathit`) after the speech is worked out; a screen reader still hears
-  "and", not "italic and".
+  (`-tex-mathit`).
 - Post prose is converted into semantic units after MathJax finishes. A source
   soft newline starts a new `<p>` with a `1em` first-line indent; the first
   paragraph after the post title or a Markdown heading is not indented. The
@@ -481,8 +499,8 @@ changes the `<h1>` or the post body.
   stretch by half their width or shrink to 0.222em, the narrowest TeX sets
   Computer Modern's interword space, and hyphenating with TeX's
   American English patterns (`assets/js/hyphenation-en-us.js`, from TeX Live's
-  hyph-utf8). A formula breaks only where MathJax allows it, before a relation
-  or a binary operator, and a statement's label only when it is wider than the
+  hyph-utf8). A formula breaks only where TeX breaks one, after a relation or
+  a binary operator, and a statement's label only when it is wider than the
   column. When no way of breaking keeps every line within TeX's tolerance, the
   most evenly spaced one is still justified, however loose; a statement's label
   is set alone on its line only as a last resort, to spare a line spaces some

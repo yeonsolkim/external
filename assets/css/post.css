@@ -745,9 +745,10 @@ content: "\2060";
 }
 
 /* top: auto keeps the symbol at its place in the line; the margin is the optical lift every
-   inline formula gets (below). */
+   inline formula gets (below). MathJax sets position: relative on the element itself when it
+   adds the hidden MathML (mathjax-config.js), hence !important. */
 .post-body .qed > .math-inline > mjx-container {
-position: absolute;
+position: absolute !important;
 top: auto;
 right: 0;
 margin-top: -0.007em;

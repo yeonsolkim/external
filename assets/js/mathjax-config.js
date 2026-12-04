@@ -670,6 +670,145 @@
     });
   }
 
+  /* A formula in a line breaks where TeX breaks one (The TeXbook, chapter 18): after a
+     relation or a binary operator on its outer level, not inside braces, a fraction or a
+     \left…\right, at \relpenalty or \binoppenalty (line-breaking.js), but not after its last
+     item, before a relation, or where the author wrote \nobreak. The operator ends the line,
+     and the space after it is dropped. The classes are those TeX settles on: the − of −x
+     and the ∗ of (∗), with nothing on their left to operate on, are no binary operators and
+     do not break. A space in a formula, \quad or \, or the \; of \implies, is no place to
+     break; an author's \allowbreak, \goodbreak or \break is. MathJax breaks before each
+     operator it reads as a Bin or a Rel, before it has settled their classes, and at every
+     space: (∗) broke after its "(". Its marks are replaced here by TeX's.
+
+     MathJax breaks only at an operator or a space, and marks a break after an operator only
+     where there is a space after it to drop. Such a break is the operator's, made to break
+     after it (linebreakstyle). Any other, after an atom with no operator in it (\whitestar,
+     \mathbin{\#}, \mathrel R) or with no space after it (in script style), is carried by an
+     empty space put after it, the space \allowbreak makes. */
+  function authorSpaceBreak(mspace) {
+    var linebreak = mspace.attributes.getExplicit('linebreak');
+
+    if (linebreak) {
+      return linebreak;
+    }
+
+    return mspace.attributes.hasExplicit('width') || !mspace.canBreak ? '' : 'auto';
+  }
+
+  function markTeXBreaks(output, node, TEXCLASS) {
+    var forcebreak = output.forceInlineBreaks;
+    var children = node.childNodes;
+    var marked = false;
+
+    function mark(linebreak, child, mo) {
+      marked = output.markInlineBreak(marked, forcebreak, linebreak, node, child, mo);
+    }
+
+    for (var i = 0; i < children.length; i++) {
+      var child = children[i];
+      var next = children[i + 1];
+      var mo = child.isEmbellished ? child.coreMO() : null;
+      var own = mo ? mo.attributes.getExplicit('linebreak') : '';
+      var after = !!mo && mo.attributes.get('linebreakstyle') === 'after';
+      var space = !!next && !!next.texSpacing();
+      var linebreak;
+
+      if ((child.isKind('mstyle') && !child.attributes.get('style') &&
+           !child.attributes.hasExplicit('mathbackground')) || child.isKind('semantics')) {
+        // A change of style or colour is looked into, as MathJax looks into it.
+        markTeXBreaks(output, child.childNodes[0], TEXCLASS);
+
+        if (child.getProperty('process-breaks')) {
+          child.setProperty('inline-breaks', true);
+          child.childNodes[0].setProperty('inline-breaks', true);
+          node.parent.setProperty('process-breaks', 'true');
+        }
+      } else if (child.isKind('mspace')) {
+        linebreak = authorSpaceBreak(child);
+
+        if (linebreak && linebreak !== 'nobreak') {
+          // As at an operator, what a break here drops is the space after it.
+          if (space && !child.attributes.hasExplicit('width')) {
+            child.attributes.set('linebreakstyle', 'after');
+          }
+
+          mark(linebreak, child);
+        }
+      } else if (own && own !== 'nobreak' && (after ? next : i > 0)) {
+        // \goodbreak or \badbreak, which MathJax sets on the operator beside it.
+        mark(own, child, mo);
+      } else if (!(own && after) && next && next.texClass !== TEXCLASS.REL &&
+                 // Nor before a space: TeX breaks before the \; after the arrow of \implies,
+                 // but MathJax would begin the next line with it.
+                 !next.isKind('mspace') &&
+                 (child.texClass === TEXCLASS.BIN || child.texClass === TEXCLASS.REL)) {
+        if (!mo || !space) {
+          child = mo = child.factory.create('mspace');
+          children.splice(++i, 0, mo);
+          mo.parent = node;
+          mo.inheritAttributesFrom(node);
+        }
+
+        if (space) {
+          mo.attributes.set('linebreakstyle', 'after');
+        }
+
+        mark('auto', child, mo);
+      }
+    }
+  }
+
+  /* Where a line may break, MathJax leaves a space as wide as the one a break there drops (an
+     mjx-break, which line-breaking.js sets as a word space). For a break after an operator
+     that is the space after it, which MathJax 4 measures only when getBreakNode hands back
+     the operator, and it hands back none: a = b was left as "a=b". */
+  function breakInlineMathAsTeX(output) {
+    var tree = MathJax._ && MathJax._.core && MathJax._.core.MmlTree;
+    var TEXCLASS = tree && tree.MmlNode && tree.MmlNode.TEXCLASS;
+    var markInlineBreaks = output && output.markInlineBreaks;
+    var factory = output && output.factory;
+    var Mo = factory && typeof factory.getNodeClass === 'function' && factory.getNodeClass('mo');
+    var wrapper = Mo && Mo.prototype;
+
+    while (wrapper && !Object.prototype.hasOwnProperty.call(wrapper, 'getBreakNode')) {
+      wrapper = Object.getPrototypeOf(wrapper);
+    }
+
+    // A MathJax without what this needs keeps its own breaks.
+    if (!TEXCLASS || !wrapper || typeof markInlineBreaks !== 'function' ||
+        typeof output.markInlineBreak !== 'function') {
+      return;
+    }
+
+    var getBreakNode = wrapper.getBreakNode;
+
+    wrapper.getBreakNode = function (bbox) {
+      var found = getBreakNode.call(this, bbox);
+      var mo = this.node.isEmbellished ? this.coreMO() : this;
+
+      if (!found[1] && bbox && bbox === this.lineBBox[1] && mo.node.getProperty('forcebreak') &&
+          mo.node.attributes.get('linebreakstyle') === 'after') {
+        return [this, mo];
+      }
+
+      return found;
+    };
+
+    output.markInlineBreaks = function (node) {
+      if (!node) {
+        return;
+      }
+
+      try {
+        node.parent.setTeXclass(null);
+        markTeXBreaks(this, node, TEXCLASS);
+      } catch (error) {
+        markInlineBreaks.call(this, node);
+      }
+    };
+  }
+
   window.MathJax = {
     loader: {
       load: ['[tex]/mathtools', '[tex]/unicode', '[tex]/html']
@@ -699,9 +838,23 @@
     },
     options: {
       enableMenu: false,
+      // A tap or a click on a formula does nothing. MathJax 4's expression explorer would take
+      // it: it boxes the part tapped in blue, shows a help icon, and makes every formula a stop
+      // for the Tab key. The menu component, which tex-mml-svg.js loads whatever enableMenu
+      // says, sets enableExplorer from these settings, so the explorer is turned off here, with
+      // the enrichment it needs, which also works out MathJax's speech and Braille. A screen
+      // reader reads the MathML hidden in each formula instead (assistiveMml), as under
+      // MathJax 3.
+      menuOptions: {
+        settings: {
+          enrich: false,
+          assistiveMml: true
+        }
+      },
       renderActions: {
-        // After enrich (30), which works out the speech, and before typeset (150): a mathvariant
-        // set any earlier is read out too, "italic and".
+        // Before typeset (150), which draws the text. With enrichment on (menuOptions above),
+        // also after enrich (30), which works out the speech: a mathvariant set any earlier is
+        // read out too, "italic and".
         italicText: [
           120,
           function (doc) {
@@ -733,6 +886,7 @@
             jax.preFilters.add(setQedSymbols);
           }
         });
+        breakInlineMathAsTeX(MathJax.startup.output);
       },
       pageReady() {
         return Promise.all([normalizeInlineMathWhenReady(), loadWhiteStar()]).then(function () {
