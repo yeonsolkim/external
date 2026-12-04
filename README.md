@@ -410,6 +410,19 @@ changes the `<h1>` or the post body.
   (`menuOptions` in `assets/js/mathjax-config.js`; with the menu component
   loaded, `enableExplorer` alone changes nothing). A screen reader reads the
   MathML that MathJax hides in each formula instead, as under MathJax 3.
+- A formula in a line breaks where TeX breaks one (The TeXbook, chapter 18):
+  after a relation or a binary operator on its outer level, which ends the
+  line, with the space after it dropped. It does not break after its last
+  item, before a relation, inside braces or `\left…\right`, at a space such as
+  `\quad` or `\,`, or after a `-` or `\ast` with nothing on its left to
+  operate on, which TeX counts as an ordinary symbol: `$(\ast)$` stays whole.
+  An author's `\allowbreak`, `\nobreak`, `\goodbreak` and `\break` are kept,
+  and `\whitestar`, `\mathbin{…}` and `\mathrel{…}` break as operators do.
+  MathJax's own breaks, before every operator it read as binary or relational
+  and at every space, are replaced in `assets/js/mathjax-config.js`, which also
+  keeps the space after an operator that a line may end with, a space MathJax
+  lost. Unlike TeX's, the arrow of `\implies` and `\iff` does not break:
+  MathJax cannot drop the `\;` after it at a break.
 - `assets/js/mathjax-config.js` prepares math before MathJax runs. It handles
   raw `$...$` fallback normalization, list items containing display math,
   ordered-list marker prefixes, mobile math scrolling, and MathJax startup
@@ -486,8 +499,8 @@ changes the `<h1>` or the post body.
   stretch by half their width or shrink to 0.222em, the narrowest TeX sets
   Computer Modern's interword space, and hyphenating with TeX's
   American English patterns (`assets/js/hyphenation-en-us.js`, from TeX Live's
-  hyph-utf8). A formula breaks only where MathJax allows it, before a relation
-  or a binary operator, and a statement's label only when it is wider than the
+  hyph-utf8). A formula breaks only where TeX breaks one, after a relation or
+  a binary operator, and a statement's label only when it is wider than the
   column. When no way of breaking keeps every line within TeX's tolerance, the
   most evenly spaced one is still justified, however loose; a statement's label
   is set alone on its line only as a last resort, to spare a line spaces some

@@ -21,8 +21,8 @@
 
   /* Plain TeX's parameters, which LaTeX keeps. A first pass looks for breaks without
      hyphenating, within \pretolerance, and a second hyphenates, within \tolerance. A formula
-     breaks only where MathJax allows it, before a relation or a binary operator, at the cost
-     TeX gives such a break. */
+     breaks only where TeX breaks one, after a relation or a binary operator
+     (mathjax-config.js), at the cost TeX gives such a break. */
   var PRETOLERANCE = 100;
   var TOLERANCE = 200;
   var LINE_PENALTY = 10;
@@ -488,9 +488,9 @@
     }
 
     /* MathJax sets an in-line formula as SVG pieces with an mjx-break between them where the
-       formula may break: before a relation (a thick space, size 4 and up) or a binary
-       operator. Its space is set and stretched as a word space is, but a line ends there
-       only at the penalty before it. */
+       formula may break: after a relation (a thick space, size 4 and up) or a binary
+       operator (mathjax-config.js). Its space is set and stretched as a word space is, but a
+       line ends there only at the penalty before it. */
     function formula(container) {
       Array.prototype.forEach.call(container.children, function (child) {
         var name = child.tagName.toLowerCase();
