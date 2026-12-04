@@ -699,9 +699,23 @@
     },
     options: {
       enableMenu: false,
+      // A tap or a click on a formula does nothing. MathJax 4's expression explorer would take
+      // it: it boxes the part tapped in blue, shows a help icon, and makes every formula a stop
+      // for the Tab key. The menu component, which tex-mml-svg.js loads whatever enableMenu
+      // says, sets enableExplorer from these settings, so the explorer is turned off here, with
+      // the enrichment it needs, which also works out MathJax's speech and Braille. A screen
+      // reader reads the MathML hidden in each formula instead (assistiveMml), as under
+      // MathJax 3.
+      menuOptions: {
+        settings: {
+          enrich: false,
+          assistiveMml: true
+        }
+      },
       renderActions: {
-        // After enrich (30), which works out the speech, and before typeset (150): a mathvariant
-        // set any earlier is read out too, "italic and".
+        // Before typeset (150), which draws the text. With enrichment on (menuOptions above),
+        // also after enrich (30), which works out the speech: a mathvariant set any earlier is
+        // read out too, "italic and".
         italicText: [
           120,
           function (doc) {

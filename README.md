@@ -404,6 +404,12 @@ changes the `<h1>` or the post body.
   `assets/fonts/new-computer-modern`.
 - MathJax uses its `mathjax-newcm` output font so formulas match the site's
   New Computer Modern text without changing the existing SVG renderer.
+- A tap or a click on a formula does nothing. MathJax 4's expression explorer,
+  which would box the part tapped in blue and make every formula a stop for the
+  Tab key, is off, with the enrichment behind it and behind MathJax's speech
+  (`menuOptions` in `assets/js/mathjax-config.js`; with the menu component
+  loaded, `enableExplorer` alone changes nothing). A screen reader reads the
+  MathML that MathJax hides in each formula instead, as under MathJax 3.
 - `assets/js/mathjax-config.js` prepares math before MathJax runs. It handles
   raw `$...$` fallback normalization, list items containing display math,
   ordered-list marker prefixes, mobile math scrolling, and MathJax startup
@@ -429,8 +435,7 @@ changes the `<h1>` or the post body.
   `\textrm{...}` come out italic, while `\textup{...}`, `\textnormal{...}`,
   operator names, and equation tags stay upright. MathJax would draw them
   upright, so `assets/js/mathjax-config.js` gives them TeX's text italic
-  (`-tex-mathit`) after the speech is worked out; a screen reader still hears
-  "and", not "italic and".
+  (`-tex-mathit`).
 - Post prose is converted into semantic units after MathJax finishes. A source
   soft newline starts a new `<p>` with a `1em` first-line indent; the first
   paragraph after the post title or a Markdown heading is not indented. The
