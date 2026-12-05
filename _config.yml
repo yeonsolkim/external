@@ -41,3 +41,5 @@ narration:
   voice: cedar
   podcast: true          # false → no podcast.xml and no feed link; the in-page player is unaffected
   cover: /assets/images/podcast-cover.png   # the podcast's artwork, drawn by scripts/podcast_cover.py
+  category: Science      # Apple Podcasts category, and a subcategory of it from Apple's list
+  subcategory: Mathematics
