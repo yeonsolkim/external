@@ -410,6 +410,15 @@ changes the `<h1>` or the post body.
   (`menuOptions` in `assets/js/mathjax-config.js`; with the menu component
   loaded, `enableExplorer` alone changes nothing). A screen reader reads the
   MathML that MathJax hides in each formula instead, as under MathJax 3.
+- On an iPhone or an iPad, where the system draws a selection, its lines join
+  into one block, as in text without formulas, and a line with a formula is
+  highlighted no lower than its text. WebKit starts the highlight afresh after
+  anything out of the flow, so `assets/css/post.css` keeps the MathML that
+  MathJax hides in each formula, absolutely positioned by MathJax, in the line:
+  a box of 1px, its margin giving the 1px back, from which the MathML hangs
+  over its formula, where a screen reader outlines it. MathJax's breakpoints,
+  spaces in a font that reaches 0.75em below the baseline, are raised into the
+  text's height.
 - A formula in a line breaks where TeX breaks one (The TeXbook, chapter 18):
   after a relation or a binary operator on its outer level, which ends the
   line, with the space after it dropped. It does not break after its last
