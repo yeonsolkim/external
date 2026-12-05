@@ -11,6 +11,8 @@
 <itunes:type>episodic</itunes:type>
 <itunes:category text="Science"/>
 <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
+<itunes:image href="https://yeonsolkim.com/assets/images/podcast-cover.png"/>
+<image><url>https://yeonsolkim.com/assets/images/podcast-cover.png</url><title>External</title><link>https://yeonsolkim.com/</link></image>
 <item>
 <title>1.2 Duality and Local Properties of Sets</title>
 <link>https://yeonsolkim.com/topology/duality-and-local-properties-of-sets/</link>

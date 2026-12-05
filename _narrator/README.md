@@ -403,7 +403,15 @@ that has audio, and the block map is rebuilt when `main.js` wraps statements int
 reloaded at the same spot, three times, then playback stops cleanly. `_config.yml` gained
 `timezone: UTC` (so local builds produce the same URLs as Pages) and a `narration:` block
 (author, audio_url, voice, `podcast: true|false` — false drops `podcast.xml` and the head
-link).
+link — and `cover`, the show's artwork).
+
+**Artwork.** `narration.cover` gives the feed `<itunes:image>` (and RSS's `<image>`):
+`assets/images/podcast-cover.png`, the show's name over the author's in New Computer Modern,
+white on black, 3000 px square, which `python3 scripts/podcast_cover.py` draws. Apps keep the
+artwork they fetched under its URL, so a new design goes under a new file name. CI writes
+`podcast.xml` only when some post's audio changes, so a feed that carries a change to the show
+itself (cover, title, description, author) is written by hand — `Publisher.write_feed()`, from
+the manifests in `audio/` — and committed with it.
 
 **Feed determinism.** `podcast.xml` is committed, so it must not change when nothing did:
 its `lastBuildDate` is derived from the newest page's `generated` date, never from the
@@ -471,7 +479,5 @@ Push its result with `[skip narration]` in the message so CI does not redo it.
   to a chapter, like the page's very first section, has no lead-in before the first word; only
   the web player starts early. Giving the audio one means assembling every page again — without
   synthesis, but `page_key` changes only with `AUDIO_VERSION`, which is in every section key too.
-- Podcast apps that index the directory want square artwork (1400–3000 px); set
-  `narration.cover` to add `<itunes:image>`. Not needed for following by URL.
 - The stable alias carries `Cache-Control: max-age=300`; a re-narrated page reaches podcast
   apps on their next refresh, the web player immediately (it uses the immutable URL).
