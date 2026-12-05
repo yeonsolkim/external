@@ -114,6 +114,54 @@ class Text(unittest.TestCase):
         self.assertNotEqual(a, c)
         self.assertNotEqual(a, d)
 
+    def test_page_version_moves_the_page_key_and_no_section_key(self):
+        key = voice.section_key("Hello.", "cedar", voice.DEFAULT_TTS_MODEL)
+        page = voice.page_key([key])
+        real = voice.PAGE_VERSION
+        voice.PAGE_VERSION = real + 1
+        try:
+            self.assertEqual(voice.section_key("Hello.", "cedar", voice.DEFAULT_TTS_MODEL), key)
+            self.assertNotEqual(voice.page_key([key]), page)
+        finally:
+            voice.PAGE_VERSION = real
+
+
+def entry(id_: str, kind: str, start: float, parent=None, container=False) -> dict:
+    """A manifest entry as assemble_page writes it."""
+    out = {"id": id_, "title": id_, "kind": kind, "start": start, "parent": parent}
+    if container:
+        out["container"] = True
+    return out
+
+
+class Chapters(unittest.TestCase):
+    def test_a_page_with_headings_has_a_chapter_a_heading(self):
+        entries = [
+            entry("par-a", "paragraph", 0.0),
+            entry("definition-1", "definition", 20.0, parent="par-a"),
+            entry("proposition-2", "proposition", 50.0, parent="par-a"),
+            entry("proof-proposition-2", "proof", 70.0, parent="par-a"),
+            entry("par-b", "paragraph", 200.0, container=True),      # a heading with no text of its own
+            entry("theorem-3", "theorem", 200.0, parent="par-b"),
+        ]
+        self.assertEqual([(c["id"], c["start"], c["end"]) for c in voice.chapters_for(entries, 400.0)],
+                         [("par-a", 0.0, 200.0), ("par-b", 200.0, 400.0)])
+
+    def test_a_page_without_headings_has_a_chapter_a_statement(self):
+        entries = [
+            entry("introduction", "introduction", 0.0),
+            entry("definition-1", "definition", 10.0),
+            entry("prose-after-definition-1", "prose", 30.0),
+            entry("theorem-2", "theorem", 45.0),
+            entry("proof-theorem-2", "proof", 60.0),
+        ]
+        self.assertEqual([(c["id"], c["start"], c["end"]) for c in voice.chapters_for(entries, 120.0)],
+                         [("introduction", 0.0, 10.0), ("definition-1", 10.0, 45.0), ("theorem-2", 45.0, 120.0)])
+
+    def test_a_page_that_opens_with_prose_opens_with_its_chapter(self):
+        entries = [entry("prose-x", "prose", 0.0), entry("theorem-1", "theorem", 5.0)]
+        self.assertEqual([c["id"] for c in voice.chapters_for(entries, 9.0)], ["prose-x", "theorem-1"])
+
 
 class Pcm(unittest.TestCase):
     def test_trim_keeps_a_little_silence(self):

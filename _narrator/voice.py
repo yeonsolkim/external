@@ -35,6 +35,10 @@ from .script import _sha, post_dir, read_md
 from .skeleton import Section, Skeleton
 
 AUDIO_VERSION = 1
+# What assembling makes of the recordings — mastering and the chapters the mp3 carries. It is in
+# the page key and in no section key, so a change assembles every page again from the cached
+# sections and synthesises nothing. 2: chapters are a page's top-level units (chapters_for).
+PAGE_VERSION = 2
 # gpt-4o-mini-tts is shut down on 2027-01-06 (`--model gpt-4o-mini-tts` works until then). What
 # it recorded is recorded again with Realtime: the engine is part of every key, so `publish`
 # does not find those pages under the Realtime keys.
@@ -170,8 +174,8 @@ def section_key(body: str, voice: str, model: str, instructions: Optional[str] =
 
 
 def page_key(section_keys: list) -> str:
-    """Identity of an assembled page: the ordered section audio plus the mastering version."""
-    material = "page|%d|" % AUDIO_VERSION + "\n".join(section_keys)
+    """Identity of an assembled page: the ordered section audio plus PAGE_VERSION."""
+    material = "page|%d|%d|" % (AUDIO_VERSION, PAGE_VERSION) + "\n".join(section_keys)
     return hashlib.sha256(material.encode("utf-8")).hexdigest()
 
 
@@ -428,17 +432,7 @@ def assemble_page(skel: Skeleton, scripts: list, metas: list, cache_dir: str, ou
                     entry["span"] = round(max(spans[section.id][1] - entry["start"], entry["duration"]), 3)
     entries.sort(key=lambda e: (e["start"], e.get("level", 0)))
 
-    # Chapters: every section except transitional prose and proofs, which fold into the
-    # statement before them, and containers, which are their children.
-    chapters = []
-    for entry in entries:
-        if entry.get("container"):
-            continue
-        if entry["kind"] in ("prose", "proof") and chapters:
-            continue
-        chapters.append({"id": entry["id"], "title": entry["title"], "start": entry["start"]})
-    for i, chapter in enumerate(chapters):
-        chapter["end"] = chapters[i + 1]["start"] if i + 1 < len(chapters) else round(total, 3)
+    chapters = chapters_for(entries, total)
 
     with tempfile.TemporaryDirectory() as tmp:
         pcm_path = os.path.join(tmp, "page.pcm")
@@ -456,7 +450,7 @@ def assemble_page(skel: Skeleton, scripts: list, metas: list, cache_dir: str, ou
         "url": skel.url, "title": skel.title, "lang": skel.lang,
         "page_key": page_key([m["key"] for m in metas]),
         "audio": os.path.basename(out_mp3), "duration": round(total, 3), "bytes": os.path.getsize(out_mp3),
-        "voice": voice, "model": model, "audio_version": AUDIO_VERSION,
+        "voice": voice, "model": model, "audio_version": AUDIO_VERSION, "page_version": PAGE_VERSION,
         "skeleton_hash": skel.hash, "sections": entries, "chapters": chapters,
     }
     os.makedirs(os.path.dirname(out_json), exist_ok=True)
@@ -465,6 +459,28 @@ def assemble_page(skel: Skeleton, scripts: list, metas: list, cache_dir: str, ou
     log("wrote %s (%.1f MB, %.1f min, %d chapters) and %s" % (
         out_mp3, manifest["bytes"] / 1e6, total / 60, len(chapters), out_json))
     return manifest
+
+
+def chapters_for(entries: list, total: float) -> list:
+    """The page's chapters, from its manifest entries in order: its top-level units, each
+    until the next — its headings where it has them, a few minutes each, otherwise its
+    statements, with transitional prose and proofs folded into the one before them.
+
+    A chapter is what a podcast app lists, and Apple Podcasts heads the transcript with its
+    title. Apple asks for chapters of two minutes or more, a few an hour, and places a header
+    before the first paragraph it forms at or after the chapter's start: it forms paragraphs
+    itself, so a chapter for every statement (17 in 1.2) put headers inside statements. A
+    unit inside a heading is no chapter; the in-page player reaches it from `sections`."""
+    chapters = []
+    for entry in entries:
+        if entry.get("parent"):
+            continue
+        if entry["kind"] in ("prose", "proof") and chapters:
+            continue
+        chapters.append({"id": entry["id"], "title": entry["title"], "start": entry["start"]})
+    for i, chapter in enumerate(chapters):
+        chapter["end"] = chapters[i + 1]["start"] if i + 1 < len(chapters) else round(total, 3)
+    return chapters
 
 
 def _parent_of(skel: Skeleton, section_id: str) -> Optional[str]:
