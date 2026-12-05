@@ -9,11 +9,12 @@ skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-02
-body: cf35db0179054defca474c71ff18e19420bb0dee356e60504d93de58885e67e9
-words: 313
+revised: 2026-12-05
+body: 74c4334807f3d7e0df79fda64ba5f40f87cc675e2b01e199ff2039446a13855b
+words: 311
 ---
 
-Proof. It is clear that the empty set belongs to the topology T. We also have X belongs to the topology T by B one. Let the family U i indexed by I be a family in the topology T. For each i in I, there exists a family B j indexed by J i in the basis B such that the union, over j in J i, of B j, equals U i. It follows that, the union, over i in I, of U i, equals the union, over i in I, of the union, over j in J i, of B j, which belongs to the topology T.
+Proof. It is clear that the empty set belongs to the topology T. We also have X belongs to the topology T by B one. Let U i, indexed by I, be a family in the topology T. For each i in I, there exists a family B j indexed by J i in the basis B such that the union, over j in J i, of B j, equals U i. It follows that, the union, over i in I, of U i, equals the union, over i in I, of the union, over j in J i, of B j, which belongs to the topology T.
 
 Now let U and V belong to the topology T. For every x belongs to U intersect V, there exist basis elements B one and B two in the basis B such that x belongs to B one, which is contained in U, and x belongs to B two, which is contained in V. By B two, there exists a basis element B three in the basis B such that x belongs to B three, which is contained in B one intersect B two, which is contained in U intersect V. Hence, U intersect V, equals the union of all basis elements B in the basis B such that B is contained in U intersect V, which belongs to the topology T.
 

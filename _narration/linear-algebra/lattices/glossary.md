@@ -5,7 +5,8 @@ source: 6766661322378e394bcc76e61efeff5bc5cdb629c78fe9a4579b0e4e6801ba77
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-11-17
-body: db47d6507f6f580ebd5164e046215a35cc945fa5caee7138835d146e223b4786
+revised: 2026-12-05
+body: f0f1bea6a80e714ed7ad44547ff00c0c88d60de83eeef2dfbedd74ee823f3a13
 ---
 
 \lessdot — is covered by (covering relation; read `x\lessdot y` as “x is covered by y”)
@@ -22,7 +23,7 @@ body: db47d6507f6f580ebd5164e046215a35cc945fa5caee7138835d146e223b4786
 \le_{\vee} — join order (order induced by the join operation)
 \le_{\wedge} — meet order (order induced by the meet operation)
 (L3) — L three (the absorption identities in the lattice definition)
-\mathcal P — the power set P (power set of `{x,y,z}`; say “the power set P” where the poset `P` could be meant)
+\mathcal P — P (the power set of `{x,y,z}`; say “the power set P” where the poset `P` could be meant)
 \mathcal{P}(S) — the power set of S (set of all subsets of S)
 \cong — is isomorphic to (isomorphism of intervals or lattices)
 \hat0 — zero (the least element of the lattice; in defining sentences, say “hat zero” if reading the symbol as written)

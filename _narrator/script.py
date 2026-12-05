@@ -192,8 +192,19 @@ def run(skel: Skeleton, out_dir: str, model: str = DEFAULT_MODEL, force: bool = 
     gmeta, glossary = read_md(gpath)
     if p.glossary:
         log("glossary: generating (%s)" % p.glossary)
-        glossary = llm.chat(GLOSSARY_SYSTEM, glossary_user(skel.title, glossary_source(skel), macros),
-                            model=model, max_tokens=4000, reasoning="low")
+        guser = glossary_user(skel.title, glossary_source(skel), macros)
+        glossary = llm.chat(GLOSSARY_SYSTEM, guser, model=model, max_tokens=4000, reasoning="low")
+        found = lint.glossary_problems(glossary)
+        if found:
+            # One more try, told what slipped; the better of the two is kept.
+            retry = llm.chat(GLOSSARY_SYSTEM, guser + "\n\n---\nYOUR PREVIOUS GLOSSARY had these problems: "
+                             + "; ".join(found) + ". Write it again: the spoken name of a letter is the "
+                             "letter itself, with its marks, and the role word that tells it apart goes "
+                             "in the note.", model=model, max_tokens=4000, reasoning="low")
+            if len(lint.glossary_problems(retry)) < len(found):
+                glossary = retry
+        for problem in lint.glossary_problems(glossary):
+            log("  LINT      %-40s %s" % ("glossary", problem))
         write_md(gpath, {
             "document": skel.title, "url": skel.url, "source": glossary_key(skel),
             "prompt": PROMPT_VERSION, "model": model, "generated": _today(), "body": _sha(glossary),
@@ -223,8 +234,10 @@ def run(skel: Skeleton, out_dir: str, model: str = DEFAULT_MODEL, force: bool = 
             retry = llm.chat(LECTURE_SYSTEM, user + "\n\n---\nYOUR PREVIOUS DRAFT of this section "
                              "had these problems: " + "; ".join(found) + ". Write the section "
                              "again: no typographical mark or TeX is spoken (principle 1), no "
-                             "paragraph ends inside a sentence, and where the text introduces a "
-                             "notation, the notation is said as written, not its term a second time.",
+                             "paragraph ends inside a sentence, where the text introduces a "
+                             "notation, the notation is said as written, not its term a second time, "
+                             "and a symbol that a clause introduces by saying what it is is said bare, "
+                             "without a role word (\"let C be the collection of …\").",
                              model=model, max_tokens=8000, reasoning=reasoning)
             if len(lint.problems(retry)) < len(found):
                 script = retry
