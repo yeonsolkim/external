@@ -890,6 +890,71 @@ white-space: nowrap;
 user-select: none;
 }
 
+/* The MathML that MathJax hides in each formula for a screen reader stays in the line.
+   MathJax takes it out of the flow (position: absolute), and on an iPhone or an iPad, where
+   the system draws the selection, WebKit starts the highlight afresh after anything out of the
+   flow: the lines of a selection then no longer join into one block, and what is not text, a
+   list's label or a paragraph's indent, is covered or left white according to the formulas
+   around it. Here the MathML's box is 1px, its margin giving the 1px back, at the end of an
+   in-line formula and along the foot of a displayed one, so that every line is set as before.
+   The MathML hangs from the box over its formula, where a screen reader outlines it: in a line,
+   ending where the formula ends and centred, as vertical-align: middle centres, on the middle
+   of the text's x-height; in a display, centred and standing on the formula's foot. It is
+   clipped from view, as MathJax clips it. Paint containment keeps the text of its subscripts,
+   which reaches below it, out of a displayed formula's scrolling. */
+.post-body mjx-container > mjx-assistive-mml {
+position: static !important;
+height: 1px;
+padding: 0 !important;
+clip-path: inset(50%);
+white-space: nowrap;
+}
+
+.post-body mjx-container > mjx-assistive-mml > math {
+flex: none;
+contain: paint;
+}
+
+.post-body mjx-container:not([display="true"]) > mjx-assistive-mml {
+display: inline-flex !important;
+justify-content: flex-end;
+align-items: center;
+width: 1px !important;
+margin-left: -1px;
+overflow: visible !important;
+vertical-align: middle;
+}
+
+.post-body mjx-container[display="true"] > mjx-assistive-mml {
+display: flex !important;
+flex-direction: column;
+justify-content: flex-end;
+align-items: center;
+width: 100% !important;
+margin-top: -1px;
+overflow: hidden !important;
+overflow: clip visible !important;
+}
+
+/* A numbered display is a flex row (MathJax): the box comes back over the formula's full width. */
+.post-body mjx-container[display="true"][width="full"] > mjx-assistive-mml {
+flex: none;
+align-self: flex-end;
+margin: 0 0 0 -100%;
+}
+
+/* MathJax's breakpoint in a formula (mjx-break) is a space in its own font, MJX-ZERO, which
+   reaches 0.75em above and below the baseline: 0.46em lower than the text's New Computer
+   Modern, which reaches 1.127em up and 0.29em down. Its line-height of 0 keeps it out of the
+   line's height, but WebKit takes a line's selection, and the caret, down to the lowest glyph
+   box on it, so on an iPhone the highlight of a line with a formula, and the handle at its
+   end, hung down into the next line. Raised by half the text's ascent less its descent,
+   0.4185em, it is centred on the text's height and passes it by 0.04em at either end. It is
+   not drawn, and line-breaking.js reads only its width and its place along the line. */
+.post-body mjx-container mjx-break {
+vertical-align: 0.4185em;
+}
+
 @supports not (overflow: clip) {
   .post-body mjx-container {
     overflow: hidden;
