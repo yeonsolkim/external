@@ -613,6 +613,26 @@
       '\\rlap{\\smash{\\class{qed-glyph}{' + symbol + '}}}\\phantom{\\rule{0.77778em}{0.675em}}}}';
   }
 
+  /* selection.js copies a formula as the post wrote it. The TeX MathJax notes on a formula
+     (data-latex) is not quite that: its lines are run together, and it is the TeX after a
+     prefilter has rewritten it (a QED symbol, below). So the post's TeX is kept before the
+     prefilters run, and once the formula is typeset it goes on the formula's element as
+     data-tex: an attribute, as main.js copies some formulas' elements when it splits their
+     paragraphs, and a copy keeps its attributes. */
+  function keepSourceTeX(args) {
+    if (args.math.sourceTeX === undefined) {
+      args.math.sourceTeX = args.math.math;
+    }
+  }
+
+  function noteSourceTeX(math) {
+    var root = math.typesetRoot;
+
+    if (root && root.setAttribute && math.sourceTeX !== undefined) {
+      root.setAttribute('data-tex', math.sourceTeX);
+    }
+  }
+
   function qedSymbols(tex) {
     return tex.replace(/\\(black)?square(?![a-zA-Z])/g, function (symbol, black) {
       return qedBox(symbol, !!black);
@@ -875,6 +895,16 @@
           },
           drawQedBox,
           false
+        ],
+        sourceTeX: [
+          155,
+          function (doc) {
+            for (var math of doc.math) {
+              noteSourceTeX(math);
+            }
+          },
+          noteSourceTeX,
+          false
         ]
       }
     },
@@ -883,6 +913,8 @@
         MathJax.startup.defaultReady();
         MathJax.startup.input.forEach(function (jax) {
           if (jax.name === 'TeX') {
+            // A lower priority runs first.
+            jax.preFilters.add(keepSourceTeX, 1);
             jax.preFilters.add(setQedSymbols);
           }
         });
