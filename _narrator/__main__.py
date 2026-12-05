@@ -9,6 +9,7 @@
     python3 -m _narrator voice    <post.html | URL>  [--voice V] [--dry-run]   # scripts -> _audio/<url>.mp3 + .json
     python3 -m _narrator sample   <post.html | URL>  --section theorem-2-2-3 [--voices a,b,c]
     python3 -m _narrator publish  <post.html | URL | _site> [--site _site] [--dry-run] [--max-new-minutes 30]
+    python3 -m _narrator transcripts                 # audio/<url>.vtt for published pages that lack one, podcast.xml
 
 A single post prints the readable skeleton (the stream the script stage will see);
 a directory prints one summary line per post. `script` writes editable per-section
@@ -256,6 +257,40 @@ def cmd_publish(args: argparse.Namespace) -> int:
     return 1 if failures else 0
 
 
+def cmd_transcripts(args: argparse.Namespace) -> int:
+    """The transcript of every published page that lacks a current one, then podcast.xml.
+
+    `publish` writes a page's transcript when it publishes the page; this is for pages published
+    before there were transcripts, or after transcript.VERSION moved, without a built site. The
+    section timings come from the local cache, else the bucket (S3 keys) or its public URL."""
+    from . import publish as stage4, siteconfig
+    from .store import PublicBucket, Store
+    load_dotenv()
+    cfg = siteconfig.load()
+    if not cfg["site_url"] or not cfg["audio_url"]:
+        print("error: _config.yml needs `url` and narration.audio_url", file=sys.stderr)
+        return 1
+    keyed = all(os.environ.get(name) for name in ("S3_ENDPOINT", "S3_BUCKET", "S3_ACCESS_KEY_ID",
+                                                   "S3_SECRET_ACCESS_KEY"))
+    store = Store.from_env() if keyed else PublicBucket(cfg["audio_url"])
+    pub = stage4.Publisher(store, cfg["audio_url"], ".", cfg, narration_root=args.narration,
+                           audio_root=args.audio)
+    failed = 0
+    for site in sorted(pub.site_manifests(), key=lambda m: m["url"]):
+        said = []
+        url = pub.write_transcript(site, log=said.append)
+        print("%-50s %s" % (site["url"], said[0].strip() if said else "transcript current"))
+        if url != site.get("transcript_url"):
+            if url:
+                site["transcript_url"] = url
+            else:
+                site.pop("transcript_url", None)
+            pub.write_site_manifest(site)
+        failed += url is None
+    pub.write_feed()
+    return 1 if failed else 0
+
+
 def main(argv: list) -> int:
     parser = argparse.ArgumentParser(prog="python3 -m _narrator", description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -345,6 +380,12 @@ def main(argv: list) -> int:
                    help="do not also write audio/*.json and podcast.xml into the source tree")
     p.add_argument("--dry-run", dest="dry_run", action="store_true", help="report the state of every post, spend nothing")
     p.set_defaults(func=cmd_publish)
+
+    p = sub.add_parser("transcripts", help="audio/<url>.vtt for every published page that lacks a current one, "
+                                           "then podcast.xml (no built site; no keys needed)")
+    p.add_argument("--narration", default="_narration")
+    p.add_argument("--audio", default="_audio", help="local cache to read section timings from first")
+    p.set_defaults(func=cmd_transcripts)
 
     args = parser.parse_args(argv)
     if getattr(args, "model", None) is None and args.command in ("script", "phrase"):

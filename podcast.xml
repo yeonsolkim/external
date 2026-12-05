@@ -23,6 +23,7 @@
 <itunes:duration>0:15:38</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/topology/duality-and-local-properties-of-sets.chapters.json" type="application/json+chapters"/>
+<podcast:transcript url="https://yeonsolkim.com/audio/topology/duality-and-local-properties-of-sets.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
 <title>1.1 Topological Spaces</title>
@@ -34,6 +35,7 @@
 <itunes:duration>0:17:21</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/topology/topological-spaces.chapters.json" type="application/json+chapters"/>
+<podcast:transcript url="https://yeonsolkim.com/audio/topology/topological-spaces.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
 <title>3.2 The Dimension Function</title>
@@ -45,6 +47,7 @@
 <itunes:duration>0:17:29</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/the-dimension-function.chapters.json" type="application/json+chapters"/>
+<podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/the-dimension-function.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
 <title>1.3 Lattices</title>
@@ -56,6 +59,7 @@
 <itunes:duration>0:24:11</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/lattices.chapters.json" type="application/json+chapters"/>
+<podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/lattices.vtt" type="text/vtt" language="en"/>
 </item>
 </channel>
 </rss>

@@ -188,3 +188,23 @@ class Store:
         response = self._send("DELETE", key)
         if response is not None:
             response.close()
+
+
+class PublicBucket:
+    """The bucket read over its public URL (narration.audio_url): GET only, no keys. Enough for
+    `transcripts`, which reads only the section cache's timings."""
+
+    def __init__(self, base_url: str) -> None:
+        self.base_url = base_url.rstrip("/")
+
+    def get(self, key: str) -> Optional[bytes]:
+        # Cloudflare turns away urllib's own User-Agent (HTTP 403), so it is named.
+        url = "%s/%s" % (self.base_url, uri_encode(key, encode_slash=False))
+        request = urllib.request.Request(url, headers={"User-Agent": "narrator"})
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                return response.read()
+        except urllib.error.HTTPError as error:
+            if error.code == 404:
+                return None
+            raise StoreError("GET %s: HTTP %d" % (url, error.code)) from error

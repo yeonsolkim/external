@@ -1,0 +1,687 @@
+WEBVTT
+
+NOTE page 445f5f1ec0f159f8e09ae9264b7a26fff9cba7e8bfc73b4a6d4f076c02defa33, transcript v1
+
+00:00:00.000 --> 00:00:01.689
+The length of a poset.
+
+00:00:01.689 --> 00:00:08.726
+An order relation tells us when one element lies below another, but it does not specify how many steps separate them.
+
+00:00:08.726 --> 00:00:16.551
+The covering relation identifies an immediate step in the order, while chains allow us to examine sequences of comparable elements.
+
+00:00:16.551 --> 00:00:21.224
+We use these notions to define the length of chains, intervals, and posets.
+
+00:00:22.424 --> 00:00:23.994
+Definition 1.3.1.
+
+00:00:23.994 --> 00:00:25.564
+Let P be a poset.
+
+00:00:25.564 --> 00:00:36.176
+For x and y in P, we say that y covers x, written x is covered by y, if x is less than y and there is no z in P such that x is less than z, which is less than y.
+
+00:00:36.176 --> 00:00:44.089
+Equivalently, we have, x is covered by y if and only if the interval from x to y equals the set consisting of x and y.
+
+00:00:44.089 --> 00:00:51.059
+In this case, x is called the immediate predecessor of y, and y is called the immediate successor of x.
+
+00:00:52.259 --> 00:00:53.999
+Definition 1.3.2.
+
+00:00:53.999 --> 00:00:59.081
+A chain C in a poset P is a nonempty totally ordered subset of P.
+
+00:00:59.081 --> 00:01:03.049
+If C is finite, then it is called a finite chain.
+
+00:01:03.049 --> 00:01:11.959
+The length of the finite chain C, denoted by ell of C, is the number of the pairs in the covering relation defined on C.
+
+00:01:13.159 --> 00:01:14.766
+Proposition 1.3.3.
+
+00:01:14.766 --> 00:01:17.546
+Let C be a finite chain in a poset P.
+
+00:01:17.546 --> 00:01:22.304
+Then we have, the length of C equals the cardinality of C, minus one.
+
+00:01:23.503 --> 00:01:24.375
+Proof.
+
+00:01:24.375 --> 00:01:29.916
+Let n equal the cardinality of C, and regard C as a poset with the induced order.
+
+00:01:29.916 --> 00:01:41.623
+Since C is a finite chain, every element x in C other than its maximum has an immediate successor in C, namely the least element of the set of y in C such that y is greater than x.
+
+00:01:41.623 --> 00:01:45.110
+Furthermore, this immediate successor is unique.
+
+00:01:45.110 --> 00:01:54.200
+Indeed, if both y and z cover x and y is not equal to z, either y is less than z or z is less than y, contradicting the covering relation.
+
+00:01:54.200 --> 00:02:03.478
+Since each of the n minus one nonmaximum elements is the lower element of exactly one covering pair in C, the length of C equals n minus one.
+
+00:02:03.478 --> 00:02:05.533
+This completes the proof.
+
+00:02:06.734 --> 00:02:08.368
+Definition 1.3.4.
+
+00:02:08.368 --> 00:02:20.264
+The length of an interval from x to y in a poset, denoted by ell of the interval from x to y, is the supremum of the lengths of all finite chains in the interval from x to y.
+
+00:02:21.463 --> 00:02:23.007
+Definition 1.3.5.
+
+00:02:23.007 --> 00:02:32.829
+A nonempty poset P is said to have finite length if there exists a nonnegative integer n such that every chain in P is finite and has length at most n.
+
+00:02:32.829 --> 00:02:37.277
+The least such n is called the length of P, denoted by ell of P.
+
+00:02:37.277 --> 00:02:44.072
+In particular, the length of a finite-length poset P is the maximum of the lengths of all chains in P.
+
+00:02:45.272 --> 00:02:47.258
+Semilattices and lattices.
+
+00:02:47.258 --> 00:02:52.691
+Many algebraic structures give rise to posets of substructures, ordered by inclusion.
+
+00:02:52.691 --> 00:03:03.848
+In such settings, the intersection of two substructures is their greatest common substructure, while the substructure they generate together is the least substructure containing both.
+
+00:03:03.848 --> 00:03:07.294
+These are concrete instances of infima and suprema.
+
+00:03:07.294 --> 00:03:15.122
+This observation motivates studying the corresponding operations abstractly, independently of the particular objects involved.
+
+00:03:16.322 --> 00:03:18.121
+Definition 1.3.6.
+
+00:03:18.121 --> 00:03:28.700
+A semilattice is an ordered pair, S with join, where S is a set, join is an associative, commutative, and idempotent binary operation on S.
+
+00:03:29.900 --> 00:03:31.755
+Proposition 1.3.7.
+
+00:03:31.755 --> 00:03:43.454
+Given a semilattice S with join, there is a unique order less than or equal to on S which makes x join y the supremum for the set x, y for all x and y in S.
+
+00:03:43.454 --> 00:03:50.231
+Conversely, suppose that S is a poset and any pair of two elements of S has a supremum.
+
+00:03:50.231 --> 00:04:00.289
+If we write the supremum for the set x, y as x join y, and regard join as a binary operation on S, then S with join is a semilattice.
+
+00:04:01.490 --> 00:04:02.285
+Proof.
+
+00:04:02.285 --> 00:04:10.458
+We define a relation less than or equal to on S by, x is less than or equal to y if and only if y equals x join y, for all x and y in S.
+
+00:04:10.458 --> 00:04:17.553
+Then less than or equal to is an order on S and makes x join y the supremum for the set x and y for all x and y in S.
+
+00:04:17.553 --> 00:04:25.896
+Conversely, suppose that S is partially ordered by less than or equal to and any pair of two elements x and y of S has a supremum x join y.
+
+00:04:25.896 --> 00:04:29.416
+Let the quantity x join y, joined with z, equal alpha.
+
+00:04:29.416 --> 00:04:37.475
+Then x join y is less than or equal to alpha and z is less than or equal to alpha, so alpha is an upper bound for the set x, y, and z.
+
+00:04:37.475 --> 00:04:41.051
+Suppose beta is an upper bound for the set x, y, and z.
+
+00:04:41.051 --> 00:04:46.670
+It follows that x join y is less than or equal to beta and z is less than or equal to beta.
+
+00:04:46.670 --> 00:04:52.914
+Since the quantity x join y, joined with z, equals alpha, we have alpha is less than or equal to beta.
+
+00:04:52.914 --> 00:04:56.547
+Therefore alpha is the supremum for the set x, y, and z.
+
+00:04:56.547 --> 00:05:04.493
+Similarly, x join the quantity y join z is the supremum for the set x, y, and z, so that x join the quantity y join z, equals alpha.
+
+00:05:04.493 --> 00:05:06.423
+Hence join is associative.
+
+00:05:06.423 --> 00:05:08.863
+By definition, join is commutative.
+
+00:05:08.863 --> 00:05:13.347
+Furthermore, since x is the supremum for the set x, join is idempotent.
+
+00:05:13.347 --> 00:05:16.015
+Therefore S with join is a semilattice.
+
+00:05:16.015 --> 00:05:17.888
+This completes the proof.
+
+00:05:19.087 --> 00:05:20.645
+Definition 1.3.8.
+
+00:05:20.645 --> 00:05:30.801
+A semilattice S with join is called an upper semilattice if x join y is interpreted as the supremum for the set consisting of x and y for all x and y in S.
+
+00:05:30.801 --> 00:05:34.291
+In this case, the operation join is called join.
+
+00:05:34.291 --> 00:05:40.210
+Replacing “supremum” with “infimum”, we obtain the dual concept of a lower semilattice.
+
+00:05:40.210 --> 00:05:47.812
+To distinguish from the previous situation, we shall denote a lower semilattice by S with meet and call meet meet.
+
+00:05:49.012 --> 00:05:50.767
+Definition 1.3.9.
+
+00:05:50.767 --> 00:06:04.174
+A lattice is an ordered triple L with join and meet where L is a set and join and meet are binary operations on L satisfying the following: First, L with join is an upper semilattice.
+
+00:06:04.174 --> 00:06:07.754
+Second, L with meet is a lower semilattice.
+
+00:06:07.754 --> 00:06:16.177
+Third, for all x and y in L, x meet the quantity x join y, equals x, and x join the quantity x meet y, equals x.
+
+00:06:17.377 --> 00:06:22.532
+In a lattice L, the join and meet operations each determine an order relation.
+
+00:06:22.532 --> 00:06:34.161
+The first identity in L three ensures that if y is an upper bound for x with respect to the join order, then x is a lower bound for y with respect to the meet order for all x and y in L.
+
+00:06:34.161 --> 00:06:37.698
+The second identity gives the converse implication.
+
+00:06:37.698 --> 00:06:40.935
+Thus the two induced order relations coincide.
+
+00:06:42.135 --> 00:06:44.612
+Example 1.3.10.
+
+00:06:44.612 --> 00:06:52.101
+The power set P of the set consisting of x, y, and z, partially ordered by set inclusion, is a lattice of length three.
+
+00:06:52.101 --> 00:06:59.177
+We can graphically express the covering structure of the power set P as follows: The page shows a Hasse diagram.
+
+00:06:59.777 --> 00:07:03.346
+This type of diagram is called a Hasse diagram.
+
+00:07:03.346 --> 00:07:09.705
+In general, the ordered triple, the power set of S, union, and intersection, is a lattice.
+
+00:07:10.904 --> 00:07:16.809
+A function f is an order isomorphism if and only if it is a lattice isomorphism.
+
+00:07:16.809 --> 00:07:25.666
+On the other hand, a lattice homomorphism being monotone, an monotone map between lattices need not preserve joins or meets.
+
+00:07:25.666 --> 00:07:34.187
+Nevertheless, the extremal properties of these operations impose certain inequalities that every such map must satisfy.
+
+00:07:35.387 --> 00:07:38.463
+Theorem 1.3.11.
+
+00:07:38.463 --> 00:07:43.453
+Let L and M be lattices, and let f from L to M be a monotone map.
+
+00:07:43.453 --> 00:07:55.142
+Then, for all x and y in L, we have, f of x meet y, is less than or equal to f of x meet f of y, and f of x join y, is greater than or equal to f of x join f of y.
+
+00:07:56.342 --> 00:07:57.223
+Proof.
+
+00:07:57.223 --> 00:08:10.254
+Since x meet y is less than or equal to x and x meet y is less than or equal to y, monotonicity yields f of x meet y is less than or equal to f of x and f of x meet y is less than or equal to f of y.
+
+00:08:10.254 --> 00:08:14.471
+Hence f of x meet y is a lower bound for f of x and f of y.
+
+00:08:14.471 --> 00:08:21.584
+It follows from the definition of infimum that f of x meet y is less than or equal to f of x meet f of y.
+
+00:08:21.584 --> 00:08:24.795
+The second inequality follows from duality.
+
+00:08:24.795 --> 00:08:26.872
+This completes the proof.
+
+00:08:28.072 --> 00:08:31.676
+The distributive laws need not hold in an arbitrary lattice.
+
+00:08:31.676 --> 00:08:38.672
+Nevertheless, one direction of each distributive identity always holds as an inequality, without any additional assumptions.
+
+00:08:39.872 --> 00:08:42.846
+Corollary 1.3.12.
+
+00:08:42.846 --> 00:08:44.554
+Let L be a lattice.
+
+00:08:44.554 --> 00:09:00.372
+For all x, y, z in L, x join the quantity y meet z, is less than or equal to, the quantity x join y, meet the quantity x join z, and x meet the quantity y join z, is greater than or equal to, the quantity x meet y, join the quantity x meet z.
+
+00:09:01.572 --> 00:09:02.817
+Proof.
+
+00:09:02.817 --> 00:09:10.289
+Fix x in L and define, f sub x from L to L, by f sub x of t equals x join t.
+
+00:09:10.889 --> 00:09:14.544
+Suppose y and z are in L and y is less than or equal to z.
+
+00:09:14.544 --> 00:09:24.126
+Since x join z is greater than or equal to x and x join z is greater than or equal to z, which is greater than or equal to y, x join z is an upper bound for x and y.
+
+00:09:24.126 --> 00:09:31.990
+By the definition of supremum, x join y is less than or equal to x join z, so that f sub x of y is less than or equal to f sub x of z.
+
+00:09:31.990 --> 00:09:33.818
+Thus f sub x is monotone.
+
+00:09:33.818 --> 00:09:38.027
+Theorem 1.3.11 now gives the first inequality.
+
+00:09:38.027 --> 00:09:40.851
+The second inequality follows from duality.
+
+00:09:40.851 --> 00:09:42.679
+This completes the proof.
+
+00:09:43.879 --> 00:09:45.222
+Modular lattices.
+
+00:09:45.222 --> 00:09:51.886
+The lattices arising from algebraic structures often satisfy additional laws that do not hold in arbitrary lattices.
+
+00:09:51.886 --> 00:09:59.194
+An important example is the lattice of submodules of a module, in which join is given by submodule sum and meet by intersection.
+
+00:09:59.194 --> 00:10:06.770
+Whenever X is contained in Z, these operations satisfy, X plus the quantity Y intersect Z, equals the quantity X plus Y, intersect Z.
+
+00:10:06.770 --> 00:10:13.219
+This identity expresses a compatibility between forming sums of submodules and restricting them by intersection.
+
+00:10:13.219 --> 00:10:21.440
+Its validity follows from the additive structure of modules, but it can be expressed entirely in terms of joins, meets, and the underlying order.
+
+00:10:21.440 --> 00:10:26.169
+We can therefore abstract this property without referring to modules themselves.
+
+00:10:26.169 --> 00:10:34.498
+In an arbitrary lattice, the corresponding left-hand side is always bounded above by the right-hand side; requiring equality gives the modular law.
+
+00:10:34.498 --> 00:10:41.806
+As we shall see, this condition has important structural consequences, including natural isomorphisms between certain intervals.
+
+00:10:43.006 --> 00:10:46.574
+Definition 1.3.13.
+
+00:10:46.574 --> 00:10:58.850
+A lattice L is called modular if, for all x, y, and z in L, x is less than or equal to z implies x join the quantity y meet z, equals the quantity x join y, meet z.
+
+00:11:00.050 --> 00:11:03.380
+Theorem 1.3.14.
+
+00:11:03.380 --> 00:11:05.860
+Let L be a modular lattice.
+
+00:11:05.860 --> 00:11:14.717
+Then we have, for all x and y in L, the interval from x meet y to x is isomorphic to the interval from y to x join y.
+
+00:11:15.916 --> 00:11:16.807
+Proof.
+
+00:11:16.807 --> 00:11:32.335
+Let x and y belong to L and define f from the interval from x meet y to x, to the interval from y to x join y, by s maps to s join y, and g from the interval from y to x join y, to the interval from x meet y to x, by t maps to t meet x.
+
+00:11:32.935 --> 00:11:40.510
+Since f is monotone, f of s belongs to the interval from y to x join y, for all s in the interval from x meet y to x.
+
+00:11:40.510 --> 00:11:48.751
+Similarly, since g is monotone, g of t belongs to the interval from x meet y to x, for all t in the interval from y to x join y.
+
+00:11:48.751 --> 00:11:51.477
+Hence the functions are well-defined.
+
+00:11:51.477 --> 00:12:12.807
+Furthermore, by modularity of L, we have, g of f of s, equals the meet of s join y with x, which equals s join the meet of y and x, which equals s, and f of g of t, equals the join of t meet x with y, which equals t meet the join of x and y, which equals t, for all s in the interval from x meet y to x and t in the interval from y to x join y.
+
+00:12:12.807 --> 00:12:16.019
+Thus f and g are mutually inverse bijections.
+
+00:12:16.019 --> 00:12:19.897
+Since both maps are monotone, f is an order isomorphism.
+
+00:12:19.897 --> 00:12:26.138
+An order isomorphism between lattices preserves joins and meets, so f is a lattice isomorphism.
+
+00:12:26.138 --> 00:12:28.138
+This completes the proof.
+
+00:12:29.338 --> 00:12:35.362
+The interval isomorphism in Theorem 1.3.14 preserves covering relations.
+
+00:12:35.362 --> 00:12:40.112
+In particular, if x meet y is covered by x, then y is covered by x join y.
+
+00:12:40.112 --> 00:12:48.280
+This suggests weakening modularity by retaining this local consequence without requiring an isomorphism between the entire intervals.
+
+00:12:49.481 --> 00:12:52.745
+Definition 1.3.15.
+
+00:12:52.745 --> 00:13:01.539
+A lattice L is called upper semimodular if, for all x and y in L, x meet y is covered by x implies y is covered by x join y.
+
+00:13:02.139 --> 00:13:11.557
+Dually, L is called lower semimodular if, for all x and y in L, x join y covers y implies x covers x meet y.
+
+00:13:12.757 --> 00:13:15.071
+Rank functions and graded lattices.
+
+00:13:15.071 --> 00:13:21.852
+The preceding results describe modularity and semimodularity through relations among joins, meets, and covering pairs.
+
+00:13:21.852 --> 00:13:30.894
+To express these structural conditions numerically, we seek a function that assigns a level to each element and increases by one across every covering relation.
+
+00:13:30.894 --> 00:13:39.074
+We then examine inequalities involving the ranks of joins and meets, which lead to numerical characterizations of semimodularity and modularity.
+
+00:13:39.074 --> 00:13:45.263
+Throughout the remainder of this section, we only consider finite-length lattices with their least element.
+
+00:13:46.463 --> 00:13:49.374
+Definition 1.3.16.
+
+00:13:49.374 --> 00:13:52.880
+Let L be a lattice with the least element hat zero.
+
+00:13:52.880 --> 00:14:01.970
+A function rho from L to the nonnegative integers is called a rank function on L if it satisfies the following: One: rho of hat zero equals zero.
+
+00:14:01.970 --> 00:14:06.367
+Two: rho of y equals rho of x plus one whenever x is covered by y.
+
+00:14:06.967 --> 00:14:10.790
+A lattice is called graded if it admits a rank function.
+
+00:14:11.990 --> 00:14:14.993
+Proposition 1.3.17.
+
+00:14:14.993 --> 00:14:21.114
+A lattice L is graded if and only if all maximal chains in any interval in L have the same length.
+
+00:14:21.114 --> 00:14:35.897
+In this case, the rank function is unique and satisfies, rho of x equals the length of the interval from zero to x, and the length of the interval from x to y equals rho of y minus rho of x, for every x and y in L with x is less than or equal to y.
+
+00:14:37.097 --> 00:14:37.866
+Proof.
+
+00:14:37.866 --> 00:14:43.088
+Suppose L is graded and rho from L to the nonnegative integers is a rank function on L.
+
+00:14:43.088 --> 00:14:48.364
+Let I equal the interval from a to b be any interval in L and C be a maximal chain in I.
+
+00:14:48.364 --> 00:14:52.102
+Then a and b are the minimum and maximum of C, respectively.
+
+00:14:52.102 --> 00:15:04.138
+Furthermore, since C has the form, a equals x zero, which is covered by x one, which is covered by, and so on, up to x sub the length of C, which equals b, we have the length of C equals rho of b minus rho of a.
+
+00:15:04.138 --> 00:15:10.954
+It follows that the length of the interval from a to b equals the length of C, which equals rho of b minus rho of a.
+
+00:15:10.954 --> 00:15:14.911
+Hence all maximal chains in the interval I have the same length.
+
+00:15:14.911 --> 00:15:27.167
+Furthermore, we have rho of x equals the length of the interval from zero to x, plus rho of zero, which equals the length of the interval from zero to x, for all x in L, which implies that a rank function is unique.
+
+00:15:27.167 --> 00:15:32.334
+Conversely, suppose that all maximal chains in any interval in L have the same length.
+
+00:15:32.334 --> 00:15:34.697
+Define rho of hat zero equals zero.
+
+00:15:34.697 --> 00:15:40.853
+For each interval from zero to x in L, define rho of x equals the length of the interval from zero to x.
+
+00:15:40.853 --> 00:15:47.448
+Let x and y belong to L such that x is covered by y and let C be a maximal chain in the interval from zero to x.
+
+00:15:47.448 --> 00:15:53.604
+Then, C prime equals C disjoint union the singleton y is a maximal chain in the interval from zero to y.
+
+00:15:53.604 --> 00:16:10.532
+It follows from Proposition 1.3.3 that the length of the interval from zero to y equals the length of C prime, which equals the cardinality of C prime minus one, which equals the cardinality of C, which equals the length of C plus one, which equals the length of the interval from zero to x plus one.
+
+00:16:10.532 --> 00:16:20.590
+Therefore rho of y equals rho of x plus the quantity the length of the interval from zero to y minus the length of the interval from zero to x, which equals rho of x plus one.
+
+00:16:20.590 --> 00:16:23.613
+Hence rho is the rank function and L is graded.
+
+00:16:23.613 --> 00:16:25.427
+This completes the proof.
+
+00:16:26.627 --> 00:16:30.663
+In a graded lattice, rank differences measure the lengths of intervals.
+
+00:16:30.663 --> 00:16:37.306
+We can therefore compare the intervals associated with joins and meets by comparing the corresponding differences of rank.
+
+00:16:37.306 --> 00:16:41.802
+This motivates the following inequalities for real-valued functions on lattices.
+
+00:16:43.002 --> 00:16:45.938
+Definition 1.3.18.
+
+00:16:45.938 --> 00:16:49.637
+Let L be a lattice and let f from L to R be a function.
+
+00:16:49.637 --> 00:16:59.620
+We say that f is submodular if, for all x and y in L, f of the quantity x join y, minus f of y, is less than or equal to f of x, minus f of the quantity x meet y.
+
+00:17:00.220 --> 00:17:15.508
+Dually, f is called supermodular if, for all x and y in L, f of the quantity x join y, minus f of y, is greater than or equal to f of x, minus f of the quantity x meet y.
+
+00:17:16.109 --> 00:17:21.406
+We say that f is modular if it is both submodular and supermodular.
+
+00:17:22.605 --> 00:17:25.654
+Theorem 1.3.19.
+
+00:17:25.654 --> 00:17:32.401
+A lattice L is upper semimodular if and only if L is graded and its rank function is submodular.
+
+00:17:33.601 --> 00:17:34.401
+Proof.
+
+00:17:34.401 --> 00:17:36.914
+Suppose that L is upper semimodular.
+
+00:17:36.914 --> 00:17:39.199
+We first prove that L is graded.
+
+00:17:39.199 --> 00:17:43.197
+Let I, equal to the interval from a to b, be an interval in L.
+
+00:17:43.197 --> 00:17:48.909
+We show, by induction on the length of I, that all maximal chains in I have the same length.
+
+00:17:48.909 --> 00:17:53.649
+The assertion is immediate if the length of I is less than or equal to one.
+
+00:17:53.649 --> 00:18:01.360
+Suppose that the length of I is greater than or equal to two and that the assertion holds for every interval of smaller length.
+
+00:18:01.360 --> 00:18:07.415
+Let C and D be maximal chains in I, and let u and v be their respective immediate successors of a.
+
+00:18:07.415 --> 00:18:10.442
+Thus a is covered by u and a is covered by v.
+
+00:18:10.442 --> 00:18:17.810
+If u equals v, the induction hypothesis applied to the interval from u to b gives the length of C equals the length of D.
+
+00:18:17.810 --> 00:18:20.609
+Suppose instead that u is not equal to v.
+
+00:18:20.609 --> 00:18:24.150
+Since both u and v cover a, we have u meet v equals a.
+
+00:18:24.150 --> 00:18:29.119
+By upper semimodularity, u is covered by u join v and v is covered by u join v.
+
+00:18:29.119 --> 00:18:30.833
+Put w equals u join v.
+
+00:18:30.833 --> 00:18:39.115
+Since w is less than or equal to b, the intervals from u to b, from v to b, and from w to b all have length smaller than the length of I.
+
+00:18:39.115 --> 00:18:45.055
+By the induction hypothesis, all maximal chains in each of these intervals have the same length.
+
+00:18:45.055 --> 00:19:02.476
+Consequently, the length of C equals one plus the length of the interval from u to b, which equals two plus the length of the interval from w to b, and, similarly, the length of D equals one plus the length of the interval from v to b, which equals two plus the length of the interval from w to b.
+
+00:19:03.076 --> 00:19:06.106
+Hence the length of C equals the length of D.
+
+00:19:06.106 --> 00:19:10.965
+By induction, all maximal chains in every interval of L have the same length.
+
+00:19:10.965 --> 00:19:15.824
+It follows from Proposition 1.3.17 that L is graded.
+
+00:19:15.824 --> 00:19:19.369
+We now prove that its rank function rho is submodular.
+
+00:19:19.369 --> 00:19:26.972
+First, observe that if u is covered by v, then, for any z in L, u join z equals v join z, or u join z is covered by v join z.
+
+00:19:26.972 --> 00:19:38.977
+Indeed, since u is less than or equal to v meet the quantity u join z, which is less than or equal to v, we have either v meet the quantity u join z, equals v, or v meet the quantity u join z, equals u.
+
+00:19:38.977 --> 00:19:44.522
+In the first case, v is less than or equal to u join z, so that u join z equals v join z.
+
+00:19:44.522 --> 00:19:51.954
+In the second case, upper semimodularity gives u join z is covered by v join the quantity u join z, which equals v join z.
+
+00:19:52.554 --> 00:20:04.558
+Now let x and y belong to L, and choose a maximal chain in the interval from x meet y to x, say x meet y equals x zero, which is covered by x one, and so on, up to x k, which equals x.
+
+00:20:04.558 --> 00:20:10.123
+Since L is graded, we have k equals rho of x, minus rho of the quantity x meet y.
+
+00:20:10.123 --> 00:20:14.375
+For each i equals zero through k, put y i equals x i join y.
+
+00:20:14.375 --> 00:20:25.816
+The preceding observation shows that, for every i equals one through k, either y sub the quantity i minus one, equals y i, or y sub the quantity i minus one is covered by y i.
+
+00:20:25.816 --> 00:20:32.569
+Consequently, rho of y i, minus rho of y sub the quantity i minus one, is less than or equal to one.
+
+00:20:32.569 --> 00:20:51.701
+Since y zero equals y and y k equals x join y, it follows that rho of the quantity x join y, minus rho of y, equals the sum from i equals one to k of the quantity rho of y i, minus rho of y sub the quantity i minus one, which is at most k, which equals rho of x, minus rho of the quantity x meet y.
+
+00:20:52.301 --> 00:20:54.390
+Therefore rho is submodular.
+
+00:20:54.390 --> 00:20:59.322
+Conversely, suppose that L is graded and its rank function rho is submodular.
+
+00:20:59.322 --> 00:21:03.093
+Let x and y belong to L satisfy x meet y is covered by x.
+
+00:21:03.093 --> 00:21:12.725
+Then, by submodularity, rho of the quantity x join y, minus rho of y, is less than or equal to rho of x, minus rho of the quantity x meet y, which equals one.
+
+00:21:12.725 --> 00:21:20.210
+Furthermore, x is not less than or equal to y, since otherwise x meet y equals x, contradicting x meet y is covered by x.
+
+00:21:20.210 --> 00:21:31.293
+Thus y is less than x join y, and Proposition 1.3.17 gives zero is less than rho of the quantity x join y, minus rho of y, which is less than or equal to one.
+
+00:21:31.293 --> 00:21:38.720
+Since the rank function takes integer values, we conclude that rho of the quantity x join y, minus rho of y, equals one.
+
+00:21:38.720 --> 00:21:47.017
+By Proposition 1.3.17, the length of the interval from y to x join y, equals one, so y is covered by x join y.
+
+00:21:47.017 --> 00:21:49.164
+Hence L is upper semimodular.
+
+00:21:49.164 --> 00:21:51.079
+This completes the proof.
+
+00:21:52.280 --> 00:21:55.137
+Theorem 1.3.20.
+
+00:21:55.137 --> 00:22:00.914
+A lattice L is modular if and only if L is graded and its rank function is modular.
+
+00:22:02.114 --> 00:22:02.892
+Proof.
+
+00:22:02.892 --> 00:22:04.783
+Suppose that L is modular.
+
+00:22:04.783 --> 00:22:10.844
+Since modularity implies upper semimodularity, L is graded by Theorem 1.3.19.
+
+00:22:10.844 --> 00:22:14.569
+Let x and y be in L, and let rho be the rank function on L.
+
+00:22:14.569 --> 00:22:22.687
+Then we have, the interval from x meet y to x is isomorphic to the interval from y to x join y, by Theorem 1.3.14.
+
+00:22:23.287 --> 00:22:29.908
+Since order isomorphisms preserve covering relations, the lengths of the two intervals are the same.
+
+00:22:29.908 --> 00:22:47.195
+Hence, by Proposition 1.3.17, rho of x minus rho of x meet y, equals the length of the interval from x meet y to x, which equals the length of the interval from y to x join y, which equals rho of x join y minus rho of y, proving that rho is modular.
+
+00:22:47.795 --> 00:22:53.355
+Conversely, suppose that L is graded and its rank function rho is modular.
+
+00:22:53.355 --> 00:23:03.933
+Let x, y, and z be in L with x less than or equal to z, and let u be x join the quantity y meet z, and v be the meet of the quantity x join y and z.
+
+00:23:03.933 --> 00:23:26.106
+Since x is less than or equal to z and rho is modular, we have, rho of u equals rho of x plus the quantity rho of y meet z minus rho of x meet y, and rho of v equals rho of z minus the quantity rho of y join z minus rho of x join y, and, rho of x equals rho of x meet y plus the quantity rho of x join y minus rho of y.
+
+00:23:26.705 --> 00:23:48.673
+Therefore rho of u equals rho of x plus the quantity rho of y meet z minus rho of x meet y, which equals rho of x join y plus the quantity rho of y join z minus rho of y, which equals rho of x join y plus the quantity rho of z minus rho of y meet z, which equals rho of v.
+
+00:23:49.274 --> 00:23:57.987
+If u is less than v, then the length of the interval from u to v is greater than or equal to one, contradicting rho of u equals rho of v.
+
+00:23:57.987 --> 00:24:04.657
+Hence u equals v, so that x join the quantity y meet z, equals the meet of the quantity x join y and z.
+
+00:24:04.657 --> 00:24:08.683
+By Definition 1.3.13, L is modular.
+
+00:24:08.683 --> 00:24:10.666
+This completes the proof.

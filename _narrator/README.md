@@ -353,11 +353,11 @@ re-points the aliases with a server-side copy. A fresh checkout (CI, another mac
 pays for audio it already has. Posts with no scripts get them generated (`--no-scripts`
 forbids the LLM); posts under 40 words are skipped.
 
-**Into the site, twice:** `audio/<url path>.json` (absolute audio URLs, sections, chapters)
-and, when enabled, `podcast.xml` — written into the built `_site/` for the current deploy
+**Into the site, twice:** `audio/<url path>.json` (absolute audio URLs, sections, chapters),
+`audio/<url path>.vtt` (the transcript) and, when enabled, `podcast.xml` — written into the built `_site/` for the current deploy
 AND into the source tree, which Jekyll copies on every build and which is committed. So a
 local `jekyll serve` rebuild never loses them, and Pages serves them even when the
-narration step does not run. `--no-source` skips the source-tree copy. (RSS + iTunes + Podcasting 2.0 chapters; episode = page,
+narration step does not run. `--no-source` skips the source-tree copy. (RSS + iTunes + Podcasting 2.0 chapters and transcripts; episode = page,
 guid = the page URL it was first published at, enclosure = stable alias, newest first).
 
 **Structure comes from the page.** `_plugins/document_structure.rb` builds a LaTeX-shaped
@@ -413,6 +413,24 @@ artwork they fetched under its URL, so a new design goes under a new file name. 
 `podcast.xml` only when some post's audio changes, so a feed that carries a change to the show
 itself (cover, category, title, description, author) is written by hand — `Publisher.write_feed()`, from
 the manifests in `audio/` — and committed with it.
+
+**Transcripts.** Every episode carries `<podcast:transcript>`, a WebVTT file at
+`audio/<url path>.vtt` that Apple Podcasts shows as "Provided by External" once the show's
+Availability in Podcasts Connect is set to *Display transcripts I provide* (otherwise it
+transcribes the audio itself). The words are the scripts', which is what was read — every
+reading is checked against its script, word by word — one cue a sentence. A section starts
+where the manifest says; each recorded piece of a paragraph where the section cache's `parts`
+say, so every paragraph starts on the second; within a piece, sentences share its length by
+their characters, each with `PAUSE_CHARS` more for its closing pause. Against the pauses in
+the audio of two episodes (302 sentence ends inside pieces) a cue starts a median of 0–0.4 s
+and in nine cases of ten within 1.3 s of where its sentence does (`transcript.py`).
+`publish` writes the transcript of a page it publishes, keeps one made for the same recording
+(its page key, in the file's first NOTE) and the same `transcript.VERSION`, and writes none
+when a script is not what was recorded. `python3 -m _narrator transcripts` writes those that
+are missing or out of date without a built site, from the committed manifests, the scripts
+and the section timings (the local cache, else the bucket or, with no keys, its public URL),
+then `podcast.xml`: it gave the episodes published before transcripts theirs, and is what to
+run after a change to `transcript.py`'s VERSION, since a CI run with no new audio does not.
 
 **Feed determinism.** `podcast.xml` is committed, so it must not change when nothing did:
 its `lastBuildDate` is derived from the newest page's `generated` date, never from the
