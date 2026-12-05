@@ -9,11 +9,12 @@ skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07
-body: 4a0c4d624a399531143f0978ed86be66601e41b51d0643ed8270d95cf1c43e05
-words: 55
+revised: 2026-12-05
+body: 48587bc293a8a94985a345ddf2fd393de2b7e1110dc8e81cc1f2afe1761aa328
+words: 53
 phrased: 2026-11-15
 ---
 
-Theorem 3.3.5. Let the sequence x n be a sequence in a metric space M.
+Theorem 3.3.5. Let x n be a sequence in a metric space M.
 
 First, if the sequence x n converges in M, then the sequence x n is a Cauchy sequence. Second, if M is compact and the sequence x n is a Cauchy sequence, then the sequence x n converges in M.

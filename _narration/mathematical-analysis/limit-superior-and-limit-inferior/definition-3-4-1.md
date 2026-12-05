@@ -9,9 +9,10 @@ skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-08
-body: 2844be5662eeafd55a20ff96056ad09e68f69978c790b2cb48d3ed312b205d84
-words: 180
+revised: 2026-12-05
+body: b43cb98be45cc1dbd6f40d829ee5d99a0bdf3ae1c3dd150639ae42b3657765bf
+words: 178
 phrased: 2026-11-15
 ---
 
-Definition 3.4.1. Let the sequence x n be a sequence in R. If for every y in R there is n naught in the positive integers such that n is greater than or equal to n naught, implies x n is greater than or equal to y, then we write x n tends to plus infinity, or the limit as n tends to infinity of x n, equals plus infinity. Similarly, if for every y in R there is n naught in the positive integers such that n is greater than or equal to n naught, implies x n is less than or equal to y, then we write x n tends to minus infinity, or the limit as n tends to infinity of x n, equals minus infinity. A number x in the extended real line is called the extended limit of the sequence x n if x n tends to x, and is called an extended subsequential limit of the sequence x n if x sub n k tends to x, for some subsequence x sub n k.
+Definition 3.4.1. Let x n be a sequence in R. If for every y in R there is n naught in the positive integers such that n is greater than or equal to n naught, implies x n is greater than or equal to y, then we write x n tends to plus infinity, or the limit as n tends to infinity of x n, equals plus infinity. Similarly, if for every y in R there is n naught in the positive integers such that n is greater than or equal to n naught, implies x n is less than or equal to y, then we write x n tends to minus infinity, or the limit as n tends to infinity of x n, equals minus infinity. A number x in the extended real line is called the extended limit of the sequence x n if x n tends to x, and is called an extended subsequential limit of the sequence x n if x sub n k tends to x, for some subsequence x sub n k.

@@ -86,6 +86,7 @@ python3 -m _narrator script  <post.html|URL>                    # writes _narrat
 python3 -m _narrator script  <post.html|URL> --only theorem-2-2-3 --force
 python3 -m _narrator phrase  _site --dry-run                    # commas of a newer prompt, no rewording
 python3 -m _narrator lecture <post.html|URL> --out-file lecture.md   # everything in reading order
+python3 -m _narrator lint    [_narration]                       # what a pattern can see go wrong, no LLM
 python3 -m unittest _narrator.tests.test_script                 # bookkeeping, no network
 ```
 
@@ -144,7 +145,14 @@ the whole formula ("we have, A is contained in the union, from k equals one to n
 k") — because the speech engine slows a formula only by pausing there (stage 3). The notation
 glossary is passed to every section so readings stay consistent; each entry is
 `symbol — spoken name (note)` — the name is what is said, the note says when a role word ("the
-cover U") is needed, and styled letters are named by role, never "bold x". Notation the text
+cover U") is needed, and styled letters are told apart by role, never "bold x". The name of a
+letter is the letter itself, however often its role word is needed, because a clause that
+introduces a symbol by saying what it is says the symbol bare: "let C be the collection of all
+closed subsets of X", "let x n be a sequence in M". With the role word, such a clause gives the
+role twice and never introduces the symbol — Proposition 1.2.3 of *1.2 Duality and Local
+Properties of Sets* went out on 2026-12-04 as "let the closed sets C be the collection of all
+closed subsets of X", because its glossary had named `\mathcal C` "the closed sets C" (the
+glossary prompt itself still said to "name them by role"). Notation the text
 introduces is heard as notation: a name the text gives an object is read as written throughout
 ("c l of S" for `\operatorname{cl}(S)`, never "closure", the word the text defines with it),
 and fixed notation keeps its phrase while its note gives the reading for the sentence that
@@ -163,6 +171,24 @@ commas twice is left alone and regenerates as before. Only scripts current with 
 touched. Hand-edited ones are skipped unless `--include-edited`, which adds the commas and
 keeps them protected. This is how `lecture-v5` reached the scripts written under
 `lecture-v4` (2026-11-15), so their reviewed wording stayed.
+
+**The lint** (`lint.py`, `python3 -m _narrator lint`; exit status 1 when it finds anything)
+checks the rules a pattern can see: a spoken typographical mark or TeX left in a script, a
+paragraph that ends inside a sentence, a term said again for its notation ("denoted by the zero
+matrix"), and a role word on the symbol a clause introduces — "let", a noun or two, the symbol,
+"be", and a predicate that opens with an article or says the noun again ("let the sequence x n
+be a sequence in M", "let the family U i, for i in I, be a cover of A"). A subject that reads a
+notation ("let the ball of radius r about x be …", "the cardinality of I") is left alone. A
+glossary is checked by its own rule: a styled letter, with a prime or a subscript, is named by
+the letter, and its role word is in the note. `script` gives a section, and the glossary, one
+more try when the draft has a finding, keeps the better draft, and prints what is left as
+`LINT`. The rule on role words came with a repair (2026-12-05): sixteen sentences in fourteen
+scripts of seven posts, and the glossaries of *1.2 Duality and Local Properties of Sets* and
+*1.3 Lattices*, were corrected and stamped with their new body hash (`revised:` records the
+day). They count as generated, not as edited by hand, so a later change to their section
+regenerates them, and the next `publish` records only those sections again. `PROMPT_VERSION`
+did not move: the lint finds the scripts the rule is about, and a bump would have regenerated,
+and recorded again, every unedited script.
 
 ## Stage 3 — voice
 

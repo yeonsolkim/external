@@ -9,9 +9,10 @@ skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-21
-body: 2f10c16ec7566bc19dabd3264f0827d6d33f8aa311c6267d52898f4193351809
-words: 70
+revised: 2026-12-05
+body: 7266e97e5aa082ecb57c43fe9af8f35719e6edf4f2adc705c674adca79cac181
+words: 66
 phrased: 2026-11-15
 ---
 
-Theorem 3.4.7. Let the sequence x n and the sequence y n be sequences in R. If x n is less than or equal to y n, eventually, then the following hold: One: the limit superior of x n, is less than or equal to the limit superior of y n. Two: the limit inferior of x n, is less than or equal to the limit inferior of y n.
+Theorem 3.4.7. Let x n and y n be sequences in R. If x n is less than or equal to y n, eventually, then the following hold: One: the limit superior of x n, is less than or equal to the limit superior of y n. Two: the limit inferior of x n, is less than or equal to the limit inferior of y n.
