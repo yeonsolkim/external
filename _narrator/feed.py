@@ -85,6 +85,9 @@ def build(manifests: list, cfg: dict) -> str:
         ]
         if m.get("chapters_url"):
             out.append('<podcast:chapters url=%s type="application/json+chapters"/>' % quoteattr(m["chapters_url"]))
+        if m.get("transcript_url"):
+            out.append('<podcast:transcript url=%s type="text/vtt" language=%s/>' % (
+                quoteattr(m["transcript_url"]), quoteattr(m.get("lang") or cfg.get("language") or "en")))
         out.append("</item>")
     out += ["</channel>", "</rss>", ""]
     return "\n".join(out)

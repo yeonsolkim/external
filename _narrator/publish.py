@@ -20,6 +20,7 @@ committed, so a rebuild never loses them and Pages serves them even when the nar
 step does not run:
 
     audio/<url path>.json     what the page script reads (absolute audio URLs)
+    audio/<url path>.vtt      the transcript podcast apps show (transcript.py)
     podcast.xml               every published page, newest first
 
 A podcast episode's guid never moves: it is the page's URL when the episode was first
@@ -36,7 +37,9 @@ import re
 from typing import Optional
 
 from . import feed as feedmod
+from . import transcript as transmod
 from . import voice as stage3
+from .script import read_md
 from .skeleton import Skeleton
 from .store import Store
 from .tts import TTSError
@@ -299,6 +302,9 @@ class Publisher:
                 log("  uploaded o/%s.mp3 (%.1f MB)" % (page[:12], manifest["bytes"] / 1e6))
 
         site = self.site_manifest(skel, manifest)
+        transcript = self.write_transcript(site, log)
+        if transcript:
+            site["transcript_url"] = transcript
         if self.store:
             alias = self.store.get(key + ".json")
             published = json.loads(alias.decode("utf-8")) if alias else None
@@ -338,12 +344,14 @@ class Publisher:
         return any(os.path.exists(os.path.join(root, rel)) for root in self._roots())
 
     def remove_site_manifest(self, url: str) -> None:
-        """A post that is no longer published loses its manifest (the bucket keeps the audio)."""
-        rel = os.path.join("audio", *(url_key_from(url) + ".json").split("/"))
-        for root in self._roots():
-            path = os.path.join(root, rel)
-            if os.path.exists(path):
-                os.remove(path)
+        """A post that is no longer published loses its manifest and its transcript (the bucket
+        keeps the audio)."""
+        for ext in (".json", ".vtt"):
+            rel = os.path.join("audio", *(url_key_from(url) + ext).split("/"))
+            for root in self._roots():
+                path = os.path.join(root, rel)
+                if os.path.exists(path):
+                    os.remove(path)
 
     def orphans(self, site_dir: Optional[str] = None) -> list:
         """URLs of manifests whose page is no longer a post in the built site (moved or deleted)."""
@@ -358,6 +366,70 @@ class Publisher:
                 self.remove_site_manifest(url)
             self.log("%-50s %s: page no longer exists" % (url, "would remove" if dry_run else "removed"))
         return found
+
+    # -- transcript -------------------------------------------------------------------
+    def section_meta(self, key: str) -> Optional[dict]:
+        """A section's cache record (its part timings): the local cache, else the bucket's mirror.
+        The timings are all a transcript needs, so the recording itself need not be there."""
+        meta = None
+        path = os.path.join(self.cache_dir, key + ".json")
+        if os.path.exists(path):
+            with open(path, encoding="utf-8") as handle:
+                meta = json.load(handle)
+        if meta is None and self.store is not None:
+            data = self.store.get("cache/%s.json" % key)
+            meta = json.loads(data.decode("utf-8")) if data else None
+        return meta
+
+    def write_transcript(self, site: dict, log=None) -> Optional[str]:
+        """audio/<url path>.vtt for a published page -> its URL, or None when it cannot be made.
+
+        One made for this recording (the page key) by this transcript.VERSION is kept as it is,
+        so a page already published costs nothing. Otherwise each section's script is read from
+        _narration and its part timings from the section cache; a script that is not what was
+        recorded (its section key differs) leaves the page without a transcript rather than
+        with one that runs out of step."""
+        log = log or self.log
+        rel = os.path.join("audio", *(url_key_from(site["url"]) + ".vtt").split("/"))
+        text = None
+        for root in reversed(self._roots()):           # the source tree first
+            path = os.path.join(root, rel)
+            if os.path.exists(path):
+                with open(path, encoding="utf-8") as handle:
+                    found = handle.read()
+                if transmod.stamp(found) == (site["page_key"], transmod.VERSION):
+                    text = found
+                    break
+        if text is None:
+            directory = os.path.join(self.narration_root, *url_key_from(site["url"]).split("/"))
+            sections = []
+            for entry in site["sections"]:
+                if entry.get("container"):
+                    continue
+                meta = self.section_meta(entry["audio"]) if entry.get("audio") else None
+                front, body = read_md(os.path.join(directory, entry["id"] + ".md"))
+                if not meta or not meta.get("parts") or not body:
+                    log("  no transcript: %s has no %s" % (entry["id"], "script" if not body else "part timings"))
+                    return None
+                take = front.get("take") or "1"
+                recorded = stage3.section_key(body, meta.get("voice") or self.voice, meta.get("model") or self.model,
+                                              take=int(take) if take.isdigit() else 1)
+                if recorded != entry["audio"]:
+                    log("  no transcript: the script of %s is not what was recorded" % entry["id"])
+                    return None
+                sections.append((entry["start"], body, meta))
+            try:
+                text = transmod.vtt(site["page_key"], sections)
+            except transmod.TranscriptError as error:
+                log("  no transcript: %s" % error)
+                return None
+            log("  transcript %s (%d cues)" % (rel, text.count(" --> ")))
+        for root in self._roots():
+            path = os.path.join(root, rel)
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            with open(path, "w", encoding="utf-8") as handle:
+                handle.write(text)
+        return "%s/audio/%s.vtt" % (self.cfg["site_url"], url_key_from(site["url"]))
 
     # -- feed ---------------------------------------------------------------------
     def site_manifests(self) -> list:

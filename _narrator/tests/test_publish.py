@@ -1,6 +1,7 @@
 """Stage 4 — planning, bucket layout, aliases, site manifests, feed. Fake store, no network."""
 import json
 import os
+import shutil
 import tempfile
 import unittest
 from unittest import mock
@@ -311,6 +312,64 @@ class Publishing(unittest.TestCase):
         self.assertEqual(xml, feed.build(self.pub.site_manifests(), CFG))
         self.assertIn("<lastBuildDate>", xml)
         self.assertNotIn("<itunes:image", xml)   # no cover set
+
+    def test_transcript(self):
+        self.scripts()
+        manifest = self.fake_page()
+        # what voice.ensure_section records: the voice, the engine and each piece's timing
+        cache = os.path.join(self.audio, "cache")
+        model = voice.DEFAULT_TTS_MODEL
+        for i, s in enumerate(self.skel.sections):
+            body = "Script for %s." % s.id
+            key = voice.section_key(body, "cedar", model)
+            text = voice.chunks(voice.spoken_text(body, model))[0][0]
+            with open(os.path.join(cache, key + ".json"), "w") as f:
+                json.dump({"key": key, "voice": "cedar", "model": model, "duration": 1.0,
+                           "parts": [{"chars": len(text), "start": 0.0, "duration": 1.0}]}, f)
+            manifest["sections"][i].update(audio=key, start=2.0 * i)
+        _, js = voice.page_paths(self.skel, self.audio)
+        with open(js, "w") as f:
+            json.dump(manifest, f)
+
+        site = self.pub.publish_post(self.skel)
+        url = "https://x.test/audio/2026/01/02/p.vtt"
+        self.assertEqual(site["transcript_url"], url)
+        rel = os.path.join("audio", "2026", "01", "02", "p.vtt")
+        for root in (self.site, self.source):
+            with open(os.path.join(root, rel), encoding="utf-8") as f:
+                vtt = f.read()
+            self.assertTrue(vtt.startswith("WEBVTT\n"))
+            for i, s in enumerate(self.skel.sections):
+                self.assertIn("00:00:%02d.000 --> 00:00:%02d.000\nScript for %s.\n" % (2 * i, 2 * i + 1, s.id), vtt)
+        with open(self.pub.write_feed(), encoding="utf-8") as f:
+            self.assertIn('<podcast:transcript url="%s" type="text/vtt" language="en"/>' % url, f.read())
+
+        # the recording is unchanged: the transcript is kept without the cache being read
+        shutil.rmtree(cache)
+        for key in [k for k in self.store.objects if k.startswith("cache/")]:
+            del self.store.objects[key]
+        self.assertEqual(self.pub.publish_post(self.skel)["transcript_url"], url)
+        with open(os.path.join(self.source, rel), encoding="utf-8") as f:
+            self.assertEqual(f.read(), vtt)
+
+        # a script that is not what was recorded gives no transcript, rather than one out of step
+        logged = []
+        stale = dict(site, page_key="0" * 64)
+        write_md(os.path.join(self.narration, "2026", "01", "02", "p", self.skel.sections[0].id + ".md"),
+                 {"section": self.skel.sections[0].id}, "Another script.")
+        os.makedirs(cache)
+        for s in self.skel.sections:
+            key = voice.section_key("Script for %s." % s.id, "cedar", model)
+            with open(os.path.join(cache, key + ".json"), "w") as f:
+                json.dump({"key": key, "voice": "cedar", "model": model,
+                           "parts": [{"chars": 1, "start": 0.0, "duration": 1.0}]}, f)
+        self.assertIsNone(self.pub.write_transcript(stale, log=logged.append))
+        self.assertIn("is not what was recorded", logged[0])
+
+        # a page no longer narrated loses its transcript with its manifest
+        self.pub.remove_site_manifest(site["url"])
+        for root in (self.site, self.source):
+            self.assertFalse(os.path.exists(os.path.join(root, rel)))
 
     def test_feed_cover(self):
         # narration.cover: a path on the site becomes its absolute URL, for iTunes and for RSS
