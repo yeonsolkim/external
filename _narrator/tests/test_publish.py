@@ -310,12 +310,22 @@ class Publishing(unittest.TestCase):
         # deterministic: building the feed twice gives identical bytes
         self.assertEqual(xml, feed.build(self.pub.site_manifests(), CFG))
         self.assertIn("<lastBuildDate>", xml)
+        self.assertNotIn("<itunes:image", xml)   # no cover set
+
+    def test_feed_cover(self):
+        # narration.cover: a path on the site becomes its absolute URL, for iTunes and for RSS
+        xml = feed.build([], dict(CFG, cover="/assets/images/cover.png"))
+        self.assertIn('<itunes:image href="https://x.test/assets/images/cover.png"/>', xml)
+        self.assertIn("<image><url>https://x.test/assets/images/cover.png</url><title>Site</title>"
+                      "<link>https://x.test/</link></image>", xml)
+        xml = feed.build([], dict(CFG, cover="https://cdn.test/cover.png"))
+        self.assertIn('<itunes:image href="https://cdn.test/cover.png"/>', xml)
 
 
 class Config(unittest.TestCase):
     def test_narration_block(self):
         with tempfile.NamedTemporaryFile("w", suffix=".yml", delete=False) as handle:
-            handle.write('url: "https://x.test"\ntitle: T\nauthor: A\nnarration:\n  author: Real Name\n  audio_url: https://a.test/  # note\n  voice: onyx\nother: 1\n')
+            handle.write('url: "https://x.test"\ntitle: T\nauthor: A\nnarration:\n  author: Real Name\n  audio_url: https://a.test/  # note\n  voice: onyx\n  cover: /assets/images/c.png   # art\nother: 1\n')
             path = handle.name
         try:
             os.environ.pop("AUDIO_BASE_URL", None)
@@ -326,6 +336,7 @@ class Config(unittest.TestCase):
         self.assertEqual(cfg["author"], "Real Name")
         self.assertEqual(cfg["audio_url"], "https://a.test")
         self.assertEqual(cfg["voice"], "onyx")
+        self.assertEqual(cfg["cover"], "/assets/images/c.png")
         self.assertEqual(cfg["title"], "T")
 
 
