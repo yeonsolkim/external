@@ -321,11 +321,21 @@ class Publishing(unittest.TestCase):
         xml = feed.build([], dict(CFG, cover="https://cdn.test/cover.png"))
         self.assertIn('<itunes:image href="https://cdn.test/cover.png"/>', xml)
 
+    def test_feed_category(self):
+        self.assertIn('<itunes:category text="Science"/>', feed.build([], CFG))
+        # a subcategory is nested in its category, as Apple asks
+        xml = feed.build([], dict(CFG, subcategory="Mathematics"))
+        self.assertIn('<itunes:category text="Science"><itunes:category text="Mathematics"/>'
+                      '</itunes:category>', xml)
+        xml = feed.build([], dict(CFG, category="Kids & Family", subcategory="Education for Kids"))
+        self.assertIn('<itunes:category text="Kids &amp; Family"><itunes:category '
+                      'text="Education for Kids"/></itunes:category>', xml)
+
 
 class Config(unittest.TestCase):
     def test_narration_block(self):
         with tempfile.NamedTemporaryFile("w", suffix=".yml", delete=False) as handle:
-            handle.write('url: "https://x.test"\ntitle: T\nauthor: A\nnarration:\n  author: Real Name\n  audio_url: https://a.test/  # note\n  voice: onyx\n  cover: /assets/images/c.png   # art\nother: 1\n')
+            handle.write('url: "https://x.test"\ntitle: T\nauthor: A\nnarration:\n  author: Real Name\n  audio_url: https://a.test/  # note\n  voice: onyx\n  cover: /assets/images/c.png   # art\n  category: Science\n  subcategory: Mathematics\nother: 1\n')
             path = handle.name
         try:
             os.environ.pop("AUDIO_BASE_URL", None)
@@ -337,6 +347,7 @@ class Config(unittest.TestCase):
         self.assertEqual(cfg["audio_url"], "https://a.test")
         self.assertEqual(cfg["voice"], "onyx")
         self.assertEqual(cfg["cover"], "/assets/images/c.png")
+        self.assertEqual((cfg["category"], cfg["subcategory"]), ("Science", "Mathematics"))
         self.assertEqual(cfg["title"], "T")
 
 

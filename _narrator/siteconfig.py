@@ -8,6 +8,7 @@ Reads top-level `key: value` lines and an optional `narration:` block:
       audio_url: https://audio.yeonsolkim.com   # public base of the bucket (env AUDIO_BASE_URL wins)
       cover: /assets/podcast-cover.png  # square artwork, 1400–3000 px, for podcast apps
       category: Science                 # Apple Podcasts category
+      subcategory: Mathematics          # one of that category's own, from Apple's list
       voice: cedar
       podcast: true                     # false: no podcast.xml, no feed link
 """
@@ -59,6 +60,7 @@ def load(path: str = "_config.yml") -> dict:
         "audio_url": (os.environ.get("AUDIO_BASE_URL") or block.get("audio_url") or "").rstrip("/"),
         "cover": block.get("cover") or "",
         "category": block.get("category") or "Science",
+        "subcategory": block.get("subcategory") or "",
         "voice": block.get("voice") or "",
         "podcast": (block.get("podcast") or "true").lower() not in ("false", "no", "off", "0"),
         "language": top.get("lang") or "en",

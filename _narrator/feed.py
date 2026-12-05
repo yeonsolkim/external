@@ -29,6 +29,14 @@ def _duration(seconds: float) -> str:
     return "%d:%02d:%02d" % (total // 3600, total % 3600 // 60, total % 60)
 
 
+def _category(category: str, subcategory: str) -> str:
+    """Apple nests a subcategory in its category: Science, then Mathematics within it."""
+    if not subcategory:
+        return "<itunes:category text=%s/>" % quoteattr(category)
+    return "<itunes:category text=%s><itunes:category text=%s/></itunes:category>" % (
+        quoteattr(category), quoteattr(subcategory))
+
+
 def build(manifests: list, cfg: dict) -> str:
     """`manifests` are site manifests (see publish.site_manifest); newest first in the feed."""
     site = cfg["site_url"]
@@ -47,7 +55,7 @@ def build(manifests: list, cfg: dict) -> str:
         "<itunes:author>%s</itunes:author>" % escape(cfg.get("author") or ""),
         "<itunes:explicit>false</itunes:explicit>",
         "<itunes:type>episodic</itunes:type>",
-        "<itunes:category text=%s/>" % quoteattr(cfg.get("category") or "Science"),
+        _category(cfg.get("category") or "Science", cfg.get("subcategory") or ""),
     ]
     # lastBuildDate is derived from the content, never from the clock: the feed is committed,
     # and a timestamp that moved on every run made CI commit a "change" after every push.
