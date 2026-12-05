@@ -10,7 +10,7 @@
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <itunes:category text="Science"/>
-<lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
 <itunes:image href="https://yeonsolkim.com/assets/images/podcast-cover.png"/>
 <image><url>https://yeonsolkim.com/assets/images/podcast-cover.png</url><title>External</title><link>https://yeonsolkim.com/</link></image>
 <item>
@@ -19,8 +19,8 @@
 <guid isPermaLink="true">https://yeonsolkim.com/topology/duality-and-local-properties-of-sets/</guid>
 <pubDate>Tue, 24 Nov 2026 15:00:00 +0000</pubDate>
 <description>The axioms of a topology single out a particular collection of subsets of a set X, namely the open sets. Read the page at https://yeonsolkim.com/topology/duality-and-local-properties-of-sets/</description>
-<enclosure url="https://audio.yeonsolkim.com/topology/duality-and-local-properties-of-sets.mp3" length="14960900" type="audio/mpeg"/>
-<itunes:duration>0:15:35</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/topology/duality-and-local-properties-of-sets.mp3" length="15016906" type="audio/mpeg"/>
+<itunes:duration>0:15:38</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/topology/duality-and-local-properties-of-sets.chapters.json" type="application/json+chapters"/>
 </item>
@@ -30,8 +30,8 @@
 <guid isPermaLink="true">https://yeonsolkim.com/topology/topological-spaces/</guid>
 <pubDate>Fri, 20 Nov 2026 15:00:00 +0000</pubDate>
 <description>A topology 𝒯 on X is a collection of admissible regions in X. Read the page at https://yeonsolkim.com/topology/topological-spaces/</description>
-<enclosure url="https://audio.yeonsolkim.com/topology/topological-spaces.mp3" length="16727029" type="audio/mpeg"/>
-<itunes:duration>0:17:25</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/topology/topological-spaces.mp3" length="16654304" type="audio/mpeg"/>
+<itunes:duration>0:17:21</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/topology/topological-spaces.chapters.json" type="application/json+chapters"/>
 </item>

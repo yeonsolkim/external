@@ -9,12 +9,13 @@ skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-13
-body: 410af9150e2b608cce5cdf12e65d8927389ad23f9fdbae38b93c3f0256237036
-words: 109
+revised: 2026-12-05
+body: f5e4f59e180aa9bf47bb2be982480398d5da353c4d4088f7d42ecd9b6ff773aa
+words: 107
 phrased: 2026-11-15
 ---
 
-Theorem 3.1.3. Let the sequence x n be a sequence in a metric space M.
+Theorem 3.1.3. Let x n be a sequence in a metric space M.
 
 First, the sequence x n converges to x in M, if and only if every open ball centered at x contains x n, for all but finitely many n.
 

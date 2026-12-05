@@ -9,9 +9,10 @@ skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07
-body: fea80c6388c4beb969c27b197adb78111580995e8f0addf38e745c5ba8ab2c44
-words: 128
+revised: 2026-12-05
+body: d05d2ce113c6c694485e653cba799e51597fc85a7b92bf379cfa64f3d663633c
+words: 126
 phrased: 2026-11-15
 ---
 
-Proof. Let the family K n one through K n k be a finite subcollection, and put N equals the maximum of n one through n k. Since K n plus one is contained in K n, we have, the intersection, from j equals one to k, of K n j, equals K N, which is not equal to the empty set. Hence the family K n, for n in the positive integers, is a collection of closed sets satisfying the F I P. Since K one is compact, Theorem 2.2.11 now gives, the intersection, from n equals one to infinity, of K n, equals the intersection, over n in the positive integers, of K n, which is not equal to the empty set. This completes the proof.
+Proof. Let K n one through K n k be a finite subcollection, and put N equals the maximum of n one through n k. Since K n plus one is contained in K n, we have, the intersection, from j equals one to k, of K n j, equals K N, which is not equal to the empty set. Hence the family K n, for n in the positive integers, is a collection of closed sets satisfying the F I P. Since K one is compact, Theorem 2.2.11 now gives, the intersection, from n equals one to infinity, of K n, equals the intersection, over n in the positive integers, of K n, which is not equal to the empty set. This completes the proof.

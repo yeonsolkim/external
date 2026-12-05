@@ -9,9 +9,10 @@ skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-21
-body: 8df6326da0accbb56b8bf9251385a1ca4a05d17c622b0c5dbe9d93fa27785090
-words: 99
+revised: 2026-12-05
+body: 06722c93d5dcc48e83b3cd55b36c12aa581482d51ccdd8e346f3d921826ab6ea
+words: 97
 phrased: 2026-11-15
 ---
 
-Lemma 3.3.4. Let M be a metric space. Then the following hold: First, let A be a nonempty subset of M. Then, diameter of the closure of A, equals diameter of A. Second, let the sequence K n be a sequence of nonempty compact sets in M such that K sub n plus one, is contained in K n, for n equals one, two, three, and so on. If the limit as n tends to infinity of diameter of K n, equals zero, then the intersection, from n equals one to infinity, of K n, consists of one point.
+Lemma 3.3.4. Let M be a metric space. Then the following hold: First, let A be a nonempty subset of M. Then, diameter of the closure of A, equals diameter of A. Second, let K n be a sequence of nonempty compact sets in M such that K sub n plus one, is contained in K n, for n equals one, two, three, and so on. If the limit as n tends to infinity of diameter of K n, equals zero, then the intersection, from n equals one to infinity, of K n, consists of one point.

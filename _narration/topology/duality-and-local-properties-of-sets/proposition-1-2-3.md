@@ -9,8 +9,9 @@ skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-04
-body: 5cc150aa4fc050f4a80bfb17c9eca83e779bfedf00996fcc6fc467d399df497b
-words: 101
+revised: 2026-12-05
+body: 74d7495990565d4cf294222aed04599aae4c74c5c00fed020a9fd6c35c606d3e
+words: 98
 ---
 
-Proposition 1.2.3. Let X with topology T be a topological space, and let the closed sets C be the collection of all closed subsets of X. The complementation map, the map c from the power set of X to the power set of X, sending S to S complement, is an order anti-isomorphism satisfying c of the topology T equals the closed sets C and c of the closed sets C equals the topology T. In particular, its restriction to the topology T is an order anti-isomorphism between the topology T and the closed sets C, both ordered by set inclusion.
+Proposition 1.2.3. Let X with topology T be a topological space, and let C be the collection of all closed subsets of X. The complementation map, the map c from the power set of X to the power set of X, sending S to S complement, is an order anti-isomorphism satisfying c of the topology T equals the closed sets C and c of the closed sets C equals the topology T. In particular, its restriction to the topology T is an order anti-isomorphism between the topology T and the closed sets C, both ordered by set inclusion.
