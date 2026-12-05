@@ -407,7 +407,7 @@ link — `cover`, the show's artwork, and `category` with `subcategory`, its pla
 list: Science, then Mathematics, which `<itunes:category>` nests in it).
 
 **Artwork.** `narration.cover` gives the feed `<itunes:image>` (and RSS's `<image>`):
-`assets/images/podcast-cover.png`, the show's name over the author's in New Computer Modern,
+`assets/images/podcast-cover-2.png`, the show's name alone in New Computer Modern,
 white on black, 3000 px square, which `python3 scripts/podcast_cover.py` draws. Apps keep the
 artwork they fetched under its URL, so a new design goes under a new file name. CI writes
 `podcast.xml` only when some post's audio changes, so a feed that carries a change to the show
