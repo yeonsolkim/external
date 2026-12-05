@@ -618,6 +618,66 @@ white-space: normal;
   }
 }
 
+/*
+ * selection.js paints a post's selection itself, a bar a line behind the text, so the
+ * browser's highlight is turned off in the body, though not in a code block, whose ruled
+ * background would hide a bar behind it. The bars take the system's colour for selected text,
+ * and in Safari its grey while the window is in the background, as the browser's own highlight
+ * does. The article is a stacking context of its own, so that the bars are painted over the
+ * page's background and under the text. On an iPhone or an iPad, where the system draws the
+ * selection, none of this applies (selection.js).
+ */
+article.post.selection-drawn {
+  isolation: isolate;
+}
+
+.selection-drawn .post-body::selection,
+.selection-drawn .post-body :not(pre):not(pre *)::selection {
+  background-color: transparent;
+}
+
+.selection-layer {
+  --selection-bar: Highlight;
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+/* Chrome keeps Highlight the light theme's colour on a dark page, so there the bars take the
+   colour macOS gives selected text in dark mode. */
+@media (prefers-color-scheme: dark) {
+  .selection-layer {
+    --selection-bar: #3f638b;
+  }
+}
+
+.selection-layer > div {
+  position: absolute;
+  background-color: var(--selection-bar);
+}
+
+/* In Safari, the system's own colours, light or dark: set on the variable, since the dark
+   block at the end of this file sets the bars' colour from it again. */
+@supports (background-color: -apple-system-selected-text-background) {
+  .selection-layer {
+    --selection-bar: -apple-system-selected-text-background;
+  }
+
+  .selection-layer--inactive {
+    --selection-bar: -apple-system-unemphasized-selected-text-background;
+  }
+}
+
+@media print {
+  .selection-layer {
+    display: none;
+  }
+}
+
 /* Each source soft line becomes a real paragraph in the enhanced DOM. */
 .post-body[data-semantic-units="true"] :is(.post-body, .doc-section) > p.semantic-paragraph,
 .post-body[data-semantic-units="true"] > p.semantic-paragraph {
@@ -1124,6 +1184,13 @@ figcaption {
   .post-header-divider,
   .post-body-divider {
     background-color: #00000000 !important;
+  }
+  .selection-drawn .post-body::selection,
+  .selection-drawn .post-body :not(pre):not(pre *)::selection {
+    background-color: transparent;
+  }
+  .selection-layer > div {
+    background-color: var(--selection-bar);
   }
   .post-body .math-label-anchor .math-statement-name {
     color: var(--body-text-color);
