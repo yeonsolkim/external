@@ -1,0 +1,161 @@
+{
+  "url": "/mathematical-analysis/connected-sets/",
+  "title": "2.4 Connected Sets",
+  "lang": "en",
+  "guid": "https://yeonsolkim.com/2026/09/03/4.-Connected-Sets.html",
+  "description": "Separated sets and connected sets in a metric space, a characterization by relatively open sets, and the connected subsets of the real line.",
+  "published_at": "2026-09-03T15:00:00+00:00",
+  "audio": "https://audio.yeonsolkim.com/o/4bf5eef629d2acfdad0ce1d2ba02857a6ad4b48114e1346d16759b89c32e8694.mp3",
+  "stable": "https://audio.yeonsolkim.com/mathematical-analysis/connected-sets.mp3",
+  "chapters_url": "https://audio.yeonsolkim.com/mathematical-analysis/connected-sets.chapters.json",
+  "duration": 366.236,
+  "bytes": 5861073,
+  "voice": "cedar",
+  "page_key": "4bf5eef629d2acfdad0ce1d2ba02857a6ad4b48114e1346d16759b89c32e8694",
+  "skeleton_hash": "b8cd8eb39df398d5c173d13c68f913e9eeca752a01dd284eb0e40b9ad08aecad",
+  "generated": "2026-12-06",
+  "podcast": true,
+  "sections": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "kind": "introduction",
+      "level": 2,
+      "start": 0.0,
+      "duration": 32.464,
+      "source": "aa419bb287d1b355dbb6c16c18b256b833320b95df4b50081c997d8c0d78dcb3",
+      "audio": "4d5f802c2d4993db1737d069282fc32124a10fd8f04834f0939aadce229e1581",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "definition-2-4-1",
+      "title": "Definition 2.4.1",
+      "kind": "definition",
+      "level": 2,
+      "start": 33.664,
+      "duration": 18.246,
+      "source": "625ae618c61dd2c83e2dfc47b60cf1996daf38b03c3d19937ff9343e0021f927",
+      "audio": "1d47d263b6d3542fa0b1066793296b1167409f5b77362e9f5f3dd2a1c0120a42",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "prose-after-definition-2-4-1",
+      "title": "Note that separated sets are of course disjoint, but…",
+      "kind": "prose",
+      "level": 2,
+      "start": 53.11,
+      "duration": 6.149,
+      "source": "746cb759d1763c6ba5458497514c6d56648261b30983225d594b2c9c75169162",
+      "audio": "93987b042a86704bc2d32ffdf176cb332e9e4a729e3c48d8222ad1ccdb5c84c7",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "definition-2-4-2",
+      "title": "Definition 2.4.2",
+      "kind": "definition",
+      "level": 2,
+      "start": 60.459,
+      "duration": 15.376,
+      "source": "a2b1eccea9a08862d4ab5bd82306b363e7147d21140ef00c08e20a6eb399f467",
+      "audio": "f91d5cb02656ac60292b2cb53b635e0a5b9a46a02d952f37e273f0a9194d63b3",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-2-4-3",
+      "title": "Theorem 2.4.3",
+      "kind": "theorem",
+      "level": 2,
+      "start": 77.035,
+      "duration": 13.799,
+      "source": "670cbb03b7ecef8c7c424caaa2106ff95e2ec9c2696c1809d83e55058c84fbb3",
+      "audio": "4053e867fd262826bcb6e09f7af29a7fdce721ce0cf6d40d3a52a3fad677a5aa",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-2-4-3",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 92.034,
+      "duration": 116.819,
+      "source": "315b9a27765a7f12eed0112265ba0162a0b4403741d1969fee93274035b7c465",
+      "audio": "537113558345ec915e1c8e5538ef01a417f16cbedad8dd35724d4f07dff990d6",
+      "parent": null,
+      "proves": "theorem-2-4-3"
+    },
+    {
+      "id": "prose-after-proof-theorem-2-4-3",
+      "title": "On the real line …, a gap is the only possible obstruction…",
+      "kind": "prose",
+      "level": 2,
+      "start": 210.053,
+      "duration": 10.067,
+      "source": "77a207349c4c02feeb80fba9f19790ab42ffdb6533c5c2a2d3e8c42653c290a1",
+      "audio": "a5e0cd856a9efdba70d2eda7efcd7b02766e237404b11ec6f9360c0a7648ba73",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-2-4-4",
+      "title": "Theorem 2.4.4",
+      "kind": "theorem",
+      "level": 2,
+      "start": 221.32,
+      "duration": 13.073,
+      "source": "2b04f4d80eff04c977e55af2eab9958f42f0510eb78c8f61973baea65b987131",
+      "audio": "bee961794f0328a24d2185bbf33682a7dc15488e661394960c9e697c91216c61",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-2-4-4",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 235.592,
+      "duration": 130.644,
+      "source": "5ecc215b1d50abbdc87e33f7689fc0a8dae2070d256968577488119f1d51d9fc",
+      "audio": "68575c31534468ebe362612f5a1df114a766dcfcc49ae7e7da8c23da68bb92b9",
+      "parent": null,
+      "proves": "theorem-2-4-4"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "start": 0.0,
+      "end": 33.664
+    },
+    {
+      "id": "definition-2-4-1",
+      "title": "Definition 2.4.1",
+      "start": 33.664,
+      "end": 60.459
+    },
+    {
+      "id": "definition-2-4-2",
+      "title": "Definition 2.4.2",
+      "start": 60.459,
+      "end": 77.035
+    },
+    {
+      "id": "theorem-2-4-3",
+      "title": "Theorem 2.4.3",
+      "start": 77.035,
+      "end": 221.32
+    },
+    {
+      "id": "theorem-2-4-4",
+      "title": "Theorem 2.4.4",
+      "start": 221.32,
+      "end": 366.236
+    }
+  ],
+  "transcript_url": "https://yeonsolkim.com/audio/mathematical-analysis/connected-sets.vtt"
+}

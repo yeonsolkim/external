@@ -1,0 +1,195 @@
+WEBVTT
+
+NOTE page 4bf5eef629d2acfdad0ce1d2ba02857a6ad4b48114e1346d16759b89c32e8694, transcript v1
+
+00:00:00.000 --> 00:00:02.479
+2.4 Connected Sets.
+
+00:00:03.079 --> 00:00:19.562
+We now focus on the fact that the Cantor set has gaps at every scale: given any x in C and any r greater than zero, no matter how small r is, the neighborhood the open interval from x minus r to x plus r, contains some open interval that does not belong to C.
+
+00:00:19.562 --> 00:00:26.661
+Thus, if we zoom in around any point of the Cantor set, the set never starts looking like a solid interval.
+
+00:00:26.661 --> 00:00:32.464
+To express the property of a set forming one global piece, we introduce connectedness.
+
+00:00:33.664 --> 00:00:35.242
+Definition 2.4.1.
+
+00:00:35.242 --> 00:00:39.346
+Let M be a metric space, and let A and B be subsets of M.
+
+00:00:39.346 --> 00:00:51.910
+The two sets A and B are said to be separated if both A intersect the closure of B, and the closure of A intersect B, are empty, that is, if neither set contains a closure point of the other.
+
+00:00:53.110 --> 00:00:59.259
+Note that separated sets are of course disjoint, but disjoint sets need not be separated.
+
+00:01:00.459 --> 00:01:02.034
+Definition 2.4.2.
+
+00:01:02.034 --> 00:01:05.815
+Let M be a metric space, and let A be a subset of M.
+
+00:01:05.815 --> 00:01:11.739
+The set A is said to be connected if it is not a union of two nonempty separated sets.
+
+00:01:11.739 --> 00:01:15.835
+And, A is said to be disconnected if it is not connected.
+
+00:01:17.035 --> 00:01:18.384
+Theorem 2.4.3.
+
+00:01:18.384 --> 00:01:22.125
+Let M be a metric space, and let A be contained in M.
+
+00:01:22.125 --> 00:01:30.834
+Then, A is disconnected if and only if there are two nonempty sets U and V open in A such that A equals the disjoint union of U and V.
+
+00:01:32.034 --> 00:01:32.857
+Proof.
+
+00:01:32.857 --> 00:01:35.502
+Suppose first that A is disconnected.
+
+00:01:35.502 --> 00:01:41.968
+Then there exist two nonempty separated sets B and C such that A equals the disjoint union of B and C.
+
+00:01:41.968 --> 00:01:47.200
+Define, U equals A minus the closure of C, and V equals A minus the closure of B.
+
+00:01:47.200 --> 00:01:56.547
+Since M minus the closure of C, and M minus the closure of B, are open, Theorem 2.1.18 shows that the sets U and V are open in A.
+
+00:01:56.547 --> 00:02:03.307
+Since B and C are separated, B intersection the closure of C, equals the empty set, so B is contained in U.
+
+00:02:03.307 --> 00:02:10.008
+If x belongs to U, then x belongs to A, which equals B union C, and x does not belong to the closure of C.
+
+00:02:10.008 --> 00:02:13.241
+Thus x does not belong to C, so x belongs to B.
+
+00:02:13.241 --> 00:02:14.652
+Thus U equals B.
+
+00:02:14.652 --> 00:02:16.415
+Similarly, V equals C.
+
+00:02:16.415 --> 00:02:22.294
+Therefore, A equals the disjoint union of U and V, where U and V are nonempty and open in A.
+
+00:02:22.294 --> 00:02:29.230
+Conversely, suppose that U and V are nonempty sets open in A such that A equals the disjoint union of U and V.
+
+00:02:29.230 --> 00:02:34.579
+Since U equals A minus V and V equals A minus U, both U and V are also closed in A.
+
+00:02:34.579 --> 00:02:39.458
+Hence the closure of U in A, equals U, and the closure of V in A, equals V.
+
+00:02:39.458 --> 00:02:46.336
+Therefore we have, U intersection the closure of V in A, equals U intersection V, which equals the empty set.
+
+00:02:46.936 --> 00:03:13.582
+Since U is contained in A, and the closure of V in A, equals the intersection of the closure of V with A by Theorem 2.1.19, it follows that, U intersection the closure of V, equals the quantity U intersection A, intersected with the closure of V, which equals U intersected with the quantity A intersection the closure of V, which equals U intersection the closure of V in A, which equals the empty set.
+
+00:03:14.181 --> 00:03:18.589
+Similarly, the closure of U intersection V, equals the empty set.
+
+00:03:18.589 --> 00:03:20.702
+Thus U and V are separated.
+
+00:03:20.702 --> 00:03:26.861
+Since they are nonempty and A equals the disjoint union of U and V, the set A is disconnected.
+
+00:03:26.861 --> 00:03:28.853
+This completes the proof.
+
+00:03:30.053 --> 00:03:34.367
+On the real line R, a gap is the only possible obstruction to connectedness.
+
+00:03:34.367 --> 00:03:40.120
+A set is therefore connected precisely when it contains every point lying between any two of its points.
+
+00:03:41.320 --> 00:03:42.803
+Theorem 2.4.4.
+
+00:03:42.803 --> 00:03:54.393
+A subset A of R is connected, if and only if it has the following property: x and y belong to A, and x is less than z, which is less than y, implies z belongs to A.
+
+00:03:55.592 --> 00:03:56.413
+Proof.
+
+00:03:56.413 --> 00:04:01.810
+Suppose x and y are in A, x is less than z, which is less than y, and z is not in A.
+
+00:04:01.810 --> 00:04:10.258
+Define U equals the open interval from minus infinity to z, intersect A, and V equals the open interval from z to infinity, intersect A.
+
+00:04:10.258 --> 00:04:13.367
+Then, A equals the disjoint union of U and V.
+
+00:04:13.367 --> 00:04:17.474
+Since x belongs to U and y belongs to V, U and V are nonempty.
+
+00:04:17.474 --> 00:04:21.639
+By Theorem 2.1.18, U and V are open in A.
+
+00:04:21.639 --> 00:04:24.865
+Theorem 2.4.3 now shows that A is disconnected.
+
+00:04:24.865 --> 00:04:26.860
+We now prove the converse.
+
+00:04:26.860 --> 00:04:31.963
+Suppose, for contradiction, that A is disconnected and has the stated property.
+
+00:04:31.963 --> 00:04:37.830
+Then there are nonempty separated sets A one and A two such that A equals A one union A two.
+
+00:04:37.830 --> 00:04:45.515
+Let a one belong to A one and a two belong to A two, and assume, without loss of generality, that a one is less than a two.
+
+00:04:45.515 --> 00:04:50.971
+By the property, we have, the closed interval from a one to a two, is contained in A.
+
+00:04:50.971 --> 00:04:56.016
+As we move from a one to a two, there must be a boundary between the two sets.
+
+00:04:56.016 --> 00:05:03.349
+To locate this boundary, define alpha equals the supremum of A one intersect the closed interval from a one to a two.
+
+00:05:03.349 --> 00:05:07.690
+For all x in A, we have, x belongs to A one or x belongs to A two.
+
+00:05:07.690 --> 00:05:16.959
+Thus alpha belongs to the closed interval from a one to a two, which is contained in A, implies that alpha belongs to A one or alpha belongs to A two.
+
+00:05:16.959 --> 00:05:21.124
+If alpha does not belong to A one, then alpha belongs to A two.
+
+00:05:21.124 --> 00:05:29.219
+Since alpha belongs to the closure of A one, it follows that, the closure of A one intersect A two, is not equal to the empty set.
+
+00:05:29.219 --> 00:05:31.742
+This contradicts the separatedness.
+
+00:05:31.742 --> 00:05:37.373
+If alpha belongs to A one, then alpha is less than a two because a two belongs to A two.
+
+00:05:37.373 --> 00:05:51.687
+Since alpha is the supremum, the interval from alpha to a two, open at alpha and closed at a two, intersect A one, equals the empty set, so that the interval from alpha to a two, open at alpha and closed at a two, is contained in A two.
+
+00:05:51.687 --> 00:05:59.490
+Therefore alpha belongs to the closure of A two, so that A one intersect the closure of A two, is not equal to the empty set.
+
+00:05:59.490 --> 00:06:02.364
+The result is a contradiction once again.
+
+00:06:02.364 --> 00:06:04.300
+Therefore A is connected.
+
+00:06:04.300 --> 00:06:06.236
+This completes the proof.
