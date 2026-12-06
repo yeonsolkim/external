@@ -1,0 +1,191 @@
+{
+  "url": "/mathematical-analysis/subsequences/",
+  "title": "3.2 Subsequences",
+  "lang": "en",
+  "guid": "https://yeonsolkim.com/2026/09/03/2.-Subsequences.html",
+  "description": "Subsequences and subsequential limits, convergent subsequences in compact metric spaces, the Bolzano–Weierstrass theorem, and the set of subsequential limits.",
+  "published_at": "2026-09-03T15:00:00+00:00",
+  "audio": "https://audio.yeonsolkim.com/o/74692775edce2b0d3df9e28f59469e4537a671d6ed8534a31165777bccdc0f5a.mp3",
+  "stable": "https://audio.yeonsolkim.com/mathematical-analysis/subsequences.mp3",
+  "chapters_url": "https://audio.yeonsolkim.com/mathematical-analysis/subsequences.chapters.json",
+  "duration": 285.194,
+  "bytes": 4564698,
+  "voice": "cedar",
+  "page_key": "74692775edce2b0d3df9e28f59469e4537a671d6ed8534a31165777bccdc0f5a",
+  "skeleton_hash": "98f3b8d705ce71420c11071030ffc82f3a27ba370177a346a083e856ee625481",
+  "generated": "2026-12-06",
+  "podcast": true,
+  "sections": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "kind": "introduction",
+      "level": 2,
+      "start": 0.0,
+      "duration": 10.535,
+      "source": "2f130de9f7c9373a06c86230ea5d13c7c8108923694cdda550df35aee53abf9e",
+      "audio": "e5e52a1478e99a43624fab703ce99521b9f72fdc2400df4d5b71280a437bf642",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "definition-3-2-1",
+      "title": "Definition 3.2.1",
+      "kind": "definition",
+      "level": 2,
+      "start": 11.735,
+      "duration": 23.194,
+      "source": "c08350925fd46047216fee7cda6856e383dd49cc3db49534348b030d1dbdd612",
+      "audio": "f4ba5d37bd378ec9e8cb46ca28c9e0190a0a71c71b51cf476a56ed037c3beae4",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-3-2-2",
+      "title": "Theorem 3.2.2",
+      "kind": "theorem",
+      "level": 2,
+      "start": 36.128,
+      "duration": 9.922,
+      "source": "6abf61ec4cafd712679c30ce455536d0c110d35698f23db2e3948e56781d72b5",
+      "audio": "5f9d946db2398f2c4268ff26274da297175a143d933abe733f4d50e168688dbc",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-3-2-2",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 47.25,
+      "duration": 47.577,
+      "source": "322444384c25b3598a876ef0537f51a5c4d9cd25a6e06ac77ab5678bdd1fe894",
+      "audio": "bfa620defb93eed490bfcc9c3001e7370dcea28f0271a875f5b834cc96f5cdce",
+      "parent": null,
+      "proves": "theorem-3-2-2"
+    },
+    {
+      "id": "theorem-3-2-3",
+      "title": "Theorem 3.2.3",
+      "kind": "theorem",
+      "level": 2,
+      "start": 96.027,
+      "duration": 9.25,
+      "source": "1964ac6b8619ad1d562c92af81aad704d0e5a0e607c674582f5706191bfaddb1",
+      "audio": "1fdf950bf4c9ab59d2ff93458be9281a5e80d31429db7b68df9146ce0b8e1344",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-3-2-3",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 106.477,
+      "duration": 54.824,
+      "source": "0f1504bb610f7f15732a24a2df1f2a72435cf90bc31f8bcdc1b823a17f0e541c",
+      "audio": "f67417fea8fe9f2dc2ba5c9196efcd72e3c1f96081dd953f87ef207f5b7f4108",
+      "parent": null,
+      "proves": "theorem-3-2-3"
+    },
+    {
+      "id": "prose-after-proof-theorem-3-2-3",
+      "title": "Specializing this theorem to Euclidean space yields the…",
+      "kind": "prose",
+      "level": 2,
+      "start": 162.501,
+      "duration": 13.602,
+      "source": "9bde76b79808798495fc5625c13cfa13fb6329618303bd9ef0a3375fcde91e6e",
+      "audio": "9836373ba0abce3cf6a5e98f04360e906df4f4ae98b32e4bb751465ba5d4baaa",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "corollary-3-2-4",
+      "title": "Corollary 3.2.4 (Bolzano–Weierstrass theorem)",
+      "kind": "corollary",
+      "level": 2,
+      "start": 177.303,
+      "duration": 10.172,
+      "source": "e0823f6fce5fc21ceabacf66ac64d921d41bcab9c42808a1bdb46abe8003b75c",
+      "audio": "1732d003649406c2a550ab9f2827e2e2b4f1b121fa258db66841b52a805e2031",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-corollary-3-2-4",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 188.675,
+      "duration": 15.239,
+      "source": "122feade80becd397ad05509c53d52d4549522b1dddff11d9442fdcbd12e535b",
+      "audio": "92e59c50083c0353743f92aaa4020f11c2bd3afa1937630c3697a5d9b38f932b",
+      "parent": null,
+      "proves": "corollary-3-2-4"
+    },
+    {
+      "id": "theorem-3-2-5",
+      "title": "Theorem 3.2.5",
+      "kind": "theorem",
+      "level": 2,
+      "start": 205.114,
+      "duration": 10.739,
+      "source": "62e3dd5359d2400c83d8f841d2f02c8da6b6c7f926648a836be5e70f8eff71fa",
+      "audio": "b0231d662632930672a1b4cf882b8257dda109dcc23ba224bf600ea9085ab4ac",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-3-2-5",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 217.053,
+      "duration": 68.141,
+      "source": "60327f33d5076939bfb22f19b6d9e1862231a97f5b104c9e284c509ff0abc81d",
+      "audio": "48e6556459c59eac943d9ec35677c986f0a6549b8d55517d72a80f547733a41c",
+      "parent": null,
+      "proves": "theorem-3-2-5"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "start": 0.0,
+      "end": 11.735
+    },
+    {
+      "id": "definition-3-2-1",
+      "title": "Definition 3.2.1",
+      "start": 11.735,
+      "end": 36.128
+    },
+    {
+      "id": "theorem-3-2-2",
+      "title": "Theorem 3.2.2",
+      "start": 36.128,
+      "end": 96.027
+    },
+    {
+      "id": "theorem-3-2-3",
+      "title": "Theorem 3.2.3",
+      "start": 96.027,
+      "end": 177.303
+    },
+    {
+      "id": "corollary-3-2-4",
+      "title": "Corollary 3.2.4 (Bolzano–Weierstrass theorem)",
+      "start": 177.303,
+      "end": 205.114
+    },
+    {
+      "id": "theorem-3-2-5",
+      "title": "Theorem 3.2.5",
+      "start": 205.114,
+      "end": 285.194
+    }
+  ],
+  "transcript_url": "https://yeonsolkim.com/audio/mathematical-analysis/subsequences.vtt"
+}

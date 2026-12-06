@@ -50,18 +50,6 @@
 <podcast:transcript url="https://yeonsolkim.com/audio/topology/topological-spaces.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
-<title>1.3 Lattices</title>
-<link>https://yeonsolkim.com/linear-algebra/lattices/</link>
-<guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/lattices/</guid>
-<pubDate>Tue, 03 Nov 2026 15:00:00 +0000</pubDate>
-<description>An order relation tells us when one element lies below another, but it does not specify how many steps separate them. Read the page at https://yeonsolkim.com/linear-algebra/lattices/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/lattices.mp3" length="23213471" type="audio/mpeg"/>
-<itunes:duration>0:24:11</itunes:duration>
-<itunes:episodeType>full</itunes:episodeType>
-<podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/lattices.chapters.json" type="application/json+chapters"/>
-<podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/lattices.vtt" type="text/vtt" language="en"/>
-</item>
-<item>
 <title>3.2 The Dimension Function</title>
 <link>https://yeonsolkim.com/linear-algebra/the-dimension-function/</link>
 <guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/the-dimension-function/</guid>
@@ -72,6 +60,18 @@
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/the-dimension-function.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/the-dimension-function.vtt" type="text/vtt" language="en"/>
+</item>
+<item>
+<title>1.3 Lattices</title>
+<link>https://yeonsolkim.com/linear-algebra/lattices/</link>
+<guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/lattices/</guid>
+<pubDate>Tue, 03 Nov 2026 15:00:00 +0000</pubDate>
+<description>An order relation tells us when one element lies below another, but it does not specify how many steps separate them. Read the page at https://yeonsolkim.com/linear-algebra/lattices/</description>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/lattices.mp3" length="23213471" type="audio/mpeg"/>
+<itunes:duration>0:24:11</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/lattices.chapters.json" type="application/json+chapters"/>
+<podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/lattices.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
 <title>4.1 Linear Maps and Spaces of Linear Maps</title>
@@ -146,6 +146,18 @@
 <podcast:transcript url="https://yeonsolkim.com/audio/mathematical-analysis/connected-sets.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
+<title>3.2 Subsequences</title>
+<link>https://yeonsolkim.com/mathematical-analysis/subsequences/</link>
+<guid isPermaLink="false">https://yeonsolkim.com/2026/09/03/2.-Subsequences.html</guid>
+<pubDate>Thu, 03 Sep 2026 15:00:00 +0000</pubDate>
+<description>Subsequences and subsequential limits, convergent subsequences in compact metric spaces, the Bolzano–Weierstrass theorem, and the set of subsequential limits. Read the page at https://yeonsolkim.com/mathematical-analysis/subsequences/</description>
+<enclosure url="https://audio.yeonsolkim.com/mathematical-analysis/subsequences.mp3" length="4564698" type="audio/mpeg"/>
+<itunes:duration>0:04:45</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<podcast:chapters url="https://audio.yeonsolkim.com/mathematical-analysis/subsequences.chapters.json" type="application/json+chapters"/>
+<podcast:transcript url="https://yeonsolkim.com/audio/mathematical-analysis/subsequences.vtt" type="text/vtt" language="en"/>
+</item>
+<item>
 <title>3.1 Convergent Sequences</title>
 <link>https://yeonsolkim.com/mathematical-analysis/convergent-sequences/</link>
 <guid isPermaLink="false">https://yeonsolkim.com/2026/08/31/1.-Convergent-Sequences.html</guid>
@@ -204,6 +216,18 @@
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/mathematical-analysis/open-sets-and-closed-sets.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/mathematical-analysis/open-sets-and-closed-sets.vtt" type="text/vtt" language="en"/>
+</item>
+<item>
+<title>2.3 Linear Combinations and Spans</title>
+<link>https://yeonsolkim.com/linear-algebra/linear-combinations-and-spans/</link>
+<guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/linear-combinations-and-spans/</guid>
+<pubDate>Sun, 21 Jun 2026 15:00:00 +0000</pubDate>
+<description>Finite sums of indexed families in a commutative monoid, then linear combinations, the span of a set, generating sets, and representations of a vector. Read the page at https://yeonsolkim.com/linear-algebra/linear-combinations-and-spans/</description>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/linear-combinations-and-spans.mp3" length="19426282" type="audio/mpeg"/>
+<itunes:duration>0:20:14</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/linear-combinations-and-spans.chapters.json" type="application/json+chapters"/>
+<podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/linear-combinations-and-spans.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
 <title>2.2 Subspaces</title>
