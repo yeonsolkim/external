@@ -2,23 +2,23 @@
   "url": "/topology/duality-and-local-properties-of-sets/",
   "title": "1.2 Duality and Local Properties of Sets",
   "lang": "en",
-  "hash": "cfb61ab1c99f2be89f288317e3f9c18298d18ec488ce213c12752fdd989b3be1",
+  "hash": "e5532e2079219e99507d746328325f1a0b72629810f72c0e454bde92743ab70c",
   "skeleton": 4,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "sections": [
     {
       "id": "par-closed-sets-and-the-duality-principle",
       "title": "Closed sets and the duality principle",
       "kind": "paragraph",
       "level": 2,
-      "source": "f2ea841dadfc50d5f07aacb7e6abb1ea5829ddaa71f25579922a1b9595912c95",
+      "source": "f2e965eaba8f25c7a4145da11db5693ed8ea6393f548929871864154bab3fb9c",
       "skip": null,
       "file": "par-closed-sets-and-the-duality-principle.md",
       "current": true,
       "edited": false,
-      "words": 89,
+      "words": 88,
       "math": 1
     },
     {

@@ -1,19 +1,26 @@
 ---
-document: 1.1 Vector Spaces
-url: /2026/06/01/1.-Vector-Spaces.html
-source: e7d2f7f455be08e4574f6ecceb86cd0943eafce1070b401346c13800605d6575
-prompt: lecture-v4
+document: 2.1 Vector Spaces
+url: /linear-algebra/vector-spaces/
+source: edefdc7936d76c1c2e7e524040d4d16e0ae7ab5852901ea3b64569100d837474
+prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-10-13
-body: 7976fedee6b4b29cd8115d5fa10eda7e8560bcd8a11946f3219d2be35fdff9d2
+generated: 2026-12-06
+body: 4974e5cdea0d702651e4395d60442bd6280c11c44c3893213f194cdcd1bdd022
 ---
 
++_V — plus V (vector addition, before the text later writes both additions as plus)
++_F — plus F (field addition, before the text later writes both additions as plus)
+0_V — zero V (the zero vector)
+1_F — one F (the multiplicative identity of the field)
+0_F — zero F (the additive identity of the field)
+\cdot — dot (scalar multiplication; later read by juxtaposition)
 F^n — F n (the vector space of n-tuples over F)
-O — zero matrix (denoted by O; say "O" in the sentence introducing the notation)
-\operatorname{Mat}_{m\times n}(F) — matrices m by n over F (the vector space of m by n matrices with entries in F)
-F^S — F S (the vector space of functions from S to F)
-\mathbf 0 — zero function (the zero element of F^S; in \mathbf 0(x), say “zero function at x”)
-\mathbb Z_{\ge 0} — nonnegative integers
--\infty — negative infinity (the degree assigned to the zero polynomial)
-F[x] — F bracket x (the vector space of polynomials over F)
-0_V — zero vector (the zero element of V; distinguish from the scalar zero)
+O — O (the zero matrix)
+\operatorname{Mat}_{m\times n}(F) — Mat m by n of F (the vector space of m by n matrices over F)
+F^S — F to the S (the set of functions from S to F)
+\mathbf 0 — zero function (the function x maps to zero; distinguish from the scalar zero)
+\mathbb Z_{\ge 0} — the nonnegative integers
+-\infty — negative infinity (degree assigned to the zero polynomial)
+F[x] — F adjoin x (the polynomial vector space over F)
+p(x) — p of x (a polynomial expression, not function evaluation unless context says so)
+q(x) — q of x (a polynomial expression, not function evaluation unless context says so)

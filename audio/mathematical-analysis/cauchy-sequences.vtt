@@ -1,0 +1,288 @@
+WEBVTT
+
+NOTE page 6b7ad6a4d78ed564d02fced4f477740e9de5495e3ab0a33730efc5b8c411ecce, transcript v1
+
+00:00:00.000 --> 00:00:06.381
+Convergence describes the asymptotic behavior of a sequence by relating its terms to a point of the ambient space.
+
+00:00:06.381 --> 00:00:08.421
+This raises a natural question.
+
+00:00:08.421 --> 00:00:17.680
+How much of this asymptotic behavior can be recognized from the terms of the sequence themselves, without first specifying or establishing the existence of such a point?
+
+00:00:17.680 --> 00:00:22.335
+The concept of Cauchyness isolates precisely this internal aspect of convergence.
+
+00:00:22.335 --> 00:00:31.698
+Instead of comparing the terms x n with a separate point x, it compares sufficiently late terms with one another and asks whether they eventually become arbitrarily close.
+
+00:00:32.898 --> 00:00:34.457
+Definition 3.3.1.
+
+00:00:34.457 --> 00:00:38.387
+Let M be a metric space and let x n be a sequence in M.
+
+00:00:38.387 --> 00:00:53.794
+The sequence x n is called a Cauchy sequence if for any epsilon greater than zero, there exists n naught in the positive integers such that we have, m and n greater than or equal to n naught, implies d of x m and x n, is less than epsilon.
+
+00:00:54.993 --> 00:01:02.476
+The Cauchy condition can be viewed geometrically as requiring that the tails of the sequence eventually become arbitrarily small as sets.
+
+00:01:02.476 --> 00:01:05.830
+To make this precise, we introduce the diameter of a set.
+
+00:01:07.031 --> 00:01:08.718
+Definition 3.3.2.
+
+00:01:08.718 --> 00:01:18.031
+Let A be a nonempty subset of a metric space M, and let S be the set of all reals of the form d of x and y where x and y are in A.
+
+00:01:18.031 --> 00:01:22.957
+The supremum of S is called the diameter of A, denoted by diam A.
+
+00:01:24.157 --> 00:01:25.648
+Theorem 3.3.3.
+
+00:01:25.648 --> 00:01:34.256
+Let x n be a sequence in a metric space M, and let E k equal the set of x n, such that n is greater than or equal to k.
+
+00:01:34.256 --> 00:01:43.541
+Then, the sequence x n is a Cauchy sequence, if and only if the limit as k tends to infinity of the diameter of E k, equals zero.
+
+00:01:44.741 --> 00:01:45.553
+Proof.
+
+00:01:45.553 --> 00:01:47.990
+Let a k equal the diameter of E k.
+
+00:01:47.990 --> 00:01:53.676
+Suppose the sequence x n is a Cauchy sequence, and let epsilon greater than zero be given.
+
+00:01:53.676 --> 00:02:03.365
+Then, there is n naught in the positive integers, such that m and n greater than or equal to n naught, implies d of x m and x n, is less than epsilon over two.
+
+00:02:03.365 --> 00:02:10.212
+Hence the set of the reals of the form d of x m and x n, is bounded above, and the supremum is a sub n naught.
+
+00:02:10.212 --> 00:02:13.983
+Therefore, we have, a sub n naught, is less than epsilon.
+
+00:02:13.983 --> 00:02:28.778
+Since E sub k plus one, is contained in E k, we have, a sub k plus one, is less than or equal to a k, so zero is less than or equal to a k, which is at most a sub n naught, which is less than epsilon, for every k greater than or equal to n naught.
+
+00:02:28.778 --> 00:02:30.634
+Hence a k tends to zero.
+
+00:02:30.634 --> 00:02:35.856
+Conversely, suppose a k tends to zero, and let epsilon greater than zero be given.
+
+00:02:35.856 --> 00:02:41.948
+Then, there is k naught in the positive integers, such that a sub k naught, is less than epsilon.
+
+00:02:41.948 --> 00:02:51.115
+That is, if m and n are greater than or equal to k naught, then d of x m and x n, is less than or equal to a sub k naught, which is less than epsilon.
+
+00:02:51.115 --> 00:02:54.074
+Thus the sequence x n is a Cauchy sequence.
+
+00:02:54.074 --> 00:02:55.989
+This completes the proof.
+
+00:02:57.189 --> 00:03:00.893
+The preceding results focus on describing Cauchyness itself.
+
+00:03:00.893 --> 00:03:06.776
+We now ask whether this internal asymptotic behavior of a sequence is enough to produce convergence.
+
+00:03:06.776 --> 00:03:13.095
+Every convergent sequence is necessarily Cauchy, but the converse requires something from the ambient space.
+
+00:03:13.095 --> 00:03:17.343
+Compactness provides one condition under which this can be guaranteed.
+
+00:03:17.343 --> 00:03:20.993
+To show that concisely, we first prove the following lemma.
+
+00:03:22.193 --> 00:03:23.463
+Lemma 3.3.4.
+
+00:03:23.463 --> 00:03:25.496
+Let M be a metric space.
+
+00:03:25.496 --> 00:03:30.068
+Then the following hold: First, let A be a nonempty subset of M.
+
+00:03:30.068 --> 00:03:34.197
+Then, diameter of the closure of A, equals diameter of A.
+
+00:03:34.197 --> 00:03:44.168
+Second, let K n be a sequence of nonempty compact sets in M such that K sub n plus one, is contained in K n, for n equals one, two, three, and so on.
+
+00:03:44.168 --> 00:03:54.393
+If the limit as n tends to infinity of diameter of K n, equals zero, then the intersection, from n equals one to infinity, of K n, consists of one point.
+
+00:03:55.593 --> 00:03:56.361
+Proof.
+
+00:03:56.361 --> 00:04:01.733
+First, let epsilon greater than zero be given, and let x and y belong to the closure of A.
+
+00:04:01.733 --> 00:04:10.121
+Then there exist points x prime and y prime in A such that d of x and x prime, is less than epsilon and d of y and y prime, is less than epsilon.
+
+00:04:10.121 --> 00:04:24.649
+Hence, we have, d of x and y, is less than or equal to d of x and x prime plus d of x prime and y prime plus d of y prime and y, which is less than d of x prime and y prime plus two epsilon, which is less than or equal to the diameter of A plus two epsilon.
+
+00:04:24.649 --> 00:04:29.145
+It follows that, d of x and y, is less than or equal to the diameter of A.
+
+00:04:29.145 --> 00:04:34.353
+Therefore the diameter of the closure of A, is less than or equal to the diameter of A.
+
+00:04:34.353 --> 00:04:42.302
+Since A is contained in the closure of A, it is clear that, the diameter of A, is less than or equal to the diameter of the closure of A.
+
+00:04:42.302 --> 00:04:46.743
+Consequently, the diameter of the closure of A, equals the diameter of A.
+
+00:04:46.743 --> 00:04:53.650
+Second, by Corollary 2.2.12, the intersection, from n equals one to infinity, of K n, is nonempty.
+
+00:04:53.650 --> 00:05:06.917
+If x and y belong to the intersection, from n equals one to infinity, of K n, with x not equal to y, then the diameter of K n, is greater than or equal to d of x and y, which is greater than zero, for every n in the positive integers.
+
+00:05:06.917 --> 00:05:12.180
+This contradicts the limit, as n tends to infinity, of the diameter of K n, equals zero.
+
+00:05:12.180 --> 00:05:17.937
+Therefore the intersection, from n equals one to infinity, of K n, consists of exactly one point.
+
+00:05:17.937 --> 00:05:19.746
+This completes the proof.
+
+00:05:20.946 --> 00:05:22.702
+Theorem 3.3.5.
+
+00:05:22.702 --> 00:05:26.694
+Let x n be a sequence in a metric space M.
+
+00:05:27.294 --> 00:05:33.250
+First, if the sequence x n converges in M, then the sequence x n is a Cauchy sequence.
+
+00:05:33.250 --> 00:05:40.346
+Second, if M is compact and the sequence x n is a Cauchy sequence, then the sequence x n converges in M.
+
+00:05:41.546 --> 00:05:42.424
+Proof.
+
+00:05:42.424 --> 00:05:43.176
+One.
+
+00:05:43.176 --> 00:05:48.380
+Suppose x n converges to x in M and let epsilon greater than zero be given.
+
+00:05:48.380 --> 00:05:58.286
+Then, there is n naught in the positive integers such that n greater than or equal to n naught, implies d of x n and x, is less than epsilon over two.
+
+00:05:58.286 --> 00:06:07.252
+By the triangle inequality, it follows that, m and n greater than or equal to n naught, implies d of x m and x n, is less than epsilon.
+
+00:06:07.252 --> 00:06:09.697
+Hence x n is a Cauchy sequence.
+
+00:06:10.297 --> 00:06:11.012
+Two.
+
+00:06:11.012 --> 00:06:15.722
+Let E k equal the set of x n such that n is greater than or equal to k.
+
+00:06:15.722 --> 00:06:24.246
+Then Theorem 3.3.3 and Lemma 3.3.4 part one give the limit, as k tends to infinity, of the diameter of the closure of E k, equals zero.
+
+00:06:24.246 --> 00:06:28.836
+Since M is compact, by Theorem 2.2.7, the closure of E k, is compact.
+
+00:06:28.836 --> 00:06:36.884
+Since E sub k plus one, is contained in E k, we also have, the closure of E sub k plus one, is contained in the closure of E k.
+
+00:06:36.884 --> 00:06:45.348
+Lemma 3.3.4 part two now shows that there is a unique point y in the intersection, over k from one to infinity, of the closure of E k.
+
+00:06:45.348 --> 00:06:48.150
+Let epsilon greater than zero be given.
+
+00:06:48.150 --> 00:06:58.224
+Then, there is k naught in the positive integers such that k greater than or equal to k naught, implies the diameter of the closure of E k, is less than epsilon.
+
+00:06:58.224 --> 00:07:08.477
+Since y is in the closure of E k, if z is in the closure of E k then d of z and y, is less than epsilon; hence z in E k, implies d of z and y, is less than epsilon.
+
+00:07:08.477 --> 00:07:20.519
+Since n greater than or equal to k, implies x n is in E k, it is concluded that, n greater than or equal to k naught, implies d of x n and y, is less than epsilon; this says that x n tends to y.
+
+00:07:20.519 --> 00:07:22.486
+This completes the proof.
+
+00:07:23.686 --> 00:07:29.769
+A Euclidean space R k is not compact, so Theorem 3.3.5 cannot be applied to it directly.
+
+00:07:29.769 --> 00:07:35.915
+However, every Cauchy sequence is bounded and is therefore contained in a compact k-cell.
+
+00:07:35.915 --> 00:07:42.505
+It leads to the following corollary, which is often called the Cauchy criterion for convergence.
+
+00:07:43.705 --> 00:07:45.824
+Corollary 3.3.6.
+
+00:07:45.824 --> 00:07:49.091
+Let x n be a sequence in R k.
+
+00:07:49.091 --> 00:07:55.802
+Then, x n converges in R k, if and only if x n is a Cauchy sequence.
+
+00:07:57.001 --> 00:07:57.875
+Proof.
+
+00:07:57.875 --> 00:08:02.123
+The forward implication follows from Theorem 3.3.5 part one.
+
+00:08:02.123 --> 00:08:05.558
+Conversely, suppose the sequence x n is Cauchy.
+
+00:08:05.558 --> 00:08:10.306
+Let E m be the set of x n such that n is greater than or equal to m.
+
+00:08:10.306 --> 00:08:17.239
+Then we have, the diameter of E m naught, is less than one, for some m naught in the positive integers.
+
+00:08:17.239 --> 00:08:22.673
+Since the range is the union of a bounded tail and a finite set, it is bounded.
+
+00:08:22.673 --> 00:08:29.544
+Thus the set of x n such that n is greater than or equal to one, is contained in I, for some k-cell I.
+
+00:08:29.544 --> 00:08:33.417
+Since I is compact, Theorem 3.3.5 completes the proof.
+
+00:08:33.417 --> 00:08:35.478
+This completes the proof.
+
+00:08:36.678 --> 00:08:42.290
+The argument in R k reveals a distinction that is more fundamental than compactness itself.
+
+00:08:42.290 --> 00:08:53.287
+The Cauchy condition concerns the asymptotic relation among the terms of a sequence, whereas the assertion that every such sequence has a limit is a property of the ambient metric space.
+
+00:08:53.287 --> 00:09:05.702
+This motivates separating these two roles: a Cauchy sequence has the internal behavior required of a convergent sequence, and a complete space is one in which this behavior is always realized by an actual limit.
+
+00:09:06.902 --> 00:09:08.584
+Definition 3.3.7.
+
+00:09:08.584 --> 00:09:10.737
+Let M be a metric space.
+
+00:09:10.737 --> 00:09:16.389
+If every Cauchy sequence in M converges in M, then M is said to be complete.

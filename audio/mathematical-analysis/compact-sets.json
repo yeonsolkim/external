@@ -1,0 +1,689 @@
+{
+  "url": "/mathematical-analysis/compact-sets/",
+  "title": "2.2 Compact Sets",
+  "lang": "en",
+  "guid": "https://yeonsolkim.com/2026/07/30/2.-Compact-Sets.html",
+  "description": "Compactness in metric spaces: open covers, closed subsets, the finite-intersection property, nested k-cells, and the Heine–Borel and Bolzano–Weierstrass theorems.",
+  "published_at": "2026-07-30T15:00:00+00:00",
+  "audio": "https://audio.yeonsolkim.com/o/386b3ca44fa096e32a6ed33f306af736e4c3ea83a72cecc88f388d8368670e36.mp3",
+  "stable": "https://audio.yeonsolkim.com/mathematical-analysis/compact-sets.mp3",
+  "chapters_url": "https://audio.yeonsolkim.com/mathematical-analysis/compact-sets.chapters.json",
+  "duration": 1229.298,
+  "bytes": 19671604,
+  "voice": "cedar",
+  "page_key": "386b3ca44fa096e32a6ed33f306af736e4c3ea83a72cecc88f388d8368670e36",
+  "skeleton_hash": "5de36c67738dc7a3e143b94cbaca9c85a3e014d5297d72c9d4dfd3aca2932b1b",
+  "generated": "2026-12-06",
+  "podcast": true,
+  "sections": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "kind": "introduction",
+      "level": 2,
+      "start": 0.0,
+      "duration": 18.826,
+      "source": "85acd2802d2805b87610fc35a6780ee4130d468ca4aaf7f2594116db86f4ff8e",
+      "audio": "b5f7e422f967ec4614a0863d06e6cbb81a49d27a10a29ef07b3bb9ac389b01f0",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "definition-2-2-1",
+      "title": "Definition 2.2.1",
+      "kind": "definition",
+      "level": 2,
+      "start": 20.026,
+      "duration": 32.1,
+      "source": "cf967a30e888abd2661c50a65459fe524d719fbcb51fdcd0e8265af455ba6a32",
+      "audio": "a8e463621ed4232f1e4d5c3473a4b62ac9e98a0ac45d2c43dd9a258a8dd481ca",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "prose-after-definition-2-2-1",
+      "title": "Since openness depends on the ambient space, it is natural…",
+      "kind": "prose",
+      "level": 2,
+      "start": 53.326,
+      "duration": 14.079,
+      "source": "28bb0039e3e311fb4821cda22ec71460073287227350f3402be8488a02234097",
+      "audio": "cac791a9168f7caeaf0003ae305f26bb3b74dd584c9c723847554201ce9d6216",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "definition-2-2-2",
+      "title": "Definition 2.2.2",
+      "kind": "definition",
+      "level": 2,
+      "start": 68.606,
+      "duration": 15.527,
+      "source": "5f59a4f3c6cff4c4388c9d3663bf2de60f707ca35d7027fb6c465dc20ea7a678",
+      "audio": "49927e6ed56c573e8eeda7b0dd773cb43095071f9099ccbb7fb1bb1fba1f1e92",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-2-2-3",
+      "title": "Theorem 2.2.3",
+      "kind": "theorem",
+      "level": 2,
+      "start": 85.333,
+      "duration": 11.645,
+      "source": "79ca7513023175ccbd5ab30b9cdeba967866b3348b6fde4665eacefb6585cf33",
+      "audio": "09463089727f61aa3215e68636a5c150b53a312ff0de74e2d91aa8d605d6d6cc",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-2-2-3",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 98.178,
+      "duration": 71.39,
+      "source": "4d4ac74de769d14138128b8933f521947a3512dd52717d9e3e9e1cf99f82eccc",
+      "audio": "8c1ffe4a78f639b4980d718fff23ca3335af88bbd26048fa4578d00659541208",
+      "parent": null,
+      "proves": "theorem-2-2-3"
+    },
+    {
+      "id": "prose-after-proof-theorem-2-2-3",
+      "title": "Thus compactness is intrinsic to the space …: it does not…",
+      "kind": "prose",
+      "level": 2,
+      "start": 170.768,
+      "duration": 12.472,
+      "source": "6ac406d7fb54e11196f276c4b5452b73cca927ef2d8e5d1ac77f2a113d3e6518",
+      "audio": "10ecc0848577c603831deab6d575947aca5dad037765e90cf17cd5d25fb09e8f",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "definition-2-2-4",
+      "title": "Definition 2.2.4",
+      "kind": "definition",
+      "level": 2,
+      "start": 184.441,
+      "duration": 22.261,
+      "source": "607999a83c42d627c04b0f24fbd568494cb3c8420abdcbfd856354bab94461d9",
+      "audio": "e3f2fef7d6772207c665dc2903ad15e80714218358acd290cbb3f327a1b51f88",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "prose-after-definition-2-2-4",
+      "title": "We now look into some relationship between compactness and…",
+      "kind": "prose",
+      "level": 2,
+      "start": 207.902,
+      "duration": 4.579,
+      "source": "abe418a16c3f940ba162d9d85fb30ebbf5e335906697a9747d556ccc27d02760",
+      "audio": "3b90ef80191d57518862c5aca787c483cb065b51c8df9d2dbfd873247021c5e7",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-2-2-5",
+      "title": "Theorem 2.2.5",
+      "kind": "theorem",
+      "level": 2,
+      "start": 213.68,
+      "duration": 8.815,
+      "source": "331ce3d4326b763a5c9ebd4ac1b4193047458cedc5abc5120c801ec1ff72af9e",
+      "audio": "85b2b10c49ca3b3f450c4e3c375ac04f68481a1afd2b21a06b5dbe490c593c4e",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-2-2-5",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 223.695,
+      "duration": 76.352,
+      "source": "6f83150195641eb7ff8848172e1aabb8f79bf467d37a5607f9ff9bab47ea1861",
+      "audio": "948a367c2ef48235d48ee112c3ae483047db92b0c849068d53691d85789c0b62",
+      "parent": null,
+      "proves": "theorem-2-2-5"
+    },
+    {
+      "id": "remark-2-2-6",
+      "title": "Remark 2.2.6",
+      "kind": "remark",
+      "level": 2,
+      "start": 301.246,
+      "duration": 38.057,
+      "source": "1fbed0ca11bf5b213412f728bad74efa11517ff2e1aaffa405d04314d59fdd8a",
+      "audio": "657072498320ce99f0e01f37b78b8a41fa14bd0e285e6035817cc5cddd962988",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-2-2-7",
+      "title": "Theorem 2.2.7",
+      "kind": "theorem",
+      "level": 2,
+      "start": 340.503,
+      "duration": 10.787,
+      "source": "6c2ca72b896d488fd5a87e75f28b09f9643c3749c313c05d7704bc715987618c",
+      "audio": "8f7ef89773f130036eaa07a495d66f106197c4da370bf62c4c240faddc3138c3",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-2-2-7",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 352.49,
+      "duration": 36.64,
+      "source": "0828a18f7b6e65134a2bbc7f2601eaa0aecb27c792dd82fa015db6e9dea3150e",
+      "audio": "013b0d57b0465ee4a6abd41ae4d7aa41538b7e9ff60ec42d4ce5f82aa0542157",
+      "parent": null,
+      "proves": "theorem-2-2-7"
+    },
+    {
+      "id": "corollary-2-2-8",
+      "title": "Corollary 2.2.8",
+      "kind": "corollary",
+      "level": 2,
+      "start": 390.33,
+      "duration": 12.116,
+      "source": "831f3f4519651202a9d8f1df26d7907e6beec465a3bce3366481c13c05735c39",
+      "audio": "2a06ce2708fa3f74e8c8a6976e39e7b5ca0671968156471f4d8a73f641e6e42f",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-corollary-2-2-8",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 403.646,
+      "duration": 19.428,
+      "source": "b0a2e506cec5e0c0e76d5ba56147f2b5738f7ea8d0405aae523d57aa01924e4c",
+      "audio": "dcfc6c55bec9cde95d9fad33a46a78c902d4c6f891cafa57e30f9146dcaa21b2",
+      "parent": null,
+      "proves": "corollary-2-2-8"
+    },
+    {
+      "id": "prose-after-proof-corollary-2-2-8",
+      "title": "The finite-subcover condition has a dual formulation in…",
+      "kind": "prose",
+      "level": 2,
+      "start": 424.274,
+      "duration": 9.906,
+      "source": "5ae8e8624b9abe755f49b208bd1dcaacf1685b475281ebe2ad882e53143c4cf9",
+      "audio": "98057589de2bc3fe8c97a5c5fc913c971cfef6414c2b907e52dab0975756a7e7",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "definition-2-2-9",
+      "title": "Definition 2.2.9",
+      "kind": "definition",
+      "level": 2,
+      "start": 435.38,
+      "duration": 14.171,
+      "source": "cfe5bb1b561db7bc87cdb024e59c500d77f71df01606ff2948403dfb6789f44d",
+      "audio": "e5a40703965653dc6e35edbc7fe4808c07110a1d47d14346b88722c6b7a81aff",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-2-2-10",
+      "title": "Theorem 2.2.10",
+      "kind": "theorem",
+      "level": 2,
+      "start": 450.751,
+      "duration": 18.066,
+      "source": "9bc877285b4319cc01bb85bc201adf66de2a42cc0b3dd41b627c03331dee26b4",
+      "audio": "3e7cd589d8f53565e4973040e26626ad5e72d12f785bfcc1e2f104d31b4ddfa4",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-2-2-10",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 470.018,
+      "duration": 81.289,
+      "source": "da639ed20f666f2293a106c20fc967ca65a401c5175e24f42713bceab0b79398",
+      "audio": "811c34551be41cb1c15e8aad793430a7aa14eb8bf2b52edee8ecec706f36b35c",
+      "parent": null,
+      "proves": "theorem-2-2-10"
+    },
+    {
+      "id": "prose-after-proof-theorem-2-2-10",
+      "title": "The preceding theorem states that a collection of closed…",
+      "kind": "prose",
+      "level": 2,
+      "start": 552.507,
+      "duration": 16.542,
+      "source": "2ec31a3fefdc27dc12b01fcdde1157bfbee027c9628e7b50fdbe86f4ede91a5e",
+      "audio": "14dcf33caade779ff4de8f24f9184f1565a3924ffa2cc100e22f5989ca0ab70d",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-2-2-11",
+      "title": "Theorem 2.2.11",
+      "kind": "theorem",
+      "level": 2,
+      "start": 570.249,
+      "duration": 19.75,
+      "source": "46e2cf08b7b3e33605219739c025b7faa7ed44dea6bf3f95d8933fcff2b321fc",
+      "audio": "0d1cd2de208c0d6b7c573784c2f48eadbc210e3e11d43149c8f963e41b56268e",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-2-2-11",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 591.199,
+      "duration": 60.24,
+      "source": "b244aa4106308b97432015ded21731df34f414457e8c1dc76b4e03538882a1dc",
+      "audio": "282f3a42e2d76304283e77ae95fa3ff81c05a74ddc139ca35a0c056755615556",
+      "parent": null,
+      "proves": "theorem-2-2-11"
+    },
+    {
+      "id": "corollary-2-2-12",
+      "title": "Corollary 2.2.12",
+      "kind": "corollary",
+      "level": 2,
+      "start": 652.638,
+      "duration": 22.165,
+      "source": "53c961b404d4dae6c989136422f18aebee630bbf856878b79fd92f32c4a7b432",
+      "audio": "15526257c0f8f5d45ce728cf62c89ed9ce732cd6fd2359ece2bdbb29da65c538",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-corollary-2-2-12",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 676.003,
+      "duration": 41.25,
+      "source": "d73895cfc7d518e7fc65dd0f76443574df333683f39bf49420f13766ab7b1b3f",
+      "audio": "23e76081c625d8f3a0ccd292ac1894709594f76fdb55a423b50ee0a5f4ae8c47",
+      "parent": null,
+      "proves": "corollary-2-2-12"
+    },
+    {
+      "id": "prose-after-proof-corollary-2-2-12",
+      "title": "This result assumes compactness from the outset.",
+      "kind": "prose",
+      "level": 2,
+      "start": 718.453,
+      "duration": 13.63,
+      "source": "2ed9eb0d917aa7e0cfa0d8e2cd612e3d1a1cab4373e8ca40eb1ce2317ed524a8",
+      "audio": "92ab88f85b6ae535ab2eb47e508ef7d910a48b9b2f563933aecabeb61c0539c0",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-2-2-13",
+      "title": "Theorem 2.2.13 (Nested intervals theorem)",
+      "kind": "theorem",
+      "level": 2,
+      "start": 733.283,
+      "duration": 20.125,
+      "source": "1b6f99f571db131e2668d738f70f50d6e04dad06d72e79c25b51c52b4216eb4a",
+      "audio": "e14c1d9a72cf6b355ceae5d9328b068ac3686e90a9ff6a7870b7ae824d45e66c",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-2-2-13",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 754.607,
+      "duration": 41.059,
+      "source": "814ac2db0250a0fe29ad6d505272a5eef2716133c7c98ecbec9b55f3518ec4d6",
+      "audio": "c3c4ba984d10f5223e42005fb9aa3ae25575619cb62350698fc1e9149650cde0",
+      "parent": null,
+      "proves": "theorem-2-2-13"
+    },
+    {
+      "id": "prose-after-proof-theorem-2-2-13",
+      "title": "We next extend this theorem to ….",
+      "kind": "prose",
+      "level": 2,
+      "start": 796.866,
+      "duration": 8.018,
+      "source": "871f3f71f74b8598305204e8c0128e24d9c9cd02ead94a5213be4044d5ceda6e",
+      "audio": "fb0c49cd7c32d231b1935168545dcef2914e2c68cb4bdd41ac68818f711b9327",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "definition-2-2-14",
+      "title": "Definition 2.2.14",
+      "kind": "definition",
+      "level": 2,
+      "start": 806.084,
+      "duration": 22.13,
+      "source": "542837ea8217f0b3bc61971e0652df66a9e48a58163095e57ee09a606ce7dd6f",
+      "audio": "beea65bdb3719a537f31487b7019da54cba508a5472ea70178855103010896e1",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-2-2-15",
+      "title": "Theorem 2.2.15",
+      "kind": "theorem",
+      "level": 2,
+      "start": 829.414,
+      "duration": 16.559,
+      "source": "c434e6e38b46926d4e20962d977bab010ea424e685696f13dfb65c23310744e6",
+      "audio": "64887a5bfb32a714f2b2a9f5600bc7dc9d3ca711d38fed6038b7326493b07fc3",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-2-2-15",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 847.173,
+      "duration": 31.599,
+      "source": "1b7779110c4f9fccbdc98072ac52f8dcae4bb25043eb7d429986223912220edc",
+      "audio": "9fde0f18bc48977ba9fe02d7dfbd0d0c028c9e271d3c51361493278702fea3ef",
+      "parent": null,
+      "proves": "theorem-2-2-15"
+    },
+    {
+      "id": "prose-after-proof-theorem-2-2-15",
+      "title": "We now prove a fundamental theorem of compactness in…",
+      "kind": "prose",
+      "level": 2,
+      "start": 879.971,
+      "duration": 11.989,
+      "source": "69d99f9abbe7a08b820a14a8ee27526ff34738691ff0bef654290fc27140ad2e",
+      "audio": "3e466388738725a69dd043f72546566632edfb6863ada1eb2e448f83c2b70943",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-2-2-16",
+      "title": "Theorem 2.2.16",
+      "kind": "theorem",
+      "level": 2,
+      "start": 893.16,
+      "duration": 4.905,
+      "source": "dc185866dc06e9b1b91adbe8f9c13f1885e968472ede687060222d8a50dbfe3d",
+      "audio": "b10fe41d565d25b25297aafc8f5bacab57830f4e86f505885d019f8974743e89",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-2-2-16",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 899.265,
+      "duration": 115.397,
+      "source": "900e94a4aa5a3387d16d54464944588a761b61899655e06e5cf4a10173e84911",
+      "audio": "2208b55871ad2fbb9fe03efeb36549e1b696cf57e7944371013bf761dc4d0792",
+      "parent": null,
+      "proves": "theorem-2-2-16"
+    },
+    {
+      "id": "prose-after-proof-theorem-2-2-16",
+      "title": "We next examine the relation between having a limit point…",
+      "kind": "prose",
+      "level": 2,
+      "start": 1015.862,
+      "duration": 16.482,
+      "source": "f5931129f9c25feb7422647c86ed5d25bde260d4b7ab7b2c8c9d4aa5b3de749e",
+      "audio": "fcb2c8d7ab5135ad322bc5810809640d2511265387c41e894bbae1e8e25852a5",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-2-2-17",
+      "title": "Theorem 2.2.17",
+      "kind": "theorem",
+      "level": 2,
+      "start": 1033.544,
+      "duration": 8.492,
+      "source": "ddb870b94b4bcc68373f89455211aa96aafd0886d5f95320776a5923a78065a5",
+      "audio": "c64139b711cbfc816b50042356232f522405b369ded5b0ed468cb5c33a2f6abd",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-2-2-17",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 1043.236,
+      "duration": 37.605,
+      "source": "db33561e410cc09c2ab8a172a2db241948fc20aa1ee0718a72c5e1a539658fc0",
+      "audio": "941758ab3aab4e82f2288d66b9bd485b0ad3dc07f7600799bd3aaa0da48a4ed5",
+      "parent": null,
+      "proves": "theorem-2-2-17"
+    },
+    {
+      "id": "prose-after-proof-theorem-2-2-17",
+      "title": "The theorem states that every infinite subset of a compact…",
+      "kind": "prose",
+      "level": 2,
+      "start": 1082.041,
+      "duration": 19.092,
+      "source": "8f2d8b4a95cbb42d95abd434cebf80e5a5df5bb1142899c4b180d6d190705fa1",
+      "audio": "b19e884651247760a593d4905c7264d0512e961fe4a09e5385b9d8d69c4f7214",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "corollary-2-2-18",
+      "title": "Corollary 2.2.18 (Bolzano–Weierstrass theorem)",
+      "kind": "corollary",
+      "level": 2,
+      "start": 1102.333,
+      "duration": 9.292,
+      "source": "f3bae1a0e34298d3bea568beaabbc1ee9aef98a24c89cc746d2ab918efb012a8",
+      "audio": "86b4041e0a7f042c81e18a1f33de59d0f4cfe91059115a3d8d9fa29e46df0b79",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-corollary-2-2-18",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 1112.825,
+      "duration": 17.883,
+      "source": "9ae4040b22d3e493b8e2b918e49f9ef04f28db0b37e92d97d732053eda7776b4",
+      "audio": "afc14f4c789d1e87edb215e5f23a5bb5b727f88bbc88ddbdf922e6336d94c450",
+      "parent": null,
+      "proves": "corollary-2-2-18"
+    },
+    {
+      "id": "prose-after-proof-corollary-2-2-18",
+      "title": "In Euclidean space, the somewhat abstract notion of…",
+      "kind": "prose",
+      "level": 2,
+      "start": 1131.908,
+      "duration": 8.996,
+      "source": "058b255c48a334c6cf80bca869e1465a859ce228e6da16d7e92b8371db0af540",
+      "audio": "701054c27a6cfa7a5196ac598ef9145d5d92b7642bc74a3272681735310a23e0",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "definition-2-2-19",
+      "title": "Definition 2.2.19",
+      "kind": "definition",
+      "level": 2,
+      "start": 1142.105,
+      "duration": 15.424,
+      "source": "cbeac45dd307d34efd4b92b47b4808293ecf8f9461ce4be1bccb874c70be6532",
+      "audio": "14aa1c5c79dd003465d725a608a58d8a0b1da09e3a3d40ba3f3d920743e2fb0e",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-2-2-20",
+      "title": "Theorem 2.2.20 (Heine–Borel theorem)",
+      "kind": "theorem",
+      "level": 2,
+      "start": 1158.729,
+      "duration": 10.806,
+      "source": "c967a284eda746f6e7e52f5795f142a28cfb5b321a65ced0438cf6f204689162",
+      "audio": "b3ff842649366b500af8215cfc35b50ef5bc0436a7fc498a2c8b8f8751e4a0f8",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-2-2-20",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 1170.735,
+      "duration": 58.563,
+      "source": "dd6fc5f03af7628fcf8015599abc9882da2115affa56f68acb02bec0ed759b4c",
+      "audio": "73abb0b68c3714e2cbe425b0136a1ba466e4b2f7d468fb7801b191d926e9f83b",
+      "parent": null,
+      "proves": "theorem-2-2-20"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "start": 0.0,
+      "end": 20.026
+    },
+    {
+      "id": "definition-2-2-1",
+      "title": "Definition 2.2.1",
+      "start": 20.026,
+      "end": 68.606
+    },
+    {
+      "id": "definition-2-2-2",
+      "title": "Definition 2.2.2",
+      "start": 68.606,
+      "end": 85.333
+    },
+    {
+      "id": "theorem-2-2-3",
+      "title": "Theorem 2.2.3",
+      "start": 85.333,
+      "end": 184.441
+    },
+    {
+      "id": "definition-2-2-4",
+      "title": "Definition 2.2.4",
+      "start": 184.441,
+      "end": 213.68
+    },
+    {
+      "id": "theorem-2-2-5",
+      "title": "Theorem 2.2.5",
+      "start": 213.68,
+      "end": 301.246
+    },
+    {
+      "id": "remark-2-2-6",
+      "title": "Remark 2.2.6",
+      "start": 301.246,
+      "end": 340.503
+    },
+    {
+      "id": "theorem-2-2-7",
+      "title": "Theorem 2.2.7",
+      "start": 340.503,
+      "end": 390.33
+    },
+    {
+      "id": "corollary-2-2-8",
+      "title": "Corollary 2.2.8",
+      "start": 390.33,
+      "end": 435.38
+    },
+    {
+      "id": "definition-2-2-9",
+      "title": "Definition 2.2.9",
+      "start": 435.38,
+      "end": 450.751
+    },
+    {
+      "id": "theorem-2-2-10",
+      "title": "Theorem 2.2.10",
+      "start": 450.751,
+      "end": 570.249
+    },
+    {
+      "id": "theorem-2-2-11",
+      "title": "Theorem 2.2.11",
+      "start": 570.249,
+      "end": 652.638
+    },
+    {
+      "id": "corollary-2-2-12",
+      "title": "Corollary 2.2.12",
+      "start": 652.638,
+      "end": 733.283
+    },
+    {
+      "id": "theorem-2-2-13",
+      "title": "Theorem 2.2.13 (Nested intervals theorem)",
+      "start": 733.283,
+      "end": 806.084
+    },
+    {
+      "id": "definition-2-2-14",
+      "title": "Definition 2.2.14",
+      "start": 806.084,
+      "end": 829.414
+    },
+    {
+      "id": "theorem-2-2-15",
+      "title": "Theorem 2.2.15",
+      "start": 829.414,
+      "end": 893.16
+    },
+    {
+      "id": "theorem-2-2-16",
+      "title": "Theorem 2.2.16",
+      "start": 893.16,
+      "end": 1033.544
+    },
+    {
+      "id": "theorem-2-2-17",
+      "title": "Theorem 2.2.17",
+      "start": 1033.544,
+      "end": 1102.333
+    },
+    {
+      "id": "corollary-2-2-18",
+      "title": "Corollary 2.2.18 (Bolzano–Weierstrass theorem)",
+      "start": 1102.333,
+      "end": 1142.105
+    },
+    {
+      "id": "definition-2-2-19",
+      "title": "Definition 2.2.19",
+      "start": 1142.105,
+      "end": 1158.729
+    },
+    {
+      "id": "theorem-2-2-20",
+      "title": "Theorem 2.2.20 (Heine–Borel theorem)",
+      "start": 1158.729,
+      "end": 1229.298
+    }
+  ],
+  "transcript_url": "https://yeonsolkim.com/audio/mathematical-analysis/compact-sets.vtt"
+}

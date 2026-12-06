@@ -1,0 +1,487 @@
+{
+  "url": "/linear-algebra/the-span-operator/",
+  "title": "2.4 The Span Operator",
+  "lang": "en",
+  "guid": "https://yeonsolkim.com/2026/10/14/4.-The-Span-Operator.html",
+  "description": "The span as a closure operator: closure operators and Moore collections, subspaces as the closed sets, and the finitary and exchange properties of span.",
+  "published_at": "2026-10-14T15:00:00+00:00",
+  "audio": "https://audio.yeonsolkim.com/o/10f072856ec7f28362a2853d2f9c010e36e3e2a1befd896cf007fe9e26c67c61.mp3",
+  "stable": "https://audio.yeonsolkim.com/linear-algebra/the-span-operator.mp3",
+  "chapters_url": "https://audio.yeonsolkim.com/linear-algebra/the-span-operator.chapters.json",
+  "duration": 1124.037,
+  "bytes": 17986728,
+  "voice": "cedar",
+  "page_key": "10f072856ec7f28362a2853d2f9c010e36e3e2a1befd896cf007fe9e26c67c61",
+  "skeleton_hash": "151aa37acf89f1c5c7e7b595d386404499849c384fe73df79b69571e7d32e367",
+  "generated": "2026-12-06",
+  "podcast": true,
+  "sections": [
+    {
+      "id": "par-span-as-a-closure-operator",
+      "title": "Span as a closure operator",
+      "kind": "paragraph",
+      "level": 2,
+      "start": 0.0,
+      "duration": 41.664,
+      "source": "e4694b41af7d18cc178801e3e0d4c8105dfcf6794189985c0ef7318063f24550",
+      "audio": "050769dfa9ee98c626480e73dd41faed7f376975abb6bac1be8727ca33b4e79d",
+      "parent": null,
+      "proves": null,
+      "span": 849.528
+    },
+    {
+      "id": "definition-2-4-1",
+      "title": "Definition 2.4.1",
+      "kind": "definition",
+      "level": 3,
+      "start": 42.864,
+      "duration": 28.78,
+      "source": "b8117936281d4b80442436c1f06cad70856b8f1e3f07a6fa21a3619af6d12bbb",
+      "audio": "4d9f3e2076c2547c19471f274dd692227cbaf635fcfdcf8f0b790d27b144aa8f",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": null
+    },
+    {
+      "id": "definition-2-4-2",
+      "title": "Definition 2.4.2",
+      "kind": "definition",
+      "level": 3,
+      "start": 72.844,
+      "duration": 14.655,
+      "source": "fbb54caec4fd7db2f92f691f99e30c78d2ac22f5e5c8fa0ad93ae02777088584",
+      "audio": "18ab57516350b2f4a8b319175e8a88b4b3b38d8ebfa48f67480205c5dc79832f",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": null
+    },
+    {
+      "id": "proposition-2-4-3",
+      "title": "Proposition 2.4.3",
+      "kind": "proposition",
+      "level": 3,
+      "start": 88.698,
+      "duration": 21.849,
+      "source": "67424f5ed676672dd6856091689a7b9a9c90276a9d4d93d80c132cfdba15128c",
+      "audio": "efcacb1de227168f0ecad45e10fc408c828a6e2cbc8656fb3280625ce9abd358",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": null
+    },
+    {
+      "id": "proof-proposition-2-4-3",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 3,
+      "start": 111.747,
+      "duration": 51.443,
+      "source": "3d18becc845a5b6c80ea481748f0e5b6e4b624d59a5b4b812456986d5c9401bf",
+      "audio": "8a5014c39ae640f02bc595824b7fb8dbc423ae4f40fb02dd686191ebd410065c",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": "proposition-2-4-3"
+    },
+    {
+      "id": "prose-after-proof-proposition-2-4-3",
+      "title": "The closure axioms can be expressed as a single inclusion…",
+      "kind": "prose",
+      "level": 3,
+      "start": 164.391,
+      "duration": 8.798,
+      "source": "ae7eb030b9b336cd0d178ebfdcd9c6899e7cbbe6141fc942c7550f36110b7f11",
+      "audio": "7a3a77c34d4ec7ea227f847a5811bb148e82340e1adbfa8b0f30e9397eb2e02a",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": null
+    },
+    {
+      "id": "theorem-2-4-4",
+      "title": "Theorem 2.4.4",
+      "kind": "theorem",
+      "level": 3,
+      "start": 174.389,
+      "duration": 22.139,
+      "source": "4d32cd7a7664a548ff134507d2818cb23e7b0be41368aea47ffd7c7854ff3adb",
+      "audio": "cf69c7bd09aef53d65d994c9b076859395d0a117a1c22c7c74b88421305c54e4",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-2-4-4",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 3,
+      "start": 197.728,
+      "duration": 62.088,
+      "source": "486c70a000e94332771c8686768563cbd0c6a3c034c0a765525d0a3846be195b",
+      "audio": "d54cbdc15a0e2ce3bcca1b5a756df1789a43754fe8345dd2c21818b228fe12b3",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": "theorem-2-4-4"
+    },
+    {
+      "id": "prose-after-proof-theorem-2-4-4",
+      "title": "We now turn from the behavior of the operator to the…",
+      "kind": "prose",
+      "level": 3,
+      "start": 261.016,
+      "duration": 28.628,
+      "source": "231a8fe5bfff51cc43d6db0a30863a355aa48ad8f19aecbaabf97c9ffb83105e",
+      "audio": "659ebdf473b5e6cfbfc375b16a7445ca83d8dcbc0d05728d84da9f7d5e4614dc",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": null
+    },
+    {
+      "id": "theorem-2-4-5",
+      "title": "Theorem 2.4.5",
+      "kind": "theorem",
+      "level": 3,
+      "start": 290.844,
+      "duration": 9.796,
+      "source": "1e83ee95fa1a31c6b656631f7c480aba3ccf57bb8d22bca84d1e2e5c7145f40a",
+      "audio": "b1e47f3cb4cb087f2c3ca594a7c882895426f85214b481e17209a74cd19fd6ea",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-2-4-5",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 3,
+      "start": 301.84,
+      "duration": 57.548,
+      "source": "ec650e9a1b62d3f85b82485af760beeed0dd23d18402f12324e546eac70f71f2",
+      "audio": "d2f6713902f31c1ae6a7d08b031529aff57cca2ad76cbf7348fbb325791ee6dd",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": "theorem-2-4-5"
+    },
+    {
+      "id": "prose-after-proof-theorem-2-4-5",
+      "title": "We now reverse the point of view: once … is known, the…",
+      "kind": "prose",
+      "level": 3,
+      "start": 360.588,
+      "duration": 16.692,
+      "source": "b793ac3b104c05c2dd1f81d5a18e015ff6fb3d8cd7537abad05d0709f8edf7bc",
+      "audio": "22e0a323d400584b48645a9ad92171b33ef680c43af18055d7b3642fcb121ed5",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": null
+    },
+    {
+      "id": "theorem-2-4-6",
+      "title": "Theorem 2.4.6",
+      "kind": "theorem",
+      "level": 3,
+      "start": 378.48,
+      "duration": 19.284,
+      "source": "5e5ae294a71dde14236fd75c06fe4f651b99887f02fbf60baa35afdbfc7ac2b4",
+      "audio": "c5b41d9f10f63f5f6c5275e49bba4ce589035a26206101d261e1ed33da742120",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-2-4-6",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 3,
+      "start": 398.964,
+      "duration": 29.139,
+      "source": "29558bc09a1fa83bc32b6246b8d5d4ddcd4d48970541cf31386dcd7a1d54c104",
+      "audio": "f77278da6c80af80edfa2ad41b0695a9a8898f6bb4b0487cbd82fb3960739fbf",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": "theorem-2-4-6"
+    },
+    {
+      "id": "prose-after-proof-theorem-2-4-6",
+      "title": "For a fixed …, Theorem 2.4.6 also has a pointwise…",
+      "kind": "prose",
+      "level": 3,
+      "start": 429.303,
+      "duration": 21.209,
+      "source": "7e012a8b0adea080453132b93e065ad8544753ae422582bd506c54d2aed67db5",
+      "audio": "e9e787411eed70da2715ddd138f0941656c50b70269300e93a6df546ab977c6b",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": null
+    },
+    {
+      "id": "theorem-2-4-7",
+      "title": "Theorem 2.4.7",
+      "kind": "theorem",
+      "level": 3,
+      "start": 451.711,
+      "duration": 12.245,
+      "source": "73267f3e82e219166ae8eaf09cff15144fffc86d3f262ba24a1167f21bc235b8",
+      "audio": "2051b7070dca50af9e48bdb8c76b467add70a9da611ed239fc30aca8c636bf9e",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-2-4-7",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 3,
+      "start": 465.156,
+      "duration": 133.414,
+      "source": "0e0108a6ad2c5bde6f2b3e500d3745ccb6e3d902f05feb02b106ed1f9562e7f2",
+      "audio": "b8ac5d7f49633a24e043fe5e03206a29cae3a0388a6c44ae0fdad0b054fac6bc",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": "theorem-2-4-7"
+    },
+    {
+      "id": "theorem-2-4-8",
+      "title": "Theorem 2.4.8",
+      "kind": "theorem",
+      "level": 3,
+      "start": 599.77,
+      "duration": 11.417,
+      "source": "451165b0ceba7dc798fd1f0e0172a5d7e06417bddbcf3fed3df913a4c7081a8e",
+      "audio": "fb237f52fd870cd89495cc654a6209ba3cfe16b1f65708871b208044c82c50bb",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-2-4-8",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 3,
+      "start": 612.387,
+      "duration": 109.827,
+      "source": "d081853cedd55420538a3ffc5a156aad66a90990d82713ded03183fad999057f",
+      "audio": "2e67e4c390fa5d8cb6b623aa18572ea90a98697e0c4f59c2e45b1b414591f1e9",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": "theorem-2-4-8"
+    },
+    {
+      "id": "prose-after-proof-theorem-2-4-8",
+      "title": "Since span is a closure operator whose closed sets are…",
+      "kind": "prose",
+      "level": 3,
+      "start": 723.414,
+      "duration": 9.694,
+      "source": "0c646820b5338094cfbdd01c6e70095a09527237e542fff12ec9204fbb92d37c",
+      "audio": "2f78a494406cd911bf901835a3448f7a1f5ab3f4e01e67f7f4a8d44648003183",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": null
+    },
+    {
+      "id": "corollary-2-4-9",
+      "title": "Corollary 2.4.9",
+      "kind": "corollary",
+      "level": 3,
+      "start": 734.308,
+      "duration": 14.287,
+      "source": "8ca2452257f4bcb24a238c2fff197f9a8b96da7489c32d5b7bde5a86d7ea89b4",
+      "audio": "9734026dd2cc33b606314b4e129627f8016a0b3b76e1edec30ded4ee7b174d4c",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": null
+    },
+    {
+      "id": "prose-after-corollary-2-4-9",
+      "title": "In general closure-operator theory, to combine two closed…",
+      "kind": "prose",
+      "level": 3,
+      "start": 749.795,
+      "duration": 46.519,
+      "source": "2ae9fb63d1f182a4db1e489b929d9a6b6e79c976f5c75caf7e6a13b3652e019d",
+      "audio": "887f17d30a6b6ca8db8ad7a476584d3ffdd3d2f3b22d42cd6d726175255607ca",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": null
+    },
+    {
+      "id": "corollary-2-4-10",
+      "title": "Corollary 2.4.10",
+      "kind": "corollary",
+      "level": 3,
+      "start": 797.513,
+      "duration": 11.967,
+      "source": "ab040c7859f1e52739f679da51cd8a94ca19654c580bc536366dc4deb5f56ddc",
+      "audio": "fca5e2ecadb28a7996ef07159df92fa394684f651d0557006b3cc2a2ca7a18f5",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": null
+    },
+    {
+      "id": "proof-corollary-2-4-10",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 3,
+      "start": 810.68,
+      "duration": 38.848,
+      "source": "35d83b8d568f73db7bf216a9bb41dd9c630e151339f7a3f88f53f5094baa4f38",
+      "audio": "c74e4dd3ccf461bcd515e6fab43bd09fcd39fa8fe5fbca21c46ca288509864e5",
+      "parent": "par-span-as-a-closure-operator",
+      "proves": "corollary-2-4-10"
+    },
+    {
+      "id": "par-further-properties-of-the-span-operator",
+      "title": "Further properties of the span operator",
+      "kind": "paragraph",
+      "level": 2,
+      "start": 850.728,
+      "duration": 23.189,
+      "source": "aa977c453e8d1d2f6b188deb776d98c0ddaabc2ac1f44f2370deb3fc85660314",
+      "audio": "f191b74553c7c12ef04c3f6d176e507a77e4811e15157f7fa2e34f75ec8a9503",
+      "parent": null,
+      "proves": null,
+      "span": 273.309
+    },
+    {
+      "id": "proposition-2-4-11",
+      "title": "Proposition 2.4.11",
+      "kind": "proposition",
+      "level": 3,
+      "start": 875.118,
+      "duration": 16.543,
+      "source": "ff7016413684d7384292cd0716cf1ba9ca8d660283188495adedfdda23fde119",
+      "audio": "63b385a862efbe266af6e78f1c4a2d63612d9af26fcb8901c42fefbccbe5fec0",
+      "parent": "par-further-properties-of-the-span-operator",
+      "proves": null
+    },
+    {
+      "id": "proof-proposition-2-4-11",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 3,
+      "start": 892.861,
+      "duration": 37.484,
+      "source": "f868cb8e45331ba9eb484ff30b601e996f6a8e4fe1aec96541733d2219c4946f",
+      "audio": "46b99e11bf1879dea0586d97e58292cda092cf8430510574f0bf5f58f78c09ab",
+      "parent": "par-further-properties-of-the-span-operator",
+      "proves": "proposition-2-4-11"
+    },
+    {
+      "id": "example-2-4-12",
+      "title": "Example 2.4.12",
+      "kind": "example",
+      "level": 3,
+      "start": 931.545,
+      "duration": 31.287,
+      "source": "8d4e2cfb1c3ac7f0891038c91f0d380e1c1d39c16ab9e588babbf89102b640b3",
+      "audio": "3a2db37cb0f8c60a421872a546e32b01caca07d41fe5ad93f303fc13d4acf6d8",
+      "parent": "par-further-properties-of-the-span-operator",
+      "proves": null
+    },
+    {
+      "id": "prose-after-example-2-4-12",
+      "title": "Fix a subset … of ….",
+      "kind": "prose",
+      "level": 3,
+      "start": 964.033,
+      "duration": 46.92,
+      "source": "8028adbb401cb5f896aa001b5359b19caac60eb5579249088a9b43fde9530cc9",
+      "audio": "50c341223713b07e1470e776afb6fa5877684f4dc197677c783215bd070801be",
+      "parent": "par-further-properties-of-the-span-operator",
+      "proves": null
+    },
+    {
+      "id": "theorem-2-4-13",
+      "title": "Theorem 2.4.13",
+      "kind": "theorem",
+      "level": 3,
+      "start": 1012.152,
+      "duration": 31.276,
+      "source": "b124d3e15e0633207f0968023dca10a67614cb6e2276ad7891f868335bd30161",
+      "audio": "7c580847c0f44672aa4097f6af833900930ff1137dbc0f165e68fd848017e71b",
+      "parent": "par-further-properties-of-the-span-operator",
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-2-4-13",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 3,
+      "start": 1044.629,
+      "duration": 79.408,
+      "source": "ea377b537e3682a3dc17b68a75f9860e8c1ede40725e24ae7684b57076ccfe9b",
+      "audio": "7fc270d1dca64d904416337cfff6028229d7f6caf67bfe60281ea200d92459ad",
+      "parent": "par-further-properties-of-the-span-operator",
+      "proves": "theorem-2-4-13"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "par-span-as-a-closure-operator",
+      "title": "Span as a closure operator",
+      "start": 0.0,
+      "end": 42.864
+    },
+    {
+      "id": "definition-2-4-1",
+      "title": "Definition 2.4.1",
+      "start": 42.864,
+      "end": 72.844
+    },
+    {
+      "id": "definition-2-4-2",
+      "title": "Definition 2.4.2",
+      "start": 72.844,
+      "end": 88.698
+    },
+    {
+      "id": "proposition-2-4-3",
+      "title": "Proposition 2.4.3",
+      "start": 88.698,
+      "end": 174.389
+    },
+    {
+      "id": "theorem-2-4-4",
+      "title": "Theorem 2.4.4",
+      "start": 174.389,
+      "end": 290.844
+    },
+    {
+      "id": "theorem-2-4-5",
+      "title": "Theorem 2.4.5",
+      "start": 290.844,
+      "end": 378.48
+    },
+    {
+      "id": "theorem-2-4-6",
+      "title": "Theorem 2.4.6",
+      "start": 378.48,
+      "end": 451.711
+    },
+    {
+      "id": "theorem-2-4-7",
+      "title": "Theorem 2.4.7",
+      "start": 451.711,
+      "end": 599.77
+    },
+    {
+      "id": "theorem-2-4-8",
+      "title": "Theorem 2.4.8",
+      "start": 599.77,
+      "end": 734.308
+    },
+    {
+      "id": "corollary-2-4-9",
+      "title": "Corollary 2.4.9",
+      "start": 734.308,
+      "end": 797.513
+    },
+    {
+      "id": "corollary-2-4-10",
+      "title": "Corollary 2.4.10",
+      "start": 797.513,
+      "end": 850.728
+    },
+    {
+      "id": "par-further-properties-of-the-span-operator",
+      "title": "Further properties of the span operator",
+      "start": 850.728,
+      "end": 875.118
+    },
+    {
+      "id": "proposition-2-4-11",
+      "title": "Proposition 2.4.11",
+      "start": 875.118,
+      "end": 931.545
+    },
+    {
+      "id": "example-2-4-12",
+      "title": "Example 2.4.12",
+      "start": 931.545,
+      "end": 1012.152
+    },
+    {
+      "id": "theorem-2-4-13",
+      "title": "Theorem 2.4.13",
+      "start": 1012.152,
+      "end": 1124.037
+    }
+  ],
+  "transcript_url": "https://yeonsolkim.com/audio/linear-algebra/the-span-operator.vtt"
+}

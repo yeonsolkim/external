@@ -1,0 +1,191 @@
+{
+  "url": "/linear-algebra/vector-spaces/",
+  "title": "2.1 Vector Spaces",
+  "lang": "en",
+  "guid": "https://yeonsolkim.com/2026/06/01/1.-Vector-Spaces.html",
+  "description": "Vector spaces over a field, with the standard examples of n-tuples, matrices, functions, and polynomials, and the first consequences of the axioms.",
+  "published_at": "2026-06-01T15:00:00+00:00",
+  "audio": "https://audio.yeonsolkim.com/o/8aecb66b0c94c7f85f5ea36e9918d7d195c9ac97a17aed1daf39d514d169d1f3.mp3",
+  "stable": "https://audio.yeonsolkim.com/linear-algebra/vector-spaces.mp3",
+  "chapters_url": "https://audio.yeonsolkim.com/linear-algebra/vector-spaces.chapters.json",
+  "duration": 533.275,
+  "bytes": 8534102,
+  "voice": "cedar",
+  "page_key": "8aecb66b0c94c7f85f5ea36e9918d7d195c9ac97a17aed1daf39d514d169d1f3",
+  "skeleton_hash": "698fc5244141dd6b7cabdbc237a5d2c2326c1badc973366c735d5690e0d5beef",
+  "generated": "2026-12-06",
+  "podcast": true,
+  "sections": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "kind": "introduction",
+      "level": 2,
+      "start": 0.0,
+      "duration": 30.75,
+      "source": "7cf6f89c1837657aef7c88a07a119b66606b816ab1ed12d7aecbc5a536afc5bb",
+      "audio": "72918dfdeda34022ce7b2904957c579e4676d82af8251a0eccc19b4cdd635ffe",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "definition-2-1-1",
+      "title": "Definition 2.1.1",
+      "kind": "definition",
+      "level": 2,
+      "start": 31.95,
+      "duration": 48.768,
+      "source": "c4a15e57ec37a48d41e6d48cc66b283b16ca70b906e200bc28e0b286396fd243",
+      "audio": "13498f40c0ca896ecc89da4eb68299c5d0b2dbd1ce637ed9a38c17729c0c8a5d",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "prose-after-definition-2-1-1",
+      "title": "We shall denote both vector addition and scalar addition by…",
+      "kind": "prose",
+      "level": 2,
+      "start": 81.918,
+      "duration": 13.389,
+      "source": "0e3cf1a3d180388bb0661de84a3a999184d2632f0c0b3632a5d5931999729e41",
+      "audio": "c9f0b6956542b66a46d6e73741a600a771d71188ca2fc5bb3ef718278192677a",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "example-2-1-2",
+      "title": "Example 2.1.2",
+      "kind": "example",
+      "level": 2,
+      "start": 96.507,
+      "duration": 51.513,
+      "source": "9443a58df78dc83bad38a622dce4af737c10cf2adf7040af418535de4727326f",
+      "audio": "cdf68d2be3a92670766df930f129f68d67f6cb65621d40daa9fd72f99606f9a7",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "example-2-1-3",
+      "title": "Example 2.1.3",
+      "kind": "example",
+      "level": 2,
+      "start": 149.22,
+      "duration": 78.592,
+      "source": "bd7eef21cacb225e2aeeb50b2e77d956fb4016108edbf4e645f7d36bf8b6a8c3",
+      "audio": "f78897ea0d349137a6bf8d654f63ef54bdae6e2b8816c8666465183472c3f8aa",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "example-2-1-4",
+      "title": "Example 2.1.4",
+      "kind": "example",
+      "level": 2,
+      "start": 229.012,
+      "duration": 41.675,
+      "source": "264d151897dde091642acc89637fb967c54d4c336399672b883ad36748818a09",
+      "audio": "196b7ed569d439b39ed8def890acd46c67b8ca36f94c3899e28d74e8e5cbe72e",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "example-2-1-5",
+      "title": "Example 2.1.5",
+      "kind": "example",
+      "level": 2,
+      "start": 271.887,
+      "duration": 125.44,
+      "source": "ec432c94202258e6f13ae9548b1b5e021c595c2e9d6726001334657326532bc4",
+      "audio": "654cc284dc1e90f607c8ffaa2b16f1307e01b59f0eb32c1aac925c31b2224f7d",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proposition-2-1-6",
+      "title": "Proposition 2.1.6",
+      "kind": "proposition",
+      "level": 2,
+      "start": 398.526,
+      "duration": 25.521,
+      "source": "cf0bba8079d7f1a2f44327fc30bfa62ff72d08884614d78c78b384a471a7dc2b",
+      "audio": "cac747b10c7adb391249d6f7700e74a5d7563750d0b460774b71e7956c321b4a",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-proposition-2-1-6",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 425.247,
+      "duration": 84.231,
+      "source": "2901573fff2db4faa9920f781121585ea21d0c7d4f781b01dcc89892e711ddd0",
+      "audio": "e4ecdaf1062536ab6a69e8fea1564942bcdc8bc6c4d93d3f972286ab5c9b85ab",
+      "parent": null,
+      "proves": "proposition-2-1-6"
+    },
+    {
+      "id": "definition-2-1-7",
+      "title": "Definition 2.1.7",
+      "kind": "definition",
+      "level": 2,
+      "start": 510.678,
+      "duration": 22.597,
+      "source": "1d3fcbf5b77c67372cac46b0b1d59f55041a4288920220f35314d8f18afcd5a4",
+      "audio": "26507b9e0e0bfaa2a496d9e305262f2d795c45d0c29d60d97ee57f83e5643650",
+      "parent": null,
+      "proves": null
+    }
+  ],
+  "chapters": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "start": 0.0,
+      "end": 31.95
+    },
+    {
+      "id": "definition-2-1-1",
+      "title": "Definition 2.1.1",
+      "start": 31.95,
+      "end": 96.507
+    },
+    {
+      "id": "example-2-1-2",
+      "title": "Example 2.1.2",
+      "start": 96.507,
+      "end": 149.22
+    },
+    {
+      "id": "example-2-1-3",
+      "title": "Example 2.1.3",
+      "start": 149.22,
+      "end": 229.012
+    },
+    {
+      "id": "example-2-1-4",
+      "title": "Example 2.1.4",
+      "start": 229.012,
+      "end": 271.887
+    },
+    {
+      "id": "example-2-1-5",
+      "title": "Example 2.1.5",
+      "start": 271.887,
+      "end": 398.526
+    },
+    {
+      "id": "proposition-2-1-6",
+      "title": "Proposition 2.1.6",
+      "start": 398.526,
+      "end": 510.678
+    },
+    {
+      "id": "definition-2-1-7",
+      "title": "Definition 2.1.7",
+      "start": 510.678,
+      "end": 533.275
+    }
+  ],
+  "transcript_url": "https://yeonsolkim.com/audio/linear-algebra/vector-spaces.vtt"
+}

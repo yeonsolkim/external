@@ -1,0 +1,204 @@
+WEBVTT
+
+NOTE page ae9bf0103c637b36bf003c0fef07cb0ffd04ad33a6ab03b61586ce6821b2cada, transcript v1
+
+00:00:00.000 --> 00:00:07.085
+Theorem 2.2.17 guarantees that an infinite subset of a compact set has at least one limit point.
+
+00:00:07.085 --> 00:00:15.677
+However, this is a somewhere statement, not an everywhere statement: it does not say that every point of the set participates in the accumulation.
+
+00:00:15.677 --> 00:00:19.638
+An infinite compact set may still contain many isolated points.
+
+00:00:19.638 --> 00:00:26.109
+Perfectness imposes a much stronger local picture: a perfect set has accumulation everywhere within the set.
+
+00:00:27.309 --> 00:00:28.765
+Definition 2.3.1.
+
+00:00:28.765 --> 00:00:32.317
+Let M be a metric space, and let A be contained in M.
+
+00:00:32.317 --> 00:00:41.286
+A point x in A is said to be isolated in A if the ball of radius r about x intersect A, equals the set containing x, for some r greater than zero.
+
+00:00:41.286 --> 00:00:46.469
+That is, x is an isolated point of A, if and only if x is not a limit point of A.
+
+00:00:46.469 --> 00:00:51.303
+The set A is said to be perfect if it is closed and has no isolated points.
+
+00:00:51.303 --> 00:00:58.350
+Closedness gives A prime is contained in A, while the absence of isolated points gives A is contained in A prime.
+
+00:00:58.350 --> 00:01:01.786
+Hence A is perfect if and only if A equals A prime.
+
+00:01:02.986 --> 00:01:04.443
+Remark 2.3.2.
+
+00:01:04.443 --> 00:01:10.133
+Like openness and closedness, perfectness may depend on the ambient space.
+
+00:01:10.133 --> 00:01:16.238
+For example, Q has no isolated points and is closed in itself, so it is perfect.
+
+00:01:16.238 --> 00:01:19.361
+In R, however, Q is not perfect in R.
+
+00:01:19.361 --> 00:01:25.605
+Indeed, since Q is a proper subset of R, we may choose x belongs to R set minus Q.
+
+00:01:25.605 --> 00:01:34.903
+Then, x is a limit point of Q, since Theorem 1.1.6 guarantees that every interval, from x minus r to x plus r, has a rational.
+
+00:01:34.903 --> 00:01:37.262
+Thus Q is not closed in R.
+
+00:01:37.262 --> 00:01:42.535
+Therefore, despite having no isolated points, Q is not perfect in R.
+
+00:01:43.735 --> 00:01:51.529
+This example of Q also shows that having no isolated points is not, by itself, enough to force a set to be uncountable.
+
+00:01:51.529 --> 00:01:54.597
+The missing ingredient here is closedness.
+
+00:01:54.597 --> 00:02:02.329
+The next theorem shows that, in Euclidean space, closedness turns this local crowding into a strong global conclusion.
+
+00:02:03.529 --> 00:02:05.206
+Theorem 2.3.3.
+
+00:02:05.206 --> 00:02:09.779
+Every nonempty perfect subset of R k is uncountable.
+
+00:02:10.979 --> 00:02:11.793
+Proof.
+
+00:02:11.793 --> 00:02:14.698
+Let P be a nonempty perfect subset of R k.
+
+00:02:14.698 --> 00:02:18.592
+Since P has limit points, P is infinite by Corollary 2.1.9.
+
+00:02:18.592 --> 00:02:25.275
+Suppose, for contradiction, P is countable, and denote the points of P as p one, p two, p three, and so on.
+
+00:02:25.275 --> 00:02:28.413
+We now construct a sequence V n of open balls.
+
+00:02:28.413 --> 00:02:31.552
+Define V one to be any open ball around p one.
+
+00:02:31.552 --> 00:02:35.620
+Suppose V n has been constructed so that V n has a point of P.
+
+00:02:35.620 --> 00:02:39.804
+Then, we may choose a point y in V n intersect P other than p n.
+
+00:02:39.804 --> 00:02:47.417
+Indeed, even if p n belongs to V n intersect P, since V n is open, there is a ball of radius r about p n, contained in V n.
+
+00:02:47.417 --> 00:02:54.333
+Since p n is a limit point of P, the punctured ball of radius r about p n has a point of P, so such a y exists.
+
+00:02:54.333 --> 00:03:03.398
+Let the ball of radius s about y, be contained in V n, and let zero be less than t, which is less than the minimum of s and the norm of p n minus y.
+
+00:03:03.398 --> 00:03:07.990
+Then we define V sub n plus one, equal to the ball of radius t about y.
+
+00:03:07.990 --> 00:03:16.474
+Since y belongs to V sub n plus one intersect P so that V sub n plus one satisfies our induction hypothesis, the construction can proceed.
+
+00:03:16.474 --> 00:03:19.729
+Put K n equal to the closure of V n intersect P.
+
+00:03:19.729 --> 00:03:22.460
+Then, each K n is nonempty and compact.
+
+00:03:22.460 --> 00:03:32.165
+Moreover, since the closure of V sub n plus one, is contained in V n, which is contained in the closure of V n, we have, K sub n plus one, is contained in K n.
+
+00:03:32.165 --> 00:03:39.430
+Thus Corollary 2.2.12 gives a point x in the intersection, from n equals one to infinity, of K n.
+
+00:03:39.430 --> 00:03:43.149
+This point has survived every stage of the construction.
+
+00:03:43.149 --> 00:03:48.321
+But since x belongs to P, the assumed enumeration gives x equals p m, for some m.
+
+00:03:48.321 --> 00:03:55.934
+This contradicts the fact that the m plus one-th ball was chosen precisely so that p m does not belong to K sub m plus one.
+
+00:03:55.934 --> 00:03:57.852
+This completes the proof.
+
+00:03:59.052 --> 00:04:09.380
+The theorem gives a strong conclusion from perfectness, but familiar perfect sets such as closed intervals in R do not make the result feel particularly surprising.
+
+00:04:09.380 --> 00:04:12.442
+The Cantor set is a more revealing example.
+
+00:04:13.642 --> 00:04:15.917
+Definition 2.3.4, Cantor set.
+
+00:04:15.917 --> 00:04:20.345
+Let C zero be the interval the closed interval from zero to one.
+
+00:04:20.345 --> 00:04:34.242
+Removing the open interval from one over three to two over three from C zero, let C one be the union of the intervals the closed interval from zero to one over three, and the closed interval from two over three to one.
+
+00:04:34.842 --> 00:04:53.144
+Removing the open middle thirds of the intervals, let C two be the union of the intervals the closed interval from zero to one over nine, the closed interval from two over nine to one over three, the closed interval from two over three to seven over nine, and the closed interval from eight over nine to one.
+
+00:04:53.745 --> 00:04:58.463
+Continuing in this way, we obtain a sequence of sets C n.
+
+00:04:58.463 --> 00:05:07.682
+Then, the set C defined by, C equals the intersection, from n equals one to infinity, of C n, is called the Cantor set.
+
+00:05:08.881 --> 00:05:16.304
+At every finite stage it becomes increasingly fragmented, and the surviving intervals shrink toward zero length.
+
+00:05:16.304 --> 00:05:22.429
+Nevertheless, the limiting set has no isolated points and it therefore remains uncountable.
+
+00:05:22.429 --> 00:05:25.584
+We now show that no point of C is isolated.
+
+00:05:25.584 --> 00:05:33.935
+Since each C n is compact and C n plus one, is contained in C n, Corollary 2.2.12 shows that C is nonempty.
+
+00:05:33.935 --> 00:05:37.894
+Moreover, C is closed as an intersection of closed sets.
+
+00:05:37.894 --> 00:05:40.554
+Fix x in C and r greater than zero.
+
+00:05:40.554 --> 00:05:47.544
+At the n-th stage, x lies in one of the component intervals of C n, whose length is three to the minus n.
+
+00:05:47.544 --> 00:05:53.297
+Both endpoints of this interval remain in all later stages and therefore belong to C.
+
+00:05:53.297 --> 00:05:56.143
+Choose an endpoint y n not equal to x.
+
+00:05:56.143 --> 00:06:02.576
+Then zero is less than the absolute value of x minus y n, which is at most three to the minus n.
+
+00:06:02.576 --> 00:06:12.969
+For sufficiently large n, we have, three to the minus n, less than r, and hence y n belongs to the intersection of the punctured ball of radius r about x and C.
+
+00:06:12.969 --> 00:06:16.186
+Thus every point of C is a limit point of C.
+
+00:06:16.186 --> 00:06:19.032
+Since C is also closed, it is perfect.
+
+00:06:19.032 --> 00:06:22.372
+Theorem 2.3.3 now shows that C is uncountable.

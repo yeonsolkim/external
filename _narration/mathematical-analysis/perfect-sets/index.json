@@ -1,12 +1,12 @@
 {
-  "url": "/introduction-to-analysis/perfect-sets/",
+  "url": "/mathematical-analysis/perfect-sets/",
   "title": "2.3 Perfect Sets",
   "lang": "en",
   "hash": "2cacb44ec9ccb276fbef3200ceaa1ed98b00f0be058b634549f4dedde5f4ba4d",
   "skeleton": 4,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-11-15",
+  "updated": "2026-12-06",
   "sections": [
     {
       "id": "introduction",
@@ -42,7 +42,7 @@
       "source": "d840644888290d8447db02b6d571413960eccad5857466dc4d903a41a4054045",
       "skip": null,
       "file": "remark-2-3-2.md",
-      "current": false,
+      "current": true,
       "edited": false,
       "words": 160,
       "math": 14

@@ -1,0 +1,426 @@
+{
+  "url": "/mathematical-analysis/convergent-sequences/",
+  "title": "3.1 Convergent Sequences",
+  "lang": "en",
+  "guid": "https://yeonsolkim.com/2026/08/31/1.-Convergent-Sequences.html",
+  "description": "Convergent sequences in metric spaces: limits and boundedness, monotone sequences, limit laws, coordinatewise convergence in ℝᵏ, and some standard limits.",
+  "published_at": "2026-08-31T15:00:00+00:00",
+  "audio": "https://audio.yeonsolkim.com/o/47e1dc86fb4fbe20063507449c7137a7d35b31002411625bf74730ef6722be1a.mp3",
+  "stable": "https://audio.yeonsolkim.com/mathematical-analysis/convergent-sequences.mp3",
+  "chapters_url": "https://audio.yeonsolkim.com/mathematical-analysis/convergent-sequences.chapters.json",
+  "duration": 1253.723,
+  "bytes": 20061734,
+  "voice": "cedar",
+  "page_key": "47e1dc86fb4fbe20063507449c7137a7d35b31002411625bf74730ef6722be1a",
+  "skeleton_hash": "6cbee558f40f94f747006245d752c9e84106fd039aaa17cb84769dd2e3cd8d81",
+  "generated": "2026-12-06",
+  "podcast": true,
+  "sections": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "kind": "introduction",
+      "level": 2,
+      "start": 0.0,
+      "duration": 18.073,
+      "source": "69694a6829d989520d69932a216604a7745eb09474992840dc76e968fc0de069",
+      "audio": "6b8fa6293585e420d6db1c5e979b2d9404fc71b0058ed18adcdf188860eb6a61",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "definition-3-1-1",
+      "title": "Definition 3.1.1",
+      "kind": "definition",
+      "level": 2,
+      "start": 19.273,
+      "duration": 39.252,
+      "source": "381808a5d0db65de762b4ef54a543164bf2f46c6ccd2806f77c09029e17a2d82",
+      "audio": "ec86967a5f55f01214878583d5ea7a92e4241c497c0a6816cdb9432cf1d2c93f",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "prose-after-definition-3-1-1",
+      "title": "As can be seen from the definition, convergence depends…",
+      "kind": "prose",
+      "level": 2,
+      "start": 59.725,
+      "duration": 10.357,
+      "source": "362c496da3da79c8a5715748f48504aa3e9fd26f8d6962cc6d759102d8fc8b6a",
+      "audio": "5fe9c19faa69f5a562b12fb64c5666575df64175c83e868eddda6ad73296ec41",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "definition-3-1-2",
+      "title": "Definition 3.1.2",
+      "kind": "definition",
+      "level": 2,
+      "start": 71.282,
+      "duration": 9.475,
+      "source": "5420374a95fad91674f7a19163b6b7a994cf9738a2169f7e160f421be18a024e",
+      "audio": "efd261ed33c1540a8ef18bd6a1ea9e7888c1ae348433b0c196c9f7009438e688",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "prose-after-definition-3-1-2",
+      "title": "Note that the boundedness of a subset of a metric space is…",
+      "kind": "prose",
+      "level": 2,
+      "start": 81.957,
+      "duration": 17.36,
+      "source": "c5ce252d724b289f60646923757964c483aca3140e9e0e31403d5cf7e3575ea7",
+      "audio": "e8808ed1e9d05f388edf4e64ee6c9d1f8538d98e25742fcba679881d078fbe45",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-3-1-3",
+      "title": "Theorem 3.1.3",
+      "kind": "theorem",
+      "level": 2,
+      "start": 100.517,
+      "duration": 38.022,
+      "source": "3355e2af282f69daced684ce148bf85aa073b06303306c14c43734c696ea7c53",
+      "audio": "69852d54c71efca428a2de95a23a745316ea29217d7c51c5f0c8048858167d7f",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-3-1-3",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 139.739,
+      "duration": 139.385,
+      "source": "775dcfe57ccef75b45ed69cfe6a9ca64f346d399ddba728ac1e2bd6c34336cb6",
+      "audio": "3f821bb6b20ee51ee016fb8e688245fc91ded99035325c49cf5f784a119e23f8",
+      "parent": null,
+      "proves": "theorem-3-1-3"
+    },
+    {
+      "id": "definition-3-1-4",
+      "title": "Definition 3.1.4",
+      "kind": "definition",
+      "level": 2,
+      "start": 280.325,
+      "duration": 43.184,
+      "source": "ae478c2cd7b343d2386a5dd1bc79d4118cb2b90260f2d7cc7883c3cfb78a5f24",
+      "audio": "4dde7db53726239a0fddc5f029a71ad841a1f4a2cf19ff6a2e214d8dea9922da",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-3-1-5",
+      "title": "Theorem 3.1.5",
+      "kind": "theorem",
+      "level": 2,
+      "start": 324.709,
+      "duration": 10.593,
+      "source": "eb9b868db84402ebc3aff1fc53fb52a2c190c4a3cdb990c59d74dd478927fab4",
+      "audio": "baf797a5009d6a7d9de4224f91838c7e5c10a836ceab7ea7a28edfccc700b90f",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-3-1-5",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 336.502,
+      "duration": 46.594,
+      "source": "a2e03bbbcf63c6bbe4ef3cd14bf22daf80a9542abaa6ac2b4a35e3bdc6ede84b",
+      "audio": "c79fae54052c65f44433023d99c45e8b0d861676015c04f4db735640a48d10c1",
+      "parent": null,
+      "proves": "theorem-3-1-5"
+    },
+    {
+      "id": "prose-after-proof-theorem-3-1-5",
+      "title": "For … with the usual metric …, taking limits is compatible…",
+      "kind": "prose",
+      "level": 2,
+      "start": 384.296,
+      "duration": 10.44,
+      "source": "ff6e9ee6db9b496e60a103886cb203c5a8e292b40ba0fe06f383cd014aa29ae0",
+      "audio": "c904cb60621ebb99154ca0f321328a67d827bc0ac3c89257a24f98d3351fb07b",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-3-1-6",
+      "title": "Theorem 3.1.6",
+      "kind": "theorem",
+      "level": 2,
+      "start": 395.936,
+      "duration": 38.666,
+      "source": "1d6702552ed9a609bd3c2bed0662a44ce515cf2fc497fa58edeefbb84536818a",
+      "audio": "25c8c2fe7a38f7b083e6dfdf29ef66c2ba41ae5e189acbc36fb456886d168a24",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-3-1-6",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 435.802,
+      "duration": 176.659,
+      "source": "2799f794970d911087e860207259bcf7470b62c8bf33f7470bad57bea17ecae3",
+      "audio": "f7212efb3f8e5f6a5aa9751fe9877d560f22cb7663f55c7e8086588d47adcf21",
+      "parent": null,
+      "proves": "theorem-3-1-6",
+      "span": 312.074
+    },
+    {
+      "id": "lemma-3-1-7",
+      "title": "Lemma 3.1.7",
+      "kind": "lemma",
+      "level": 3,
+      "start": 613.661,
+      "duration": 11.625,
+      "source": "3b45a938f7eee4f009d31c65947e6c24db38ecdef6bdf092db548f70fe2a6823",
+      "audio": "8c6bda7d35ad22d362e3d6482f7364129c5a565ad1e1c6caff7dccd81edc0d4c",
+      "parent": "proof-theorem-3-1-6",
+      "proves": null
+    },
+    {
+      "id": "proof-lemma-3-1-7",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 3,
+      "start": 626.485,
+      "duration": 45.815,
+      "source": "b98222bc9645574e1c57804e9560cc43af40c2923279c292461b3edb225448f2",
+      "audio": "b31c44c895bb46af167dee08fb1847ec02e64b87a4271a0c6a9dc3adcb4b570d",
+      "parent": "proof-theorem-3-1-6",
+      "proves": "lemma-3-1-7"
+    },
+    {
+      "id": "prose-after-proof-lemma-3-1-7",
+      "title": "Since …, we have ….",
+      "kind": "prose",
+      "level": 3,
+      "start": 673.5,
+      "duration": 74.376,
+      "source": "74d128c9fbe2b1d8d5b0979a79c51bed45aee577d9f1236a0f455b1d40cedd86",
+      "audio": "0a86804794c6d366e2e9deba013504a8e0372f5884c7fb2ed14d2a907f653cee",
+      "parent": "proof-theorem-3-1-6",
+      "proves": null
+    },
+    {
+      "id": "prose-after-proof-theorem-3-1-6",
+      "title": "Having established the limit laws in …, we now take…",
+      "kind": "prose",
+      "level": 2,
+      "start": 749.077,
+      "duration": 16.778,
+      "source": "3cd0c1bfc73ac3d4e63fa4a88ba3e355ef87a173cbcde605196e09c95c6ad645",
+      "audio": "7c7178b64d83ad34ed19bc59e4066cad6af37cd73e15182668d5f7fc707ffb3f",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-3-1-8",
+      "title": "Theorem 3.1.8",
+      "kind": "theorem",
+      "level": 2,
+      "start": 767.054,
+      "duration": 21.446,
+      "source": "21370b5ae3c866eb38fa20d4e06a0f53ba9e5d517db3fb40dd28be7de20bf69b",
+      "audio": "f5fdef4beb62a8dfdb2e29a3f299cf71e085b4c1fd9985a34bcf37ae78a00dae",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-3-1-8",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 789.701,
+      "duration": 74.575,
+      "source": "b2dd3769b05a725aaba3fed04ba28afa1f01aaaaf5628d530f7143f417aa224c",
+      "audio": "522347bae79eb52763b2b1a44bc1e8b93964c70b0c41fa2ee293749aab97372e",
+      "parent": null,
+      "proves": "theorem-3-1-8"
+    },
+    {
+      "id": "prose-after-proof-theorem-3-1-8",
+      "title": "We consider several limits that will be used repeatedly.",
+      "kind": "prose",
+      "level": 2,
+      "start": 865.476,
+      "duration": 13.759,
+      "source": "d9979f37cb6a0f0722704cd29286265058f4124eceab5eb00f10e2a68fcb2ec4",
+      "audio": "62c15563d9190548eb5a6ad517c7a69acbdaf5fd228c86557fceb5ecb7cfc58e",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "lemma-3-1-9",
+      "title": "Lemma 3.1.9",
+      "kind": "lemma",
+      "level": 2,
+      "start": 880.435,
+      "duration": 13.989,
+      "source": "9f07022e7e94aa71e6de5d917d3a9bf113c3c010e26883961d7ae5014d6868b1",
+      "audio": "788489f04f738ff5107cc069e27d70df77d3d413ec2ebf1b18ceaf9ef5d36dfa",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-lemma-3-1-9",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 895.623,
+      "duration": 20.39,
+      "source": "d9ca047fca87a2b7efc11184ae4e5f9b6a41a4749a80f6114ae9330ca2157b56",
+      "audio": "0ab1967e35afaccdfc266badb085fbd984994328d9d45cfb495aafc6346f56bd",
+      "parent": null,
+      "proves": "lemma-3-1-9"
+    },
+    {
+      "id": "proposition-3-1-10",
+      "title": "Proposition 3.1.10",
+      "kind": "proposition",
+      "level": 2,
+      "start": 917.213,
+      "duration": 43.494,
+      "source": "1613128efd508c8e3f85681359d8fae253e273a01af72905c59134c725fbbef0",
+      "audio": "0e70bd127791df360eee35c503db44f4605774f3ba094735e2a731682c89393a",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-proposition-3-1-10",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 961.907,
+      "duration": 197.562,
+      "source": "d51ae3f6d0db8601759082bc5f8a09a482c35bdde4a7109e810648a24926bed6",
+      "audio": "a08269c0044935b220d2e14c8e472c8bb41ea145b0f6321087393ca657054135",
+      "parent": null,
+      "proves": "proposition-3-1-10"
+    },
+    {
+      "id": "prose-after-proof-proposition-3-1-10",
+      "title": "Taken together, these assertions describe several basic…",
+      "kind": "prose",
+      "level": 2,
+      "start": 1160.668,
+      "duration": 69.434,
+      "source": "4f31f605f145787e5b810176b788ba13a3e63bc0691c11e885ac0c127f768081",
+      "audio": "ad81a1011584102ff3b0fa9b293cd108a231ed37265f0edc850d278541636d32",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proposition-1-3-11",
+      "title": "Proposition 1.3.11",
+      "kind": "proposition",
+      "level": 2,
+      "start": 1231.303,
+      "duration": 10.924,
+      "source": "3378f06215805cd0bbfbf73e3faba2c20b02d1d9f6878b6cb58340a3f777b9ad",
+      "audio": "db46530dcfb0cbf3716bcab003928f1de4b9341eb9be6d6418101f6e847e2295",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "definition-1-3-12",
+      "title": "Definition 1.3.12",
+      "kind": "definition",
+      "level": 2,
+      "start": 1243.427,
+      "duration": 10.296,
+      "source": "46adb9e89b9330970c3d25e6cadf0ff974b3560ba3cd4b112e0c8bf6f75e781c",
+      "audio": "4e854958923fd90a8bdc327567f2316ef115fea9657c0bea55b45c0fc3cbf535",
+      "parent": null,
+      "proves": null
+    }
+  ],
+  "chapters": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "start": 0.0,
+      "end": 19.273
+    },
+    {
+      "id": "definition-3-1-1",
+      "title": "Definition 3.1.1",
+      "start": 19.273,
+      "end": 71.282
+    },
+    {
+      "id": "definition-3-1-2",
+      "title": "Definition 3.1.2",
+      "start": 71.282,
+      "end": 100.517
+    },
+    {
+      "id": "theorem-3-1-3",
+      "title": "Theorem 3.1.3",
+      "start": 100.517,
+      "end": 280.325
+    },
+    {
+      "id": "definition-3-1-4",
+      "title": "Definition 3.1.4",
+      "start": 280.325,
+      "end": 324.709
+    },
+    {
+      "id": "theorem-3-1-5",
+      "title": "Theorem 3.1.5",
+      "start": 324.709,
+      "end": 395.936
+    },
+    {
+      "id": "theorem-3-1-6",
+      "title": "Theorem 3.1.6",
+      "start": 395.936,
+      "end": 613.661
+    },
+    {
+      "id": "lemma-3-1-7",
+      "title": "Lemma 3.1.7",
+      "start": 613.661,
+      "end": 767.054
+    },
+    {
+      "id": "theorem-3-1-8",
+      "title": "Theorem 3.1.8",
+      "start": 767.054,
+      "end": 880.435
+    },
+    {
+      "id": "lemma-3-1-9",
+      "title": "Lemma 3.1.9",
+      "start": 880.435,
+      "end": 917.213
+    },
+    {
+      "id": "proposition-3-1-10",
+      "title": "Proposition 3.1.10",
+      "start": 917.213,
+      "end": 1231.303
+    },
+    {
+      "id": "proposition-1-3-11",
+      "title": "Proposition 1.3.11",
+      "start": 1231.303,
+      "end": 1243.427
+    },
+    {
+      "id": "definition-1-3-12",
+      "title": "Definition 1.3.12",
+      "start": 1243.427,
+      "end": 1253.723
+    }
+  ],
+  "transcript_url": "https://yeonsolkim.com/audio/mathematical-analysis/convergent-sequences.vtt"
+}

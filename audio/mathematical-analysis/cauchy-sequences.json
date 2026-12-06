@@ -1,0 +1,263 @@
+{
+  "url": "/mathematical-analysis/cauchy-sequences/",
+  "title": "3.3 Cauchy Sequences",
+  "lang": "en",
+  "guid": "https://yeonsolkim.com/2026/09/09/3.-Cauchy-Sequences.html",
+  "description": "Cauchy sequences and diameters, why convergent sequences are Cauchy, Cauchy sequences in compact spaces, the completeness of ℝᵏ, and complete metric spaces.",
+  "published_at": "2026-09-09T15:00:00+00:00",
+  "audio": "https://audio.yeonsolkim.com/o/6b7ad6a4d78ed564d02fced4f477740e9de5495e3ab0a33730efc5b8c411ecce.mp3",
+  "stable": "https://audio.yeonsolkim.com/mathematical-analysis/cauchy-sequences.mp3",
+  "chapters_url": "https://audio.yeonsolkim.com/mathematical-analysis/cauchy-sequences.chapters.json",
+  "duration": 556.389,
+  "bytes": 8903998,
+  "voice": "cedar",
+  "page_key": "6b7ad6a4d78ed564d02fced4f477740e9de5495e3ab0a33730efc5b8c411ecce",
+  "skeleton_hash": "d97e25d2823059cdef37908ad1640e51bcd6adba403952ae81d977101861eba5",
+  "generated": "2026-12-06",
+  "podcast": true,
+  "sections": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "kind": "introduction",
+      "level": 2,
+      "start": 0.0,
+      "duration": 31.698,
+      "source": "9279a843a803749dcec4eb667cca4878d9ef28ce07eeb05ae975f7bf79fa113a",
+      "audio": "1cd96ef3849803d0e63db82fae9df4ae880d2af05c7ec31c2b47016f210d0f2d",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "definition-3-3-1",
+      "title": "Definition 3.3.1",
+      "kind": "definition",
+      "level": 2,
+      "start": 32.898,
+      "duration": 20.896,
+      "source": "fbdb5bb49be1888ce7666204deb80b12f87104e594c889f658b6fcc9c7dd65c7",
+      "audio": "4649f72260a56017f3dc611189c29f305cce794602aee59ff4d9ef21af57989c",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "prose-after-definition-3-3-1",
+      "title": "The Cauchy condition can be viewed geometrically as…",
+      "kind": "prose",
+      "level": 2,
+      "start": 54.993,
+      "duration": 10.837,
+      "source": "db9409d6addc6a4def008bef2262bb9eb982179df69dfd429a5cf067c3074102",
+      "audio": "3e8db7cc46b083f84bada4e1c9b0e6c28220b5edb047e01e31fa5d35cbe47655",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "definition-3-3-2",
+      "title": "Definition 3.3.2",
+      "kind": "definition",
+      "level": 2,
+      "start": 67.031,
+      "duration": 15.926,
+      "source": "af861721788285ee0aabd92b95537149fdcaa0d871844db51d62b4ce7980e12e",
+      "audio": "c053632cdb3383321580b1d85ff3238008bd05001eb30735cbe065e487ca01e1",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-3-3-3",
+      "title": "Theorem 3.3.3",
+      "kind": "theorem",
+      "level": 2,
+      "start": 84.157,
+      "duration": 19.384,
+      "source": "ad4243a2fb43780c9c9181fba2a7db19cd11a222f0c710fc35cdb9c2b826abc6",
+      "audio": "afcbf469ae932c78f73661a2a3f705c2bd80d527483ca4c256682fb49516e832",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-3-3-3",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 104.741,
+      "duration": 71.248,
+      "source": "6b56e7c3d46e42beee9b9a196ebc420d578b2ea7fa7df757a1f428c5f4a8bcd0",
+      "audio": "1610709cc4c9ec851802c973ebbe89a50287453653f3e935a8d0c09e9307756c",
+      "parent": null,
+      "proves": "theorem-3-3-3"
+    },
+    {
+      "id": "prose-after-proof-theorem-3-3-3",
+      "title": "The preceding results focus on describing Cauchyness itself.",
+      "kind": "prose",
+      "level": 2,
+      "start": 177.189,
+      "duration": 23.804,
+      "source": "95fe75a021705d11b85bb36a440b3fa45210f0d84ce4601020c0dd0a5b167a99",
+      "audio": "b971dfbb8565e4568e442cae1cfd75358160ee369ec8a77868ee67d5e174d2bb",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "lemma-3-3-4",
+      "title": "Lemma 3.3.4",
+      "kind": "lemma",
+      "level": 2,
+      "start": 202.193,
+      "duration": 32.2,
+      "source": "a97cf4ed319b34007613dd4403382c7bc9425c648049b5cfac76b1a5083ae37a",
+      "audio": "d64faac04b25b35872690e255bf2843057888f65004010193ac0c61df112b3d1",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-lemma-3-3-4",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 235.593,
+      "duration": 84.153,
+      "source": "3cce40f33ca137f34eb5e844ab2eb7022db0968ec7aee29f7990af7bbb102456",
+      "audio": "c04931f9e2415282376bb1352d077cd159ddc8818bc0f1b10f333425f6ab39bd",
+      "parent": null,
+      "proves": "lemma-3-3-4"
+    },
+    {
+      "id": "theorem-3-3-5",
+      "title": "Theorem 3.3.5",
+      "kind": "theorem",
+      "level": 2,
+      "start": 320.946,
+      "duration": 19.4,
+      "source": "a659176e58f9dd1943bde4d36fa8545f0226c63ddac930977471516a42b7ae7c",
+      "audio": "f49acb37887ccbe9136326bc3c05350179589fa2548ce9300a950bd730e2a42d",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-3-3-5",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 341.546,
+      "duration": 100.94,
+      "source": "7e2026b21cc38301e0173bcdcf912f2a3b9d27fbc7d87d9d1120b3836cf0a2d6",
+      "audio": "4c2e58834f0ddb35ca43c0305bc1e6e02e7aa2088b7c4a0a5b92d3501e10d8c6",
+      "parent": null,
+      "proves": "theorem-3-3-5"
+    },
+    {
+      "id": "prose-after-proof-theorem-3-3-5",
+      "title": "A Euclidean space … is not compact, so Theorem 3.3.5 cannot…",
+      "kind": "prose",
+      "level": 2,
+      "start": 443.686,
+      "duration": 18.819,
+      "source": "1260087d57e1adec81c3c0e8cc0387056d88609ad9f2ddd1cc59704e26f81661",
+      "audio": "79de6d7fe82c464e1f506d6c65334e12d5bf17200cfbec0fddf9885ce9ad05fe",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "corollary-3-3-6",
+      "title": "Corollary 3.3.6",
+      "kind": "corollary",
+      "level": 2,
+      "start": 463.705,
+      "duration": 12.097,
+      "source": "6c1166b76a0534dcc01d84c0c875199342dc366e67bc97921d6ee7fb8fa08a91",
+      "audio": "e703bf5987b97262b356fe760bfe64c0a007301fd8e0127ae191b634fe23f683",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-corollary-3-3-6",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 477.001,
+      "duration": 38.477,
+      "source": "28315fdd24673d634ddd6014eb9fc82d2e3bac1b011ba13d5564c380088ad115",
+      "audio": "dda12cdfc83ebb4d93ab4b793e87119cd5207c5a71bc89b9dc21f21e9f6f87f6",
+      "parent": null,
+      "proves": "corollary-3-3-6"
+    },
+    {
+      "id": "prose-after-proof-corollary-3-3-6",
+      "title": "The argument in … reveals a distinction that is more…",
+      "kind": "prose",
+      "level": 2,
+      "start": 516.678,
+      "duration": 29.024,
+      "source": "d989ab9e981e0d589735bbf3066379e91ae7b299e8333ec43544157a94a1b9a9",
+      "audio": "d44539d51da953b7aa8fc1f7414fc7c92b34b6cbea8b891cac9beaa014972186",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "definition-3-3-7",
+      "title": "Definition 3.3.7",
+      "kind": "definition",
+      "level": 2,
+      "start": 546.902,
+      "duration": 9.487,
+      "source": "26b1f23413b9a22cb98eda2d1e418585e17ca2ab3433412f9401d9585a1a2097",
+      "audio": "7b0bcc2e9e2d94194027cc6e41c0dc984851a4212894409f6499d7eb6afa83ba",
+      "parent": null,
+      "proves": null
+    }
+  ],
+  "chapters": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "start": 0.0,
+      "end": 32.898
+    },
+    {
+      "id": "definition-3-3-1",
+      "title": "Definition 3.3.1",
+      "start": 32.898,
+      "end": 67.031
+    },
+    {
+      "id": "definition-3-3-2",
+      "title": "Definition 3.3.2",
+      "start": 67.031,
+      "end": 84.157
+    },
+    {
+      "id": "theorem-3-3-3",
+      "title": "Theorem 3.3.3",
+      "start": 84.157,
+      "end": 202.193
+    },
+    {
+      "id": "lemma-3-3-4",
+      "title": "Lemma 3.3.4",
+      "start": 202.193,
+      "end": 320.946
+    },
+    {
+      "id": "theorem-3-3-5",
+      "title": "Theorem 3.3.5",
+      "start": 320.946,
+      "end": 463.705
+    },
+    {
+      "id": "corollary-3-3-6",
+      "title": "Corollary 3.3.6",
+      "start": 463.705,
+      "end": 546.902
+    },
+    {
+      "id": "definition-3-3-7",
+      "title": "Definition 3.3.7",
+      "start": 546.902,
+      "end": 556.389
+    }
+  ],
+  "transcript_url": "https://yeonsolkim.com/audio/mathematical-analysis/cauchy-sequences.vtt"
+}

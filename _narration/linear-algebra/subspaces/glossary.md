@@ -1,31 +1,27 @@
 ---
-document: 1.2 Subspaces
-url: /2026/06/18/2.-Subspaces.html
-source: b7fe52bcf3c3bdb952c876ed8b8fc559c83bf8867e711018e653bb8f18a85dcf
-prompt: lecture-v4
+document: 2.2 Subspaces
+url: /linear-algebra/subspaces/
+source: 0f1849fcd6328cef9bb60f8836f6bf061d16eef61324144fc08298538d598579
+prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-10-10
-body: 70e35b9724ed7128beedf89f6e443d79ae98ffc34eaf9f77a2bc640315699ec0
+generated: 2026-12-06
+body: d892a718d5d8ca8b3efbd15de948dfc1cf2bb8decfcf250671d64e24d3b08cfb
 ---
 
-0_V — zero vector of V (in \{0_V\}, read “the set containing the zero vector of V”)
-0_W — zero vector of W (used in the proof of Theorem 1.2.2)
-\mathbf 0 — zero (zero polynomial or zero function, according to context)
-O — zero matrix (used for the zero matrix, not the scalar zero)
-A^{\!\top} — A transpose (transpose of A; the spacing command is silent)
+0_V — zero V (the zero vector of V)
+\{0_V\} — the zero subspace (the singleton containing zero V)
+0_W — zero W (the zero vector of W)
+A^{\!\top} — A transpose (transpose of A)
 \operatorname{Mat}_{n\times n}(F) — n by n matrices over F
-{F}[x] — F bracket x (polynomial ring over F)
-{F}_n[x] — F n bracket x (polynomials over F of degree at most n)
-\text{deg}(P) — degree of P
-C(\mathbb R,\mathbb R) — C of R to R (continuous real-valued functions on the real numbers; distinguish from the collection C)
-{\mathbb R}^{\mathbb R} — R to the R (all functions from the real numbers to the real numbers)
-\operatorname{tr}(A) — the trace of A (in the denoted-by sentence, say “t r of A”)
-\mathcal C — C (a Moore collection; say “the collection C” where C(\mathbb R,\mathbb R) could be meant)
-\{W_i\}_{i\in I} — the family W i (family of subspaces indexed by I)
-W_1+W_2 — the sum of W one and W two (subspace sum)
-W_1\oplus W_2 — W one direct sum W two
-v+W — v plus W (a coset of W; say “the coset v plus W” where ordinary vector addition could be meant)
-V/W — V modulo W (the quotient space of V modulo W)
-(-v)+W — minus v plus W (the additive inverse coset of v+W)
-L_b — L b (the line at height b; say “the line L b” when helpful)
-L_0 — L zero (the zero coset in Example 1.2.19)
+O — O (the zero matrix; say “zero matrix O” where it could be confused with zero)
+{F}[x] — F of x (polynomial ring over F)
+{F}_n[x] — F n of x (polynomials over F of degree at most n)
+\mathbf 0 — zero (the zero polynomial in F of x)
+\text{deg} — degree
+C(\mathbb R,\mathbb R) — C R R (continuous real-valued functions on R)
+{\mathbb R}^{\mathbb R} — R to the R (all functions from R to R)
+\mathbf {0} — zero (the zero function)
+\operatorname{tr}(A) — trace of A
+\mathcal C — C (a collection of subsets; say “the collection C” if needed)
+\{W_i\}_{i\in I} — the W i, indexed by i in I (a family of subspaces)
+U+W — U plus W (the sum of subspaces U and W)

@@ -1,0 +1,161 @@
+{
+  "url": "/mathematical-analysis/perfect-sets/",
+  "title": "2.3 Perfect Sets",
+  "lang": "en",
+  "guid": "https://yeonsolkim.com/2026/08/05/3.-Perfect-Sets.html",
+  "description": "Isolated points and perfect sets, why every nonempty perfect subset of ℝᵏ is uncountable, and the Cantor set as a perfect, uncountable set.",
+  "published_at": "2026-08-05T15:00:00+00:00",
+  "audio": "https://audio.yeonsolkim.com/o/ae9bf0103c637b36bf003c0fef07cb0ffd04ad33a6ab03b61586ce6821b2cada.mp3",
+  "stable": "https://audio.yeonsolkim.com/mathematical-analysis/perfect-sets.mp3",
+  "chapters_url": "https://audio.yeonsolkim.com/mathematical-analysis/perfect-sets.chapters.json",
+  "duration": 382.372,
+  "bytes": 6119382,
+  "voice": "cedar",
+  "page_key": "ae9bf0103c637b36bf003c0fef07cb0ffd04ad33a6ab03b61586ce6821b2cada",
+  "skeleton_hash": "2cacb44ec9ccb276fbef3200ceaa1ed98b00f0be058b634549f4dedde5f4ba4d",
+  "generated": "2026-12-06",
+  "podcast": true,
+  "sections": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "kind": "introduction",
+      "level": 2,
+      "start": 0.0,
+      "duration": 26.109,
+      "source": "69b4b32b70a032570030c9f467b4afb20a477c54a22668a6b53c71d1950814a3",
+      "audio": "ead6775d0fb288c8a5f5af15ce0a1fcf206e7b4da88d8d077a9e3aea3b2e15b4",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "definition-2-3-1",
+      "title": "Definition 2.3.1",
+      "kind": "definition",
+      "level": 2,
+      "start": 27.309,
+      "duration": 34.477,
+      "source": "ffdfc041948527e8bdadf769a63d72a0a0b318ebf422cd5c6df20de908d63aa9",
+      "audio": "ea896cff2ca5fa38dd58f3e8c77d3245a4498e1a9f89fb9c12eaa9780a2d2af3",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "remark-2-3-2",
+      "title": "Remark 2.3.2",
+      "kind": "remark",
+      "level": 2,
+      "start": 62.986,
+      "duration": 39.549,
+      "source": "d840644888290d8447db02b6d571413960eccad5857466dc4d903a41a4054045",
+      "audio": "ee53bf975816292ad07934dc3b67cde651b1ce85737b678f469e1d04588ef24c",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "prose-after-remark-2-3-2",
+      "title": "This example of … also shows that having no isolated points…",
+      "kind": "prose",
+      "level": 2,
+      "start": 103.735,
+      "duration": 18.594,
+      "source": "190ddd1bb88eaf2ef1c6803ec05e17d187bdfbe047ce7e5942a108dc03eea814",
+      "audio": "4efb7931aa61b20cba41da3c25a00690a10d2a4d15c90f24feffe853359c5dbf",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-2-3-3",
+      "title": "Theorem 2.3.3",
+      "kind": "theorem",
+      "level": 2,
+      "start": 123.529,
+      "duration": 6.25,
+      "source": "1eda1ff1a5e44d5953d7097f6687cffa52cc867a5b9bde6068471bcfb1bb347b",
+      "audio": "ef0889d7f85205f91a371f1653cdddb1e7c3a933793e30d90955839e026944b8",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-2-3-3",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 130.979,
+      "duration": 106.873,
+      "source": "3023ec2d09a39544248539f188ac66a4e37c6555b079771b0f3daa68b9cf5b79",
+      "audio": "2b4a957bb5574839ce66047ac2b0ed90e4b546ee2916729adab027b8a5b9c751",
+      "parent": null,
+      "proves": "theorem-2-3-3"
+    },
+    {
+      "id": "prose-after-proof-theorem-2-3-3",
+      "title": "The theorem gives a strong conclusion from perfectness, but…",
+      "kind": "prose",
+      "level": 2,
+      "start": 239.052,
+      "duration": 13.39,
+      "source": "4f91793c6fb165e354b2da1fb0edc39427d82ce3f4ebd035da97d9136c7105a5",
+      "audio": "056e29b965170270bba7ff64bea652ae276ea46701f17e8de027c1ce43c70303",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "definition-2-3-4",
+      "title": "Definition 2.3.4 (Cantor set)",
+      "kind": "definition",
+      "level": 2,
+      "start": 253.642,
+      "duration": 54.04,
+      "source": "89e81d2703328611c82c12a9ba0f23d1d2c3668c8800218bc3fd7acc0afc1fff",
+      "audio": "a4cd98b354ac4e0c00fb7af3df2d3eab2757dbd292a74abe36b85a555d21d77c",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "prose-after-definition-2-3-4",
+      "title": "At every finite stage it becomes increasingly fragmented,…",
+      "kind": "prose",
+      "level": 2,
+      "start": 308.881,
+      "duration": 73.491,
+      "source": "6ca840db6bc96164576a45d5c499fca530ec2e98be21a4ede93c6ef76bfb68c1",
+      "audio": "11e4054164c17629bc0850d541429dcecdee84baf5a24a2cd0f03d8b86ce9975",
+      "parent": null,
+      "proves": null
+    }
+  ],
+  "chapters": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "start": 0.0,
+      "end": 27.309
+    },
+    {
+      "id": "definition-2-3-1",
+      "title": "Definition 2.3.1",
+      "start": 27.309,
+      "end": 62.986
+    },
+    {
+      "id": "remark-2-3-2",
+      "title": "Remark 2.3.2",
+      "start": 62.986,
+      "end": 123.529
+    },
+    {
+      "id": "theorem-2-3-3",
+      "title": "Theorem 2.3.3",
+      "start": 123.529,
+      "end": 253.642
+    },
+    {
+      "id": "definition-2-3-4",
+      "title": "Definition 2.3.4 (Cantor set)",
+      "start": 253.642,
+      "end": 382.372
+    }
+  ],
+  "transcript_url": "https://yeonsolkim.com/audio/mathematical-analysis/perfect-sets.vtt"
+}

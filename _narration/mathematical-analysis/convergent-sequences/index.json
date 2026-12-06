@@ -1,25 +1,25 @@
 {
-  "url": "/introduction-to-analysis/convergent-sequences/",
+  "url": "/mathematical-analysis/convergent-sequences/",
   "title": "3.1 Convergent Sequences",
   "lang": "en",
-  "hash": "7fc8ab215480d43f2a98e29663dad710823a42d5b405013b93faeecae289973c",
+  "hash": "6cbee558f40f94f747006245d752c9e84106fd039aaa17cb84769dd2e3cd8d81",
   "skeleton": 4,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-11-15",
+  "updated": "2026-12-06",
   "sections": [
     {
       "id": "introduction",
       "title": "Introduction",
       "kind": "introduction",
       "level": 2,
-      "source": "422670d9fb31bdef704abe991cfafd0e01ef30f3857df5f5537f5ffcf0778f66",
+      "source": "69694a6829d989520d69932a216604a7745eb09474992840dc76e968fc0de069",
       "skip": null,
       "file": "introduction.md",
       "current": true,
       "edited": false,
-      "words": 59,
-      "math": 4
+      "words": 56,
+      "math": 3
     },
     {
       "id": "definition-3-1-1",
@@ -133,7 +133,7 @@
       "source": "a2e03bbbcf63c6bbe4ef3cd14bf22daf80a9542abaa6ac2b4a35e3bdc6ede84b",
       "skip": null,
       "file": "proof-theorem-3-1-5.md",
-      "current": false,
+      "current": true,
       "edited": false,
       "words": 102,
       "math": 11
@@ -156,12 +156,12 @@
       "title": "Theorem 3.1.6",
       "kind": "theorem",
       "level": 2,
-      "source": "c3c57f19e8656ee035faaee874577ac8970bb946774bad586034db6a1deb560b",
+      "source": "1d6702552ed9a609bd3c2bed0662a44ce515cf2fc497fa58edeefbb84536818a",
       "skip": null,
       "file": "theorem-3-1-6.md",
       "current": true,
       "edited": false,
-      "words": 110,
+      "words": 108,
       "math": 12
     },
     {
@@ -295,43 +295,69 @@
       "math": 6
     },
     {
-      "id": "theorem-3-1-10",
-      "title": "Theorem 3.1.10",
-      "kind": "theorem",
+      "id": "proposition-3-1-10",
+      "title": "Proposition 3.1.10",
+      "kind": "proposition",
       "level": 2,
-      "source": "c17c7f78939ca2eb145efca066cbc6c350581b813a25076168e8acec768beb54",
+      "source": "1613128efd508c8e3f85681359d8fae253e273a01af72905c59134c725fbbef0",
       "skip": null,
-      "file": "theorem-3-1-10.md",
+      "file": "proposition-3-1-10.md",
       "current": true,
       "edited": false,
-      "words": 79,
+      "words": 78,
       "math": 10
     },
     {
-      "id": "proof-theorem-3-1-10",
+      "id": "proof-proposition-3-1-10",
       "title": "Proof",
       "kind": "proof",
       "level": 2,
-      "source": "591e6a4064f37b4a81f48a00570b51828c66dcb61f894a5b9f1ceee0533146e4",
+      "source": "d51ae3f6d0db8601759082bc5f8a09a482c35bdde4a7109e810648a24926bed6",
       "skip": null,
-      "file": "proof-theorem-3-1-10.md",
+      "file": "proof-proposition-3-1-10.md",
       "current": true,
       "edited": false,
       "words": 412,
       "math": 42
     },
     {
-      "id": "prose-after-proof-theorem-3-1-10",
+      "id": "prose-after-proof-proposition-3-1-10",
       "title": "Taken together, these assertions describe several basic…",
       "kind": "prose",
       "level": 2,
-      "source": "b6627df850b7c141e1bd9deeaed10814129642906eaf14f770b24cc50d43a5d3",
+      "source": "4f31f605f145787e5b810176b788ba13a3e63bc0691c11e885ac0c127f768081",
       "skip": null,
-      "file": "prose-after-proof-theorem-3-1-10.md",
+      "file": "prose-after-proof-proposition-3-1-10.md",
       "current": true,
       "edited": false,
       "words": 259,
       "math": 18
+    },
+    {
+      "id": "proposition-1-3-11",
+      "title": "Proposition 1.3.11",
+      "kind": "proposition",
+      "level": 2,
+      "source": "3378f06215805cd0bbfbf73e3faba2c20b02d1d9f6878b6cb58340a3f777b9ad",
+      "skip": null,
+      "file": "proposition-1-3-11.md",
+      "current": true,
+      "edited": false,
+      "words": 22,
+      "math": 2
+    },
+    {
+      "id": "definition-1-3-12",
+      "title": "Definition 1.3.12",
+      "kind": "definition",
+      "level": 2,
+      "source": "46adb9e89b9330970c3d25e6cadf0ff974b3560ba3cd4b112e0c8bf6f75e781c",
+      "skip": null,
+      "file": "definition-1-3-12.md",
+      "current": true,
+      "edited": false,
+      "words": 24,
+      "math": 2
     }
   ]
 }

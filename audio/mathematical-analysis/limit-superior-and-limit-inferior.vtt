@@ -1,0 +1,357 @@
+WEBVTT
+
+NOTE page 07de99b38743452e8716e52fda02d1a63c34c831931c3cf6949084444f9f4bef, transcript v1
+
+00:00:00.000 --> 00:00:03.500
+3.4 Limit Superior and Limit Inferior.
+
+00:00:04.100 --> 00:00:10.108
+We first extend the notion of convergence by allowing the values plus infinity and minus infinity.
+
+00:00:10.108 --> 00:00:14.643
+We then associate with each tail of a sequence its supremum and infimum.
+
+00:00:14.643 --> 00:00:20.821
+The limiting behavior of these tail bounds leads to the notions of limit superior and limit inferior.
+
+00:00:20.821 --> 00:00:26.999
+Throughout this section, all suprema and infima are understood to be taken in the extended real line.
+
+00:00:28.199 --> 00:00:29.684
+Definition 3.4.1.
+
+00:00:29.684 --> 00:00:31.764
+Let x n be a sequence in R.
+
+00:00:31.764 --> 00:00:47.866
+If for every y in R there is n naught in the positive integers such that n is greater than or equal to n naught, implies x n is greater than or equal to y, then we write x n tends to plus infinity, or the limit as n tends to infinity of x n, equals plus infinity.
+
+00:00:47.866 --> 00:01:04.562
+Similarly, if for every y in R there is n naught in the positive integers such that n is greater than or equal to n naught, implies x n is less than or equal to y, then we write x n tends to minus infinity, or the limit as n tends to infinity of x n, equals minus infinity.
+
+00:01:04.562 --> 00:01:18.525
+A number x in the extended real line is called the extended limit of the sequence x n if x n tends to x, and is called an extended subsequential limit of the sequence x n if x sub n k tends to x, for some subsequence x sub n k.
+
+00:01:19.725 --> 00:01:21.418
+Definition 3.4.2.
+
+00:01:21.418 --> 00:01:23.787
+Let x n be a sequence in R.
+
+00:01:23.787 --> 00:01:37.329
+For each k, define, s k equals the supremum of the set of x n such that n is greater than or equal to k, and t k equals the infimum of the set of x n such that n is greater than or equal to k.
+
+00:01:37.929 --> 00:01:55.066
+The limit superior and limit inferior of x n are defined, respectively, by the limit superior of x n, equals the infimum, over k greater than or equal to one, of s k, and the limit inferior of x n, equals the supremum, over k greater than or equal to one, of t k.
+
+00:01:56.266 --> 00:02:01.393
+The sequence s k is monotonically decreasing, while t k is monotonically increasing.
+
+00:02:01.393 --> 00:02:07.134
+Thus s k and t k form, respectively, upper and lower envelopes for the successive tails of x n.
+
+00:02:07.134 --> 00:02:12.484
+The limit superior and limit inferior record the eventual values of these two envelopes.
+
+00:02:12.484 --> 00:02:24.076
+The tail-based definition also has a subsequential interpretation: the limit superior and limit inferior are precisely the largest and smallest extended limits that can be obtained along subsequences.
+
+00:02:25.276 --> 00:02:26.598
+Theorem 3.4.3.
+
+00:02:26.598 --> 00:02:32.665
+Let x n be a sequence in R, and let A be the set of all extended subsequential limits of x n.
+
+00:02:32.665 --> 00:02:39.873
+Then the limit superior of x n, equals the maximum of A, and the limit inferior of x n, equals the minimum of A.
+
+00:02:41.073 --> 00:02:41.847
+Proof.
+
+00:02:41.847 --> 00:02:49.254
+Let s k equal the supremum of the set of x n such that n is greater than or equal to k, and L equal the limit superior of x n.
+
+00:02:49.254 --> 00:02:51.300
+First suppose L belongs to R.
+
+00:02:51.300 --> 00:02:55.445
+We show that no extended subsequential limit can be greater than L.
+
+00:02:55.445 --> 00:02:58.044
+Suppose x sub n j tends to y and fix k.
+
+00:02:58.044 --> 00:03:05.948
+Since n j tends to infinity, there is j zero such that j is greater than or equal to j zero, implies n j is greater than or equal to k.
+
+00:03:05.948 --> 00:03:09.431
+It follows that x sub n j is less than or equal to s k.
+
+00:03:09.431 --> 00:03:21.924
+If y belongs to R, then for any epsilon greater than zero, there is j zero prime such that j is greater than or equal to j zero prime, implies the absolute value of the quantity x sub n j minus y, is less than epsilon.
+
+00:03:21.924 --> 00:03:27.175
+Taking maximum of j zero and j zero prime, eventually y minus epsilon is less than s k.
+
+00:03:27.175 --> 00:03:37.015
+Since y and s k are the supremum and an upper bound for the set of y minus epsilon such that epsilon is greater than zero respectively, so y is less than or equal to s k.
+
+00:03:37.015 --> 00:03:47.905
+If y equals plus infinity, then for any N greater than zero, there exists j zero prime such that j is greater than or equal to j zero prime, implies x sub n j is greater than or equal to N.
+
+00:03:47.905 --> 00:03:56.086
+Taking maximum, eventually N is less than or equal to x sub n j, which is less than or equal to s k, which implies s k equals plus infinity.
+
+00:03:56.086 --> 00:03:58.573
+Hence y is less than or equal to s k.
+
+00:03:58.573 --> 00:04:03.327
+If y equals minus infinity, then automatically y is less than or equal to s k.
+
+00:04:03.327 --> 00:04:06.534
+Thus y is less than or equal to s k in every case.
+
+00:04:06.534 --> 00:04:13.775
+Since k was arbitrary, y is less than or equal to the infimum, over k greater than or equal to one, of s k, which equals L.
+
+00:04:13.775 --> 00:04:16.815
+Furthermore, L is itself a subsequential limit.
+
+00:04:16.815 --> 00:04:19.082
+Indeed, put n zero equal to zero.
+
+00:04:19.082 --> 00:04:30.193
+Since s k decreases to L, after n sub the quantity j minus one has been chosen, we can choose k j greater than n sub the quantity j minus one such that s sub k j is less than L plus one over j.
+
+00:04:30.193 --> 00:04:41.967
+Since s sub k j is the supremum for the set of x n such that n is greater than or equal to k j, there exists n j greater than or equal to k j such that x sub n j is greater than s sub k j minus one over j.
+
+00:04:41.967 --> 00:04:55.842
+Thus n j is greater than n sub the quantity j minus one, and L minus one over j, is less than or equal to s sub k j minus one over j, which is less than x sub n j, which is less than or equal to s sub k j, which is less than L plus one over j.
+
+00:04:56.442 --> 00:04:59.335
+Therefore, we obtain x sub n j tends to L.
+
+00:04:59.335 --> 00:05:05.295
+Hence L is an upper bound for A and L belongs to A, we conclude that L equals the maximum of A.
+
+00:05:05.295 --> 00:05:07.784
+We now consider the infinite cases.
+
+00:05:07.784 --> 00:05:15.190
+If L equals plus infinity, then the set of x n such that n is greater than or equal to k is unbounded above for every k.
+
+00:05:15.190 --> 00:05:18.836
+Choose n one such that x sub n one is greater than one.
+
+00:05:18.836 --> 00:05:28.442
+Having chosen n one through n sub the quantity j minus one, we can choose n j greater than n sub the quantity j minus one so that x sub n j is greater than j.
+
+00:05:28.442 --> 00:05:34.807
+It follows that x sub n j tends to plus infinity, which implies the maximum of A equals plus infinity.
+
+00:05:34.807 --> 00:05:37.122
+Hence L equals the maximum of A.
+
+00:05:37.122 --> 00:05:41.114
+If L equals minus infinity, then s k tends to minus infinity.
+
+00:05:41.114 --> 00:05:44.876
+Given y belongs to R, we have s k less than y eventually.
+
+00:05:44.876 --> 00:05:49.447
+It follows that x k is less than or equal to s k, which is less than y.
+
+00:05:49.447 --> 00:05:54.018
+Thus eventually x k is less than y, giving x k tends to minus infinity.
+
+00:05:54.018 --> 00:06:00.789
+Therefore, A equals the set whose only element is minus infinity, and the maximum of A equals minus infinity.
+
+00:06:00.789 --> 00:06:03.103
+Hence L equals the maximum of A.
+
+00:06:03.103 --> 00:06:06.922
+In the case of the limit inferior, the proof is analogous.
+
+00:06:06.922 --> 00:06:08.832
+This completes the proof.
+
+00:06:10.031 --> 00:06:11.338
+Example 3.4.4.
+
+00:06:11.338 --> 00:06:18.287
+Let x n be a sequence in R such that the set of x n for n greater than or equal to one, equals the rationals.
+
+00:06:18.287 --> 00:06:19.950
+Let y in R be given.
+
+00:06:19.950 --> 00:06:28.918
+Suppose that n one, n two, and so on, up to n sub k minus one have been chosen, with n one less than n two, and so on, up to n sub k minus one.
+
+00:06:28.918 --> 00:06:49.884
+Since the set consisting of x one, and so on, up to x with subscript n sub k minus one, is finite and the open interval from y minus one over k to y plus one over k, has infinitely many rationals, there is a rational q which is not in the set consisting of x one, and so on, up to x with subscript n sub k minus one, but belongs to the interval.
+
+00:06:49.884 --> 00:06:59.149
+Since q appears in the sequence x n at least once, there exists n sub k greater than n sub k minus one such that x with subscript n sub k, equals q.
+
+00:06:59.149 --> 00:07:04.495
+In this way, we obtain a subsequence x with subscript n sub k that converges to y.
+
+00:07:04.495 --> 00:07:08.890
+Since y was arbitrary, every real number is a subsequential limit.
+
+00:07:08.890 --> 00:07:13.760
+Let A be the set of all extended subsequential limits of the sequence x n.
+
+00:07:13.760 --> 00:07:23.976
+Since the supremum of A, is greater than or equal to the supremum of R, by Theorem 3.4.3, the limit superior of x n, equals the supremum of A, equals plus infinity.
+
+00:07:24.577 --> 00:07:30.794
+Similarly, the limit inferior of x n, equals the infimum of A, equals minus infinity.
+
+00:07:31.994 --> 00:07:42.766
+While Theorem 3.4.3 describes the values attained along suitable subsequences, the tail formulation gives useful bounds for the entire sequence.
+
+00:07:43.966 --> 00:07:45.843
+Theorem 3.4.5.
+
+00:07:45.843 --> 00:07:50.365
+Let x n be a sequence in R and let y be in R.
+
+00:07:50.965 --> 00:07:51.792
+One.
+
+00:07:51.792 --> 00:07:58.065
+If y is greater than the limit superior of x n, then eventually x n is less than y.
+
+00:07:58.665 --> 00:07:59.482
+Two.
+
+00:07:59.482 --> 00:08:05.679
+If y is less than the limit inferior of x n, then eventually x n is greater than y.
+
+00:08:06.878 --> 00:08:07.726
+Proof.
+
+00:08:07.726 --> 00:08:08.452
+One.
+
+00:08:08.452 --> 00:08:12.387
+Let S be the set of every supremum s k for the k-th tail.
+
+00:08:12.387 --> 00:08:17.170
+Since y is greater than the infimum of S, y is not a lower bound for S.
+
+00:08:17.170 --> 00:08:21.105
+So there exists k zero such that s k zero is less than y.
+
+00:08:21.105 --> 00:08:24.496
+Then y is an upper bound for the k zero-th tail.
+
+00:08:24.496 --> 00:08:31.882
+Since the sequence s k is monotonically decreasing, n greater than or equal to k zero, implies x n is less than y.
+
+00:08:31.882 --> 00:08:32.609
+Two.
+
+00:08:32.609 --> 00:08:36.483
+Let T be the set of every infimum t k for the k-th tail.
+
+00:08:36.483 --> 00:08:41.206
+Since y is less than the supremum of T, y is not an upper bound for T.
+
+00:08:41.206 --> 00:08:45.322
+So there exists k zero such that t k zero is greater than y.
+
+00:08:45.322 --> 00:08:48.652
+Then y is a lower bound for the k zero-th tail.
+
+00:08:48.652 --> 00:08:56.220
+Since the sequence t k is monotonically increasing, n greater than or equal to k zero, implies x n is greater than y.
+
+00:08:56.220 --> 00:08:58.218
+This completes the proof.
+
+00:08:59.418 --> 00:09:09.707
+In particular, if the limit superior and limit inferior, coincide at a finite value, these eventual bounds squeeze every sufficiently late term toward that value.
+
+00:09:10.907 --> 00:09:12.666
+Theorem 3.4.6.
+
+00:09:12.666 --> 00:09:17.225
+Let x n be a sequence in R and let x belong to R.
+
+00:09:17.225 --> 00:09:27.142
+Then x n converges to x, if and only if the limit superior of x n, equals the limit inferior of x n, which equals x.
+
+00:09:28.342 --> 00:09:29.243
+Proof.
+
+00:09:29.243 --> 00:09:33.686
+Let A be the set of all extended subsequential limits of x n.
+
+00:09:33.686 --> 00:09:38.514
+If x n converges to x, then every subsequential limit of x n, is x.
+
+00:09:38.514 --> 00:09:45.274
+Hence A equals the set containing x, so that the maximum of A, equals the minimum of A, equals x.
+
+00:09:45.274 --> 00:09:51.133
+Suppose, conversely, that the limit superior and limit inferior of x n, are both x.
+
+00:09:51.133 --> 00:10:00.468
+Then for any epsilon greater than zero, eventually x minus epsilon is less than x n, which is less than x plus epsilon, by Theorem 3.4.5.
+
+00:10:00.468 --> 00:10:05.168
+That is, the absolute value of x n minus x, is less than epsilon.
+
+00:10:05.168 --> 00:10:07.292
+Hence x n converges to x.
+
+00:10:07.292 --> 00:10:09.417
+This completes the proof.
+
+00:10:10.617 --> 00:10:20.278
+Finally, because tail suprema and tail infima preserve order, the limit superior and limit inferior are also compatible with eventual inequalities between sequences.
+
+00:10:21.478 --> 00:10:22.799
+Theorem 3.4.7.
+
+00:10:22.799 --> 00:10:25.321
+Let x n and y n be sequences in R.
+
+00:10:25.321 --> 00:10:35.230
+If x n is less than or equal to y n, eventually, then the following hold: One: the limit superior of x n, is less than or equal to the limit superior of y n.
+
+00:10:35.230 --> 00:10:40.695
+Two: the limit inferior of x n, is less than or equal to the limit inferior of y n.
+
+00:10:41.895 --> 00:10:42.808
+Proof.
+
+00:10:42.808 --> 00:10:48.743
+Suppose, n is greater than or equal to N, implies x n is less than or equal to y n.
+
+00:10:48.743 --> 00:11:00.940
+Let k be greater than or equal to N, and let s k equal the supremum of the k-th tail and s k prime equal the supremum of the set of y n, such that n is greater than or equal to k.
+
+00:11:00.940 --> 00:11:09.027
+If n is greater than or equal to k, then x n is less than or equal to y n, which is less than or equal to s k prime.
+
+00:11:09.027 --> 00:11:15.745
+Hence s k prime is an upper bound for the k-th tail, so s k is less than or equal to s k prime.
+
+00:11:16.345 --> 00:11:25.547
+It follows that, the infimum, over k greater than or equal to N, of s k, is less than or equal to s k, which is less than or equal to s k prime.
+
+00:11:25.547 --> 00:11:43.770
+Hence the infimum, over k greater than or equal to N, of s k, is a lower bound for the set of s k prime, such that k is greater than or equal to N, so the infimum, over k greater than or equal to N, of s k, is less than or equal to the infimum, over k greater than or equal to N, of s k prime.
+
+00:11:43.770 --> 00:11:58.965
+By Definition 3.4.2, the limit superior of x n, equals the infimum, over k greater than or equal to N, of s k, which is less than or equal to the infimum, over k greater than or equal to N, of s k prime, which equals the limit superior of y n.
+
+00:11:59.566 --> 00:12:02.383
+The proof of two is analogous to one.
+
+00:12:02.383 --> 00:12:04.449
+This completes the proof.

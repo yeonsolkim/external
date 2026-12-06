@@ -1,0 +1,263 @@
+{
+  "url": "/mathematical-analysis/limit-superior-and-limit-inferior/",
+  "title": "3.4 Limit Superior and Limit Inferior",
+  "lang": "en",
+  "guid": "https://yeonsolkim.com/2026/09/12/4.-Limit-Superior-and-Limit-Inferior.html",
+  "description": "Divergence to ±∞, the limit superior and limit inferior of a real sequence from its tails and its subsequential limits, and how they decide convergence.",
+  "published_at": "2026-09-12T15:00:00+00:00",
+  "audio": "https://audio.yeonsolkim.com/o/07de99b38743452e8716e52fda02d1a63c34c831931c3cf6949084444f9f4bef.mp3",
+  "stable": "https://audio.yeonsolkim.com/mathematical-analysis/limit-superior-and-limit-inferior.mp3",
+  "chapters_url": "https://audio.yeonsolkim.com/mathematical-analysis/limit-superior-and-limit-inferior.chapters.json",
+  "duration": 724.448,
+  "bytes": 11592744,
+  "voice": "cedar",
+  "page_key": "07de99b38743452e8716e52fda02d1a63c34c831931c3cf6949084444f9f4bef",
+  "skeleton_hash": "a92286c763c29785d1b71c7de5a890887f4f4c4eb6787a2fc2b82af968076121",
+  "generated": "2026-12-06",
+  "podcast": true,
+  "sections": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "kind": "introduction",
+      "level": 2,
+      "start": 0.0,
+      "duration": 26.999,
+      "source": "2f76dcafed6e2192a270b656f32c3a654c3d91de338ad89e42d60148fea4c980",
+      "audio": "cca38d6824e898b266c22afec64b049926e7cffb5e5df6934006c6c296437034",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "definition-3-4-1",
+      "title": "Definition 3.4.1",
+      "kind": "definition",
+      "level": 2,
+      "start": 28.199,
+      "duration": 50.326,
+      "source": "01da107ec0b0bcc9730394b4e6dbfb5015c03dc6845ed6d99220af22a5f111a8",
+      "audio": "8f24a89caeb49b19b033534d51109382bbff2b2abaff6876597a39fb98055970",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "definition-3-4-2",
+      "title": "Definition 3.4.2",
+      "kind": "definition",
+      "level": 2,
+      "start": 79.725,
+      "duration": 35.341,
+      "source": "95a0d5c59c947dfe4a1467a5b669108aa6a7414bb5c72fd2f1bcef7334902a80",
+      "audio": "ef40387d92864ff93fc2b5b41318e5349a3741fc4429c80f415a2d471e42de21",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "prose-after-definition-3-4-2",
+      "title": "The sequence … is monotonically decreasing, while … is…",
+      "kind": "prose",
+      "level": 2,
+      "start": 116.266,
+      "duration": 27.81,
+      "source": "7d8d0a65739be8ea26bfd6ba63e4214ac4c373e3ad8086e2490060039fcf7079",
+      "audio": "540101647c5d108c2997f0cfc9718874a739911d57eb4488a3874dfe49562525",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-3-4-3",
+      "title": "Theorem 3.4.3",
+      "kind": "theorem",
+      "level": 2,
+      "start": 145.276,
+      "duration": 14.597,
+      "source": "4fcd2111eb19e56f96d1ae524cc76cf237057875a68fb4532015bd5c4903faac",
+      "audio": "cc23403003d580530a8e754c471d8f9dfa1ba9c3fdfbfcc433f9e97125c647ad",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-3-4-3",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 161.073,
+      "duration": 207.758,
+      "source": "d200489f8df76f09749c629bc641e9c16a8d578acdd1710bdf0990fb0d6f38c7",
+      "audio": "730a16bd9d56168c2a3c7e9eb7c17dc2e85bb35601da691046d3bc3b099390de",
+      "parent": null,
+      "proves": "theorem-3-4-3"
+    },
+    {
+      "id": "example-3-4-4",
+      "title": "Example 3.4.4",
+      "kind": "example",
+      "level": 2,
+      "start": 370.031,
+      "duration": 80.762,
+      "source": "643a6e59fe6999f1b17c4b29015dff95066c7259ae8a048d73d053b5e3bf7cb5",
+      "audio": "2e74229bab30469ca1791e6cea4f5afba6c8ba8934971e63d8593b961dd8a72f",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "prose-after-example-3-4-4",
+      "title": "While Theorem 3.4.3 describes the values attained along…",
+      "kind": "prose",
+      "level": 2,
+      "start": 451.994,
+      "duration": 10.772,
+      "source": "3ad3549ed6b52f8c17df17f721fdff1260e4ad7bbae1012dfc9ac75f354c0e0b",
+      "audio": "f3e8b65aab3b174ae9322fad9615e6e1e51fa86325ba7d45cbeccc740e889d34",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-3-4-5",
+      "title": "Theorem 3.4.5",
+      "kind": "theorem",
+      "level": 2,
+      "start": 463.966,
+      "duration": 21.713,
+      "source": "d103f27ede1744cf168d51f1a3131bf0cd2a05921c9b4920277923ca028ec205",
+      "audio": "646f77bfc9b5d7f39f9ff9ce44eee68ccce46d02913089bd59586c9cef20b36e",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-3-4-5",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 486.878,
+      "duration": 51.34,
+      "source": "711092f3f06991fbc91c736adf826736a02a28d59971e7722d0640709d2430d2",
+      "audio": "c48905bdd0e205c7783255d9d2972813db82b00276fd7d9a63038a26a92ad8c0",
+      "parent": null,
+      "proves": "theorem-3-4-5"
+    },
+    {
+      "id": "prose-after-proof-theorem-3-4-5",
+      "title": "In particular, if the limit superior and limit inferior…",
+      "kind": "prose",
+      "level": 2,
+      "start": 539.418,
+      "duration": 10.289,
+      "source": "9c54193ec125933c08b26b6fc12bba83dedf7d8e515daff4396b1150ced62adc",
+      "audio": "ab54c86dbb020b57fed862c8ae7cce606f162ff92ed111930257aba03c4868fe",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-3-4-6",
+      "title": "Theorem 3.4.6",
+      "kind": "theorem",
+      "level": 2,
+      "start": 550.907,
+      "duration": 16.235,
+      "source": "0e7e2f43bbb81bb45d958fc401acfb36a676dee8a9cb522d421d69d7c7f0582f",
+      "audio": "eb1f25c2fa19d8c71a853209361533cf402db4f97ab4cd371f6596ba6d94ac6a",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-3-4-6",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 568.342,
+      "duration": 41.075,
+      "source": "ca6ab2c169517d2c7b143141052c3bfec3cab4c76dc40eef91b0436df5dd03fa",
+      "audio": "6da60905033f84910529ed2027699696dbffb423cbe6c4829e8d6fcb4776bd9b",
+      "parent": null,
+      "proves": "theorem-3-4-6"
+    },
+    {
+      "id": "prose-after-proof-theorem-3-4-6",
+      "title": "Finally, because tail suprema and tail infima preserve…",
+      "kind": "prose",
+      "level": 2,
+      "start": 610.617,
+      "duration": 9.661,
+      "source": "b8b2faae3ad8aba121517585d52bc41d65687dca41c77e3f417978e7845cdcf7",
+      "audio": "3979f9fe8681a0ca56a8df624216f2fbd8775d3020b22ffd05086b9c2d18633f",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-3-4-7",
+      "title": "Theorem 3.4.7",
+      "kind": "theorem",
+      "level": 2,
+      "start": 621.478,
+      "duration": 19.217,
+      "source": "73635c45155a049e265efaeb24d7bccab8bebacb863233d3df99419caec90127",
+      "audio": "2c2b14091eea0a58d3c7ffc7496b0898f0dcb0ec13c56d365ed0f745bb02192d",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-3-4-7",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 641.895,
+      "duration": 82.554,
+      "source": "eef5c18f6cf6223462af012eaae3c43e3041693f07d882af62dffc8cbf743bc7",
+      "audio": "32418f2ef890824172787a3bcfc267e1171bb2a5c05c92b3c81db0c1ef446bf5",
+      "parent": null,
+      "proves": "theorem-3-4-7"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "start": 0.0,
+      "end": 28.199
+    },
+    {
+      "id": "definition-3-4-1",
+      "title": "Definition 3.4.1",
+      "start": 28.199,
+      "end": 79.725
+    },
+    {
+      "id": "definition-3-4-2",
+      "title": "Definition 3.4.2",
+      "start": 79.725,
+      "end": 145.276
+    },
+    {
+      "id": "theorem-3-4-3",
+      "title": "Theorem 3.4.3",
+      "start": 145.276,
+      "end": 370.031
+    },
+    {
+      "id": "example-3-4-4",
+      "title": "Example 3.4.4",
+      "start": 370.031,
+      "end": 463.966
+    },
+    {
+      "id": "theorem-3-4-5",
+      "title": "Theorem 3.4.5",
+      "start": 463.966,
+      "end": 550.907
+    },
+    {
+      "id": "theorem-3-4-6",
+      "title": "Theorem 3.4.6",
+      "start": 550.907,
+      "end": 621.478
+    },
+    {
+      "id": "theorem-3-4-7",
+      "title": "Theorem 3.4.7",
+      "start": 621.478,
+      "end": 724.448
+    }
+  ],
+  "transcript_url": "https://yeonsolkim.com/audio/mathematical-analysis/limit-superior-and-limit-inferior.vtt"
+}

@@ -1,12 +1,12 @@
 {
-  "url": "/introduction-to-analysis/open-sets-and-closed-sets/",
+  "url": "/mathematical-analysis/open-sets-and-closed-sets/",
   "title": "2.1 Open Sets and Closed Sets",
   "lang": "en",
-  "hash": "68202971ff0c3cff9b424f94e509e1b2979246276e11e4a67a6df65264fb2154",
+  "hash": "de73a9e5c07b8e515fb4e0cfc24ba29b993cdc2804f741c4d7d5af43c2bef503",
   "skeleton": 4,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-11-15",
+  "updated": "2026-12-06",
   "sections": [
     {
       "id": "introduction",
@@ -26,12 +26,12 @@
       "title": "Definition 2.1.1",
       "kind": "definition",
       "level": 2,
-      "source": "e643df54de2d4f184b1c121a99dda0c0c7e3d2ff72cf09756c8fe76bbd8ddfe0",
+      "source": "993831ece913258030ce64f54f3c1537cd1c26772100656b417a298d7c8c9520",
       "skip": null,
       "file": "definition-2-1-1.md",
       "current": true,
       "edited": false,
-      "words": 101,
+      "words": 102,
       "math": 11
     },
     {

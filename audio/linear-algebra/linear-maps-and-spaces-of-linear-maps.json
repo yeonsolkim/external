@@ -1,0 +1,396 @@
+{
+  "url": "/linear-algebra/linear-maps-and-spaces-of-linear-maps/",
+  "title": "4.1 Linear Maps and Spaces of Linear Maps",
+  "lang": "en",
+  "guid": "https://yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps/",
+  "description": "We suppose that V and W are vector spaces over the same field F, and that τ is a map from V to W.",
+  "published_at": "2026-10-20T15:00:00+00:00",
+  "audio": "https://audio.yeonsolkim.com/o/d547af7247f7447a0f24ed2c0716989e770bd5115096296132abaa8ed4217ca5.mp3",
+  "stable": "https://audio.yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps.mp3",
+  "chapters_url": "https://audio.yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps.chapters.json",
+  "duration": 1034.822,
+  "bytes": 16559223,
+  "voice": "cedar",
+  "page_key": "d547af7247f7447a0f24ed2c0716989e770bd5115096296132abaa8ed4217ca5",
+  "skeleton_hash": "58bbb742878b94f6aa6699156e28eb46b0ca57e66506352f92098bda21442eb3",
+  "generated": "2026-12-06",
+  "podcast": true,
+  "sections": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "kind": "introduction",
+      "level": 2,
+      "start": 0.0,
+      "duration": 12.04,
+      "source": "a4aa520efb8e99338dc33f40c40d7b695ca7ee2d24216c20dea7dfe572722db2",
+      "audio": "cf714507234b1619b7860b75fcc25c91ad916bbf1d73a2d6545d6dd24ba771a4",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "definition-4-1-1",
+      "title": "Definition 4.1.1",
+      "kind": "definition",
+      "level": 2,
+      "start": 13.24,
+      "duration": 48.184,
+      "source": "a04251a3dbab96aec528e72fbfe9f12eb4fb5f0a66954c8808e5614e8c023b1a",
+      "audio": "5fd0f7917cbb3c80ff113c0966e423166385d5543b1bd007ee745d3502bb822e",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "prose-after-definition-4-1-1",
+      "title": "In real analysis, differentiation and integration provide…",
+      "kind": "prose",
+      "level": 2,
+      "start": 62.624,
+      "duration": 6.319,
+      "source": "03d34b0be7a02ecddb752236fa398c7ed03e5bdcb5792b4bf7c7dc68ed19f482",
+      "audio": "b97aa49169d57ae63bed624deef9ff8513cf7718a8c69468380e0732c0870dc7",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "example-4-1-2",
+      "title": "Example 4.1.2",
+      "kind": "example",
+      "level": 2,
+      "start": 70.143,
+      "duration": 50.543,
+      "source": "c20ac5e503b2ef9c0397ae8bcbb387fc42a1dc639ca51502b658bf6e2bdcf5b8",
+      "audio": "afba306f04f85cbb787804f5c9fb4dc4cdeb79643438b24bc643c100ac85c29c",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proposition-4-1-3",
+      "title": "Proposition 4.1.3",
+      "kind": "proposition",
+      "level": 2,
+      "start": 121.886,
+      "duration": 10.444,
+      "source": "038daacbb4f9a77dc9fb783a6b9f3b4b92246558e01fb9b75baee3b6b15b94c3",
+      "audio": "66c0b4486166d19839fc8435044510909e817aa86744ee8af14904da163a6684",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-proposition-4-1-3",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 133.529,
+      "duration": 133.536,
+      "source": "e943e8fda6961d9895a82e9979b620bececc8201a4830b09ce3c9bd184ff3d5e",
+      "audio": "7dd87696745fd069bc1ddb6029b76d7003f5241b71cf7bfcda3dca76f10f8e43",
+      "parent": null,
+      "proves": "proposition-4-1-3"
+    },
+    {
+      "id": "prose-after-proof-proposition-4-1-3",
+      "title": "We examine basic properties of linear maps, and then…",
+      "kind": "prose",
+      "level": 2,
+      "start": 268.266,
+      "duration": 10.855,
+      "source": "8d6ac62cbc8957aed46bfd042b240378f6c6390678b9d2144683b6a27deb4afc",
+      "audio": "9127a02235fbff29750f09132b80ffd5f6db24ece86d02410fcc41951fe2f171",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proposition-4-1-4",
+      "title": "Proposition 4.1.4",
+      "kind": "proposition",
+      "level": 2,
+      "start": 280.32,
+      "duration": 35.618,
+      "source": "0d9c419b2c587967f8816017f35c2145043a5f882bba5d42e4dad4420ce2902e",
+      "audio": "8a663f5f108231a765ca8da3b61c08f5b5958ca9baecfa360bfa08e98d6147c3",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-proposition-4-1-4",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 317.139,
+      "duration": 55.331,
+      "source": "41e25972129d0093635c0d3e2d74a3cfb8355f2d369b6c6e7e40569dc9701442",
+      "audio": "2ead12069ee05f050ffac2d73f64838073791178ec7613236a16b229fb7b95dd",
+      "parent": null,
+      "proves": "proposition-4-1-4"
+    },
+    {
+      "id": "theorem-4-1-5",
+      "title": "Theorem 4.1.5",
+      "kind": "theorem",
+      "level": 2,
+      "start": 373.67,
+      "duration": 23.782,
+      "source": "7e45721d984679bcd0cbf42a9e295594ffc3c1d4e9cd727bbc81b741c440a0be",
+      "audio": "5ddec312ef3d18eafa3fffcd0826e0dd2eddd7d33ee32566df9e7ff15195e40d",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-4-1-5",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 398.652,
+      "duration": 68.838,
+      "source": "0bb3fcc74bb5c71d71f40de36fee5f3880f0e04b656c8c2a94e402684de5afb6",
+      "audio": "79949d0f9ee95a7ffba7fa084bc07f5579f5be8d9d7c0620f4c6be59a66e2459",
+      "parent": null,
+      "proves": "theorem-4-1-5"
+    },
+    {
+      "id": "prose-after-proof-theorem-4-1-5",
+      "title": "Since subspaces are closed under addition and scalar…",
+      "kind": "prose",
+      "level": 2,
+      "start": 468.69,
+      "duration": 14.94,
+      "source": "3b5fcb1c4b59cec6a8407c17b5884bffe6bf266ad8ac5bddb46c1c00ad96716c",
+      "audio": "712545949363120d97e25cd5928e47c2099c6bf2da47a3c1f285a7dd48f88a4b",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "theorem-4-1-6",
+      "title": "Theorem 4.1.6",
+      "kind": "theorem",
+      "level": 2,
+      "start": 484.83,
+      "duration": 19.91,
+      "source": "9432f0cd462cc55eb311aa422788a358a3cb231dc27f204748ee9d3cd125017c",
+      "audio": "016457c2c8edac9498137b4a3b867724f899b85da09c16650fb3b91a43c893af",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-4-1-6",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 505.94,
+      "duration": 81.459,
+      "source": "9f91fd2506eb665392d771fedc8dfac52733d4185b91c72bb589f009f1751b7e",
+      "audio": "02ebe8d159840b52dd95b5f058f8aeb6962a5191d4e88a07510afcc2b4b6bab6",
+      "parent": null,
+      "proves": "theorem-4-1-6"
+    },
+    {
+      "id": "theorem-4-1-7",
+      "title": "Theorem 4.1.7",
+      "kind": "theorem",
+      "level": 2,
+      "start": 588.6,
+      "duration": 13.05,
+      "source": "d55fb906f9dda01218c681d1e1c641bac4c62d97535f6aa7c9689040162dad15",
+      "audio": "0c05107960c6ddb15890ee4198449e0b2f5569499a305ece6e3bf83890a85501",
+      "parent": null,
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-4-1-7",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 2,
+      "start": 602.85,
+      "duration": 138.793,
+      "source": "6da82f206d3e5f46940ce79b2cf03ff42744353bf40c57cd7e5cd0f1ac627f37",
+      "audio": "d4c1391065329f4bfa978160310db11e6770c0aea0a436445b7f0ac307debb69",
+      "parent": null,
+      "proves": "theorem-4-1-7"
+    },
+    {
+      "id": "par-spaces-of-linear-maps-and-endomorphism-algebras",
+      "title": "Spaces of linear maps and endomorphism algebras",
+      "kind": "paragraph",
+      "level": 2,
+      "start": 742.843,
+      "duration": 12.624,
+      "source": "dbeb6f7af247e3e7209d64af98cfffffe8289c1b6dcf04f37e24abd47d6f7738",
+      "audio": "c81b375a2e1af365993a8a3c4916ef1e69c7ae569b452e3e6a0de2b6efea90db",
+      "parent": null,
+      "proves": null,
+      "span": 291.978
+    },
+    {
+      "id": "theorem-4-1-8",
+      "title": "Theorem 4.1.8",
+      "kind": "theorem",
+      "level": 3,
+      "start": 756.667,
+      "duration": 10.7,
+      "source": "c845df347ff8f961503dc6bd94d8203322d4513fc2796608d98670412bd1c731",
+      "audio": "7db93a322ade93e6aad70b609ba46d0a42ab754cc05a52093db5cfa480c0d1d3",
+      "parent": "par-spaces-of-linear-maps-and-endomorphism-algebras",
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-4-1-8",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 3,
+      "start": 768.567,
+      "duration": 80.542,
+      "source": "e25b47f532e26b5c0fd2393d31f8bc301c336cd306d97a04ef645c965a573ef7",
+      "audio": "df6bad0ebeb9bbd46e4edeff5d12bf50f3d499c1e268caeb0b8cceea97c33040",
+      "parent": "par-spaces-of-linear-maps-and-endomorphism-algebras",
+      "proves": "theorem-4-1-8"
+    },
+    {
+      "id": "prose-after-proof-theorem-4-1-8",
+      "title": "Composition provides another way to combine linear maps,…",
+      "kind": "prose",
+      "level": 3,
+      "start": 850.309,
+      "duration": 8.109,
+      "source": "8aa638065e0c70d698ec1c16ec3d063491fc2af1ab0071c5fd588d276170fdfe",
+      "audio": "7831f3abaed01d36b1d23c463383a546453cb76ea7d165a2f8141a6944c51a57",
+      "parent": "par-spaces-of-linear-maps-and-endomorphism-algebras",
+      "proves": null
+    },
+    {
+      "id": "proposition-4-1-9",
+      "title": "Proposition 4.1.9",
+      "kind": "proposition",
+      "level": 3,
+      "start": 859.618,
+      "duration": 8.916,
+      "source": "2825d2f979b7378de2de9902b2e65a00dbd60c7cde31b7f4e1d6cdf4420035e9",
+      "audio": "172d3c66f10daf8d5300e60114266882973eadab5e1e661e6e525713a37c1259",
+      "parent": "par-spaces-of-linear-maps-and-endomorphism-algebras",
+      "proves": null
+    },
+    {
+      "id": "proof-proposition-4-1-9",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 3,
+      "start": 869.734,
+      "duration": 30.868,
+      "source": "d597fb4a960e881f82edf2b160bba8dcfb33fb667baf5500f9984d57826e11cd",
+      "audio": "4e30b564b91624cd86792fb716436da3a5580feb17bfdb07bd062d6b4bdd238a",
+      "parent": "par-spaces-of-linear-maps-and-endomorphism-algebras",
+      "proves": "proposition-4-1-9"
+    },
+    {
+      "id": "prose-after-proof-proposition-4-1-9",
+      "title": "When both the domain and codomain are …, composition…",
+      "kind": "prose",
+      "level": 3,
+      "start": 901.803,
+      "duration": 5.894,
+      "source": "0e5aff17cacfdc5c54cd49bf2dbfee0fde14bd6c32695893c7b0c6b2f95570da",
+      "audio": "97086bb877a8e0189d85586c6e34efc26ce314059e188a81c21ce54d65a1140a",
+      "parent": "par-spaces-of-linear-maps-and-endomorphism-algebras",
+      "proves": null
+    },
+    {
+      "id": "theorem-4-1-10",
+      "title": "Theorem 4.1.10",
+      "kind": "theorem",
+      "level": 3,
+      "start": 908.897,
+      "duration": 12.238,
+      "source": "07643785b8d7c9ca1b7e5d219644ed5066bb18abff52f7cb6450e879fc2448ea",
+      "audio": "2eafdeca13654c8ae9381603105f39a733c23c3969958d5988f96a99d2869278",
+      "parent": "par-spaces-of-linear-maps-and-endomorphism-algebras",
+      "proves": null
+    },
+    {
+      "id": "proof-theorem-4-1-10",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 3,
+      "start": 922.334,
+      "duration": 112.487,
+      "source": "df57121afc1341b82c74fc0ca92404a1f6af12ab432e641c76600c23b7c5a852",
+      "audio": "5505f207f8a1a2addce754a999b4527924e6da0e2a439e43568b02e3c35ade08",
+      "parent": "par-spaces-of-linear-maps-and-endomorphism-algebras",
+      "proves": "theorem-4-1-10"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "start": 0.0,
+      "end": 13.24
+    },
+    {
+      "id": "definition-4-1-1",
+      "title": "Definition 4.1.1",
+      "start": 13.24,
+      "end": 70.143
+    },
+    {
+      "id": "example-4-1-2",
+      "title": "Example 4.1.2",
+      "start": 70.143,
+      "end": 121.886
+    },
+    {
+      "id": "proposition-4-1-3",
+      "title": "Proposition 4.1.3",
+      "start": 121.886,
+      "end": 280.32
+    },
+    {
+      "id": "proposition-4-1-4",
+      "title": "Proposition 4.1.4",
+      "start": 280.32,
+      "end": 373.67
+    },
+    {
+      "id": "theorem-4-1-5",
+      "title": "Theorem 4.1.5",
+      "start": 373.67,
+      "end": 484.83
+    },
+    {
+      "id": "theorem-4-1-6",
+      "title": "Theorem 4.1.6",
+      "start": 484.83,
+      "end": 588.6
+    },
+    {
+      "id": "theorem-4-1-7",
+      "title": "Theorem 4.1.7",
+      "start": 588.6,
+      "end": 742.843
+    },
+    {
+      "id": "par-spaces-of-linear-maps-and-endomorphism-algebras",
+      "title": "Spaces of linear maps and endomorphism algebras",
+      "start": 742.843,
+      "end": 756.667
+    },
+    {
+      "id": "theorem-4-1-8",
+      "title": "Theorem 4.1.8",
+      "start": 756.667,
+      "end": 859.618
+    },
+    {
+      "id": "proposition-4-1-9",
+      "title": "Proposition 4.1.9",
+      "start": 859.618,
+      "end": 908.897
+    },
+    {
+      "id": "theorem-4-1-10",
+      "title": "Theorem 4.1.10",
+      "start": 908.897,
+      "end": 1034.822
+    }
+  ],
+  "transcript_url": "https://yeonsolkim.com/audio/linear-algebra/linear-maps-and-spaces-of-linear-maps.vtt"
+}
