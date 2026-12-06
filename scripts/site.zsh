@@ -467,15 +467,35 @@ follow() {
   [[ -z "$run" ]] && { say "no CI run found"; notify "No CI run found for the push"; exit 1; }
   say "run $run"
 
-  /usr/bin/timeout 5400 gh run watch "$run" --interval 15 >/dev/null 2>>"$log"
-  local conclusion
-  conclusion=$(/usr/bin/timeout 20 gh run view "$run" --json conclusion --jq .conclusion 2>>"$log")
+  # gh run watch also ends when a single GitHub API call fails (an HTTP 502 once ended it 11
+  # minutes in, and a run that went on to deploy was reported as not finished after 90 min).
+  # Only the run's own status says it is over: watch again until it is completed, for 90 min.
+  local deadline=$(( SECONDS + 5400 )) seen state conclusion
+  while :; do
+    /usr/bin/timeout $(( deadline - SECONDS )) gh run watch "$run" --interval 15 >/dev/null 2>>"$log"
+    seen=$(/usr/bin/timeout 20 gh run view "$run" --json status,conclusion \
+             --jq '"\(.status) \(.conclusion)"' 2>>"$log")
+    state=${seen%% *} conclusion=${seen#* }
+    [[ "$state" == completed ]] && break
+    (( SECONDS + 30 >= deadline )) && break
+    say "watch ended with the run ${state:-unreachable}; watching again"
+    sleep 30
+  done
+  if [[ -z "$state" ]]; then
+    say "CI: run status unreachable"
+    notify "Deploy not confirmed: GitHub did not answer"
+    exit 1
+  elif [[ "$state" != completed ]]; then
+    say "CI: still $state after 90 min"
+    notify "Deploy failed: not finished after 90 min"
+    exit 1
+  fi
   if [[ "$conclusion" != success ]]; then
     local failed
     failed=$(/usr/bin/timeout 20 gh run view "$run" --json jobs \
                --jq '[.jobs[].steps[]? | select(.conclusion == "failure") | .name] | first // empty' 2>>"$log")
-    say "CI: ${conclusion:-still running after 90 min} ${failed:+($failed)}"
-    notify "Deploy failed: ${failed:-${conclusion:-not finished after 90 min}}"
+    say "CI: $conclusion ${failed:+($failed)}"
+    notify "Deploy failed: ${failed:-$conclusion}"
     exit 1
   fi
 
