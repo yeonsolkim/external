@@ -1,12 +1,12 @@
 {
-  "url": "/introduction-to-analysis/subsequences/",
+  "url": "/mathematical-analysis/subsequences/",
   "title": "3.2 Subsequences",
   "lang": "en",
   "hash": "98f3b8d705ce71420c11071030ffc82f3a27ba370177a346a083e856ee625481",
   "skeleton": 4,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-11-15",
+  "updated": "2026-12-06",
   "sections": [
     {
       "id": "introduction",
@@ -82,7 +82,7 @@
       "skip": null,
       "file": "proof-theorem-3-2-3.md",
       "current": true,
-      "edited": false,
+      "edited": true,
       "words": 169,
       "math": 19
     },
