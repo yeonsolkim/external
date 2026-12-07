@@ -10,7 +10,7 @@
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <itunes:category text="Science"><itunes:category text="Mathematics"/></itunes:category>
-<lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
 <itunes:image href="https://yeonsolkim.com/assets/images/podcast-cover-2.png"/>
 <image><url>https://yeonsolkim.com/assets/images/podcast-cover-2.png</url><title>External</title><link>https://yeonsolkim.com/</link></image>
 <item>
@@ -55,8 +55,8 @@
 <guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/the-dimension-function/</guid>
 <pubDate>Tue, 03 Nov 2026 15:00:00 +0000</pubDate>
 <description>We first demonstrate that the power set 𝒫(V) of a vector space V and the collection Sub(V) of all subspaces of V are lattices. Read the page at https://yeonsolkim.com/linear-algebra/the-dimension-function/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/the-dimension-function.mp3" length="16789021" type="audio/mpeg"/>
-<itunes:duration>0:17:29</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/the-dimension-function.mp3" length="16751823" type="audio/mpeg"/>
+<itunes:duration>0:17:27</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/the-dimension-function.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/the-dimension-function.vtt" type="text/vtt" language="en"/>
@@ -103,8 +103,8 @@
 <guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/bases-and-dimension/</guid>
 <pubDate>Thu, 08 Oct 2026 15:00:00 +0000</pubDate>
 <description>Bases as independent generating sets, coordinates, the Steinitz replacement theorem, dimension, and extending an independent set to a basis. Read the page at https://yeonsolkim.com/linear-algebra/bases-and-dimension/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/bases-and-dimension.mp3" length="15389548" type="audio/mpeg"/>
-<itunes:duration>0:16:02</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/bases-and-dimension.mp3" length="15284222" type="audio/mpeg"/>
+<itunes:duration>0:15:55</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/bases-and-dimension.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/bases-and-dimension.vtt" type="text/vtt" language="en"/>
@@ -235,8 +235,8 @@
 <guid isPermaLink="false">https://yeonsolkim.com/2026/06/18/2.-Subspaces.html</guid>
 <pubDate>Thu, 18 Jun 2026 15:00:00 +0000</pubDate>
 <description>Subspaces and the subspace test, examples from matrices, polynomials, and continuous functions, sums and direct sums, cosets, and quotient spaces. Read the page at https://yeonsolkim.com/linear-algebra/subspaces/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/subspaces.mp3" length="10286557" type="audio/mpeg"/>
-<itunes:duration>0:10:43</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/subspaces.mp3" length="10301186" type="audio/mpeg"/>
+<itunes:duration>0:10:44</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/subspaces.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/subspaces.vtt" type="text/vtt" language="en"/>

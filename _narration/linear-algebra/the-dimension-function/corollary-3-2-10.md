@@ -4,13 +4,13 @@ title: Corollary 3.2.10 (Grassmann’s formula)
 kind: corollary
 document: 3.2 The Dimension Function
 url: /linear-algebra/the-dimension-function/
-source: 472a36dbfbcb75df490331922b1a1dc9f4e8a3c59d65b62cb5bca8c42c5e27ea
+source: 76f23c5971c92ab613b1e1585d366b88aa6724c334e23785ff892360abe55d8d
 skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-11-17
-body: 3faa0bbc0a4e7701ac8b45f9de9c91130ad3f9989b58ec899c858988e4615ac6
-words: 46
+generated: 2026-12-07
+body: ae9892eba3e7d581720649c5ffd8886fae4da7cefa1cac56ce5468ab143b819d
+words: 38
 ---
 
-Corollary 3.2.10, Grassmann’s formula. Let V be a vector space. Then, for all U and W in the subspaces of V, the dimension of the quantity U plus W, plus the dimension of U intersect W, equals the dimension of U plus the dimension of W.
+Corollary 3.2.10, Grassmann’s formula. Let V be a vector space. Then, for all U and W in Sub V, dimension of U plus W, plus dimension of U intersect W, equals dimension of U, plus dimension of W.

@@ -2,11 +2,11 @@
   "url": "/linear-algebra/subspaces/",
   "title": "2.2 Subspaces",
   "lang": "en",
-  "hash": "12b554409aa4471d4a88130e6d85f995978e439fb5d4fb5a6740f212f6bdb67c",
+  "hash": "27e728ab4f196d3a11fc0af771fd110b0a8bfe53334c1d2d8c125d9ee48a1fd5",
   "skeleton": 4,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "sections": [
     {
       "id": "introduction",
@@ -52,12 +52,12 @@
       "title": "Theorem 2.2.2",
       "kind": "theorem",
       "level": 2,
-      "source": "40d62515ba4f91e552f1fc10a520a8d3c352903dd84dbfbfd052d8c6f4f455c4",
+      "source": "7da6954a75a3864e4baa98d69401b73b725195d3c3bb211906a03d3a2bc799b6",
       "skip": null,
       "file": "theorem-2-2-2.md",
       "current": true,
       "edited": false,
-      "words": 111,
+      "words": 107,
       "math": 13
     },
     {

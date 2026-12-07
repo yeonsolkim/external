@@ -1,6 +1,6 @@
 WEBVTT
 
-NOTE page a183c580fe63897d57e7a7fed41c6732de34fe350c5155b9eb7329e4f7139bc0, transcript v1
+NOTE page 3f1e228ae5c6f787f67e875dc480b3b28d5e704c0f4d77235bc5d879346acaad, transcript v1
 
 00:00:00.000 --> 00:00:01.540
 Bases for a vector space.
@@ -350,158 +350,158 @@ Although the choice of a basis is generally not unique, its cardinality is deter
 00:10:53.777 --> 00:11:03.120
 This allows us to assign a well-defined numerical invariant to every finitely generated vector space, measuring the number of independent generators needed to describe it.
 
-00:11:04.320 --> 00:11:07.092
+00:11:04.320 --> 00:11:06.975
 Definition 3.1.10.
 
-00:11:07.092 --> 00:11:09.986
+00:11:06.975 --> 00:11:09.748
 Let V be a vector space over a field F.
 
-00:11:09.986 --> 00:11:14.421
+00:11:09.748 --> 00:11:13.995
 We say that V is finite-dimensional if it admits a finite basis.
 
-00:11:14.421 --> 00:11:23.413
-In this case, the dimension of V, denoted by dim V, is defined by, dimension of V equals the cardinality of B, where B is any basis for V.
+00:11:13.995 --> 00:11:22.431
+In this case, the dimension of V, denoted by dim of V, is defined by, dim of V equals the cardinality of B, where B is any basis for V.
 
-00:11:23.413 --> 00:11:28.279
+00:11:22.431 --> 00:11:27.092
 If V admits no finite basis, then V is said to be infinite-dimensional.
 
-00:11:29.479 --> 00:11:36.984
+00:11:28.292 --> 00:11:35.797
 The dimension of a vector space is defined as the cardinality of a basis, but its significance extends beyond bases themselves.
 
-00:11:36.984 --> 00:11:46.769
+00:11:35.797 --> 00:11:45.582
 In a finite-dimensional vector space, dimension provides an upper bound on the cardinalities of linearly independent sets and a lower bound on those of generating sets.
 
-00:11:46.769 --> 00:11:49.104
+00:11:45.582 --> 00:11:47.917
 Both bounds are attained by bases.
 
-00:11:50.304 --> 00:11:53.069
+00:11:49.116 --> 00:11:51.408
 Theorem 3.1.11.
 
-00:11:53.069 --> 00:11:57.985
-Let V be a finite-dimensional vector space with dimension of V equals n.
+00:11:51.408 --> 00:11:55.687
+Let V be a finite-dimensional vector space with the dimension of V equals n.
 
-00:11:58.585 --> 00:12:06.695
+00:11:56.287 --> 00:12:04.279
 First, if S is contained in V is linearly independent, then S is finite and the cardinality of S is less than or equal to n.
 
-00:12:07.295 --> 00:12:14.044
+00:12:04.879 --> 00:12:11.215
 Second, if S is contained in V generates V, then the cardinality of S is greater than or equal to n.
 
-00:12:15.243 --> 00:12:15.994
+00:12:12.415 --> 00:12:13.166
 Proof.
 
-00:12:15.994 --> 00:12:18.568
+00:12:13.166 --> 00:12:15.740
 Let B be a subset of V be a basis for V.
 
-00:12:18.568 --> 00:12:23.019
+00:12:15.740 --> 00:12:20.191
 Then the cardinality of B equals n by Definition 3.1.10.
 
-00:12:23.019 --> 00:12:27.845
+00:12:20.191 --> 00:12:25.017
 Suppose that S is linearly independent and the cardinality of S is greater than n.
 
-00:12:27.845 --> 00:12:32.940
+00:12:25.017 --> 00:12:30.112
 Choose S naught contained in S such that the cardinality of S naught equals n plus one.
 
-00:12:32.940 --> 00:12:42.699
+00:12:30.112 --> 00:12:39.871
 Since S naught is finite and linearly independent, there exists a subset B naught of B with the cardinality of B naught equals n plus one by the Steinitz replacement theorem.
 
-00:12:42.699 --> 00:12:46.400
+00:12:39.871 --> 00:12:43.572
 This contradicts the fact that the cardinality of B equals n.
 
-00:12:46.400 --> 00:12:55.516
+00:12:43.572 --> 00:12:52.688
 If S generates V, then there exists S naught contained in S such that the cardinality of S naught equals the cardinality of B by the Steinitz replacement theorem.
 
-00:12:55.516 --> 00:13:03.345
+00:12:52.688 --> 00:13:00.517
 Therefore the cardinality of S is greater than or equal to the cardinality of S naught, which equals the cardinality of B, which equals n.
 
-00:13:03.345 --> 00:13:05.115
+00:13:00.517 --> 00:13:02.287
 This completes the proof.
 
-00:13:06.315 --> 00:13:12.528
+00:13:03.487 --> 00:13:09.700
 Theorem 3.1.4 characterizes bases in terms of minimality and maximality with respect to set inclusion.
 
-00:13:12.528 --> 00:13:19.080
+00:13:09.700 --> 00:13:16.252
 In a finite-dimensional vector space, dimension provides a numerical counterpart to these characterizations.
 
-00:13:19.080 --> 00:13:30.037
+00:13:16.252 --> 00:13:27.209
 In particular, if a subset has cardinality equal to the dimension of the space, either the generating property or linear independence alone is sufficient to guarantee that it is a basis.
 
-00:13:31.237 --> 00:13:34.344
+00:13:28.409 --> 00:13:31.222
 Corollary 3.1.12.
 
-00:13:34.344 --> 00:13:44.063
-Let V be a finite-dimensional vector space with dimension of V equals n, and let S be contained in V satisfy the cardinality of S equals n.
+00:13:31.222 --> 00:13:40.258
+Let V be a finite-dimensional vector space with the dimension of V equals n, and let S be contained in V satisfy the cardinality of S equals n.
 
-00:13:44.063 --> 00:13:48.625
+00:13:40.258 --> 00:13:44.387
 Then the following are equivalent: First, S is a basis for V.
 
-00:13:48.625 --> 00:13:50.608
+00:13:44.387 --> 00:13:46.182
 Second, S generates V.
 
-00:13:50.608 --> 00:13:53.319
+00:13:46.182 --> 00:13:48.636
 Third, S is linearly independent.
 
-00:13:54.520 --> 00:13:55.396
+00:13:49.836 --> 00:13:50.712
 Proof.
 
-00:13:55.396 --> 00:14:01.967
+00:13:50.712 --> 00:13:57.283
 If S is a basis for V, then S is a linearly independent set that generates V by Definition 3.1.1.
 
-00:14:01.967 --> 00:14:04.157
+00:13:57.283 --> 00:13:59.473
 Suppose that S generates V.
 
-00:14:04.157 --> 00:14:13.357
+00:13:59.473 --> 00:14:08.673
 If T is contained in S generates V, then the cardinality of T is greater than or equal to n by Theorem 3.1.11 part 2.
 
-00:14:13.357 --> 00:14:21.680
+00:14:08.673 --> 00:14:16.996
 Since the cardinality of S equals n, which equals the cardinality of T, we have T equals S, so S is a minimal generating set.
 
-00:14:21.680 --> 00:14:24.496
+00:14:16.996 --> 00:14:19.812
 By Theorem 3.1.4, S is a basis for V.
 
-00:14:24.496 --> 00:14:33.320
+00:14:19.812 --> 00:14:28.636
 Similarly, if S is linearly independent, then S is a maximal linearly independent set by Theorem 3.1.11 part 1.
 
-00:14:33.320 --> 00:14:36.449
+00:14:28.636 --> 00:14:31.765
 Hence S is a basis for V by Theorem 3.1.4.
 
-00:14:36.449 --> 00:14:38.514
+00:14:31.765 --> 00:14:33.830
 This completes the proof.
 
-00:14:39.713 --> 00:14:42.601
+00:14:35.030 --> 00:14:37.918
 Theorem 3.1.13.
 
-00:14:42.601 --> 00:14:47.886
+00:14:37.918 --> 00:14:43.203
 Let S be a linearly independent subset of a finite-dimensional vector space V.
 
-00:14:47.886 --> 00:14:52.310
+00:14:43.203 --> 00:14:47.627
 Then there exists a basis B for V such that S is contained in B.
 
-00:14:53.510 --> 00:14:54.304
+00:14:48.826 --> 00:14:49.654
 Proof.
 
-00:14:54.304 --> 00:14:57.823
-Let dimension of V equal n and let B be a basis for V.
+00:14:49.654 --> 00:14:53.558
+Let the dimension of V equal n and let B be a basis for V.
 
-00:14:57.823 --> 00:15:03.668
+00:14:53.558 --> 00:14:59.651
 Since S is linearly independent, S is finite by Theorem 3.1.11, part one.
 
-00:15:03.668 --> 00:15:12.407
-By the Steinitz replacement theorem, there exists B naught contained in B such that the span of the union of B set minus B naught and S, equals V.
+00:14:59.651 --> 00:15:08.524
+By the Steinitz replacement theorem, there exists B zero contained in B such that the span of the union of B set minus B zero and S, equals V.
 
-00:15:13.007 --> 00:15:17.157
-Put T equals the union of B set minus B naught and S.
+00:15:09.124 --> 00:15:13.167
+Put T equal to the union of B set minus B zero and S.
 
-00:15:17.157 --> 00:15:21.307
-Then the cardinality of T is less than or equal to n.
+00:15:13.167 --> 00:15:16.283
+Then the cardinality of T is at most n.
 
-00:15:21.307 --> 00:15:32.465
-Since T generates V, the cardinality of T is greater than or equal to n by Theorem 3.1.11, part two, so the cardinality of T equals n.
+00:15:16.283 --> 00:15:26.093
+Since T generates V, the cardinality of T is at least n by Theorem 3.1.11, part two, so the cardinality of T equals n.
 
-00:15:32.465 --> 00:15:38.452
+00:15:26.093 --> 00:15:31.927
 By Corollary 3.1.12, T is a basis for V, and T contains S.
 
-00:15:38.452 --> 00:15:40.697
+00:15:31.927 --> 00:15:34.114
 This completes the proof.
 
-00:15:41.897 --> 00:16:01.718
+00:15:35.314 --> 00:15:55.135
 Together, Theorems 3.1.7 and 3.1.13 reveal two complementary ways of obtaining a basis in a finite-dimensional vector space: a linearly independent set can be extended to a basis by adjoining vectors, while a generating set can be reduced to a basis by removing redundant vectors.

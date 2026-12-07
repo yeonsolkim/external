@@ -2,11 +2,11 @@
   "url": "/linear-algebra/the-dimension-function/",
   "title": "3.2 The Dimension Function",
   "lang": "en",
-  "hash": "44aaaffee23fffcb644589868e76f5e70f719a0f05c8fadb7c197887c6f7a7c2",
+  "hash": "0bfc8ce3c7accbb0924e114954471f9c5474c6f3af951fcb9189cdc032b6eced",
   "skeleton": 4,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-11-17",
+  "updated": "2026-12-07",
   "sections": [
     {
       "id": "par-the-subset-lattice-and-subspace-lattice",
@@ -247,12 +247,12 @@
       "title": "Dimension as a rank function",
       "kind": "paragraph",
       "level": 2,
-      "source": "a420fdea4f037be80aeb0397ba8aa4bce643c8ccbe56e76738e1e26ccb7b5bd2",
+      "source": "0a2f93c7cd6898b73d279432006b7f4faeb6a0edfad56ed34e753456862d21da",
       "skip": null,
       "file": "par-dimension-as-a-rank-function.md",
       "current": true,
       "edited": false,
-      "words": 119,
+      "words": 118,
       "math": 3
     },
     {
@@ -260,12 +260,12 @@
       "title": "Theorem 3.2.9",
       "kind": "theorem",
       "level": 3,
-      "source": "044019fc3bf2ee1b2e7e46bb6ea982044752de70697d2510f2fbf02f8975e9c2",
+      "source": "5cbb8b81342fcf1c2c766c8c558d2ba16f3a25eddf2b31304fdbdfbaa0967790",
       "skip": null,
       "file": "theorem-3-2-9.md",
       "current": true,
       "edited": false,
-      "words": 32,
+      "words": 31,
       "math": 2
     },
     {
@@ -273,12 +273,12 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "source": "3eaab63b01fba4fbb217d97d3b44b89eae4f93e59cc98745dc5cf2fca02c1557",
+      "source": "5f0df248a0ff312642d2a19d2b02edc1975c369c0825d546b32427be1880e8f7",
       "skip": null,
       "file": "proof-theorem-3-2-9.md",
       "current": true,
       "edited": false,
-      "words": 235,
+      "words": 234,
       "math": 25
     },
     {
@@ -286,12 +286,12 @@
       "title": "Corollary 3.2.10 (Grassmann’s formula)",
       "kind": "corollary",
       "level": 3,
-      "source": "472a36dbfbcb75df490331922b1a1dc9f4e8a3c59d65b62cb5bca8c42c5e27ea",
+      "source": "76f23c5971c92ab613b1e1585d366b88aa6724c334e23785ff892360abe55d8d",
       "skip": null,
       "file": "corollary-3-2-10.md",
       "current": true,
       "edited": false,
-      "words": 39,
+      "words": 37,
       "math": 3
     },
     {
@@ -299,12 +299,12 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "source": "6c075c799ccc271824350b7844080ce76f942b3781a25cf69d1aac5c3096d702",
+      "source": "ca38d35cc6cb42fda353cd7f60b1777744fb2db6c736f95ce565615416e2bdb7",
       "skip": null,
       "file": "proof-corollary-3-2-10.md",
       "current": true,
       "edited": false,
-      "words": 88,
+      "words": 86,
       "math": 7
     },
     {

@@ -2,11 +2,11 @@
   "url": "/linear-algebra/bases-and-dimension/",
   "title": "3.1 Bases and Dimension",
   "lang": "en",
-  "hash": "5b985f9e626ccb5b47b66963b3864a7b3be99bbdbb28cbd93586fd93bf5a2cc2",
+  "hash": "f1d1d533cea79c9334f58e6bee7f0389e0c9a02cc34006832d4b904977ea36c7",
   "skeleton": 4,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "sections": [
     {
       "id": "par-bases-for-a-vector-space",
@@ -273,12 +273,12 @@
       "title": "Definition 3.1.10",
       "kind": "definition",
       "level": 3,
-      "source": "b8d0904630ff4aae0e97f5702fbf0673e6735c2adffba287ca5db31e15baa9e7",
+      "source": "0131f7788cd5273a4808db32d26c9e642845a870cbe0212b9c083f90482530a0",
       "skip": null,
       "file": "definition-3-1-10.md",
       "current": true,
       "edited": false,
-      "words": 101,
+      "words": 99,
       "math": 10
     },
     {
@@ -299,12 +299,12 @@
       "title": "Theorem 3.1.11",
       "kind": "theorem",
       "level": 3,
-      "source": "883c961451150014282f6ca07799b31629ce6b315cb7227bf96ab385a38515fe",
+      "source": "c0ed623237d25b62a5babc29b474730bb1d3fea33799ccfab4dc8b22ec60f774",
       "skip": null,
       "file": "theorem-3-1-11.md",
       "current": true,
       "edited": false,
-      "words": 67,
+      "words": 66,
       "math": 8
     },
     {
@@ -338,12 +338,12 @@
       "title": "Corollary 3.1.12",
       "kind": "corollary",
       "level": 3,
-      "source": "9bc612e4609a22eb0f514df18db14e915dd8bc1df798a91bb0747c2c06244f16",
+      "source": "d15476f95c476f29318d8e6f7f6392c4ba9bca63fab18b459bddc3f9562f8f76",
       "skip": null,
       "file": "corollary-3-1-12.md",
       "current": true,
       "edited": false,
-      "words": 75,
+      "words": 74,
       "math": 9
     },
     {
@@ -377,12 +377,12 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "source": "57d1396cb0c6164f81c92b93cccec6228051a7e7bd5bef6ac24a40e7e876c158",
+      "source": "ba6099ad2f4d2ee8f12ae3d02fccc1be9db5bdbc22b47d0b501b40942c6e6490",
       "skip": null,
       "file": "proof-theorem-3-1-13.md",
       "current": true,
       "edited": false,
-      "words": 134,
+      "words": 133,
       "math": 16
     },
     {

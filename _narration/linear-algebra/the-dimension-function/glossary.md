@@ -1,53 +1,36 @@
 ---
 document: 3.2 The Dimension Function
 url: /linear-algebra/the-dimension-function/
-source: 3b1594c7c64ced1507de33977124c21b4210112280f2ae762688c6d45b701436
+source: 2c9fa6a7a4a8ecdc4b104b72aa178a188f705a0ae51850636aadfb0b776013bc
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-11-17
-body: 92a85f243ad1d73a2bea5c35cf1c2f1830c16a8f15b8148c98dcef07a6d99189
+generated: 2026-12-07
+body: 67f7cfae7f46757174ac8f8aca6398eee29f26488fb20d43721d27f81d8c0eb3
 ---
 
-\mathcal P(V) — the power set of V (the subset lattice; say this against a poset named P)
-
-\operatorname{Sub}(V) — the subspaces of V (the subspace lattice)
-
-\vee — join (in \mathcal P(V), union; in \operatorname{Sub}(V), sum; use “join” when the lattice operation is meant)
-
-\wedge — meet (in both lattices, intersection; use “meet” when the lattice operation is meant)
-
-\{0_V\} — the zero subspace (least element of \operatorname{Sub}(V))
-
-0_V — zero in V (the zero vector)
-
-\le_P — less than or equal in P (order on the poset P)
-
-\le_Q — less than or equal in Q (order on the poset Q)
-
+\mathcal{P}(V) — power set of V (subset lattice of V)
+\operatorname{Sub}(V) — Sub V (subspace lattice of V)
+S\vee T — S join T (in \mathcal P(V), this is S union T)
+S\wedge T — S meet T (in \mathcal P(V), this is S intersect T)
+U\vee W — U join W (in \operatorname{Sub}(V), this is U plus W)
+U\wedge W — U meet W (in \operatorname{Sub}(V), this is U intersect W)
+\{0_V\} — the zero subspace (the singleton containing the zero vector of V)
+0_V — zero V (the zero vector of V)
+F — F (a map in a Galois connection; elsewhere the scalar field, when used with a_i)
+G — G (a map in a Galois connection)
 F\dashv G — F is left adjoint to G (Galois connection notation)
-
-\operatorname{cl} — c l (closure operator; say “c l of l” as written where introduced)
-
+\operatorname{cl} — c l (closure operator; say “c l of l” for \operatorname{cl}(l))
 \sigma — sigma (the span map from \mathcal P(V) to \operatorname{Sub}(V))
-
 \iota — iota (the inclusion map from \operatorname{Sub}(V) into \mathcal P(V))
-
-\sigma \dashv \iota — sigma is left adjoint to iota (the span–inclusion adjunction)
-
-\operatorname{span}(S) — the span of S (value of the span map on S)
-
-\operatorname{id}_{\operatorname{Sub}(V)} — the identity on the subspaces of V (identity map on \operatorname{Sub}(V))
-
-\rho — rho (rank function on the subspace lattice; equals dimension)
-
-r — r (linear rank function on subsets; say “linear rank r” if rho could be confused)
-
-\dim V = n — dimension of V is n (standing finite-dimensional assumption)
-
+\iota \circ \sigma — iota composed with sigma (closure operator on \mathcal P(V), the span operator on subsets)
+\sigma \circ \iota — sigma composed with iota (identity on \operatorname{Sub}(V))
+\operatorname{id}_{\operatorname{Sub}(V)} — the identity on Sub V
+\rho — rho (rank function on the subspace lattice, equal to dimension)
+r — r (linear rank function on the power set)
 U\lessdot W — U is covered by W (W is the immediate successor of U)
-
-|B| — the size of B (cardinality of a basis or finite set)
-
-W' — W prime (intermediate subspace in the proof)
-
-Grassmann’s formula — Grassmann’s formula (the identity \dim(U+W)+\dim(U\cap W)=\dim U+\dim W)
+W' — W prime (the intermediate subspace in Theorem 3.2.9)
+|B| — the cardinality of B
+|C| — the cardinality of C
+\operatorname{span}(S) — the span of S
+\dim(V)=n — dimension of V equals n
+Grassmann’s formula — Grassmann’s formula (Corollary 3.2.10)

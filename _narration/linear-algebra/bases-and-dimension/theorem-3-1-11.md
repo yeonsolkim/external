@@ -4,16 +4,16 @@ title: Theorem 3.1.11
 kind: theorem
 document: 3.1 Bases and Dimension
 url: /linear-algebra/bases-and-dimension/
-source: 883c961451150014282f6ca07799b31629ce6b315cb7227bf96ab385a38515fe
+source: c0ed623237d25b62a5babc29b474730bb1d3fea33799ccfab4dc8b22ec60f774
 skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-12-06
-body: 772c80ee5f9b09bc2c473f566544e2a1e8d30b9099e628f446d1b8af8658f370
-words: 62
+generated: 2026-12-07
+body: 1931b258673bdb17755afa78ca1f503e5998bb505c1fa6cb97007c4ce9acac4d
+words: 63
 ---
 
-Theorem 3.1.11. Let V be a finite-dimensional vector space with dimension of V equals n.
+Theorem 3.1.11. Let V be a finite-dimensional vector space with the dimension of V equals n.
 
 First, if S is contained in V is linearly independent, then S is finite and the cardinality of S is less than or equal to n.
 
