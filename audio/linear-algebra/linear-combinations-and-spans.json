@@ -5,15 +5,15 @@
   "guid": "https://yeonsolkim.com/linear-algebra/linear-combinations-and-spans/",
   "description": "Finite sums of indexed families in a commutative monoid, then linear combinations, the span of a set, generating sets, and representations of a vector.",
   "published_at": "2026-06-21T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/307b6b664bad7cc976e08288d26e3e89a38389c4b5fe7782a7382b6f05d9688f.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/63698668a5df43c8b0f5090e6d9e74b47adcf2ea85969fd317fe69f33c280a4a.mp3",
   "stable": "https://audio.yeonsolkim.com/linear-algebra/linear-combinations-and-spans.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/linear-algebra/linear-combinations-and-spans.chapters.json",
-  "duration": 1214.014,
-  "bytes": 19426282,
+  "duration": 1211.99,
+  "bytes": 19394084,
   "voice": "cedar",
-  "page_key": "307b6b664bad7cc976e08288d26e3e89a38389c4b5fe7782a7382b6f05d9688f",
-  "skeleton_hash": "5c14c3946ac11dbe88bdb8094448f1d9b2e699fb0772733b865f9e02ef813d75",
-  "generated": "2026-12-06",
+  "page_key": "63698668a5df43c8b0f5090e6d9e74b47adcf2ea85969fd317fe69f33c280a4a",
+  "skeleton_hash": "2dd1b28e07c64fca20b62dd4e9fb81bd15180429403fc6939b85033fa78e3436",
+  "generated": "2026-12-08",
   "podcast": true,
   "sections": [
     {
@@ -234,28 +234,28 @@
       "proves": "proposition-2-3-7"
     },
     {
-      "id": "par-definitions-of-linear-combinations-and-spans",
-      "title": "Definitions of linear combinations and spans",
+      "id": "par-linear-combinations-and-spans",
+      "title": "Linear combinations and spans",
       "kind": "paragraph",
       "level": 2,
       "start": 833.862,
-      "duration": 9.914,
-      "source": "db58d665ce9bd0c241c3533008bd9c284b5dd09a23fd2ad484c1132702b33b94",
-      "audio": "b82b829c308bba6795cfba745f7ac97b5cda70cf0f1ea151db76d2eeef35aced",
+      "duration": 7.89,
+      "source": "5426f452b91bb08b003a10581a069d53c141c669a721fc4a4f16531d578e5745",
+      "audio": "4ebb1b804ccf1b01037d115759ea0fa91a08d9e040874795c64e3d4926fa8fc6",
       "parent": null,
       "proves": null,
-      "span": 380.152
+      "span": 378.128
     },
     {
       "id": "definition-2-3-8",
       "title": "Definition 2.3.8",
       "kind": "definition",
       "level": 3,
-      "start": 844.975,
+      "start": 842.952,
       "duration": 40.492,
       "source": "7f4d0a142fad4c65aec26ed21802d35e360956c036fac97a10dfe952826be35d",
       "audio": "252da98cf3ca65b047d4342565817b81909c84ea299946da4545c94844284df9",
-      "parent": "par-definitions-of-linear-combinations-and-spans",
+      "parent": "par-linear-combinations-and-spans",
       "proves": null
     },
     {
@@ -263,11 +263,11 @@
       "title": "Definition 2.3.9",
       "kind": "definition",
       "level": 3,
-      "start": 886.668,
+      "start": 884.644,
       "duration": 23.805,
       "source": "643032ec1193cb9827dd49bb4dcd4c906de932a0d8c012fd6668bab462b50148",
       "audio": "6a5ed7156c906bcca91c196fdf8902db4c9f179c187ebe3cb7b6d15b7fa77f34",
-      "parent": "par-definitions-of-linear-combinations-and-spans",
+      "parent": "par-linear-combinations-and-spans",
       "proves": null
     },
     {
@@ -275,11 +275,11 @@
       "title": "Example 2.3.10",
       "kind": "example",
       "level": 3,
-      "start": 911.673,
+      "start": 909.649,
       "duration": 23.371,
       "source": "099b4c1e3047827eb9961b6d0707b79a6b7f4d5540993a9d19e6884ac18f0631",
       "audio": "221d1003797a7cf1b1e1ecf3c1e13afac8ad24d76efd0f6cd42d9e9d418b7161",
-      "parent": "par-definitions-of-linear-combinations-and-spans",
+      "parent": "par-linear-combinations-and-spans",
       "proves": null
     },
     {
@@ -287,11 +287,11 @@
       "title": "Example 2.3.11",
       "kind": "example",
       "level": 3,
-      "start": 936.244,
+      "start": 934.221,
       "duration": 113.36,
       "source": "449b65f3097a20dbee30933fc33670dd925570c3575fabe1c168ae010cf98979",
       "audio": "036ed24739864de3a00ea4af83ab977ff0c3df332ab043e07d607596ad13a181",
-      "parent": "par-definitions-of-linear-combinations-and-spans",
+      "parent": "par-linear-combinations-and-spans",
       "proves": null
     },
     {
@@ -299,11 +299,11 @@
       "title": "Example 2.3.12",
       "kind": "example",
       "level": 3,
-      "start": 1050.804,
+      "start": 1048.78,
       "duration": 20.217,
       "source": "29112e6b782204ecd983a3784ba23bd5e1abf7f77c4bdc57fe2b245e629ede64",
       "audio": "9f9d3ad4c80492f5c09908b2bdaa70a161e4971a92ffa003dd2273691419072e",
-      "parent": "par-definitions-of-linear-combinations-and-spans",
+      "parent": "par-linear-combinations-and-spans",
       "proves": null
     },
     {
@@ -311,11 +311,11 @@
       "title": "By definition, a vector … belongs to … if and only if it…",
       "kind": "prose",
       "level": 3,
-      "start": 1072.221,
+      "start": 1070.197,
       "duration": 26.227,
       "source": "7c1bd604397fee2a1cd84c0ddc8d507c28b737c58cefab6f9f98dd576d69f43d",
       "audio": "c67134c763ae44f902086a28ca437b1317816e961017e976b836360fc09494f1",
-      "parent": "par-definitions-of-linear-combinations-and-spans",
+      "parent": "par-linear-combinations-and-spans",
       "proves": null
     },
     {
@@ -323,11 +323,11 @@
       "title": "Definition 2.3.13",
       "kind": "definition",
       "level": 3,
-      "start": 1099.648,
+      "start": 1097.624,
       "duration": 19.474,
       "source": "dbcb427f708619cac4e741711409271a33b30d26d1b861832b721da63327d98d",
       "audio": "724cc763b9dc6dd80342c9f22d8d3f1b2dce7605f65e09d5c42694f85034bfac",
-      "parent": "par-definitions-of-linear-combinations-and-spans",
+      "parent": "par-linear-combinations-and-spans",
       "proves": null
     },
     {
@@ -335,11 +335,11 @@
       "title": "Proposition 2.3.14",
       "kind": "proposition",
       "level": 3,
-      "start": 1120.322,
+      "start": 1118.298,
       "duration": 14.471,
       "source": "8205bcbe2ecd2cf203973ef0aae8002373b8bfc7038937562686ebd6e76dfd1e",
       "audio": "7d6b309b6b0cfb80934d7f447fa3abc978dd80d776da761c9d89374edca3d2fb",
-      "parent": "par-definitions-of-linear-combinations-and-spans",
+      "parent": "par-linear-combinations-and-spans",
       "proves": null
     },
     {
@@ -347,11 +347,11 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 1135.993,
+      "start": 1133.969,
       "duration": 78.021,
       "source": "2f4f1f29411607cda63dba72a9ae75b41db12645e1dad0a8f2748e3d99b6260a",
       "audio": "2dc155de9d8bbb672f9b704d92f716004bc40349eeba25df357bd0c0105e47c8",
-      "parent": "par-definitions-of-linear-combinations-and-spans",
+      "parent": "par-linear-combinations-and-spans",
       "proves": "proposition-2-3-14"
     }
   ],
@@ -405,52 +405,52 @@
       "end": 833.862
     },
     {
-      "id": "par-definitions-of-linear-combinations-and-spans",
-      "title": "Definitions of linear combinations and spans",
+      "id": "par-linear-combinations-and-spans",
+      "title": "Linear combinations and spans",
       "start": 833.862,
-      "end": 844.975
+      "end": 842.952
     },
     {
       "id": "definition-2-3-8",
       "title": "Definition 2.3.8",
-      "start": 844.975,
-      "end": 886.668
+      "start": 842.952,
+      "end": 884.644
     },
     {
       "id": "definition-2-3-9",
       "title": "Definition 2.3.9",
-      "start": 886.668,
-      "end": 911.673
+      "start": 884.644,
+      "end": 909.649
     },
     {
       "id": "example-2-3-10",
       "title": "Example 2.3.10",
-      "start": 911.673,
-      "end": 936.244
+      "start": 909.649,
+      "end": 934.221
     },
     {
       "id": "example-2-3-11",
       "title": "Example 2.3.11",
-      "start": 936.244,
-      "end": 1050.804
+      "start": 934.221,
+      "end": 1048.78
     },
     {
       "id": "example-2-3-12",
       "title": "Example 2.3.12",
-      "start": 1050.804,
-      "end": 1099.648
+      "start": 1048.78,
+      "end": 1097.624
     },
     {
       "id": "definition-2-3-13",
       "title": "Definition 2.3.13",
-      "start": 1099.648,
-      "end": 1120.322
+      "start": 1097.624,
+      "end": 1118.298
     },
     {
       "id": "proposition-2-3-14",
       "title": "Proposition 2.3.14",
-      "start": 1120.322,
-      "end": 1214.014
+      "start": 1118.298,
+      "end": 1211.99
     }
   ],
   "transcript_url": "https://yeonsolkim.com/audio/linear-algebra/linear-combinations-and-spans.vtt"

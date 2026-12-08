@@ -2,11 +2,11 @@
   "url": "/linear-algebra/linear-maps-and-spaces-of-linear-maps/",
   "title": "4.1 Linear Maps and Spaces of Linear Maps",
   "lang": "en",
-  "hash": "58bbb742878b94f6aa6699156e28eb46b0ca57e66506352f92098bda21442eb3",
+  "hash": "9fefd92ee4907f3536ae09ef7c52a070f467134960cf77af71aa3baca0c67830",
   "skeleton": 4,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "sections": [
     {
       "id": "introduction",
@@ -26,13 +26,13 @@
       "title": "Definition 4.1.1",
       "kind": "definition",
       "level": 2,
-      "source": "a04251a3dbab96aec528e72fbfe9f12eb4fb5f0a66954c8808e5614e8c023b1a",
+      "source": "00fa6a6469308612b26564358abd810146233fcf453b3327e984edcbbe29e954",
       "skip": null,
       "file": "definition-4-1-1.md",
       "current": true,
       "edited": false,
-      "words": 186,
-      "math": 20
+      "words": 218,
+      "math": 23
     },
     {
       "id": "prose-after-definition-4-1-1",
@@ -130,7 +130,7 @@
       "title": "Theorem 4.1.5",
       "kind": "theorem",
       "level": 2,
-      "source": "7e45721d984679bcd0cbf42a9e295594ffc3c1d4e9cd727bbc81b741c440a0be",
+      "source": "00f5c2682f5c6d282af9ee584ff856fd35219e1b066a475d46ad169e804a8ef3",
       "skip": null,
       "file": "theorem-4-1-5.md",
       "current": true,

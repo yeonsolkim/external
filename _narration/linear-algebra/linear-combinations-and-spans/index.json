@@ -2,11 +2,11 @@
   "url": "/linear-algebra/linear-combinations-and-spans/",
   "title": "2.3 Linear Combinations and Spans",
   "lang": "en",
-  "hash": "5c14c3946ac11dbe88bdb8094448f1d9b2e699fb0772733b865f9e02ef813d75",
+  "hash": "2dd1b28e07c64fca20b62dd4e9fb81bd15180429403fc6939b85033fa78e3436",
   "skeleton": 4,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "sections": [
     {
       "id": "par-the-finite-sum-of-an-indexed-family",
@@ -243,16 +243,16 @@
       "math": 24
     },
     {
-      "id": "par-definitions-of-linear-combinations-and-spans",
-      "title": "Definitions of linear combinations and spans",
+      "id": "par-linear-combinations-and-spans",
+      "title": "Linear combinations and spans",
       "kind": "paragraph",
       "level": 2,
-      "source": "db58d665ce9bd0c241c3533008bd9c284b5dd09a23fd2ad484c1132702b33b94",
+      "source": "5426f452b91bb08b003a10581a069d53c141c669a721fc4a4f16531d578e5745",
       "skip": null,
-      "file": "par-definitions-of-linear-combinations-and-spans.md",
+      "file": "par-linear-combinations-and-spans.md",
       "current": true,
       "edited": false,
-      "words": 22,
+      "words": 20,
       "math": 0
     },
     {

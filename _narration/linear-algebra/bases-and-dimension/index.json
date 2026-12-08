@@ -2,11 +2,11 @@
   "url": "/linear-algebra/bases-and-dimension/",
   "title": "3.1 Bases and Dimension",
   "lang": "en",
-  "hash": "f1d1d533cea79c9334f58e6bee7f0389e0c9a02cc34006832d4b904977ea36c7",
+  "hash": "d74ce39bdac69a497a421e805ed1a21bbe435002e52daeda6246941b245095e3",
   "skeleton": 4,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "sections": [
     {
       "id": "par-bases-for-a-vector-space",
@@ -143,7 +143,7 @@
       "title": "Definition 3.1.6",
       "kind": "definition",
       "level": 3,
-      "source": "d49f1702d86926938daed6e7f088dd6fcd1ccbdfcbc4fc14477ddf23a21f793c",
+      "source": "e27465e2abe34a7a300ea1579b9da60aebe2a398beace0893a5886cc349299d3",
       "skip": null,
       "file": "definition-3-1-6.md",
       "current": true,
@@ -397,6 +397,32 @@
       "edited": false,
       "words": 45,
       "math": 0
+    },
+    {
+      "id": "theorem-3-1-14",
+      "title": "Theorem 3.1.14",
+      "kind": "theorem",
+      "level": 3,
+      "source": "de1eee8afffa5dd05c2831509e86b2378b5a482139710074fe8631b202b2273e",
+      "skip": null,
+      "file": "theorem-3-1-14.md",
+      "current": true,
+      "edited": false,
+      "words": 50,
+      "math": 5
+    },
+    {
+      "id": "proof-theorem-3-1-14",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 3,
+      "source": "2b5b816c44380554fe24851518826e447ee3389475b4491941bc34256cea3ddb",
+      "skip": null,
+      "file": "proof-theorem-3-1-14.md",
+      "current": true,
+      "edited": false,
+      "words": 271,
+      "math": 28
     }
   ]
 }

@@ -10,7 +10,7 @@
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <itunes:category text="Science"><itunes:category text="Mathematics"/></itunes:category>
-<lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
 <itunes:image href="https://yeonsolkim.com/assets/images/podcast-cover-2.png"/>
 <image><url>https://yeonsolkim.com/assets/images/podcast-cover-2.png</url><title>External</title><link>https://yeonsolkim.com/</link></image>
 <item>
@@ -79,8 +79,8 @@
 <guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps/</guid>
 <pubDate>Tue, 20 Oct 2026 15:00:00 +0000</pubDate>
 <description>We suppose that V and W are vector spaces over the same field F, and that τ is a map from V to W. Read the page at https://yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps.mp3" length="16559223" type="audio/mpeg"/>
-<itunes:duration>0:17:15</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps.mp3" length="16646576" type="audio/mpeg"/>
+<itunes:duration>0:17:20</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/linear-maps-and-spaces-of-linear-maps.vtt" type="text/vtt" language="en"/>
@@ -103,8 +103,8 @@
 <guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/bases-and-dimension/</guid>
 <pubDate>Thu, 08 Oct 2026 15:00:00 +0000</pubDate>
 <description>Bases as independent generating sets, coordinates, the Steinitz replacement theorem, dimension, and extending an independent set to a basis. Read the page at https://yeonsolkim.com/linear-algebra/bases-and-dimension/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/bases-and-dimension.mp3" length="15284222" type="audio/mpeg"/>
-<itunes:duration>0:15:55</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/bases-and-dimension.mp3" length="17094465" type="audio/mpeg"/>
+<itunes:duration>0:17:48</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/bases-and-dimension.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/bases-and-dimension.vtt" type="text/vtt" language="en"/>
@@ -223,8 +223,8 @@
 <guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/linear-combinations-and-spans/</guid>
 <pubDate>Sun, 21 Jun 2026 15:00:00 +0000</pubDate>
 <description>Finite sums of indexed families in a commutative monoid, then linear combinations, the span of a set, generating sets, and representations of a vector. Read the page at https://yeonsolkim.com/linear-algebra/linear-combinations-and-spans/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/linear-combinations-and-spans.mp3" length="19426282" type="audio/mpeg"/>
-<itunes:duration>0:20:14</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/linear-combinations-and-spans.mp3" length="19394084" type="audio/mpeg"/>
+<itunes:duration>0:20:12</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/linear-combinations-and-spans.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/linear-combinations-and-spans.vtt" type="text/vtt" language="en"/>
@@ -235,8 +235,8 @@
 <guid isPermaLink="false">https://yeonsolkim.com/2026/06/18/2.-Subspaces.html</guid>
 <pubDate>Thu, 18 Jun 2026 15:00:00 +0000</pubDate>
 <description>Subspaces and the subspace test, examples from matrices, polynomials, and continuous functions, sums and direct sums, cosets, and quotient spaces. Read the page at https://yeonsolkim.com/linear-algebra/subspaces/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/subspaces.mp3" length="10301186" type="audio/mpeg"/>
-<itunes:duration>0:10:44</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/subspaces.mp3" length="11792110" type="audio/mpeg"/>
+<itunes:duration>0:12:17</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/subspaces.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/subspaces.vtt" type="text/vtt" language="en"/>

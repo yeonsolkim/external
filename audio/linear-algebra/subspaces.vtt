@@ -1,6 +1,6 @@
 WEBVTT
 
-NOTE page 03b1d10dffe67722ce74c8a3127e92eb9190c6572f6b4c0dbb88f66c2bb7439e, transcript v1
+NOTE page ccaf407c8bb3e85ac1dcfad2b42f8fe45b14285e80df0505c31efece328598d4, transcript v1
 
 00:00:00.000 --> 00:00:04.680
 Within a vector space, we often focus on elements that satisfy a particular condition.
@@ -218,155 +218,206 @@ That is, trace of A equals A sub one one plus A sub two two, and so on, up to A 
 00:05:55.837 --> 00:06:02.715
 The set of n by n matrices with their traces equal to zero is a subspace of n by n matrices over F.
 
-00:06:03.915 --> 00:06:05.411
-Subspace operations.
-
-00:06:06.612 --> 00:06:08.253
+00:06:03.915 --> 00:06:05.556
 Definition 2.2.8.
 
-00:06:08.253 --> 00:06:09.763
+00:06:05.556 --> 00:06:07.066
 Let X be a set.
 
-00:06:09.763 --> 00:06:20.398
+00:06:07.066 --> 00:06:17.701
 A collection C of subsets of X is called a Moore collection if C is closed under intersection, that is, if any intersection of elements of C is also in C.
 
-00:06:21.597 --> 00:06:23.162
+00:06:18.901 --> 00:06:20.466
 Theorem 2.2.9.
 
-00:06:23.162 --> 00:06:28.995
+00:06:20.466 --> 00:06:26.299
 The collection of all subspaces of a vector space V is a Moore collection.
 
-00:06:30.195 --> 00:06:31.063
+00:06:27.499 --> 00:06:28.367
 Proof.
 
-00:06:31.063 --> 00:06:39.806
+00:06:28.367 --> 00:06:37.110
 Let the W i, indexed by i in I, be any collection of subspaces of V, and let W denote the intersection of the W i, indexed by i in I.
 
-00:06:39.806 --> 00:06:44.457
+00:06:37.110 --> 00:06:41.761
 Since every subspace contains the zero vector, zero V belongs to W.
 
-00:06:44.457 --> 00:06:47.557
+00:06:41.761 --> 00:06:44.861
 Let a belong to F and u and v belong to W.
 
-00:06:47.557 --> 00:06:51.030
+00:06:44.861 --> 00:06:48.334
 Then u and v are elements of every subspace W i.
 
-00:06:51.030 --> 00:06:59.463
+00:06:48.334 --> 00:06:56.767
 Since each subspace W i is closed under addition and scalar multiplication, u plus v and a v are elements of every subspace W i.
 
-00:06:59.463 --> 00:07:05.416
+00:06:56.767 --> 00:07:02.720
 Hence u plus v and a v are also elements of W, so W is a subspace of V by Theorem 2.2.2.
 
-00:07:05.416 --> 00:07:07.462
+00:07:02.720 --> 00:07:04.766
 This completes the proof.
 
-00:07:08.662 --> 00:07:12.493
+00:07:05.966 --> 00:07:09.797
 We now ask whether the union of subspaces of V is a subspace of V.
 
-00:07:12.493 --> 00:07:18.083
+00:07:09.797 --> 00:07:15.387
 It is easily seen that the union contains the zero vector and is closed under scalar multiplication.
 
-00:07:18.083 --> 00:07:21.552
+00:07:15.387 --> 00:07:18.856
 But the union need not be closed under addition in general.
 
-00:07:21.552 --> 00:07:27.660
+00:07:18.856 --> 00:07:24.964
 In fact, the union of two subspaces becomes a subspace if and only if one of the subspaces contains the other.
 
-00:07:28.860 --> 00:07:31.860
+00:07:26.164 --> 00:07:29.164
 Proposition 2.2.10.
 
-00:07:31.860 --> 00:07:35.473
+00:07:29.164 --> 00:07:32.777
 Let U and W be subspaces of a vector space V.
 
-00:07:35.473 --> 00:07:42.358
+00:07:32.777 --> 00:07:39.662
 Then, U union W is a subspace of V if and only if U is contained in W or W is contained in U.
 
-00:07:43.558 --> 00:07:44.442
+00:07:40.862 --> 00:07:41.746
 Proof.
 
-00:07:44.442 --> 00:07:51.262
+00:07:41.746 --> 00:07:48.566
 Suppose U union W is a subspace of V, and suppose u belongs to U minus W and w belongs to W minus U.
 
-00:07:51.262 --> 00:07:57.450
+00:07:48.566 --> 00:07:54.754
 Then u plus w belongs to U union W and, without loss of generality, u plus w belongs to U.
 
-00:07:57.450 --> 00:08:04.586
+00:07:54.754 --> 00:08:01.890
 Since U is a subspace of V, we have, w equals the quantity u plus w, plus negative u, which belongs to U.
 
-00:08:04.586 --> 00:08:07.617
+00:08:01.890 --> 00:08:04.921
 This contradicts w belongs to W minus U.
 
-00:08:07.617 --> 00:08:13.805
+00:08:04.921 --> 00:08:11.109
 Therefore if U union W is a subspace of V then U is contained in W or W is contained in U.
 
-00:08:13.805 --> 00:08:18.541
+00:08:11.109 --> 00:08:15.845
 Since U and W are subspaces of V, the converse automatically holds.
 
-00:08:18.541 --> 00:08:20.625
+00:08:15.845 --> 00:08:17.929
 This completes the proof.
 
-00:08:21.825 --> 00:08:27.195
+00:08:19.128 --> 00:08:24.498
 We have seen that the union itself is not an operation that generates a subspace.
 
-00:08:27.195 --> 00:08:34.374
+00:08:24.498 --> 00:08:31.677
 There is, however, a natural way to combine two subspaces U and W to obtain a subspace containing both U and W.
 
-00:08:34.374 --> 00:08:40.649
+00:08:31.677 --> 00:08:37.952
 The key to finding such an operation is to ensure that the result must be closed under addition.
 
-00:08:41.849 --> 00:08:45.263
+00:08:39.152 --> 00:08:42.566
 Definition 2.2.11.
 
-00:08:45.263 --> 00:08:49.198
+00:08:42.566 --> 00:08:46.501
 Let U and W be subspaces of a vector space V.
 
-00:08:49.198 --> 00:08:58.476
+00:08:46.501 --> 00:08:55.779
 We define the sum of U and W by, U plus W equals the set of all u plus w such that u belongs to U and w belongs to W.
 
-00:08:59.676 --> 00:09:06.017
+00:08:56.980 --> 00:09:03.321
 The following theorem shows that U plus W is the minimal subspace containing both U and W.
 
-00:09:07.217 --> 00:09:09.568
+00:09:04.520 --> 00:09:06.871
 Theorem 2.2.12.
 
-00:09:09.568 --> 00:09:12.466
+00:09:06.871 --> 00:09:09.769
 Let U and W be subspaces of a vector space V.
 
-00:09:13.066 --> 00:09:19.711
+00:09:10.369 --> 00:09:17.014
 First, the sum U plus W is a subspace of V that contains both U and W.
 
-00:09:20.311 --> 00:09:25.706
+00:09:17.614 --> 00:09:23.009
 Second, every subspace of V that contains both U and W contains U plus W.
 
-00:09:26.906 --> 00:09:27.958
+00:09:24.210 --> 00:09:25.262
 Proof.
 
-00:09:27.958 --> 00:09:40.963
+00:09:25.262 --> 00:09:38.267
 First, since zero V belongs to U and zero V belongs to W, we have U is contained in U plus W and W is contained in U plus W; we also have zero V belongs to U plus W.
 
-00:09:40.963 --> 00:09:48.255
+00:09:38.267 --> 00:09:45.559
 If v belongs to U plus W, then there exist u in U and w in W such that v equals u plus w.
 
-00:09:48.255 --> 00:09:55.847
+00:09:45.559 --> 00:09:53.151
 Hence for any scalar a, a times v equals a times u plus a times w, which belongs to U plus W.
 
-00:09:56.447 --> 00:10:09.550
+00:09:53.751 --> 00:10:06.854
 If v one and v two belong to U plus W, then there exist u one and u two in U and w one and w two in W such that v one equals u one plus u one and v two equals w two plus w two.
 
-00:10:09.550 --> 00:10:18.950
+00:10:06.854 --> 00:10:16.254
 Hence, v one plus v two equals the quantity u one plus u two, plus the quantity w one plus w two, which belongs to U plus W.
 
-00:10:19.549 --> 00:10:24.228
+00:10:16.853 --> 00:10:21.532
 Second, let S be a subspace of V that contains both U and W.
 
-00:10:24.228 --> 00:10:30.903
+00:10:21.532 --> 00:10:28.207
 If v belongs to U plus W, then there exist u in U and w in W such that v equals u plus w.
 
-00:10:30.903 --> 00:10:38.334
+00:10:28.207 --> 00:10:35.638
 Since u belongs to S and w belongs to S, closedness of S under addition gives u plus w belongs to S.
 
-00:10:38.334 --> 00:10:41.430
+00:10:35.638 --> 00:10:38.734
 Therefore U plus W is contained in S.
 
-00:10:41.430 --> 00:10:43.701
+00:10:38.734 --> 00:10:41.005
+This completes the proof.
+
+00:10:42.205 --> 00:10:45.570
+Definition 1.3.13.
+
+00:10:45.570 --> 00:10:49.138
+Let U and W be subspaces of a vector space V.
+
+00:10:49.138 --> 00:10:58.695
+If U intersect W, equals the zero subspace of V, then the sum of U and W is called the direct sum, which is denoted by U direct sum W.
+
+00:10:59.895 --> 00:11:03.544
+Proposition 1.3.14.
+
+00:11:03.544 --> 00:11:07.336
+Let U and W be subspaces of a vector space V.
+
+00:11:07.336 --> 00:11:18.784
+The sum U plus W is a direct sum if and only if every v in U plus W has a unique expression, v equals u plus w, where u belongs to U and w belongs to W.
+
+00:11:19.984 --> 00:11:20.839
+Proof.
+
+00:11:20.839 --> 00:11:23.341
+Suppose U plus W is a direct sum.
+
+00:11:23.341 --> 00:11:32.619
+Given v in U plus W, let v equals u one plus w one, which equals u two plus w two, where u one and u two are in U, and w one and w two are in W.
+
+00:11:32.619 --> 00:11:37.563
+If u two equals u one plus z for z in V, then w two equals w one minus z.
+
+00:11:37.563 --> 00:11:41.104
+It follows that z belongs to U and z belongs to W.
+
+00:11:41.104 --> 00:11:46.658
+Since U intersect W equals the zero subspace of V, the vector z is the zero vector.
+
+00:11:46.658 --> 00:11:50.077
+Hence u one equals u two and w one equals w two.
+
+00:11:50.077 --> 00:11:58.073
+Conversely, suppose every v in U plus W has a unique expression v equals u plus w, where u belongs to U and w belongs to W.
+
+00:11:58.073 --> 00:12:03.627
+If u equals w then v equals u plus w, which equals two u plus the zero vector in V.
+
+00:12:03.627 --> 00:12:11.318
+Our premise yields u equals two u and w equals the zero vector in V, so u equals w, which equals the zero vector in V.
+
+00:12:11.318 --> 00:12:14.859
+Hence U intersect W equals the zero subspace of V.
+
+00:12:14.859 --> 00:12:16.873
 This completes the proof.

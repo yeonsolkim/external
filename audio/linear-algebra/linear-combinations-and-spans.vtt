@@ -1,6 +1,6 @@
 WEBVTT
 
-NOTE page 307b6b664bad7cc976e08288d26e3e89a38389c4b5fe7782a7382b6f05d9688f, transcript v1
+NOTE page 63698668a5df43c8b0f5090e6d9e74b47adcf2ea85969fd317fe69f33c280a4a, transcript v1
 
 00:00:00.000 --> 00:00:02.475
 The finite sum of an indexed family.
@@ -341,137 +341,137 @@ By Definition 2.3.1, distributivity with respect to scalar addition, and the ind
 00:13:50.702 --> 00:13:52.662
 This completes the proof.
 
-00:13:53.862 --> 00:13:57.319
-Definitions of linear combinations and spans.
+00:13:53.862 --> 00:13:56.050
+Linear combinations and spans.
 
-00:13:57.319 --> 00:14:03.776
+00:13:56.050 --> 00:14:01.752
 Moving on to our main topic, we now define linear combinations and spans using finite sums.
 
-00:14:04.975 --> 00:14:06.613
+00:14:02.952 --> 00:14:04.590
 Definition 2.3.8.
 
-00:14:06.613 --> 00:14:09.168
+00:14:04.590 --> 00:14:07.145
 Let V be a vector space over F.
 
-00:14:09.168 --> 00:14:23.321
+00:14:07.145 --> 00:14:21.298
 Given a finite set I and indexed families u i, for i in I, in V, and a i, for i in I, in F, the sum, namely, the sum over i in I of a i times u i, is called a linear combination of the family u i, for i in I.
 
-00:14:23.321 --> 00:14:28.432
+00:14:21.298 --> 00:14:26.409
 The scalars a i are called the coefficients of the linear combination.
 
-00:14:28.432 --> 00:14:45.467
+00:14:26.409 --> 00:14:43.444
 For a subset S contained in V, a vector v in V is called a linear combination of vectors in S if there exist a finite set I and indexed families s i, for i in I, in S, and a i, for i in I, in F, such that, v equals the sum over i in I of a i times s i.
 
-00:14:46.668 --> 00:14:48.410
+00:14:44.644 --> 00:14:46.386
 Definition 2.3.9.
 
-00:14:48.410 --> 00:14:53.147
+00:14:46.386 --> 00:14:51.123
 Let V be a vector space over F, and let S be contained in V.
 
-00:14:53.147 --> 00:15:01.577
+00:14:51.123 --> 00:14:59.553
 The span of S is the set, span of S equals the set of v in V such that v is a linear combination of vectors in S.
 
-00:15:02.177 --> 00:15:10.474
+00:15:00.153 --> 00:15:08.450
 If W is a subspace of V and span of S equals W, then the set S is called a generating set for W.
 
-00:15:11.673 --> 00:15:14.755
+00:15:09.649 --> 00:15:12.731
 Example 2.3.10.
 
-00:15:14.755 --> 00:15:24.148
+00:15:12.731 --> 00:15:22.124
 For a single vector v in V, we have, span of the set containing v equals the set of a times v, such that a belongs to F.
 
-00:15:24.748 --> 00:15:27.955
+00:15:22.724 --> 00:15:25.931
 If v equals zero in V, this is the zero subspace.
 
-00:15:27.955 --> 00:15:35.045
+00:15:25.931 --> 00:15:33.021
 In real vector space R k, the span of a nonzero vector is the line through the origin in the direction of that vector.
 
-00:15:36.244 --> 00:15:38.813
+00:15:34.221 --> 00:15:36.790
 Example 2.3.11.
 
-00:15:38.813 --> 00:16:24.144
+00:15:36.790 --> 00:16:22.121
 The matrices, the matrix with first row one, zero, and second row zero, zero; the matrix with first row zero, one, and second row zero, zero; the matrix with first row zero, zero, and second row one, zero; and the matrix with first row zero, zero, and second row zero, one, generate Mat sub two by two of R since for any two by two matrix the following holds: the matrix with first row a one one, a one two, and second row a two one, a two two, equals a one one times the matrix with first row one, zero, and second row zero, zero, plus a one two times the matrix with first row zero, one, and second row zero, zero, plus a two one times the matrix with first row zero, zero, and second row one, zero, plus a two two times the matrix with first row zero, zero, and second row zero, one.
 
-00:16:24.744 --> 00:16:42.191
+00:16:22.721 --> 00:16:40.168
 On the other hand, consider the matrices, A equals the matrix with first row one, zero, and second row zero, one; B equals the matrix with first row one, one, and second row zero, one; and C equals the matrix with first row one, zero, and second row one, one.
 
-00:16:42.790 --> 00:16:55.459
+00:16:40.767 --> 00:16:53.436
 Their linear combinations have the form, alpha A plus beta B plus gamma C, equals the matrix with first row alpha plus beta plus gamma, beta, and second row gamma, alpha plus beta plus gamma.
 
-00:16:56.059 --> 00:17:03.818
+00:16:54.036 --> 00:17:01.795
 The two diagonal entries are always equal, so these matrices do not generate Mat sub two by two of R.
 
-00:17:03.818 --> 00:17:14.708
+00:17:01.795 --> 00:17:12.685
 It follows that span of the set A, B, C, equals the set of all matrices with first row t, u, and second row v, t, such that t, u, and v are in R.
 
-00:17:15.308 --> 00:17:21.306
+00:17:13.285 --> 00:17:19.283
 Thus the same subspace can be described by a condition on its elements or by a set of vectors that generates it.
 
-00:17:21.306 --> 00:17:29.603
+00:17:19.283 --> 00:17:27.580
 The condition identifies which vectors belong to the subspace; the generating set identifies the vectors from which the elements of the subspace can be built.
 
-00:17:30.804 --> 00:17:33.898
+00:17:28.780 --> 00:17:31.874
 Example 2.3.12.
 
-00:17:33.898 --> 00:17:36.580
+00:17:31.874 --> 00:17:34.556
 Let n be a nonnegative integer.
 
-00:17:36.580 --> 00:17:51.021
+00:17:34.556 --> 00:17:48.997
 The polynomial subspace F n of x from Example 2.2.4 has the set one, x, and so on, up to x to the n as a generating set: that is, F n of x equals the span of the set one, x, and so on, up to x to the n.
 
-00:17:52.221 --> 00:17:59.369
+00:17:50.197 --> 00:17:57.345
 By definition, a vector v belongs to span of S if and only if it can be expressed as a linear combination of vectors in S.
 
-00:17:59.369 --> 00:18:07.286
+00:17:57.345 --> 00:18:05.262
 However, the same vector in S may occur at several indices, and the corresponding coefficients can be combined without changing the sum.
 
-00:18:07.286 --> 00:18:14.709
+00:18:05.262 --> 00:18:12.685
 This suggests an essentially concise characterization of span membership: the existence of a representation of v in terms of S.
 
-00:18:14.709 --> 00:18:18.448
+00:18:12.685 --> 00:18:16.424
 We formalize this idea through finitely supported functions.
 
-00:18:19.648 --> 00:18:22.915
+00:18:17.624 --> 00:18:20.891
 Definition 2.3.13.
 
-00:18:22.915 --> 00:18:28.405
+00:18:20.891 --> 00:18:26.381
 Let S be a subset of a vector space V over a field F, and let v belong to V.
 
-00:18:28.405 --> 00:18:39.122
+00:18:26.381 --> 00:18:37.098
 A representation of v in terms of S is a function a from S to F with finite support such that v equals the sum over s in the support of a of a of s times s.
 
-00:18:40.322 --> 00:18:43.617
+00:18:38.298 --> 00:18:41.593
 Proposition 2.3.14.
 
-00:18:43.617 --> 00:18:49.043
+00:18:41.593 --> 00:18:47.019
 Let S be a subset of a vector space V over a field F, and let v belong to V.
 
-00:18:49.043 --> 00:18:54.793
+00:18:47.019 --> 00:18:52.769
 Then, v belongs to span of S if and only if v has a representation in terms of S.
 
-00:18:55.993 --> 00:18:57.120
+00:18:53.969 --> 00:18:55.096
 Proof.
 
-00:18:57.120 --> 00:19:13.138
+00:18:55.096 --> 00:19:11.114
 If v belongs to span of S, Definition 2.3.8 gives a finite set I and indexed families s i, for i in I, in S and a i, for i in I, in F such that, v equals the sum over i in I of a i times s i.
 
-00:19:13.738 --> 00:19:28.106
+00:19:11.714 --> 00:19:26.082
 Put J equal to the set of s i such that i belongs to I, and define a from S to F by, a of s equals the sum over all i in I such that s i equals s, of a i.
 
-00:19:28.705 --> 00:19:34.933
+00:19:26.681 --> 00:19:32.909
 If s does not belong to J, the defining sum is empty, so a of s equals zero.
 
-00:19:34.933 --> 00:19:39.307
+00:19:32.909 --> 00:19:37.283
 Hence the support of a is contained in J is finite.
 
-00:19:39.307 --> 00:20:06.368
+00:19:37.283 --> 00:20:04.344
 By Theorem 2.3.4 applied to i maps to s i, Proposition 2.3.7 part 3, and Proposition 2.3.3, v equals the sum over i in I of a i times s i, which equals the sum over s in J of the sum over all i in I such that s i equals s, of a i times s, which equals the sum over s in J of a of s times s, which equals the sum over s in the support of a of a of s times s.
 
-00:20:06.969 --> 00:20:10.166
+00:20:04.945 --> 00:20:08.142
 Thus a is a representation of v in terms of S.
 
-00:20:10.166 --> 00:20:12.060
+00:20:08.142 --> 00:20:10.036
 The converse is trivial.
 
-00:20:12.060 --> 00:20:14.014
+00:20:10.036 --> 00:20:11.990
 This completes the proof.
