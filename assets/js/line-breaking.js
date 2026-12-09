@@ -10,7 +10,9 @@
  *
  * The browser then sets exactly the lines chosen (post.css). The paragraph does not wrap by
  * itself; an empty span after each break ends the line with a generated newline, and
- * text-align-last: justify stretches every line so ended to the full measure. A line that
+ * text-align-last: justify stretches every line so ended to the full measure. The glue of a
+ * formula, the space on either side of a relation or a binary operator, which TeX stretches
+ * and shrinks by amounts of its own, is given the width its line sets it at. A line that
  * keeps its natural spacing instead (the last line, a line before display math or a forced
  * break, a line with no space to stretch, such as a statement's label alone on its line) ends
  * with an invisible filler as wide as the room left, as \parfillskip fills the last line of a
@@ -57,6 +59,15 @@
   var STRETCH = 0.144;
   var SHRINK = 0.066;
   var LABEL_LINE_BADNESS = 100 * Math.pow(7, 3);
+
+  /* The glue between the atoms of a formula, in mu (1/18 em): natural width, stretch, shrink.
+     MathJax's mjx-break gives the width of the space it stands for (size 3 for 4mu, 4 for
+     5mu), and that is TeX's \medmuskip, around a binary operator, or its \thickmuskip, around
+     a relation (mathjax-config.js). Any other keeps its width. */
+  var MATH_GLUE = {
+    3: [4, 2, 4],
+    4: [5, 5, 0]
+  };
 
   /* A pixel of every line is left unused, for what the measurements cannot see (the kerning
      across a break, Safari's whole pixels), so that no line comes out wider than its column. */
@@ -208,6 +219,7 @@
         hyphenates: (style.hyphens || style.webkitHyphens) === 'auto' &&
           !element.closest(UNHYPHENATED) && element.matches(':lang(en)'),
         inLabel: !!element.closest(LABELS),
+        fontSize: parseFloat(style.fontSize),
         font: [style.fontStyle, style.fontWeight, style.fontSize, style.fontFamily].join(' ')
       };
       context.styles.set(element, info);
@@ -251,7 +263,8 @@
        item is as wide as the distance from where it starts to where the next one does: the run
        stands on one line, and Safari's measure of a range by itself leaves out a space's
        word-spacing and rounds out to whole pixels. A space also has the shrink back that the
-       paragraph's narrower spacing took from it. */
+       paragraph's narrower spacing took from it. The glue of a formula keeps TeX's width, which
+       is the one it is set at (setLines). */
     function endRun() {
       var next = null;
       var index;
@@ -269,7 +282,7 @@
             continue;
           }
 
-          if (next && next.left >= item.left) {
+          if (next && next.left >= item.left && !item.math) {
             item.width = next.left - item.left + (item.type === 'glue' ? item.shrink : 0);
           }
 
@@ -487,34 +500,49 @@
       }
     }
 
-    /* MathJax sets an in-line formula as SVG pieces with an mjx-break between them where the
-       formula may break: after a relation (a thick space, size 4 and up) or a binary
-       operator (mathjax-config.js). Its space is set and stretched as a word space is, but a
-       line ends there only at the penalty before it. */
+    /* MathJax sets an in-line formula as SVG pieces with an mjx-break between them wherever
+       TeX's glue stands between its atoms: on either side of a relation (a thick space, size
+       4) or of a binary operator (a medium one, size 3), mathjax-config.js. The glue is TeX's
+       (MATH_GLUE), set by the line's ratio as the word spaces are. A line may end only at the
+       one after the operator, at the penalty before it, and not at one marked data-nobreak,
+       which stands before the operator: in a formula TeX breaks at penalties, never at glue. */
     function formula(container) {
+      var mu = styleOf(container, context).fontSize / 18;
+
       Array.prototype.forEach.call(container.children, function (child) {
         var name = child.tagName.toLowerCase();
+        var size;
+        var glue;
+        var rect;
 
         if (name === 'svg') {
           elementBox(child);
         } else if (name === 'mjx-break' && child.hasAttribute('newline')) {
           endRun();
         } else if (name === 'mjx-break') {
-          addBreakable({
-            type: 'penalty',
-            width: 0,
-            penalty: Number(child.getAttribute('size')) >= 4 ? REL_PENALTY : BIN_OP_PENALTY,
-            flagged: false,
-            lineEnd: { before: child },
-            breakAt: { after: child }
-          });
+          size = Number(child.getAttribute('size'));
+          glue = MATH_GLUE[size];
+          rect = child.getBoundingClientRect();
+
+          if (!child.hasAttribute('data-nobreak')) {
+            addBreakable({
+              type: 'penalty',
+              width: 0,
+              penalty: size >= 4 ? REL_PENALTY : BIN_OP_PENALTY,
+              flagged: false,
+              lineEnd: { before: child },
+              breakAt: { after: child }
+            });
+          }
+
           addBreakable({
             type: 'glue',
-            width: child.getBoundingClientRect().width,
-            left: child.getBoundingClientRect().left,
-            stretch: context.stretch,
-            shrink: 0,
-            breakable: false
+            width: glue ? glue[0] * mu : rect.width,
+            left: rect.left,
+            stretch: glue ? glue[1] * mu : 0,
+            shrink: glue ? glue[2] * mu : 0,
+            breakable: false,
+            math: child
           });
         }
       });
@@ -798,24 +826,41 @@
 
   /* The lines of a run, as what to insert into the page: after each line but the last, a
      hyphen if it ends in one and the break; at the end of a line set at its natural spacing,
-     a filler as wide as the room left. */
+     a filler as wide as the room left. The browser justifies a line by widening all its word
+     spaces alike, but TeX stretches and shrinks the glue of a formula by amounts of its own,
+     so that glue is set here, at the width the line's ratio gives it, as TeX's hpack sets it;
+     the word spaces then take up just the rest. Glue at either end of a line is not set, and
+     is dropped (a width of 0), as TeX drops glue at a break. */
   function setLines(run, breaks, insertions) {
     var items = run.items;
     var start = 0;
+
+    function setGlue(glue, width) {
+      insertions.push({ kind: 'glue', element: glue.math, width: width });
+    }
+
+    function dropGlue(item) {
+      if (item.math) {
+        setGlue(item, 0);
+      }
+    }
 
     breaks.forEach(function (end, line) {
       var breakpoint = items[end];
       var last = line === breaks.length - 1;
       var natural = 0;
       var stretch = 0;
-      var pending = 0;
-      var pendingStretch = 0;
+      var shrink = 0;
+      var pending = [];
+      var formulaGlue = [];
       var lastBox = -1;
       var index;
       var item;
       var room;
+      var ratio;
 
       while (start < end && items[start].type !== 'box') {
+        dropGlue(items[start]);
         start += 1;
       }
 
@@ -824,22 +869,37 @@
         item = items[index];
 
         if (item.type === 'box') {
-          natural += pending + item.width;
-          stretch += pendingStretch;
-          pending = 0;
-          pendingStretch = 0;
+          pending.forEach(function (glue) {
+            natural += glue.width;
+            stretch += glue.stretch;
+            shrink += glue.shrink;
+
+            if (glue.math) {
+              formulaGlue.push(glue);
+            }
+          });
+          natural += item.width;
+          pending = [];
           lastBox = index;
         } else if (item.type === 'glue') {
-          pending += item.width;
-          pendingStretch += item.stretch;
+          pending.push(item);
         }
       }
+
+      pending.forEach(dropGlue);
 
       if (breakpoint.hyphen) {
         natural += breakpoint.width;
       }
 
       room = run.lineWidth(line) - natural;
+
+      // A line with room to spare keeps its natural spacing if it is the last or cannot stretch.
+      ratio = room > 0 && (last || stretch <= 0) ? 0 :
+        Math.max(-1, adjustmentRatio(room, stretch, shrink));
+      formulaGlue.forEach(function (glue) {
+        setGlue(glue, glue.width + ratio * (ratio < 0 ? glue.shrink : glue.stretch));
+      });
 
       if (!last) {
         if (breakpoint.hyphen) {
@@ -913,20 +973,30 @@
 
     for (index = insertions.length - 1; index >= 0; index -= 1) {
       insertion = insertions[index];
-      span = document.createElement('span');
-      span.className = 'typeset-' + insertion.kind;
-      span.setAttribute('aria-hidden', 'true');
 
-      if (insertion.kind === 'fill') {
-        span.style.setProperty('--fill', insertion.width.toFixed(3) + 'px');
+      // The glue of a formula is MathJax's own mjx-break, given its width (post.css).
+      if (insertion.kind === 'glue') {
+        insertion.element.style.setProperty('--typeset-glue', insertion.width.toFixed(3) + 'px');
+      } else {
+        span = document.createElement('span');
+        span.className = 'typeset-' + insertion.kind;
+        span.setAttribute('aria-hidden', 'true');
+
+        if (insertion.kind === 'fill') {
+          span.style.setProperty('--fill', insertion.width.toFixed(3) + 'px');
+        }
+
+        place(span, insertion.at);
       }
-
-      place(span, insertion.at);
     }
   }
 
   function reset(postBody) {
     var parents = [];
+
+    postBody.querySelectorAll('mjx-break[style*="--typeset-glue"]').forEach(function (glue) {
+      glue.style.removeProperty('--typeset-glue');
+    });
 
     postBody.querySelectorAll(INSERTED).forEach(function (span) {
       if (parents.indexOf(span.parentNode) === -1) {

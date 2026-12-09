@@ -704,8 +704,26 @@
      MathJax breaks only at an operator or a space, and marks a break after an operator only
      where there is a space after it to drop. Such a break is the operator's, made to break
      after it (linebreakstyle). Any other, after an atom with no operator in it (\whitestar,
-     \mathbin{\#}, \mathrel R) or with no space after it (in script style), is carried by an
-     empty space put after it, the space \allowbreak makes. */
+     \mathbin{\#}, \mathrel R), with no space after it (in script style) or cut before itself
+     (below), is carried by an empty space put after it, the space \allowbreak makes.
+
+     The space on either side of a relation, \thickmuskip (5mu plus 5mu), and of a binary
+     operator, \medmuskip (4mu plus 2mu minus 4mu), is glue: it stretches and shrinks with the
+     spaces of its line, and as much on the left of the operator as on the right. Only
+     \thinmuskip (3mu) keeps its width (The TeXbook, chapter 18). line-breaking.js sets such
+     glue, but only where it stands between two of the pictures MathJax draws a formula as,
+     so the formula is cut at each of them. Where it does not break already, before an
+     operator, the cut is carried by an empty space too, one marked as glue alone: no place
+     to break (markGlueCuts). */
+  var GLUE_SPACING = /^(medium|thick)mathspace$/;
+
+  // A break here drops the space after it, which goes with the break (MathJax's mjx-break).
+  function carriesNextSpace(node) {
+    var mo = node.isEmbellished ? node.coreMO() : node;
+
+    return !!node.getProperty('breakable') && mo.attributes.get('linebreakstyle') === 'after';
+  }
+
   function authorSpaceBreak(mspace) {
     var linebreak = mspace.attributes.getExplicit('linebreak');
 
@@ -733,6 +751,30 @@
       var after = !!mo && mo.attributes.get('linebreakstyle') === 'after';
       var space = !!next && !!next.texSpacing();
       var linebreak;
+      var glue;
+      var cutBefore = false;
+
+      // The glue before this child, where no break of the previous child's or of its own
+      // (below) cuts the formula there already. An operator with scripts or an accent (=_A,
+      // \stackrel) is cut before itself, as MathJax cuts an operator: carried by a space before
+      // it, its glue would be counted twice, as it also breaks after itself (below).
+      if (i > 0 && GLUE_SPACING.test(child.texSpacing()) && !child.isKind('mstyle') &&
+          !child.isKind('semantics') && !carriesNextSpace(children[i - 1]) &&
+          !(own && own !== 'nobreak' && !after)) {
+        if (mo && !child.isKind('mo') && !after) {
+          child.setProperty('glue', true);
+          mark('auto', child, mo);
+          cutBefore = true;
+        } else {
+          glue = child.factory.create('mspace');
+          children.splice(i++, 0, glue);
+          glue.parent = node;
+          glue.inheritAttributesFrom(node);
+          glue.attributes.set('linebreakstyle', 'after');
+          glue.setProperty('glue', true);
+          mark('auto', glue, glue);
+        }
+      }
 
       if ((child.isKind('mstyle') && !child.attributes.get('style') &&
            !child.attributes.hasExplicit('mathbackground')) || child.isKind('semantics')) {
@@ -763,7 +805,7 @@
                  // but MathJax would begin the next line with it.
                  !next.isKind('mspace') &&
                  (child.texClass === TEXCLASS.BIN || child.texClass === TEXCLASS.REL)) {
-        if (!mo || !space) {
+        if (!mo || !space || cutBefore) {
           child = mo = child.factory.create('mspace');
           children.splice(++i, 0, mo);
           mo.parent = node;
@@ -779,8 +821,45 @@
     }
   }
 
+  /* MathJax draws a cut formula as one picture a line, in the order of the nodes that cut it,
+     with an mjx-break before each picture but the first for the space the cut drops. Once it
+     has, the mjx-break of a cut made for glue alone (markTeXBreaks) is marked as no place to
+     break: line-breaking.js gives it no penalty, and post.css keeps the browser from breaking
+     there. Should the pictures not match the cuts, nothing is marked. */
+  function markGlueCuts(math) {
+    var root = math.typesetRoot;
+    var pictures;
+    var cuts = [];
+
+    if (math.display || !math.root || !root || !root.children) {
+      return;
+    }
+
+    pictures = Array.prototype.filter.call(root.children, function (child) {
+      return child.localName === 'svg';
+    });
+
+    math.root.walkTree(function (node) {
+      if (node.getProperty('breakable')) {
+        cuts.push(node);
+      }
+    });
+
+    if (cuts.length === 0 || cuts.length !== pictures.length - 1) {
+      return;
+    }
+
+    cuts.forEach(function (node, index) {
+      var space = pictures[index + 1].previousElementSibling;
+
+      if (node.getProperty('glue') && space && space.localName === 'mjx-break') {
+        space.setAttribute('data-nobreak', '');
+      }
+    });
+  }
+
   /* Where a line may break, MathJax leaves a space as wide as the one a break there drops (an
-     mjx-break, which line-breaking.js sets as a word space). For a break after an operator
+     mjx-break, which line-breaking.js sets as TeX's glue). For a break after an operator
      that is the space after it, which MathJax 4 measures only when getBreakNode hands back
      the operator, and it hands back none: a = b was left as "a=b". */
   function breakInlineMathAsTeX(output) {
@@ -904,6 +983,17 @@
             }
           },
           noteSourceTeX,
+          false
+        ],
+        // After typeset (150), which cuts an in-line formula into its pictures.
+        glueCuts: [
+          155,
+          function (doc) {
+            for (var math of doc.math) {
+              markGlueCuts(math);
+            }
+          },
+          markGlueCuts,
           false
         ]
       }

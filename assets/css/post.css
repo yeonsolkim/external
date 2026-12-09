@@ -563,9 +563,9 @@ white-space: normal;
  * line of a TeX paragraph; a hyphen comes from the stylesheet, so it is not copied with the
  * text. The spaces start narrower than the post's own (--natural-word-spacing, read before the
  * paragraph is set) by as much as a line may shrink them (--typeset-word-spacing, worked out
- * by the script), so that a line can shrink as well as stretch. A statement's label and the space
- * MathJax leaves at a formula's breakpoint keep their width; a run-in heading, which is text of
- * its paragraph, spaces as the text does. While the script measures, the
+ * by the script), so that a line can shrink as well as stretch. A statement's label keeps its
+ * width, and the glue of a formula is as wide as the script sets it; a run-in heading, which is
+ * text of its paragraph, spaces as the text does. While the script measures, the
  * lines are set flush left. The lines are worked out for the screen's column; a printed page,
  * of another width, leaves them to the browser.
  */
@@ -577,7 +577,7 @@ white-space: normal;
     word-spacing: var(--typeset-word-spacing);
   }
 
-  .post-body .typeset-paragraph :is(.math-label-anchor:not(.doc-heading), .math-proof-marker, mjx-break) {
+  .post-body .typeset-paragraph :is(.math-label-anchor:not(.doc-heading), .math-proof-marker) {
     word-spacing: var(--natural-word-spacing);
   }
 
@@ -590,6 +590,14 @@ white-space: normal;
   /* Code and MathJax's breakpoints would wrap by their own white-space. */
   .post-body .typeset-paragraph :is(code, mjx-break) {
     text-wrap-mode: nowrap;
+  }
+
+  /* The glue of a formula, the space MathJax leaves on either side of a relation or a binary
+     operator, is as wide as the script sets it for its line (--typeset-glue), as TeX sets
+     glue. A box, it is no space the browser widens when it justifies the line. */
+  .post-body .typeset-paragraph mjx-break[style*="--typeset-glue"] {
+    display: inline-block;
+    width: var(--typeset-glue);
   }
 
   /* main.js ends a label's line at its gap where the browser breaks there; here the script
@@ -950,9 +958,19 @@ margin: 0 0 0 -100%;
    box on it, so on an iPhone the highlight of a line with a formula, and the handle at its
    end, hung down into the next line. Raised by half the text's ascent less its descent,
    0.4185em, it is centred on the text's height and passes it by 0.04em at either end. It is
-   not drawn, and line-breaking.js reads only its width and its place along the line. */
+   not drawn, and line-breaking.js reads only its width and its place along the line. MathJax
+   gives the space its width, the space TeX puts between the atoms there, by letter-spacing;
+   the post's narrower word-spacing would take 0.045em off it. */
 .post-body mjx-container mjx-break {
 vertical-align: 0.4185em;
+word-spacing: normal;
+}
+
+/* The space before a relation or a binary operator is cut out of the formula only to be set
+   as TeX's glue (mathjax-config.js); TeX breaks a formula after the operator, never before it.
+   MathJax's own rule lets the browser wrap at every mjx-break. */
+mjx-container[jax="SVG"] mjx-break[data-nobreak] {
+white-space: nowrap;
 }
 
 @supports not (overflow: clip) {
