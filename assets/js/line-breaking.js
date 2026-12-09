@@ -242,14 +242,39 @@
     var run = null;
     var afterSpace = true;
 
-    function addBox(width, left, end, inLabel) {
+    function addBox(width, left, right, end, inLabel) {
       if (!run) {
         run = { items: [], left: left };
         runs.push(run);
       }
 
-      run.items.push({ type: 'box', width: width, left: left, end: end, inLabel: inLabel });
+      run.items.push({ type: 'box', width: width, left: left, right: right, end: end, inLabel: inLabel });
       afterSpace = false;
+    }
+
+    /* Where an item starts that follows a box with nothing between them but a penalty: no
+       sooner than the box ends. Safari places a range that starts at a space as if the space's
+       word-spacing came before it, and rounds the start of a range down to a whole pixel, so
+       the box before would come out as much as 3px too narrow, and its line, ended at that
+       space, too short: set tight, it ran past the column. The end of a range, at a word's last
+       letter, Safari gives exactly, and so do the others everywhere. */
+    function startAfterBox(rectLeft) {
+      var index;
+      var item;
+
+      for (index = run ? run.items.length - 1 : -1; index >= 0; index -= 1) {
+        item = run.items[index];
+
+        if (item.type === 'box') {
+          return Math.max(rectLeft, item.right);
+        }
+
+        if (item.type !== 'penalty') {
+          break;
+        }
+      }
+
+      return rectLeft;
     }
 
     // Glue or a penalty before the first box of a run would begin a line, where TeX drops it.
@@ -260,11 +285,11 @@
     }
 
     /* A space at the end of a line is not set, and neither is one that begins the next. Each
-       item is as wide as the distance from where it starts to where the next one does: the run
-       stands on one line, and Safari's measure of a range by itself leaves out a space's
-       word-spacing and rounds out to whole pixels. A space also has the shrink back that the
-       paragraph's narrower spacing took from it. The glue of a formula keeps TeX's width, which
-       is the one it is set at (setLines). */
+       item is as wide as the distance from where it starts (startAfterBox) to where the next
+       one does: the run stands on one line, and Safari's measure of a range by itself leaves
+       out a space's word-spacing and rounds out to whole pixels. A space also has the shrink
+       back that the paragraph's narrower spacing took from it. The glue of a formula keeps
+       TeX's width, which is the one it is set at (setLines). */
     function endRun() {
       var next = null;
       var index;
@@ -305,14 +330,14 @@
 
       if (end > start) {
         rect = measureText(node, start, end);
-        addBox(rect.width, rect.left, { text: node, offset: end }, info.inLabel);
+        addBox(rect.width, startAfterBox(rect.left), rect.right, { text: node, offset: end }, info.inLabel);
       }
     }
 
     function elementBox(element) {
       var rect = element.getBoundingClientRect();
 
-      addBox(rect.width, rect.left, { after: element }, !!element.closest(LABELS));
+      addBox(rect.width, rect.left, rect.right, { after: element }, !!element.closest(LABELS));
     }
 
     function shrinkOf(info) {
@@ -351,7 +376,7 @@
       addSpace({
         type: 'glue',
         width: rect.width + shrink,
-        left: rect.left,
+        left: startAfterBox(rect.left),
         stretch: info.stretches ? context.stretch : 0,
         shrink: shrink,
         breakable: true,
@@ -391,7 +416,7 @@
         addSpace({
           type: 'glue',
           width: rect.width + shrink,
-          left: rect.left,
+          left: startAfterBox(rect.left),
           stretch: character === '\u00a0' && info.stretches ? context.stretch : 0,
           shrink: shrink,
           breakable: !noBreak,
