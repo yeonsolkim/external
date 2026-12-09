@@ -4,23 +4,23 @@ title: Proof
 kind: proof
 document: 2.5 Linear Dependence and Linear Independence
 url: /linear-algebra/linear-dependence-and-linear-independence/
-source: 70cbe9f46cba72d9bc513f5eb351eb450a9536c957ea7ec011e135b83dd309e2
+source: 0acc425abac34e554ffa5fcb986436e30b05028b7b5aab7c4212ca00115541f0
 skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-12-06
-body: ca7b74066d5cc95b812b909fd73d2510d4d88b763bee4068cad8120f134a805a
-words: 367
+generated: 2026-12-09
+body: 137689454aecb29e9a46d08d1b6c9c1334697c668ee0cd5f7d27a9a5eb9a6588
+words: 346
 ---
 
-Proof. Suppose that S is linearly dependent. Then there exists v in S such that v belongs to span of S with v removed. By Proposition 2.3.14, there exists a finite supported function a from S with v removed to F such that v equals the sum, over t in support of a, of a of t times t.
+Proof. Suppose that S is linearly dependent. Then there exists v in S such that v belongs to the span of S setminus v. Put T equals S setminus v. By Proposition 2.3.14, there is a representation c from T to F of v in terms of T, so, v equals the sum over t in support of c of c of t times t.
 
-Define a function b from S to F by b of s equals a of s if s belongs to support of a; minus one if s equals v; and zero otherwise.
+Define a function c tilde from S to F by, c tilde of s equals c of s if s belongs to T, and negative one if s equals v.
 
-Then support of b equals support of a union the set containing v, is finite, and the sum, over s in support of b, of b of s times s, equals b of v times v, plus the sum, over s in support of a, of b of s times s, which equals negative the quantity, the sum, over t in support of a, of a of t times t, plus the sum, over s in support of a, of a of s times s, which equals zero vector in V.
+Then support of c tilde equals support of c union the singleton v, is finite and the sum over s in support of c tilde of c tilde of s times s, equals negative v plus the sum over t in support of c of c of t times t, which equals negative v plus v, which equals the zero vector in V.
 
-Hence b is a representation of zero vector in V in terms of S, and v belongs to support of b. We now prove the converse. Let a from S to F be a representation of zero vector in V with nonempty support. Put I equals support of a and choose s in I. By Definition 2.3.1, we have a of s times s, plus the sum, over t in I with s removed, of a of t times t, equals zero vector in V.
+Hence c tilde is a representation of the zero vector in V in terms of S, and v belongs to support of c tilde. Conversely, let c from S to F be a representation of the zero vector in V in terms of S with nonempty support. Put I equals support of c and choose s in I. By Definition 2.3.1, we have, c of s times s plus the sum over t in I setminus s of c of t times t, equals the zero vector in V.
 
-Since a of s is not equal to zero, s equals the quantity negative a of s, raised to the minus one, times the sum, over t in I with s removed, of a of t times t, which equals the sum, over t in I with s removed, of the quantity negative a of s to the minus one times a of t, times t.
+Since c of s is not equal to zero, s equals the quantity negative c of s, to the power minus one, times the sum over t in I setminus s of c of t times t, which equals the sum over t in I setminus s of the quantity negative c of s to the power minus one times c of t, times t.
 
-Therefore s belongs to span of I with s removed, so I is linearly dependent by Proposition 2.5.3. It follows from Proposition 2.5.4, part one, that S is linearly dependent. This completes the proof.
+Therefore s belongs to the span of I setminus s, so I is linearly dependent by Proposition 2.5.3. It follows from Proposition 2.5.4, part one, that S is linearly dependent. This completes the proof.

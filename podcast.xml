@@ -10,7 +10,7 @@
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <itunes:category text="Science"><itunes:category text="Mathematics"/></itunes:category>
-<lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
 <itunes:image href="https://yeonsolkim.com/assets/images/podcast-cover-2.png"/>
 <image><url>https://yeonsolkim.com/assets/images/podcast-cover-2.png</url><title>External</title><link>https://yeonsolkim.com/</link></image>
 <item>
@@ -43,8 +43,8 @@
 <guid isPermaLink="true">https://yeonsolkim.com/topology/topological-spaces/</guid>
 <pubDate>Fri, 20 Nov 2026 15:00:00 +0000</pubDate>
 <description>A topology 𝒯 on X is a collection of admissible regions in X. Read the page at https://yeonsolkim.com/topology/topological-spaces/</description>
-<enclosure url="https://audio.yeonsolkim.com/topology/topological-spaces.mp3" length="16654304" type="audio/mpeg"/>
-<itunes:duration>0:17:21</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/topology/topological-spaces.mp3" length="16518468" type="audio/mpeg"/>
+<itunes:duration>0:17:12</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/topology/topological-spaces.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/topology/topological-spaces.vtt" type="text/vtt" language="en"/>
@@ -55,7 +55,7 @@
 <guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/the-dimension-function/</guid>
 <pubDate>Tue, 03 Nov 2026 15:00:00 +0000</pubDate>
 <description>We first demonstrate that the power set 𝒫(V) of a vector space V and the collection Sub(V) of all subspaces of V are lattices. Read the page at https://yeonsolkim.com/linear-algebra/the-dimension-function/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/the-dimension-function.mp3" length="16751823" type="audio/mpeg"/>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/the-dimension-function.mp3" length="16756002" type="audio/mpeg"/>
 <itunes:duration>0:17:27</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/the-dimension-function.chapters.json" type="application/json+chapters"/>
@@ -91,7 +91,7 @@
 <guid isPermaLink="false">https://yeonsolkim.com/2026/10/14/4.-The-Span-Operator.html</guid>
 <pubDate>Wed, 14 Oct 2026 15:00:00 +0000</pubDate>
 <description>The span as a closure operator: closure operators and Moore collections, subspaces as the closed sets, and the finitary and exchange properties of span. Read the page at https://yeonsolkim.com/linear-algebra/the-span-operator/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/the-span-operator.mp3" length="17986728" type="audio/mpeg"/>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/the-span-operator.mp3" length="17991326" type="audio/mpeg"/>
 <itunes:duration>0:18:44</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/the-span-operator.chapters.json" type="application/json+chapters"/>
@@ -103,8 +103,8 @@
 <guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/bases-and-dimension/</guid>
 <pubDate>Thu, 08 Oct 2026 15:00:00 +0000</pubDate>
 <description>Bases as independent generating sets, coordinates, the Steinitz replacement theorem, dimension, and extending an independent set to a basis. Read the page at https://yeonsolkim.com/linear-algebra/bases-and-dimension/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/bases-and-dimension.mp3" length="17094465" type="audio/mpeg"/>
-<itunes:duration>0:17:48</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/bases-and-dimension.mp3" length="17072313" type="audio/mpeg"/>
+<itunes:duration>0:17:47</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/bases-and-dimension.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/bases-and-dimension.vtt" type="text/vtt" language="en"/>
@@ -163,8 +163,8 @@
 <guid isPermaLink="false">https://yeonsolkim.com/2026/08/31/1.-Convergent-Sequences.html</guid>
 <pubDate>Mon, 31 Aug 2026 15:00:00 +0000</pubDate>
 <description>Convergent sequences in metric spaces: limits and boundedness, monotone sequences, limit laws, coordinatewise convergence in ℝᵏ, and some standard limits. Read the page at https://yeonsolkim.com/mathematical-analysis/convergent-sequences/</description>
-<enclosure url="https://audio.yeonsolkim.com/mathematical-analysis/convergent-sequences.mp3" length="20061734" type="audio/mpeg"/>
-<itunes:duration>0:20:54</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/mathematical-analysis/convergent-sequences.mp3" length="20034148" type="audio/mpeg"/>
+<itunes:duration>0:20:52</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/mathematical-analysis/convergent-sequences.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/mathematical-analysis/convergent-sequences.vtt" type="text/vtt" language="en"/>
@@ -199,8 +199,8 @@
 <guid isPermaLink="false">https://yeonsolkim.com/2026/07/30/2.-Compact-Sets.html</guid>
 <pubDate>Thu, 30 Jul 2026 15:00:00 +0000</pubDate>
 <description>Compactness in metric spaces: open covers, closed subsets, the finite-intersection property, nested k-cells, and the Heine–Borel and Bolzano–Weierstrass theorems. Read the page at https://yeonsolkim.com/mathematical-analysis/compact-sets/</description>
-<enclosure url="https://audio.yeonsolkim.com/mathematical-analysis/compact-sets.mp3" length="19671604" type="audio/mpeg"/>
-<itunes:duration>0:20:29</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/mathematical-analysis/compact-sets.mp3" length="19710892" type="audio/mpeg"/>
+<itunes:duration>0:20:32</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/mathematical-analysis/compact-sets.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/mathematical-analysis/compact-sets.vtt" type="text/vtt" language="en"/>
@@ -211,8 +211,8 @@
 <guid isPermaLink="false">https://yeonsolkim.com/2026/07/24/1.-Open-Sets-and-Closed-Sets.html</guid>
 <pubDate>Fri, 24 Jul 2026 15:00:00 +0000</pubDate>
 <description>Metric spaces: open balls, interior, boundary, limit, and closure points, open and closed sets, interiors and closures, and openness relative to a subspace. Read the page at https://yeonsolkim.com/mathematical-analysis/open-sets-and-closed-sets/</description>
-<enclosure url="https://audio.yeonsolkim.com/mathematical-analysis/open-sets-and-closed-sets.mp3" length="22685351" type="audio/mpeg"/>
-<itunes:duration>0:23:38</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/mathematical-analysis/open-sets-and-closed-sets.mp3" length="22620150" type="audio/mpeg"/>
+<itunes:duration>0:23:34</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/mathematical-analysis/open-sets-and-closed-sets.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/mathematical-analysis/open-sets-and-closed-sets.vtt" type="text/vtt" language="en"/>
@@ -223,8 +223,8 @@
 <guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/linear-combinations-and-spans/</guid>
 <pubDate>Sun, 21 Jun 2026 15:00:00 +0000</pubDate>
 <description>Finite sums of indexed families in a commutative monoid, then linear combinations, the span of a set, generating sets, and representations of a vector. Read the page at https://yeonsolkim.com/linear-algebra/linear-combinations-and-spans/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/linear-combinations-and-spans.mp3" length="19394084" type="audio/mpeg"/>
-<itunes:duration>0:20:12</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/linear-combinations-and-spans.mp3" length="19922384" type="audio/mpeg"/>
+<itunes:duration>0:20:45</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/linear-combinations-and-spans.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/linear-combinations-and-spans.vtt" type="text/vtt" language="en"/>
@@ -235,8 +235,8 @@
 <guid isPermaLink="false">https://yeonsolkim.com/2026/06/18/2.-Subspaces.html</guid>
 <pubDate>Thu, 18 Jun 2026 15:00:00 +0000</pubDate>
 <description>Subspaces and the subspace test, examples from matrices, polynomials, and continuous functions, sums and direct sums, cosets, and quotient spaces. Read the page at https://yeonsolkim.com/linear-algebra/subspaces/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/subspaces.mp3" length="11792110" type="audio/mpeg"/>
-<itunes:duration>0:12:17</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/subspaces.mp3" length="11604864" type="audio/mpeg"/>
+<itunes:duration>0:12:05</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/subspaces.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/subspaces.vtt" type="text/vtt" language="en"/>
@@ -247,8 +247,8 @@
 <guid isPermaLink="false">https://yeonsolkim.com/2026/06/01/1.-Vector-Spaces.html</guid>
 <pubDate>Mon, 01 Jun 2026 15:00:00 +0000</pubDate>
 <description>Vector spaces over a field, with the standard examples of n-tuples, matrices, functions, and polynomials, and the first consequences of the axioms. Read the page at https://yeonsolkim.com/linear-algebra/vector-spaces/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/vector-spaces.mp3" length="8534102" type="audio/mpeg"/>
-<itunes:duration>0:08:53</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/vector-spaces.mp3" length="8349782" type="audio/mpeg"/>
+<itunes:duration>0:08:42</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/vector-spaces.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/vector-spaces.vtt" type="text/vtt" language="en"/>

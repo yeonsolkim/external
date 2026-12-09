@@ -1,6 +1,6 @@
 WEBVTT
 
-NOTE page 386b3ca44fa096e32a6ed33f306af736e4c3ea83a72cecc88f388d8368670e36, transcript v1
+NOTE page 72de69e338fc556093df0aaf984b74f37d26eb6be1ecfc42be95b84d1f86b52f, transcript v1
 
 00:00:00.000 --> 00:00:04.868
 We now consider how a collection of open sets can cover a set A as a whole.
@@ -14,617 +14,617 @@ Can finitely many members of the collection already cover A?
 00:00:14.427 --> 00:00:18.826
 Compactness formalizes the sets for which the answer is always yes.
 
-00:00:20.026 --> 00:00:21.761
+00:00:20.026 --> 00:00:21.943
 Definition 2.2.1.
 
-00:00:21.761 --> 00:00:25.926
-Let M be a metric space and let A be contained in M.
+00:00:21.943 --> 00:00:26.468
+Let M be a metric space and let A be a subset of M.
 
-00:00:25.926 --> 00:00:35.296
-A collection, the family U i, for i in I, of subsets of M, is a cover of A if A is contained in the union, over i in I, of U i.
+00:00:26.468 --> 00:00:35.824
+A collection U i, for i in I, of subsets of M is a cover of A if A is contained in the union, over i in I, of U i.
 
-00:00:35.896 --> 00:00:41.129
+00:00:36.424 --> 00:00:41.183
 A cover of A whose elements are open sets is called an open cover of A.
 
-00:00:41.129 --> 00:00:52.126
+00:00:41.183 --> 00:00:51.183
 A subcollection of a cover of A that still covers A is called a subcover of A, and a subcover of A whose index set is finite is called a finite subcover of A.
 
-00:00:53.326 --> 00:00:59.577
+00:00:52.384 --> 00:00:58.635
 Since openness depends on the ambient space, it is natural to ask whether compactness does as well.
 
-00:00:59.577 --> 00:01:07.405
+00:00:58.635 --> 00:01:06.463
 We therefore keep track of the ambient space in the initial definition and then show that this apparent dependence disappears.
 
-00:01:08.606 --> 00:01:10.411
+00:01:07.663 --> 00:01:09.468
 Definition 2.2.2.
 
-00:01:10.411 --> 00:01:16.189
+00:01:09.468 --> 00:01:15.246
 Let M be a metric space and let A be a subset of N, and N a subset of M.
 
-00:01:16.189 --> 00:01:24.133
+00:01:15.246 --> 00:01:23.190
 The set A is compact in N if every cover of A whose elements are open in N has a finite subcover of A.
 
-00:01:25.333 --> 00:01:26.858
+00:01:24.391 --> 00:01:25.916
 Theorem 2.2.3.
 
-00:01:26.858 --> 00:01:32.403
+00:01:25.916 --> 00:01:31.461
 Let M be a metric space and let A be a subset of N, and N a subset of M.
 
-00:01:32.403 --> 00:01:36.978
+00:01:31.461 --> 00:01:36.036
 Then, A is compact in M, if and only if A is compact in N.
 
-00:01:38.178 --> 00:01:39.029
+00:01:37.236 --> 00:01:38.131
 Proof.
 
-00:01:39.029 --> 00:01:41.401
+00:01:38.131 --> 00:01:40.626
 Suppose that A is compact in M.
 
-00:01:41.401 --> 00:01:45.901
+00:01:40.626 --> 00:01:45.358
 Let U i, for i in I, be a cover of A whose elements are open in N.
 
-00:01:45.901 --> 00:02:03.475
+00:01:45.358 --> 00:02:03.842
 By Theorem 2.1.18, there is an open set V i such that V i intersect N, equals U i, for each i in I; and since A is compact in M, we have, A is contained in the union, from k equals one to n, of V sub i k, for some finitely many indices i one through i n in I.
 
-00:02:03.475 --> 00:02:06.089
+00:02:03.842 --> 00:02:06.592
 We refer to this inclusion as star.
 
-00:02:06.089 --> 00:02:13.022
-Since A is contained in N, star implies A is contained in the union, from k equals one to n, of U sub i k.
+00:02:06.592 --> 00:02:13.947
+Since A is contained in N, star implies, A is contained in the union, from k equals one to n, of U sub i k.
 
-00:02:13.022 --> 00:02:15.941
+00:02:13.947 --> 00:02:17.017
 We refer to this inclusion as star star.
 
-00:02:15.941 --> 00:02:18.130
+00:02:17.017 --> 00:02:19.319
 Therefore A is compact in N.
 
-00:02:18.130 --> 00:02:21.231
+00:02:19.319 --> 00:02:22.581
 Conversely, suppose that A is compact in N.
 
-00:02:21.231 --> 00:02:28.832
+00:02:22.581 --> 00:02:30.576
 Let V i, for i in I, be a collection of open sets which covers A, and let U i equal V i intersect N, for each i in I.
 
-00:02:28.832 --> 00:02:34.244
-Then U i is open in N, for each i in I, and the family U i, for i in I, covers A.
+00:02:30.576 --> 00:02:36.140
+Then U i is open in N for each i in I, and the family U i over i in I covers A.
 
-00:02:34.244 --> 00:02:40.568
-Since A is compact in N, star star holds, for some finitely many indices i one through i n in I.
+00:02:36.140 --> 00:02:42.727
+Since A is compact in N, star star holds for some finitely many indices i one through i n in I.
 
-00:02:40.568 --> 00:02:45.372
-Since U i is contained in V i, for each i in I, star star implies star.
+00:02:42.727 --> 00:02:47.716
+Since U i is contained in V i for each i in I, star star implies star.
 
-00:02:45.372 --> 00:02:47.561
+00:02:47.716 --> 00:02:50.018
 Therefore A is compact in M.
 
-00:02:47.561 --> 00:02:49.568
+00:02:50.018 --> 00:02:52.129
 This completes the proof.
 
-00:02:50.768 --> 00:02:59.342
+00:02:53.329 --> 00:03:01.904
 Thus compactness is intrinsic to the space A: it does not depend on whether openness is measured in M or in an intermediate subspace N.
 
-00:02:59.342 --> 00:03:03.240
+00:03:01.904 --> 00:03:05.801
 We may therefore drop the reference to the ambient space.
 
-00:03:04.441 --> 00:03:05.974
+00:03:07.001 --> 00:03:08.534
 Definition 2.2.4.
 
-00:03:05.974 --> 00:03:10.880
+00:03:08.534 --> 00:03:13.440
 Let M be a metric space and let A be a subset of N, and N a subset of M.
 
-00:03:10.880 --> 00:03:13.885
+00:03:13.440 --> 00:03:16.445
 Then, A is compact if it is compact in N.
 
-00:03:13.885 --> 00:03:20.508
+00:03:16.445 --> 00:03:23.068
 Equivalently, A is compact, if every cover of A whose elements are open in N, has a finite subcover.
 
-00:03:20.508 --> 00:03:26.702
+00:03:23.068 --> 00:03:29.262
 In particular, a metric space M is said to be compact if it is compact as a subset of itself.
 
-00:03:27.902 --> 00:03:32.481
+00:03:30.462 --> 00:03:35.041
 We now look into some relationship between compactness and closedness.
 
-00:03:33.680 --> 00:03:35.257
+00:03:36.241 --> 00:03:37.818
 Theorem 2.2.5.
 
-00:03:35.257 --> 00:03:39.557
+00:03:37.818 --> 00:03:42.118
 Let M be a metric space and let K be contained in M.
 
-00:03:39.557 --> 00:03:42.495
+00:03:42.118 --> 00:03:45.056
 If K is compact then K is closed.
 
-00:03:43.695 --> 00:03:44.505
+00:03:46.255 --> 00:03:47.065
 Proof.
 
-00:03:44.505 --> 00:03:49.426
+00:03:47.065 --> 00:03:51.986
 Since the empty set is closed, we may assume K is not equal to the empty set.
 
-00:03:49.426 --> 00:03:51.857
+00:03:51.986 --> 00:03:54.417
 Suppose x belongs to K complement.
 
-00:03:51.857 --> 00:03:57.125
+00:03:54.417 --> 00:03:59.685
 For y in K, since x is not equal to y, we have, d of x and y, is greater than zero.
 
-00:03:57.125 --> 00:04:01.871
+00:03:59.685 --> 00:04:04.431
 Let zero be less than r y, which is less than one half times d of x and y.
 
-00:04:01.871 --> 00:04:08.470
+00:04:04.431 --> 00:04:11.030
 Then the collection U equals the family of balls of radius r y about y, for y in K, is an open cover of K.
 
-00:04:08.470 --> 00:04:20.221
+00:04:11.030 --> 00:04:22.781
 Since K is compact, there are finitely many points y one through y n in K such that K is contained in the union, from i equals one to n, of the ball of radius r sub y i about y i, which equals U.
 
-00:04:20.221 --> 00:04:32.377
+00:04:22.781 --> 00:04:34.937
 Since r y is less than one half times d of x and y, we have, the ball of radius r sub y i about y i intersected with the ball of radius r sub y i about x, equals the empty set, for each i from one to n.
 
-00:04:32.377 --> 00:04:41.350
+00:04:34.937 --> 00:04:43.910
 Therefore, if r equals the minimum of the set consisting of r sub y one through r sub y n, then the ball of radius r about x, does not intersect U.
 
-00:04:41.350 --> 00:04:47.949
+00:04:43.910 --> 00:04:50.509
 Since K is contained in U, we have, K intersected with the ball of radius r about x, equals the empty set.
 
-00:04:47.949 --> 00:04:54.606
+00:04:50.509 --> 00:04:57.166
 It follows that, the ball of radius r about x, is contained in K complement, and thus K complement is open.
 
-00:04:54.606 --> 00:04:58.137
+00:04:57.166 --> 00:05:00.697
 By Theorem 2.1.14, K is closed.
 
-00:04:58.137 --> 00:05:00.047
+00:05:00.697 --> 00:05:02.607
 This completes the proof.
 
-00:05:01.246 --> 00:05:02.430
+00:05:03.807 --> 00:05:04.991
 Remark 2.2.6.
 
-00:05:02.430 --> 00:05:10.323
+00:05:04.991 --> 00:05:12.884
 The proof illustrates one of the main ways compactness is used in analysis, turning pointwise information into a uniform conclusion.
 
-00:05:10.323 --> 00:05:16.469
+00:05:12.884 --> 00:05:19.030
 For each point x in a set A, we choose an open neighborhood N of x on which a desired property holds.
 
-00:05:16.469 --> 00:05:26.448
+00:05:19.030 --> 00:05:29.009
 The resulting neighborhoods cover A, but there may be infinitely many of them, and the corresponding local choices need not combine into a single global conclusion of A.
 
-00:05:26.448 --> 00:05:29.549
+00:05:29.009 --> 00:05:32.110
 It is compactness that removes this difficulty.
 
-00:05:29.549 --> 00:05:39.303
+00:05:32.110 --> 00:05:41.864
 Once only finitely many local choices remain, we can take their minimum, maximum, or a common bound and thereby pass from local control to global control of the set.
 
-00:05:40.503 --> 00:05:42.096
+00:05:43.064 --> 00:05:44.657
 Theorem 2.2.7.
 
-00:05:42.096 --> 00:05:46.439
+00:05:44.657 --> 00:05:49.000
 Let M be a metric space and let K be contained in M.
 
-00:05:46.439 --> 00:05:51.290
+00:05:49.000 --> 00:05:53.851
 If K is compact, then every closed subset of K, is compact.
 
-00:05:52.490 --> 00:05:53.359
+00:05:55.051 --> 00:05:55.913
 Proof.
 
-00:05:53.359 --> 00:06:00.501
-Let F be a closed subset of K, and let the cover U equal the family U i, for i in I, be an open cover of F.
+00:05:55.913 --> 00:06:02.438
+Let F be a closed subset of K, and let U equals the family U i, for i in I, be an open cover of F.
 
-00:06:00.501 --> 00:06:04.227
-Let V be U union the set consisting of F complement.
+00:06:02.438 --> 00:06:07.116
+Let V be U together with the set whose only element is F complement.
 
-00:06:04.227 --> 00:06:08.885
-Since each U i and F complement, are open, V is an open cover of K.
+00:06:07.116 --> 00:06:11.672
+Since each U i and F complement are open, V is an open cover of K.
 
-00:06:08.885 --> 00:06:13.977
+00:06:11.672 --> 00:06:16.719
 Since K is compact, there is a finite subcollection W of V which covers K.
 
-00:06:13.977 --> 00:06:15.468
+00:06:16.719 --> 00:06:18.197
 Then W covers F.
 
-00:06:15.468 --> 00:06:25.404
-If F complement is a member of W, we may just need to remove it from W, and W set minus the set consisting of F complement, is still an open cover of F.
+00:06:18.197 --> 00:06:29.647
+If F complement is a member of the subcollection W, we may just need to remove it from W, and W set minus the set whose only element is F complement, is still an open cover of F.
 
-00:06:25.404 --> 00:06:27.081
+00:06:29.647 --> 00:06:31.309
 Hence F is compact.
 
-00:06:27.081 --> 00:06:29.130
+00:06:31.309 --> 00:06:33.340
 This completes the proof.
 
-00:06:30.330 --> 00:06:32.159
+00:06:34.539 --> 00:06:36.368
 Corollary 2.2.8.
 
-00:06:32.159 --> 00:06:37.036
+00:06:36.368 --> 00:06:41.245
 Let M be a metric space and let K and F be subsets of M.
 
-00:06:37.036 --> 00:06:42.446
+00:06:41.245 --> 00:06:46.655
 If K is compact and F is closed, then K intersect F is compact.
 
-00:06:43.646 --> 00:06:44.611
+00:06:47.856 --> 00:06:48.821
 Proof.
 
-00:06:44.611 --> 00:06:53.704
+00:06:48.821 --> 00:06:57.914
 Since K is closed by Theorem 2.2.5 and F is closed, K intersect F is closed by Theorem 2.1.15 part two.
 
-00:06:53.704 --> 00:07:00.801
+00:06:57.914 --> 00:07:05.011
 Since K intersect F is a closed subset of K, Theorem 2.2.7 shows that K intersect F is compact.
 
-00:07:00.801 --> 00:07:03.074
+00:07:05.011 --> 00:07:07.284
 This completes the proof.
 
-00:07:04.274 --> 00:07:09.887
+00:07:08.484 --> 00:07:14.097
 The finite-subcover condition has a dual formulation in terms of intersections of closed sets.
 
-00:07:09.887 --> 00:07:14.180
+00:07:14.097 --> 00:07:18.390
 To state it explicitly, we introduce the finite-intersection property.
 
-00:07:15.380 --> 00:07:17.059
+00:07:19.590 --> 00:07:21.298
 Definition 2.2.9.
 
-00:07:17.059 --> 00:07:29.551
-A collection, the family A i, for i in I, is said to have the finite-intersection property if every finite subcollection of the family A i, for i in I, has nonempty intersection.
+00:07:21.298 --> 00:07:33.939
+A collection, the family A i over i in I, is said to have the finite intersection property if every finite subcollection of the family A i over i in I has nonempty intersection.
 
-00:07:30.751 --> 00:07:33.341
+00:07:35.139 --> 00:07:37.769
 Theorem 2.2.10.
 
-00:07:33.341 --> 00:07:48.817
-A metric space M is compact if and only if, for every collection F i, for i in I, of closed subsets of M, the family F i, for i in I, has the F I P, implies that the intersection, over i in I, of F i, is not equal to the empty set.
+00:07:37.769 --> 00:07:52.955
+A metric space M is compact if and only if, for every collection F i, over i in I, of closed subsets of M, the family F i over i in I has the F I P, implies the intersection over i in I of F i is not equal to the empty set.
 
-00:07:50.018 --> 00:07:50.868
+00:07:54.156 --> 00:07:55.018
 Proof.
 
-00:07:50.868 --> 00:07:58.153
-Suppose that M is compact, and let F i, for i in I, be a collection of closed subsets of M satisfying the F I P.
+00:07:55.018 --> 00:08:02.465
+Suppose that M is compact, and let F i, over i in I, be a collection of closed subsets of M satisfying the F I P.
 
-00:07:58.153 --> 00:08:00.460
+00:08:02.465 --> 00:08:04.804
 Let U i equal M set minus F i.
 
-00:08:00.460 --> 00:08:08.170
-If the intersection, over i in I, of F i, equals the empty set, then the family U i, for i in I, is an open cover of M.
+00:08:04.804 --> 00:08:12.437
+If the intersection over i in I of F i, equals the empty set, then the family U i over i in I is an open cover of M.
 
-00:08:08.170 --> 00:08:16.366
+00:08:12.437 --> 00:08:20.746
 Since M is compact, M equals the union, from k equals one to n, of U sub i k, for some finitely many indices i one through i n.
 
-00:08:16.366 --> 00:08:24.318
-It follows that, the intersection, from k equals one to n, of F sub i k, equals the empty set, which contradicts the F I P.
+00:08:20.746 --> 00:08:28.747
+It follows that the intersection, from k equals one to n, of F sub i k, equals the empty set, which contradicts the F I P.
 
-00:08:24.318 --> 00:08:29.357
-Hence the intersection, over i in I, of F i, is not equal to the empty set.
+00:08:28.747 --> 00:08:33.733
+Hence the intersection over i in I of F i, is not equal to the empty set.
 
-00:08:29.357 --> 00:08:36.642
+00:08:33.733 --> 00:08:41.119
 Conversely, suppose that every collection of closed subsets of M satisfying the F I P has nonempty intersection.
 
-00:08:36.642 --> 00:08:41.863
-Let U i, for i in I, be an open cover of M, and put F i equal M set minus U i.
+00:08:41.119 --> 00:08:46.536
+Let U i, over i in I, be an open cover of M, and put F i equals M set minus U i.
 
-00:08:41.863 --> 00:08:48.116
-Then every F i is closed in M, and the intersection, over i in I, of F i, equals the empty set.
+00:08:46.536 --> 00:08:52.752
+Then every F i is closed in M, and the intersection over i in I of F i, equals the empty set.
 
-00:08:48.116 --> 00:08:53.884
-Consequently, the family F i, for i in I, cannot have the finite-intersection property.
+00:08:52.752 --> 00:08:58.538
+Consequently, the family F i over i in I cannot have the finite intersection property.
 
-00:08:53.884 --> 00:09:01.290
-Hence there exists a finite subcollection, the family F sub i k, for k from one to n, whose intersection is empty.
+00:08:58.538 --> 00:09:05.432
+Hence there exists a finite subcollection F sub i k, for k equals one to n, whose intersection is empty.
 
-00:09:01.290 --> 00:09:07.422
-Taking complements yields, M is contained in the union, from k equals one to n, of U sub i k.
+00:09:05.432 --> 00:09:11.587
+Taking complements yields M is contained in the union, from k equals one to n, of U sub i k.
 
-00:09:07.422 --> 00:09:09.304
+00:09:11.587 --> 00:09:13.495
 Therefore M is compact.
 
-00:09:09.304 --> 00:09:11.307
+00:09:13.495 --> 00:09:15.526
 This completes the proof.
 
-00:09:12.507 --> 00:09:20.608
+00:09:16.725 --> 00:09:24.826
 The preceding theorem states that a collection of closed subsets of a compact space has a common point whenever it satisfies the F I P.
 
-00:09:20.608 --> 00:09:29.049
+00:09:24.826 --> 00:09:33.267
 The compactness of the entire ambient space, however, is stronger than necessary: it suffices for one member of the collection to be compact.
 
-00:09:30.249 --> 00:09:33.261
+00:09:34.467 --> 00:09:37.724
 Theorem 2.2.11.
 
-00:09:33.261 --> 00:09:35.502
+00:09:37.724 --> 00:09:40.147
 Let M be a metric space.
 
-00:09:35.502 --> 00:09:49.999
-If the family F i, for i in I, is a collection of closed subsets of M satisfying the F I P, and F i naught is compact, for some i naught in I, then the intersection, over i in I, of F i, is nonempty.
+00:09:40.147 --> 00:09:55.446
+If the family F i over i in I is a collection of closed subsets of M satisfying the F I P, and F sub i zero is compact for some i zero in I, then the intersection over i in I of F i is nonempty.
 
-00:09:51.199 --> 00:09:52.104
+00:09:56.647 --> 00:09:57.500
 Proof.
 
-00:09:52.104 --> 00:09:56.499
-Define K i equals F i intersect F i naught, for each i in I.
+00:09:57.500 --> 00:10:01.582
+Define K i equals F i intersect F i naught for each i in I.
 
-00:09:56.499 --> 00:10:11.236
-Then, we have, the intersection, from k equals one to n, of K sub i k, equals F sub i one intersect F sub i two, and so on, up to F sub i n, intersect F sub i naught, for any finitely many indices i one through i n in I.
+00:10:01.582 --> 00:10:13.949
+Then, we have, the intersection, from k equals one to n, of K sub i k, equals F i one intersect, and so on, up to F i n intersect F i naught, for any finitely many indices i one through i n in I.
 
-00:10:11.236 --> 00:10:16.988
-Since the family F i, for i in I, has the F I P, the right-hand side is nonempty.
+00:10:13.949 --> 00:10:19.310
+Since the family F i over i in I has the F I P, the right-hand side is nonempty.
 
-00:10:16.988 --> 00:10:20.867
-Therefore the family K i, for i in I, has the F I P.
+00:10:19.310 --> 00:10:22.905
+Therefore the family K i over i in I has the F I P.
 
-00:10:20.867 --> 00:10:32.566
-Since F i naught is compact and K i is closed in F i naught, Theorem 2.2.10 now gives, the intersection, over i in I, of K i, is not equal to the empty set.
+00:10:22.905 --> 00:10:33.688
+Since F i naught is compact and K i is closed in F i naught, Theorem 2.2.10 now gives the intersection over i in I of K i is not equal to the empty set.
 
-00:10:32.566 --> 00:10:49.306
-Since the intersection, over i in I, of K i, equals the intersection, over i in I, of F i, intersect F i naught, which equals the intersection, over i in I, of F i, we finally have, the intersection, over i in I, of F i, is not equal to the empty set.
+00:10:33.688 --> 00:10:49.285
+Since the intersection over i in I of K i, equals the intersection over i in I of F i, intersected with F i naught, which equals the intersection over i in I of F i, we finally have the intersection over i in I of F i is not equal to the empty set.
 
-00:10:49.306 --> 00:10:51.439
+00:10:49.285 --> 00:10:51.295
 This completes the proof.
 
-00:10:52.638 --> 00:10:55.835
+00:10:52.495 --> 00:10:55.692
 Corollary 2.2.12.
 
-00:10:55.835 --> 00:10:58.108
+00:10:55.692 --> 00:10:57.965
 Let M be a metric space.
 
-00:10:58.108 --> 00:11:14.803
+00:10:57.965 --> 00:11:14.660
 If the sequence K n is a sequence of nonempty compact subsets of M such that K n plus one, is contained in K n, for n equals one, two, three, and so on, then the intersection, from n equals one to infinity, of K n, is nonempty.
 
-00:11:16.003 --> 00:11:16.870
+00:11:15.859 --> 00:11:16.801
 Proof.
 
-00:11:16.870 --> 00:11:23.745
-Let K n one through K n k be a finite subcollection, and put N equals the maximum of n one through n k.
+00:11:16.801 --> 00:11:24.808
+Let K sub n one through K sub n k be a finite subcollection, and put N equals the maximum of n one through n k.
 
-00:11:23.745 --> 00:11:33.469
-Since K n plus one is contained in K n, we have, the intersection, from j equals one to k, of K n j, equals K N, which is not equal to the empty set.
+00:11:25.408 --> 00:11:37.267
+Since K sub n plus one is contained in K n, we have, the intersection, from j equals one to k, of K sub n j, equals K N, which is not equal to the empty set.
 
-00:11:33.469 --> 00:11:40.530
-Hence the family K n, for n in the positive integers, is a collection of closed sets satisfying the F I P.
+00:11:37.867 --> 00:11:44.432
+Hence the sequence K n, for n in the positive integers, is a collection of closed sets satisfying the F I P.
 
-00:11:40.530 --> 00:11:55.209
+00:11:44.432 --> 00:11:57.844
 Since K one is compact, Theorem 2.2.11 now gives, the intersection, from n equals one to infinity, of K n, equals the intersection, over n in the positive integers, of K n, which is not equal to the empty set.
 
-00:11:55.209 --> 00:11:57.253
+00:11:57.844 --> 00:11:59.711
 This completes the proof.
 
-00:11:58.453 --> 00:12:01.531
+00:12:00.911 --> 00:12:03.989
 This result assumes compactness from the outset.
 
-00:12:01.531 --> 00:12:06.202
+00:12:03.989 --> 00:12:08.660
 For closed intervals in R, however, compactness has not yet been established.
 
-00:12:06.202 --> 00:12:12.083
+00:12:08.660 --> 00:12:14.541
 We therefore prove the next intersection theorem directly from the least-upper-bound property of R.
 
-00:12:13.283 --> 00:12:18.675
+00:12:15.740 --> 00:12:21.132
 Theorem 2.2.13, Nested intervals theorem.
 
-00:12:18.675 --> 00:12:33.408
+00:12:21.132 --> 00:12:35.865
 If the sequence I n is a sequence of bounded closed intervals in R such that I n plus one, is contained in I n, then the intersection, from n equals one to infinity, of I n, is nonempty.
 
-00:12:34.607 --> 00:12:35.514
+00:12:37.065 --> 00:12:37.972
 Proof.
 
-00:12:35.514 --> 00:12:41.407
+00:12:37.972 --> 00:12:43.865
 Let I n equal the closed interval from a n to b n, and let A be the set of all a n.
 
-00:12:41.407 --> 00:12:44.969
+00:12:43.865 --> 00:12:47.427
 Then, A is nonempty and bounded above by b one.
 
-00:12:44.969 --> 00:12:47.559
+00:12:47.427 --> 00:12:50.017
 Let alpha be the supremum for A.
 
-00:12:47.559 --> 00:13:01.613
+00:12:50.017 --> 00:13:04.071
 If m and n belong to the positive integers then we have, a n is less than or equal to a sub m plus n, which is less than b sub m plus n, which is less than or equal to b m, so that b m is an upper bound for A.
 
-00:13:01.613 --> 00:13:13.529
+00:13:04.071 --> 00:13:15.987
 Therefore a m is less than or equal to alpha, which is less than or equal to b m, for every m, so that alpha belongs to the intersection, from n equals one to infinity, of I n.
 
-00:13:13.529 --> 00:13:15.666
+00:13:15.987 --> 00:13:18.124
 This completes the proof.
 
-00:13:16.866 --> 00:13:19.560
+00:13:19.324 --> 00:13:22.018
 We next extend this theorem to R k.
 
-00:13:19.560 --> 00:13:24.884
+00:13:22.018 --> 00:13:27.342
 The appropriate higher-dimensional analogue of a closed interval is a k-cell.
 
-00:13:26.084 --> 00:13:29.018
+00:13:28.542 --> 00:13:31.476
 Definition 2.2.14.
 
-00:13:29.018 --> 00:13:37.271
+00:13:31.476 --> 00:13:39.729
 Let k belong to the positive integers, and let a i and b i be reals such that a i is less than b i, for i equals one through k.
 
-00:13:37.271 --> 00:13:48.214
+00:13:39.729 --> 00:13:50.672
 The set of all points x equals x one through x k in R k whose coordinates satisfy a i is less than or equal to x i, which is less than or equal to b i, is called a k-cell.
 
-00:13:49.414 --> 00:13:52.238
+00:13:51.872 --> 00:13:54.696
 Theorem 2.2.15.
 
-00:13:52.238 --> 00:13:54.934
+00:13:54.696 --> 00:13:57.392
 Let k be in the positive integers.
 
-00:13:54.934 --> 00:14:05.973
+00:13:57.392 --> 00:14:08.431
 If the sequence I n is a sequence of k-cells such that I n plus one, is contained in I n, then the intersection, from n equals one to infinity, of I n, is nonempty.
 
-00:14:07.173 --> 00:14:08.019
+00:14:09.630 --> 00:14:10.476
 Proof.
 
-00:14:08.019 --> 00:14:20.223
+00:14:10.476 --> 00:14:22.680
 Let I n consist of all points x equals x one through x k, such that x i belongs to I sub n i, where i ranges from one to k, and I sub n i, equals the closed interval from a sub n i to b sub n i.
 
-00:14:20.223 --> 00:14:29.951
+00:14:22.680 --> 00:14:32.408
 By means of Theorem 2.2.13, we may let c i be a point of the intersection, from n equals one to infinity, of I sub n i, for each i.
 
-00:14:29.951 --> 00:14:36.778
+00:14:32.408 --> 00:14:39.235
 If c equals c one through c k, then c belongs to the intersection, from n equals one to infinity, of I n.
 
-00:14:36.778 --> 00:14:38.772
+00:14:39.235 --> 00:14:41.229
 This completes the proof.
 
-00:14:39.971 --> 00:14:45.848
+00:14:42.429 --> 00:14:48.306
 We now prove a fundamental theorem of compactness in Euclidean space: Every cell is compact.
 
-00:14:45.848 --> 00:14:51.960
+00:14:48.306 --> 00:14:54.418
 The preceding nested-cell theorem provides the key step in a bisection argument for compactness.
 
-00:14:53.160 --> 00:14:56.000
+00:14:55.618 --> 00:14:58.458
 Theorem 2.2.16.
 
-00:14:56.000 --> 00:14:58.065
+00:14:58.458 --> 00:15:00.523
 Every k-cell is compact.
 
-00:14:59.265 --> 00:15:00.084
+00:15:01.723 --> 00:15:02.542
 Proof.
 
-00:15:00.084 --> 00:15:10.204
+00:15:02.542 --> 00:15:12.662
 Let I be a k-cell, consisting of all points x, equal to x one through x k, in R k, such that x i belongs to the closed interval from a i to b i, for i from one to k.
 
-00:15:10.204 --> 00:15:18.101
+00:15:12.662 --> 00:15:20.559
 Let the point a equal a one through a k and the point b equal b one through b k, and define delta equals the norm of a minus b.
 
-00:15:18.101 --> 00:15:24.009
+00:15:20.559 --> 00:15:26.467
 Then, we have, the norm of x minus y, is less than or equal to delta, for every x and y in I.
 
-00:15:24.009 --> 00:15:30.326
+00:15:26.467 --> 00:15:32.784
 Suppose, for contradiction, that there exists an open cover U of I that has no finite subcover of I.
 
-00:15:30.326 --> 00:15:42.377
+00:15:32.784 --> 00:15:44.835
 Put c i equal to the quantity a i plus b i, over two, then the intervals the closed interval from a i to c i and the closed interval from c i to b i determine two to the k k-cells, whose union is I.
 
-00:15:42.377 --> 00:15:49.221
+00:15:44.835 --> 00:15:51.679
 At least one of these sub-cells, call it I one, cannot be covered by any finite subcollection of the cover U.
 
-00:15:49.221 --> 00:15:56.825
+00:15:51.679 --> 00:15:59.283
 If every sub-cell had a finite subcover, the union of these two to the k finite subcovers would be a finite subcover of I.
 
-00:15:56.825 --> 00:15:59.867
+00:15:59.283 --> 00:16:02.325
 We subdivide I one and continue the process.
 
-00:15:59.867 --> 00:16:07.647
+00:16:02.325 --> 00:16:10.105
 Then we obtain a sequence I n with the following properties: Property one: I contains I one, which contains I two, and so on.
 
-00:16:07.647 --> 00:16:13.087
+00:16:10.105 --> 00:16:15.545
 Property two: the cell I n is not covered by any finite subcollection of the cover U.
 
-00:16:13.087 --> 00:16:20.984
+00:16:15.545 --> 00:16:23.442
 Property three: if x and y belong to I n, then the norm of x minus y, is less than or equal to two to the minus n, times delta.
 
-00:16:21.584 --> 00:16:27.486
+00:16:24.042 --> 00:16:29.944
 By Theorem 2.2.15, there is a point c which lies in every I n.
 
-00:16:27.486 --> 00:16:31.702
+00:16:29.944 --> 00:16:34.160
 Then, there exists U zero in the cover U that contains c.
 
-00:16:31.702 --> 00:16:39.874
+00:16:34.160 --> 00:16:42.332
 Since U zero is open, there exists r greater than zero such that the ball of radius r about c, is contained in U zero.
 
-00:16:39.874 --> 00:16:52.522
+00:16:42.332 --> 00:16:54.980
 If n is so large that two to the minus n, times delta, is less than r, then I n is contained in the ball of radius r about c, which is contained in U zero, which contradicts property two.
 
-00:16:52.522 --> 00:16:54.662
+00:16:54.980 --> 00:16:57.120
 This completes the proof.
 
-00:16:55.862 --> 00:17:01.040
+00:16:58.320 --> 00:17:03.498
 We next examine the relation between having a limit point and compactness.
 
-00:17:01.040 --> 00:17:12.344
+00:17:03.498 --> 00:17:14.802
 Note that the local-to-global principle appears again in the proof of the following theorem: compactness convert the local finiteness of A into the global finiteness of A.
 
-00:17:13.544 --> 00:17:16.526
+00:17:16.001 --> 00:17:18.983
 Theorem 2.2.17.
 
-00:17:16.526 --> 00:17:22.036
+00:17:18.983 --> 00:17:24.493
 If A is an infinite subset of a compact set K, then A has a limit point in K.
 
-00:17:23.236 --> 00:17:24.157
+00:17:25.693 --> 00:17:26.614
 Proof.
 
-00:17:24.157 --> 00:17:34.094
+00:17:26.614 --> 00:17:36.551
 If no point of K is a limit point of A, then every x in K would have an open ball B of radius r x about x that contains at most one point of A.
 
-00:17:34.094 --> 00:17:36.989
+00:17:36.551 --> 00:17:39.446
 These balls form an open cover of K.
 
-00:17:36.989 --> 00:17:47.781
+00:17:39.446 --> 00:17:50.238
 Since K is compact, there exists x one through x n such that K is contained in the union, from i equals one to n, of the ball of radius r sub x i about x i.
 
-00:17:48.381 --> 00:17:55.222
+00:17:50.838 --> 00:17:57.679
 Since A is contained in K and each ball contains at most one point of A, the set A has at most n points.
 
-00:17:55.222 --> 00:17:58.825
+00:17:57.679 --> 00:18:01.282
 This contradicts the assumption that A is infinite.
 
-00:17:58.825 --> 00:18:00.841
+00:18:01.282 --> 00:18:03.298
 This completes the proof.
 
-00:18:02.041 --> 00:18:07.948
+00:18:04.499 --> 00:18:10.406
 The theorem states that every infinite subset of a compact space must accumulate somewhere.
 
-00:18:07.948 --> 00:18:21.133
+00:18:10.406 --> 00:18:23.591
 From this topological consequence, we derive a corollary about Euclidean space: In Euclidean space, boundedness places a set inside a compact cell, so every bounded infinite set inherits the accumulation property.
 
-00:18:22.333 --> 00:18:27.256
+00:18:24.791 --> 00:18:29.714
 Corollary 2.2.18, the Bolzano–Weierstrass theorem.
 
-00:18:27.256 --> 00:18:31.625
+00:18:29.714 --> 00:18:34.083
 Every bounded infinite subset of R k, has a limit point in R k.
 
-00:18:32.825 --> 00:18:33.685
+00:18:35.283 --> 00:18:36.143
 Proof.
 
-00:18:33.685 --> 00:18:36.758
+00:18:36.143 --> 00:18:39.216
 Let A be a bounded infinite subset of R k.
 
-00:18:36.758 --> 00:18:40.015
+00:18:39.216 --> 00:18:42.473
 Since A is bounded, some k-cell I contains A.
 
-00:18:40.015 --> 00:18:48.680
+00:18:42.473 --> 00:18:51.138
 Since I is compact by Theorem 2.2.16, Theorem 2.2.17 shows that A has a limit point in I.
 
-00:18:48.680 --> 00:18:50.708
+00:18:51.138 --> 00:18:53.166
 This completes the proof.
 
-00:18:51.908 --> 00:19:00.904
+00:18:54.366 --> 00:19:03.362
 In Euclidean space, the somewhat abstract notion of compactness can be characterized geometrically by closedness and boundedness.
 
-00:19:02.105 --> 00:19:05.115
+00:19:04.562 --> 00:19:07.572
 Definition 2.2.19.
 
-00:19:05.115 --> 00:19:08.939
+00:19:07.572 --> 00:19:11.396
 Let M be a metric space, and let A be contained in M.
 
-00:19:08.939 --> 00:19:17.529
+00:19:11.396 --> 00:19:19.986
 The set A is said to be bounded if there exists R greater than zero such that d of x and y, is less than R, for all x and y in A.
 
-00:19:18.729 --> 00:19:23.077
+00:19:21.187 --> 00:19:25.535
 Theorem 2.2.20, the Heine–Borel theorem.
 
-00:19:23.077 --> 00:19:25.187
+00:19:25.535 --> 00:19:27.645
 Let A be a subset of R k.
 
-00:19:25.187 --> 00:19:29.535
+00:19:27.645 --> 00:19:31.993
 The set A is compact if and only if A is closed and bounded.
 
-00:19:30.735 --> 00:19:31.633
+00:19:33.193 --> 00:19:34.091
 Proof.
 
-00:19:31.633 --> 00:19:33.814
+00:19:34.091 --> 00:19:36.272
 Suppose that A is compact.
 
-00:19:33.814 --> 00:19:35.161
+00:19:36.272 --> 00:19:37.619
 Fix p in R k.
 
-00:19:35.161 --> 00:19:50.235
+00:19:37.619 --> 00:19:52.693
 Then, the family of balls of radius n about p, for n in positive integers, is an open cover of A, and a finite subcover places A inside the ball of radius n naught about p for sufficiently large n naught in the natural numbers.
 
-00:19:50.235 --> 00:19:56.777
+00:19:52.693 --> 00:19:59.235
 It follows that, the norm of x minus y, is less than two times n naught, for all x and y in A.
 
-00:19:56.777 --> 00:19:58.445
+00:19:59.235 --> 00:20:00.903
 Thus A is bounded.
 
-00:19:58.445 --> 00:20:02.358
+00:20:00.903 --> 00:20:04.816
 Also, it is clear that A is closed, by Theorem 2.2.5.
 
-00:20:02.358 --> 00:20:09.414
+00:20:04.816 --> 00:20:11.872
 Conversely, suppose that A is closed and bounded, and write each x in A as x equals x one through x k.
 
-00:20:09.414 --> 00:20:16.533
+00:20:11.872 --> 00:20:18.991
 Since A is bounded, for each i, there exists a closed interval from a i to b i that contains every x i.
 
-00:20:16.533 --> 00:20:20.510
+00:20:18.991 --> 00:20:22.968
 Thus, we have, A is contained in I, for some k-cell I.
 
-00:20:20.510 --> 00:20:27.181
+00:20:22.968 --> 00:20:29.639
 Since A is closed, Theorem 2.2.16 and Theorem 2.2.7 show that A is compact.
 
-00:20:27.181 --> 00:20:29.298
+00:20:29.639 --> 00:20:31.756
 This completes the proof.

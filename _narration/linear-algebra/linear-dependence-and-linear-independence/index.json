@@ -2,11 +2,11 @@
   "url": "/linear-algebra/linear-dependence-and-linear-independence/",
   "title": "2.5 Linear Dependence and Linear Independence",
   "lang": "en",
-  "hash": "ace35da147a7a288c766637f960c410fdc37e027de346737413ca5d417f9f081",
+  "hash": "07ebcd5fc1fd930c9fa2089550334ee78b4115d6ed549ef766a3cdcbb02a0086",
   "skeleton": 4,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-06",
+  "updated": "2026-12-09",
   "sections": [
     {
       "id": "introduction",
@@ -26,12 +26,12 @@
       "title": "Example 2.5.1",
       "kind": "example",
       "level": 2,
-      "source": "c028923af73bcc02cba80dd47b299f51611d23f3dfa0290a1dfb9fbd1f9f16ee",
+      "source": "fa1bd12080d0b92b802dc1e029a4f679274d5a10c164d4d0ee249505f96a241d",
       "skip": null,
       "file": "example-2-5-1.md",
       "current": true,
       "edited": false,
-      "words": 88,
+      "words": 85,
       "math": 9
     },
     {
@@ -182,13 +182,13 @@
       "title": "In the language of linear algebra, the redundancy of a…",
       "kind": "prose",
       "level": 2,
-      "source": "d34f8d9891c456f2c7cd10ce25a661f7dce4d9bc26d3cb3ce097d3b5ab72f400",
+      "source": "37b89c00e107f6e001eb4e0ae4f022801ca337905c41b06c88b6348ac77b27d6",
       "skip": null,
       "file": "prose-after-proof-theorem-2-5-5.md",
       "current": true,
       "edited": false,
-      "words": 85,
-      "math": 3
+      "words": 103,
+      "math": 8
     },
     {
       "id": "theorem-2-5-6",
@@ -208,13 +208,13 @@
       "title": "Proof",
       "kind": "proof",
       "level": 2,
-      "source": "70cbe9f46cba72d9bc513f5eb351eb450a9536c957ea7ec011e135b83dd309e2",
+      "source": "0acc425abac34e554ffa5fcb986436e30b05028b7b5aab7c4212ca00115541f0",
       "skip": null,
       "file": "proof-theorem-2-5-6.md",
       "current": true,
       "edited": false,
-      "words": 239,
-      "math": 23
+      "words": 253,
+      "math": 27
     },
     {
       "id": "prose-after-proof-theorem-2-5-6",
@@ -247,13 +247,13 @@
       "title": "Proof",
       "kind": "proof",
       "level": 2,
-      "source": "1be9322193dee884258f3f533db87127c639210463105314a1c73ac0e91587f7",
+      "source": "b409e314096dd14a8301241c2e2a7e0e2e848338b637714916150e0efd65844f",
       "skip": null,
       "file": "proof-corollary-2-5-7.md",
       "current": true,
       "edited": false,
-      "words": 180,
-      "math": 18
+      "words": 173,
+      "math": 17
     },
     {
       "id": "proposition-2-5-8",
@@ -273,26 +273,26 @@
       "title": "Proof",
       "kind": "proof",
       "level": 2,
-      "source": "10d0d5b7961543f4c0099e4e86a322e49d37160d45915dfa0f2f3125bb3ef9ed",
+      "source": "33deecba003ddac51d0aa62d2dd40f6638e28054bc8d074c62379538ecb22d26",
       "skip": null,
       "file": "proof-proposition-2-5-8.md",
       "current": true,
       "edited": false,
-      "words": 199,
-      "math": 21
+      "words": 223,
+      "math": 24
     },
     {
       "id": "example-2-5-9",
       "title": "Example 2.5.9",
       "kind": "example",
       "level": 2,
-      "source": "3104583442444141419a0534a8b32515ce83625e261c431477646b69bc228194",
+      "source": "d0339fc06185939937d949db3dc6545f3d4c349cd3c4c551753426ef16031b86",
       "skip": null,
       "file": "example-2-5-9.md",
       "current": true,
       "edited": false,
-      "words": 106,
-      "math": 9
+      "words": 161,
+      "math": 16
     },
     {
       "id": "exercises",
@@ -377,7 +377,7 @@
       "title": "Exercise 4",
       "kind": "exercise",
       "level": 3,
-      "source": "5acf75eb4ad28561fe8a2992d14113213a853e42f8a4d5484f9ca0b8f6e538ca",
+      "source": "2c25ed4e44266c074a8954947ec0224cd3c12e18ac9ef4324e56e034a24f537d",
       "skip": "exercises",
       "file": null,
       "current": false,

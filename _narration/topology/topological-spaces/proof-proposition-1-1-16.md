@@ -4,15 +4,13 @@ title: Proof
 kind: proof
 document: 1.1 Topological Spaces
 url: /topology/topological-spaces/
-source: 13fb6f102245a1a83864ad7fec0dd39d73e937a1cff607811b36fcabf5da5cc5
+source: 65982119b3ba845b6f8d3a860470adc7d2475d2732f32e5fde110a4923db702e
 skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-12-02
-body: 175bc0c594051b607b90eca346ec9c4abdb03c563a006b67b9199ff76e8f5713
-words: 124
+generated: 2026-12-09
+body: 76f410c9d3831598dcc05220f494610b733b7096e74c471f49a3583e80778518
+words: 118
 ---
 
-Proof. Let U be open in Y. Then U equals V intersect Y for some V in the topology T. Since the basis B is a basis for the topology T, there exists a family B i indexed by I in B such that V equals the union over i in I of B i. It follows that U equals V intersect Y, which equals the intersection of the union over i in I of B i with Y, which equals the union over i in I of the intersection of B i with Y.
-
-Since B i intersect Y belongs to B Y for all i in I, B Y is a basis for the subspace topology on Y. This completes the proof.
+Proof. Let U be open in Y. Then U equals V intersect Y for some V in T. Since B is a basis for T, there exists a family B i, for i in I, in B such that V equals the union over i in I of B i. It follows that U equals V intersect Y, which equals the intersection of the union over i in I of B i with Y, which equals the union over i in I of B i intersect Y. Since B i intersect Y belongs to B sub Y for all i in I, B sub Y is a basis for the subspace topology on Y. This completes the proof.

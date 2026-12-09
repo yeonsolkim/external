@@ -4,11 +4,11 @@ title: Proposition 2.3.2
 kind: proposition
 document: 2.3 Linear Combinations and Spans
 url: /linear-algebra/linear-combinations-and-spans/
-source: 62d68e1d7574f0c997fd83daa8b2179495ba8c33bbcb5cf772cd74dae43bbd93
+source: 23c17d3f8140cf3290dc6013d6dcb7328f12a96531d4e884077e6907180993f8
 skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-12-06
+generated: 2026-12-09
 body: 2f0cfce550f8e215b4e20c3e75ce83e24b2f6cdf71d14b42946145e9dc541402
 words: 60
 ---

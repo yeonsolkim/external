@@ -1,6 +1,6 @@
 WEBVTT
 
-NOTE page 47e1dc86fb4fbe20063507449c7137a7d35b31002411625bf74730ef6722be1a, transcript v1
+NOTE page cbdc5972a2494ed7ebe73eb8b7ea65ea0ddbf8625ba079add5eedbeb721911ab, transcript v1
 
 00:00:00.000 --> 00:00:02.750
 3.1 Convergent Sequences.
@@ -155,392 +155,392 @@ Suppose x n is a monotonic sequence in R.
 00:05:30.322 --> 00:05:35.302
 Then, x n converges in R, if and only if it is bounded.
 
-00:05:36.502 --> 00:05:37.364
+00:05:36.502 --> 00:05:37.322
 Proof.
 
-00:05:37.364 --> 00:05:47.704
-Suppose x n is less than or equal to x sub n plus one for n equals one, two, three, and so on, and let alpha be the supremum for the set of x n over positive n.
+00:05:37.322 --> 00:05:47.929
+Suppose x n is less than or equal to x sub n plus one for n equals one, two, three, and so on, and let alpha be the supremum of the set of x n such that n belongs to Z plus.
 
-00:05:47.704 --> 00:06:01.307
-Given epsilon greater than zero, by lemma 1.1.5, there is n naught in positive integers such that x sub n naught belongs to the interval from alpha minus epsilon to alpha, open on the left and closed on the right.
+00:05:47.929 --> 00:06:00.236
+Given epsilon greater than zero, by lemma 1.1.5, there is n naught in Z plus such that x sub n naught belongs to the interval from alpha minus epsilon to alpha, open on the left and closed on the right.
 
-00:06:01.307 --> 00:06:11.094
-Then, n is greater than or equal to n naught implies the absolute value of alpha minus x n is less than epsilon; hence the sequence x n tends to alpha.
+00:06:00.236 --> 00:06:10.198
+Then, n greater than or equal to n naught implies the absolute value of the quantity alpha minus x n, is less than epsilon; hence the sequence x n tends to alpha.
 
-00:06:11.094 --> 00:06:14.787
-The converse follows from Theorem 3.1.3, part three.
+00:06:10.198 --> 00:06:13.480
+The converse follows from Theorem 3.1.3, part 3.
 
-00:06:14.787 --> 00:06:21.065
+00:06:13.480 --> 00:06:19.457
 In the other case, where the sequence x n is monotonically decreasing, the proof is analogous.
 
-00:06:21.065 --> 00:06:23.096
+00:06:19.457 --> 00:06:21.391
 This completes the proof.
 
-00:06:24.296 --> 00:06:34.736
+00:06:22.591 --> 00:06:33.031
 For C with the usual metric d of x and y, equals the absolute value of x minus y, taking limits is compatible with its field operations, as the following theorem shows.
 
-00:06:35.936 --> 00:06:37.368
+00:06:34.231 --> 00:06:35.663
 Theorem 3.1.6.
 
-00:06:37.368 --> 00:06:40.428
+00:06:35.663 --> 00:06:38.723
 Suppose x n and y n are sequences in C.
 
-00:06:40.428 --> 00:06:53.186
+00:06:38.723 --> 00:06:51.481
 If the limit as n goes to infinity of x n is x and the limit as n goes to infinity of y n is y, then the following hold: First, the limit as n goes to infinity of x n plus y n is x plus y.
 
-00:06:53.186 --> 00:07:00.542
+00:06:51.481 --> 00:06:58.837
 Second, the limit as n goes to infinity of scalar c times x n is scalar c times x, for any scalar c in C.
 
-00:07:00.542 --> 00:07:05.554
+00:06:58.837 --> 00:07:03.849
 Third, the limit as n goes to infinity of x n times y n is x times y.
 
-00:07:05.554 --> 00:07:14.602
+00:07:03.849 --> 00:07:12.897
 Fourth, if x n is not equal to zero and x is not equal to zero, then the limit as n goes to infinity of one over x n is one over x.
 
-00:07:15.802 --> 00:07:16.640
+00:07:14.097 --> 00:07:14.935
 Proof.
 
-00:07:16.640 --> 00:07:17.358
+00:07:14.935 --> 00:07:15.653
 One.
 
-00:07:17.358 --> 00:07:37.652
+00:07:15.653 --> 00:07:35.946
 Given epsilon greater than zero, there exist n naught x and n naught y in positive integers such that n greater than or equal to n naught x, implies the absolute value of x n minus x, is less than epsilon over two, and n greater than or equal to n naught y, implies the absolute value of y n minus y, is less than epsilon over two.
 
-00:07:37.652 --> 00:07:56.688
+00:07:35.946 --> 00:07:54.983
 If n naught equals the maximum of n naught x and n naught y, then n greater than or equal to n naught, implies the absolute value of the difference between x n plus y n and x plus y, is less than or equal to the absolute value of x n minus x, plus the absolute value of y n minus y, which is less than epsilon.
 
-00:07:56.688 --> 00:07:59.501
+00:07:54.983 --> 00:07:57.796
 Since epsilon was arbitrary, one holds.
 
-00:08:00.101 --> 00:08:00.767
+00:07:58.396 --> 00:07:59.062
 Two.
 
-00:08:00.767 --> 00:08:14.428
+00:07:59.062 --> 00:08:12.723
 Given epsilon greater than zero, there exists n naught in positive integers such that n greater than or equal to n naught, implies the absolute value of x n minus x, is less than epsilon over the quantity the absolute value of c plus one.
 
-00:08:14.428 --> 00:08:32.919
+00:08:12.723 --> 00:08:31.214
 Then, n greater than or equal to n naught, implies the absolute value of the quantity c x n minus c x, equals the absolute value of c, times the absolute value of x n minus x, which is less than or equal to the absolute value of c over the quantity the absolute value of c plus one, times epsilon, which is less than epsilon.
 
-00:08:32.919 --> 00:08:35.529
+00:08:31.214 --> 00:08:33.824
 Since epsilon was arbitrary, two holds.
 
-00:08:36.129 --> 00:08:36.981
+00:08:34.424 --> 00:08:35.276
 Three.
 
-00:08:36.981 --> 00:08:58.826
+00:08:35.276 --> 00:08:57.121
 Given epsilon greater than zero, there exist n naught x and n naught y in positive integers such that n greater than or equal to n naught x, implies the absolute value of x n minus x, is less than the square root of epsilon, and n greater than or equal to n naught y, implies the absolute value of y n minus y, is less than the square root of epsilon.
 
-00:08:58.826 --> 00:09:16.777
+00:08:57.121 --> 00:09:15.072
 If n naught equals the maximum of n naught x and n naught y, then n greater than or equal to n naught, implies the absolute value of the product of x n minus x and y n minus y, equals the absolute value of x n minus x, times the absolute value of y n minus y, which is less than epsilon.
 
-00:09:16.777 --> 00:09:23.836
+00:09:15.072 --> 00:09:22.131
 Thus we have, the limit, as n tends to infinity, of the product of x n minus x and y n minus y, equals zero.
 
-00:09:23.836 --> 00:09:40.509
+00:09:22.131 --> 00:09:38.804
 It follows that, the limit, as n tends to infinity, of x n y n minus x y, equals the limit, as n tends to infinity, of the quantity the product of x n minus x and y n minus y, plus x times the quantity y n minus y, plus y times the quantity x n minus x, equals zero.
 
-00:09:40.509 --> 00:09:50.428
+00:09:38.804 --> 00:09:48.723
 Therefore the limit, as n tends to infinity, of x n y n, equals the limit, as n tends to infinity, of the quantity x n y n minus x y, plus x y, equals x y.
 
-00:09:51.028 --> 00:09:51.763
+00:09:49.323 --> 00:09:50.058
 Four.
 
-00:09:51.763 --> 00:10:06.919
+00:09:50.058 --> 00:10:05.214
 Since the absolute value of the quantity one over x n minus one over x, equals the absolute value of the fraction with numerator x n minus x and denominator x n times x, what we have to show is to ensure that the denominators x n stay uniformly away from zero.
 
-00:10:06.919 --> 00:10:12.461
+00:10:05.214 --> 00:10:10.756
 To do that, we first prove the following lemma, so-called the reverse triangle inequality.
 
-00:10:13.661 --> 00:10:14.872
+00:10:11.956 --> 00:10:13.167
 Lemma 3.1.7.
 
-00:10:14.872 --> 00:10:25.286
+00:10:13.167 --> 00:10:23.581
 In a metric space M d, the following inequality holds: d of x and y, is greater than or equal to the absolute value of the quantity d of x and z minus d of y and z.
 
-00:10:26.485 --> 00:10:27.546
+00:10:24.780 --> 00:10:25.841
 Subproof.
 
-00:10:27.546 --> 00:10:34.724
+00:10:25.841 --> 00:10:33.019
 If d of x and z, is greater than or equal to d of y and z, let delta equal d of x and z minus d of y and z.
 
-00:10:34.724 --> 00:10:46.396
+00:10:33.019 --> 00:10:44.691
 In order that d of x and y plus d of y and z, is greater than or equal to d of x and z, which equals d of y and z plus delta, d of x and y, must be greater than or equal to delta.
 
-00:10:46.396 --> 00:10:52.076
+00:10:44.691 --> 00:10:50.371
 That is, d of x and y, is greater than or equal to d of x and z minus d of y and z.
 
-00:10:52.076 --> 00:11:02.500
+00:10:50.371 --> 00:11:00.795
 If d of y and z, is greater than or equal to d of x and z, in the same way, we have, d of x and y, is greater than or equal to d of y and z minus d of x and z.
 
-00:11:02.500 --> 00:11:10.427
+00:11:00.795 --> 00:11:08.722
 Therefore d of x and y, is greater than or equal to the absolute value of the quantity d of x and z minus d of y and z.
 
-00:11:10.427 --> 00:11:12.300
+00:11:08.722 --> 00:11:10.595
 This proves the claim.
 
-00:11:13.500 --> 00:11:18.503
+00:11:11.795 --> 00:11:16.798
 Since x is not equal to zero, we have, d of x and zero, is greater than zero.
 
-00:11:18.503 --> 00:11:28.274
+00:11:16.798 --> 00:11:26.569
 Then, there exists m in the positive integers, such that n is greater than or equal to m, implies d of x n and x, is less than one half times d of x and zero.
 
-00:11:28.274 --> 00:11:40.928
+00:11:26.569 --> 00:11:39.223
 By Lemma 3.1.7, we obtain, d of x n and zero, is greater than or equal to d of zero and x minus d of x n and x, which is greater than one half times d of zero and x, whenever n is greater than or equal to m.
 
-00:11:40.928 --> 00:11:47.050
+00:11:39.223 --> 00:11:45.345
 Equivalently, the absolute value of x n, is greater than one half times the absolute value of x.
 
-00:11:47.050 --> 00:12:01.647
+00:11:45.345 --> 00:11:59.942
 Given epsilon greater than zero, there is n naught greater than m, such that n is greater than or equal to n naught, implies the absolute value of x n minus x, is less than one half times the square of the absolute value of x times epsilon.
 
-00:12:02.247 --> 00:12:25.735
+00:12:00.542 --> 00:12:24.030
 Hence, if n is greater than or equal to n naught, then the absolute value of the quantity one over x n minus one over x, equals the absolute value of the fraction x n minus x, over the product of x n and x, which is less than or equal to two over the square of the absolute value of x, times the absolute value of x n minus x, which is less than epsilon.
 
-00:12:25.735 --> 00:12:27.876
+00:12:24.030 --> 00:12:26.171
 This completes the proof.
 
-00:12:29.077 --> 00:12:34.650
+00:12:27.372 --> 00:12:32.945
 Having established the limit laws in C, we now take Euclidean space into consideration.
 
-00:12:34.650 --> 00:12:42.687
+00:12:32.945 --> 00:12:40.982
 Because the Euclidean norm is determined by finitely many coordinates, convergence in R k can be tested one coordinate at a time.
 
-00:12:42.687 --> 00:12:45.855
+00:12:40.982 --> 00:12:44.150
 The next theorem makes this reduction precise.
 
-00:12:47.054 --> 00:12:48.664
+00:12:45.349 --> 00:12:46.959
 Theorem 3.1.8.
 
-00:12:48.664 --> 00:12:55.105
+00:12:46.959 --> 00:12:53.400
 Suppose x n is a sequence in R k and the point x n equals x one n through x k n.
 
-00:12:55.105 --> 00:13:08.500
+00:12:53.400 --> 00:13:06.795
 Then, x n converges to the point x equals x one through x k, if and only if the limit, as n tends to infinity, of x i n, equals x i, for i equals one, two, and so on, up to k.
 
-00:13:09.701 --> 00:13:10.501
+00:13:07.996 --> 00:13:08.796
 Proof.
 
-00:13:10.501 --> 00:13:13.644
+00:13:08.796 --> 00:13:11.939
 Suppose the point x n converges to the point x.
 
-00:13:13.644 --> 00:13:25.187
+00:13:11.939 --> 00:13:23.482
 From the definition of the norm in R k, we have, the absolute value of x i n minus x i, is less than or equal to the norm of x n minus x, for each i from one to k and n in the positive integers.
 
-00:13:25.187 --> 00:13:37.188
+00:13:23.482 --> 00:13:35.483
 Hence, given epsilon greater than zero, there exists n naught in the positive integers such that n greater than or equal to n naught, implies the absolute value of x i n minus x i, is less than epsilon.
 
-00:13:37.188 --> 00:13:41.017
+00:13:35.483 --> 00:13:39.312
 Therefore x i n converges to x i, for each i from one to k.
 
-00:13:41.017 --> 00:13:45.417
+00:13:39.312 --> 00:13:43.712
 Conversely, suppose x i n converges to x i, for each i from one to k.
 
-00:13:45.417 --> 00:14:00.218
+00:13:43.712 --> 00:13:58.513
 Given epsilon greater than zero, there exists n naught i in the positive integers such that n greater than or equal to n naught i, implies the absolute value of x i n minus x i, is less than epsilon over the square root of k, for each i from one to k.
 
-00:14:00.218 --> 00:14:05.075
+00:13:58.513 --> 00:14:03.370
 Put n naught equal to the maximum of the set n naught one through n naught k.
 
-00:14:05.075 --> 00:14:18.047
+00:14:03.370 --> 00:14:16.342
 Then n greater than or equal to n naught, implies the norm of x n minus x, equals the sum, from i equals one to k, of the absolute value of x i n minus x i squared, all to the power one half, which is less than epsilon.
 
-00:14:18.047 --> 00:14:22.390
+00:14:16.342 --> 00:14:20.685
 Since epsilon was arbitrary, the point x n converges to the point x.
 
-00:14:22.390 --> 00:14:24.276
+00:14:20.685 --> 00:14:22.571
 This completes the proof.
 
-00:14:25.476 --> 00:14:28.621
+00:14:23.771 --> 00:14:26.916
 We consider several limits that will be used repeatedly.
 
-00:14:28.621 --> 00:14:31.766
+00:14:26.916 --> 00:14:30.061
 The following results concern particular sequences in R.
 
-00:14:31.766 --> 00:14:39.235
+00:14:30.061 --> 00:14:37.530
 Their proofs also illustrate how the order properties of R, the binomial theorem, and comparison arguments can be used to establish convergence.
 
-00:14:40.435 --> 00:14:41.820
+00:14:38.730 --> 00:14:40.115
 Lemma 3.1.9.
 
-00:14:41.820 --> 00:14:44.729
+00:14:40.115 --> 00:14:43.024
 Let x n and y n be sequences in R.
 
-00:14:44.729 --> 00:14:54.424
+00:14:43.024 --> 00:14:52.719
 If zero is less than or equal to x n, which is less than or equal to y n, eventually, and y n tends to zero, then x n tends to zero.
 
-00:14:55.623 --> 00:14:56.443
+00:14:53.918 --> 00:14:54.738
 Proof.
 
-00:14:56.443 --> 00:14:59.197
+00:14:54.738 --> 00:14:57.492
 Let epsilon greater than zero be given.
 
-00:14:59.197 --> 00:15:02.127
+00:14:57.492 --> 00:15:00.422
 Then eventually, y n is less than epsilon.
 
-00:15:02.127 --> 00:15:09.802
+00:15:00.422 --> 00:15:08.097
 Since x n is less than or equal to y n, we have, zero is less than or equal to x n, which is less than epsilon, eventually.
 
-00:15:09.802 --> 00:15:14.079
+00:15:08.097 --> 00:15:12.374
 Since epsilon greater than zero was arbitrary, x n tends to zero.
 
-00:15:14.079 --> 00:15:16.013
+00:15:12.374 --> 00:15:14.308
 This completes the proof.
 
-00:15:17.213 --> 00:15:19.736
+00:15:15.508 --> 00:15:18.031
 Proposition 3.1.10.
 
-00:15:19.736 --> 00:15:21.711
+00:15:18.031 --> 00:15:20.006
 In R, we have the following.
 
-00:15:22.311 --> 00:15:28.653
+00:15:20.606 --> 00:15:26.948
 First, the limit as n goes to infinity of one over n to the a is zero if a is greater than zero.
 
-00:15:29.253 --> 00:15:36.450
+00:15:27.548 --> 00:15:34.745
 Second, the limit as n goes to infinity of the n-th root of a is one if a is greater than zero.
 
-00:15:37.050 --> 00:15:42.002
+00:15:35.345 --> 00:15:40.297
 Third, the limit as n goes to infinity of the n-th root of n is one.
 
-00:15:42.602 --> 00:15:52.547
+00:15:40.897 --> 00:15:50.842
 Fourth, the limit as n goes to infinity of n to the b, over the quantity one plus a, all raised to the n, is zero if a is greater than zero.
 
-00:15:53.147 --> 00:16:00.707
+00:15:51.442 --> 00:15:59.002
 Fifth, the limit as n goes to infinity of a to the n is zero if the absolute value of a is less than one.
 
-00:16:01.907 --> 00:16:02.383
+00:16:00.201 --> 00:16:00.677
 Proof.
 
-00:16:02.983 --> 00:16:03.860
+00:16:01.277 --> 00:16:02.154
 Part one.
 
-00:16:03.860 --> 00:16:06.284
+00:16:02.154 --> 00:16:04.578
 Let epsilon greater than zero be given.
 
-00:16:06.284 --> 00:16:16.084
+00:16:04.578 --> 00:16:14.378
 The Archimedean property of R guarantees the existence of n naught in the positive integers such that n naught is greater than the quantity one over epsilon, to the power one over a.
 
-00:16:16.084 --> 00:16:21.242
+00:16:14.378 --> 00:16:19.536
 Then, n greater than or equal to n naught implies one over n to the a, is less than epsilon.
 
-00:16:21.242 --> 00:16:25.832
+00:16:19.536 --> 00:16:24.126
 Since epsilon greater than zero was arbitrary, one over n to the a tends to zero.
 
-00:16:26.432 --> 00:16:27.388
+00:16:24.726 --> 00:16:25.682
 Part two.
 
-00:16:27.388 --> 00:16:29.805
+00:16:25.682 --> 00:16:28.099
 If a equals one then it is trivial.
 
-00:16:29.805 --> 00:16:36.888
+00:16:28.099 --> 00:16:35.182
 Suppose a is greater than one and let the n-th root of a equal one plus delta n, so that delta n is greater than zero.
 
-00:16:36.888 --> 00:16:40.936
+00:16:35.182 --> 00:16:39.230
 Then we have, the quantity one plus delta n, to the n, equals a.
 
-00:16:40.936 --> 00:16:52.179
+00:16:39.230 --> 00:16:50.473
 Since one plus n times delta n, is less than or equal to the quantity one plus delta n, to the n, by the binomial theorem, it follows that one plus n times delta n, is less than or equal to a.
 
-00:16:52.179 --> 00:16:59.600
+00:16:50.473 --> 00:16:57.894
 Therefore, delta n is less than or equal to the quantity a minus one, over n, and thus delta n tends to zero by Lemma 3.1.9.
 
-00:16:59.600 --> 00:17:04.153
+00:16:57.894 --> 00:17:02.447
 This proves the limit as n goes to infinity of the n-th root of a is one.
 
-00:17:04.153 --> 00:17:22.761
+00:17:02.447 --> 00:17:21.055
 Since the n-th root of a times the n-th root of one over a, equals one, we have, the limit as n goes to infinity of the n-th root of the quantity one over a, equals the limit as n goes to infinity of one over the n-th root of a, which equals one over the limit as n goes to infinity of the n-th root of a, which equals one.
 
-00:17:22.761 --> 00:17:26.752
+00:17:21.055 --> 00:17:25.046
 This shows that part two holds as well when a is less than one.
 
-00:17:27.352 --> 00:17:28.453
+00:17:25.646 --> 00:17:26.747
 Part three.
 
-00:17:28.453 --> 00:17:35.813
+00:17:26.747 --> 00:17:34.107
 Let the n-th root of n equal one plus delta n, so that delta n is greater than zero for n greater than or equal to two.
 
-00:17:35.813 --> 00:17:39.985
+00:17:34.107 --> 00:17:38.279
 Then we have, the quantity one plus delta n, to the n, equals n.
 
-00:17:39.985 --> 00:17:51.575
+00:17:38.279 --> 00:17:49.869
 If n is greater than or equal to two, then n times the quantity n minus one, all over two, times delta n squared, is less than the quantity one plus delta n, to the n, by the binomial theorem.
 
-00:17:51.575 --> 00:17:57.949
+00:17:49.869 --> 00:17:56.243
 It follows that n times the quantity n minus one, all over two, times delta n squared, is less than n.
 
-00:17:57.949 --> 00:18:04.961
+00:17:56.243 --> 00:18:03.255
 Thus we have, zero is less than delta n, which is less than the square root of the quantity two over n minus one.
 
-00:18:04.961 --> 00:18:07.975
+00:18:03.255 --> 00:18:06.269
 Hence delta n tends to zero, by Lemma 3.1.9.
 
-00:18:07.975 --> 00:18:11.104
+00:18:06.269 --> 00:18:09.398
 Consequently, the n-th root of n tends to one.
 
-00:18:11.704 --> 00:18:12.722
+00:18:09.998 --> 00:18:11.016
 Part four.
 
-00:18:12.722 --> 00:18:17.530
+00:18:11.016 --> 00:18:15.824
 Let k be an integer such that k is greater than b and k is greater than zero.
 
-00:18:17.530 --> 00:18:39.422
+00:18:15.824 --> 00:18:37.716
 If n is greater than two k, then, by the binomial theorem, the quantity one plus a, to the n, is greater than n choose k times a to the k, which equals n times the quantity n minus one, and so on, down to the quantity n minus k plus one, all over k factorial, times a to the k, which is greater than n to the k, over the product of two to the k and k factorial, times a to the k.
 
-00:18:39.422 --> 00:18:51.753
+00:18:37.716 --> 00:18:50.047
 It follows that zero is less than n to the b, over the quantity one plus a, to the n, which is less than the product of two to the k and k factorial, over the product of a to the k and n to the power k minus b.
 
-00:18:51.753 --> 00:19:05.612
+00:18:50.047 --> 00:19:03.906
 Since we have, the product of two to the k and k factorial, over the product of a to the k and n to the power k minus b, tends to zero, by part one, Lemma 3.1.9 now gives n to the b, over the quantity one plus a, to the n, tends to zero.
 
-00:19:06.212 --> 00:19:07.282
+00:19:04.506 --> 00:19:05.576
 Part five.
 
-00:19:07.282 --> 00:19:09.601
+00:19:05.576 --> 00:19:07.895
 If a equals zero it is trivial.
 
-00:19:09.601 --> 00:19:17.507
+00:19:07.895 --> 00:19:15.801
 If zero is less than the absolute value of a, which is less than one, then taking b equals zero in part four shows part five.
 
-00:19:17.507 --> 00:19:19.469
+00:19:15.801 --> 00:19:17.763
 This completes the proof.
 
-00:19:20.668 --> 00:19:27.325
+00:19:18.963 --> 00:19:25.620
 Taken together, these assertions describe several basic relations among powers, roots, and exponential sequences.
 
-00:19:27.325 --> 00:19:32.607
+00:19:25.620 --> 00:19:30.902
 Assertion one says that the reciprocal of every fixed positive power of n tends to zero.
 
-00:19:32.607 --> 00:19:42.235
+00:19:30.902 --> 00:19:40.530
 Assertion two says that taking successively higher roots removes the scale of any fixed positive number: regardless of its original size, its n-th root approaches one.
 
-00:19:42.235 --> 00:19:48.838
+00:19:40.530 --> 00:19:47.133
 Assertion three shows that the same conclusion remains true even when the quantity under the root varies with n.
 
-00:19:48.838 --> 00:19:55.825
+00:19:47.133 --> 00:19:54.120
 Thus, although n itself tends to infinity, its growth is not fast enough to produce an n-th root bounded away from one.
 
-00:19:55.825 --> 00:20:00.007
+00:19:54.120 --> 00:19:58.302
 Assertions four and five describe two sides of exponential behavior.
 
-00:20:00.007 --> 00:20:08.480
+00:19:58.302 --> 00:20:06.775
 In four, n to the b is a fixed power of n, whereas the quantity one plus a, to the n, is an exponential sequence with fixed base greater than one.
 
-00:20:08.480 --> 00:20:11.671
+00:20:06.775 --> 00:20:09.966
 Both a and b are held fixed as n goes to infinity.
 
-00:20:11.671 --> 00:20:19.208
+00:20:09.966 --> 00:20:17.503
 Therefore, no matter how close one plus a is to one, or how large b is, the exponential term eventually dominates the power term.
 
-00:20:19.208 --> 00:20:30.102
+00:20:17.503 --> 00:20:28.397
 Assertion five gives the corresponding statement for exponential decay: repeated multiplication by a fixed number whose absolute value is less than one forces the resulting sequence to zero.
 
-00:20:31.303 --> 00:20:34.848
+00:20:29.598 --> 00:20:33.143
 Proposition 1.3.11.
 
-00:20:34.848 --> 00:20:42.227
+00:20:33.143 --> 00:20:40.522
 The sequence x n defined by, x n equals the quantity one plus one over n, to the n, converges.
 
-00:20:43.427 --> 00:20:46.369
+00:20:41.722 --> 00:20:44.664
 Definition 1.3.12.
 
-00:20:46.369 --> 00:20:53.723
+00:20:44.664 --> 00:20:52.018
 We define a number e by, e equals the limit as n goes to infinity of the quantity one plus one over n, to the n.

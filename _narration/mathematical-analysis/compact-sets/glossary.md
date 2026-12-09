@@ -1,36 +1,47 @@
 ---
 document: 2.2 Compact Sets
-url: /2026/07/30/2.-Compact-Sets.html
-source: d283ec8bfc6a0cf25a64ffb8463fb64ae6adfadeaded1bc256945cd52ceb06e2
-prompt: lecture-v4
+url: /mathematical-analysis/compact-sets/
+source: 9fd22214448fb023657fa81ea3bee7eca77c309a12c02da20a21c10aef4d57a3
+prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-10-07
-body: 816423dc3e5aba28c8bcaab5f399f550e2a9b7880ba5ec26983e8d1827ef5ae9
+generated: 2026-12-09
+body: 32b3b4167f2d9b37e152e628af966e3bff8d1e2f63503a68a320c5f10d159664
 ---
 
-\mathcal U — U (a cover; say “the cover U” where an open set U could be meant)
-\mathcal V — V (a cover)
-\mathcal W — W (a finite subcollection of a cover)
-B_r(x) — the ball of radius r about x (open ball)
-B_{r_y}(y) — the ball of radius r y about y (open ball in the cover of K)
-B_n(\mathbf p) — the ball of radius n about p (open ball)
-(\ast) — star (label for the finite V-subcover inclusion)
-(\ast\ast) — star star (label for the finite U-subcover inclusion)
+\mathcal U — U (a cover or family of open sets; say “the cover U” where an open set U could be meant)
+\mathcal V — V (a cover or family of sets; say “the cover V” where an open set V could be meant)
+\mathcal W — W (a finite subcollection; say “the subcollection W” where a set W could be meant)
+(U_i)_{i\in I} — the family U i over i in I (a cover indexed by I)
+(V_i)_{i\in I} — the family V i over i in I (a cover indexed by I)
+(A_i)_{i\in I} — the family A i over i in I (a collection indexed by I)
+(F_i)_{i\in I} — the family F i over i in I (a collection of closed sets indexed by I)
+(K_i)_{i\in I} — the family K i over i in I (a collection indexed by I)
+(K_n) — the sequence K n
+(I_n) — the sequence I n
+B_r(x) — the ball of radius r about x
+B_{r_y}(y) — the ball of radius r y about y
+B_{r_x}(x) — the ball of radius r x about x
+N(x) — N of x (an open neighborhood assigned to x; not the subspace N)
+(\ast) — star (labelled display equation)
+(\ast\ast) — star star (labelled display equation)
+\tag{$\ast$} — star (equation tag)
+\tag{$\ast\ast$} — star star (equation tag)
 FIP — F I P (finite-intersection property)
-finite-intersection property — finite-intersection property (every finite subcollection has nonempty intersection)
-F^c — F complement (complement of F)
-K^c — K complement (complement of K)
-\mathbb Z^{+} — positive integers (index set)
-\mathbb N — natural numbers (index set)
-N(x) — N of x (an open neighborhood of x, not the subspace N)
-k-cell — k-cell (closed rectangular cell in R k)
-(I_n) — the sequence I n (nested intervals or cells)
-(K_n) — the sequence K n (nested compact sets)
-\mathbf x — x (a point of R k; say “the point x” against coordinates x_i)
-\mathbf y — y (a point of R k; say “the point y” against coordinates)
-\mathbf a — a (endpoint point of a cell)
-\mathbf b — b (endpoint point of a cell)
-\mathbf c — c (point in the nested-cell intersection)
-\mathbf p — p (fixed point of R k)
-\mathbf c_i — c i (a chosen point of the interval I n i; despite the typeface, read as scalar c i)
-\lowparen{\,\cdot\,} — parentheses (author macro for lowered parentheses; read as ordinary parentheses)
+finite-intersection property — finite intersection property
+k-cell — k cell (closed rectangular cell in R k)
+\mathbf x — x (a point of R k; say “the point x” where coordinates x i could be meant)
+\mathbf y — y (a point of R k; say “the point y” where coordinates could be meant)
+\mathbf a — a (the endpoint point with coordinates a i)
+\mathbf b — b (the endpoint point with coordinates b i)
+\mathbf c — c (a point of R k; say “the point c” where coordinates c i could be meant)
+\mathbf c_i — c i (chosen point of the interval I n i; despite the mark, read as c i)
+\mathbf p — p (a fixed point of R k)
+\mathbb Z^{+} — positive integers
+\mathbb R^k — R k
+\mathbb R — R
+\mathbb N — N (the natural numbers; distinguish from the subspace N by context)
+\lowparen{\bigcap_{i\in I}F_i} — the intersection over i in I of F i (author macro only changes the parentheses; read as ordinary parentheses if needed)
+K^c — K complement
+F^c — F complement
+2^k — two to the k
+2^{-n}\delta — two to the minus n delta

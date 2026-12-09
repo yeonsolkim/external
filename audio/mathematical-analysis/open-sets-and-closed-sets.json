@@ -5,15 +5,15 @@
   "guid": "https://yeonsolkim.com/2026/07/24/1.-Open-Sets-and-Closed-Sets.html",
   "description": "Metric spaces: open balls, interior, boundary, limit, and closure points, open and closed sets, interiors and closures, and openness relative to a subspace.",
   "published_at": "2026-07-24T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/232e3a8ead67fffff0c18d8cf0c9b56feff90b489448fb5830c5e9d0379a1247.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/95fc385f46a004ef42e38ba5914c1e5bc42922a122ddf870850e68d0a848dcf7.mp3",
   "stable": "https://audio.yeonsolkim.com/mathematical-analysis/open-sets-and-closed-sets.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/mathematical-analysis/open-sets-and-closed-sets.chapters.json",
-  "duration": 1417.676,
-  "bytes": 22685351,
+  "duration": 1413.608,
+  "bytes": 22620150,
   "voice": "cedar",
-  "page_key": "232e3a8ead67fffff0c18d8cf0c9b56feff90b489448fb5830c5e9d0379a1247",
-  "skeleton_hash": "de73a9e5c07b8e515fb4e0cfc24ba29b993cdc2804f741c4d7d5af43c2bef503",
-  "generated": "2026-12-06",
+  "page_key": "95fc385f46a004ef42e38ba5914c1e5bc42922a122ddf870850e68d0a848dcf7",
+  "skeleton_hash": "1542846b332795594660b4946aee4f228dc5771449edead5ae3f261090a855e0",
+  "generated": "2026-12-09",
   "podcast": true,
   "sections": [
     {
@@ -334,9 +334,9 @@
       "kind": "theorem",
       "level": 2,
       "start": 890.764,
-      "duration": 45.424,
-      "source": "bb36acdb87d63e1343600ab01734b7847fbb5f52d9a12449eed0b2f1a5356c5c",
-      "audio": "ad7ee71035400e8ec2c47fa56de2483f118f42ba40c629717529edea9424d68e",
+      "duration": 41.356,
+      "source": "87e1d7053319a15374fc2b5f7a5d5daf79fa626bbc6cc833ae7eba9c52122a03",
+      "audio": "725643701ecc496688bf94254b11f8134b33e19b574fa74b4d40d85bcbc0258a",
       "parent": null,
       "proves": null
     },
@@ -345,7 +345,7 @@
       "title": "Proof",
       "kind": "proof",
       "level": 2,
-      "start": 937.388,
+      "start": 933.32,
       "duration": 118.908,
       "source": "1dc90ad7e2080e626bd425d75fcdcbce43fbac2639898b0e77545f73aeab097b",
       "audio": "5a2833be2c9b2f73cfbee11329363faeb6fe44af30b177503f3d7b962ae194a3",
@@ -357,7 +357,7 @@
       "title": "Theorem 2.1.16",
       "kind": "theorem",
       "level": 2,
-      "start": 1057.496,
+      "start": 1053.428,
       "duration": 18.63,
       "source": "2f5bd161367eacc332f9f1c001e384a4122c3660291a017ca2770eaa3fc90a65",
       "audio": "a2f051a847b51f329d5904b0d3f82732b18ed9d7de49e245133a1878b3020ee7",
@@ -369,7 +369,7 @@
       "title": "Proof",
       "kind": "proof",
       "level": 2,
-      "start": 1077.326,
+      "start": 1073.258,
       "duration": 92.123,
       "source": "b54d8cccf55b7dee59ced42334be2804911a39d5f1182f948ab0b753586e9fd5",
       "audio": "361f08dc27af10207c7a6a84409870bbf001eac0dbc8fb6efc0fe2da5ebc95ef",
@@ -381,7 +381,7 @@
       "title": "Corollary 2.1.17",
       "kind": "corollary",
       "level": 2,
-      "start": 1170.648,
+      "start": 1166.581,
       "duration": 11.433,
       "source": "7d5e38b9d3fb093daaa5450d3755b64fbe6d7ae5c5baafc94e7e204523eaf187",
       "audio": "961d6160a1c93a71dcf87d4e4fc64d25f64400359f4bc20cad7ba9d8374fb686",
@@ -393,7 +393,7 @@
       "title": "So far, all notions have been considered within one ambient…",
       "kind": "prose",
       "level": 2,
-      "start": 1183.281,
+      "start": 1179.214,
       "duration": 20.596,
       "source": "52f2a945d41fd750bf632b497cf8eb9147bae8231147efea2eb32182c369cdec",
       "audio": "0e6b3d80af5fefd39215052d29a2808e715bb6ce74bd6cd8ebbc0fdf0212c8b3",
@@ -405,7 +405,7 @@
       "title": "Theorem 2.1.18",
       "kind": "theorem",
       "level": 2,
-      "start": 1205.078,
+      "start": 1201.01,
       "duration": 17.248,
       "source": "e95531fb81384e44d501220e613909bbf5e7e160b5019308d8541282636bcb9c",
       "audio": "d5fc1728343fcd777f9a49d28dc6bdb036521c571d9f08135dc8fa559622b5f8",
@@ -417,7 +417,7 @@
       "title": "Proof",
       "kind": "proof",
       "level": 2,
-      "start": 1223.526,
+      "start": 1219.458,
       "duration": 92.948,
       "source": "278603bc0b1c956039ceef3ad75d5d31f60b514d2f5c7eb1a65a863b0cde49fd",
       "audio": "47f6e99d27365889e75c14a44bf3df6cd492b279937b2647e0d19fd9f823db55",
@@ -429,7 +429,7 @@
       "title": "Theorem 2.1.19",
       "kind": "theorem",
       "level": 2,
-      "start": 1317.674,
+      "start": 1313.607,
       "duration": 16.595,
       "source": "3e8e00c1b4c42ba6183a6fbba82935b64467b3c1c7a20fd59ef6a1312fada346",
       "audio": "4dbdb0193798ffbe8d112f68f792825ceb412df906ce576be32eb1c73b4dc093",
@@ -441,7 +441,7 @@
       "title": "Proof",
       "kind": "proof",
       "level": 2,
-      "start": 1335.469,
+      "start": 1331.402,
       "duration": 42.59,
       "source": "182c3fa120256ba9984cad7f4b71e1bfab25e60481cb481d2b82ad59c7aa8bf2",
       "audio": "899576e89c4c21134f8b8db8c4fbb1a107ec9dbf82c40cdb733bd1546b5e1b12",
@@ -453,7 +453,7 @@
       "title": "Remark 2.1.20",
       "kind": "remark",
       "level": 2,
-      "start": 1379.259,
+      "start": 1375.192,
       "duration": 38.417,
       "source": "f24fa73c0e08902408146ef21ac9e9c83c0d876573a88d1cb546d85269bc2102",
       "audio": "4eaafce67bd966abe28e9876d7fff5fb056b157935d473794c247f3f922dd0ea",
@@ -556,37 +556,37 @@
       "id": "theorem-2-1-15",
       "title": "Theorem 2.1.15",
       "start": 890.764,
-      "end": 1057.496
+      "end": 1053.428
     },
     {
       "id": "theorem-2-1-16",
       "title": "Theorem 2.1.16",
-      "start": 1057.496,
-      "end": 1170.648
+      "start": 1053.428,
+      "end": 1166.581
     },
     {
       "id": "corollary-2-1-17",
       "title": "Corollary 2.1.17",
-      "start": 1170.648,
-      "end": 1205.078
+      "start": 1166.581,
+      "end": 1201.01
     },
     {
       "id": "theorem-2-1-18",
       "title": "Theorem 2.1.18",
-      "start": 1205.078,
-      "end": 1317.674
+      "start": 1201.01,
+      "end": 1313.607
     },
     {
       "id": "theorem-2-1-19",
       "title": "Theorem 2.1.19",
-      "start": 1317.674,
-      "end": 1379.259
+      "start": 1313.607,
+      "end": 1375.192
     },
     {
       "id": "remark-2-1-20",
       "title": "Remark 2.1.20",
-      "start": 1379.259,
-      "end": 1417.676
+      "start": 1375.192,
+      "end": 1413.608
     }
   ],
   "transcript_url": "https://yeonsolkim.com/audio/mathematical-analysis/open-sets-and-closed-sets.vtt"

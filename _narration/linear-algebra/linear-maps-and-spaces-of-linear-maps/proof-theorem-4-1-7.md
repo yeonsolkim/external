@@ -4,21 +4,21 @@ title: Proof
 kind: proof
 document: 4.1 Linear Maps and Spaces of Linear Maps
 url: /linear-algebra/linear-maps-and-spaces-of-linear-maps/
-source: 6da82f206d3e5f46940ce79b2cf03ff42744353bf40c57cd7e5cd0f1ac627f37
+source: bcc32e5242d7ca148a7104ab8a63faef636bd4e9c2fa5e96450ccef3f173dfd6
 skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-12-06
-body: 44eb0f31e182c89ccebad6b8dec8b4addfc1756fb8caca70df0770a91e9683ba
-words: 515
+generated: 2026-12-09
+body: 79f75490720d9fb1336e3ca5614635ca54fb3132c5c57345c2a26cdcf50094b1
+words: 465
 ---
 
-Proof. Let v belong to V and let c v B from B to F be the representation of v in terms of B. Define tau from V to W, by sending v to the sum over b in the support of c v B, of c v B of b times f of b.
+Proof. For each v in V, let c v be its coordinate function with respect to basis B. Define tau from V to W by sending v to the sum, over beta in support of c v, of c v of beta times f of beta.
 
-Since B is linearly independent, v belongs to B has the unique representation, such that c v B of v equals one and the support of c v B equals the set containing v. Hence tau of b equals f of b for all b in B. We now show the linearity of tau. Let S equal the support of c u B, union the support of c v B.
+For beta in basis B, the unique representation of beta in terms of basis B satisfies c beta of beta equals one, and support of c beta equals the set containing beta. Hence tau of beta equals f of beta for all beta in basis B. We now show the linearity of tau. Let u and v in V and a in F, and put S equals support of c u union support of c v.
 
-Since c sub the quantity a u plus v, upper B, equals a c u B plus c v B by Proposition 4.1.3, we have the support of c sub the quantity a u plus v, upper B, is contained in S. Therefore tau of the quantity a u plus v, equals the sum over b in the support of c sub the quantity a u plus v, upper B, of c sub the quantity a u plus v, upper B, of b times f of b, which equals the sum over b in S of c sub the quantity a u plus v, upper B, of b times f of b, which equals the sum over b in S of the quantity a c u B of b plus c v B of b, times f of b, which equals a times the sum over b in S of c u B of b times f of b, plus the sum over b in S of c v B of b times f of b, which equals a times the sum over b in the support of c u B, of c u B of b times f of b, plus the sum over b in the support of c v B, of c v B of b times f of b, which equals a tau of u plus tau of v.
+Since c sub the quantity a u plus v equals a c u plus c v by Proposition 4.1.3, we have support of c sub the quantity a u plus v is contained in S. Therefore tau of the quantity a u plus v, equals the sum, over beta in support of c sub the quantity a u plus v, of c sub the quantity a u plus v of beta times f of beta, which equals the sum, over beta in S, of c sub the quantity a u plus v of beta times f of beta, which equals the sum, over beta in S, of the quantity a times c u of beta plus c v of beta, multiplied by f of beta, which equals a times the sum, over beta in S, of c u of beta times f of beta, plus the sum, over beta in S, of c v of beta times f of beta, which equals a times the sum, over beta in support of c u, of c u of beta times f of beta, plus the sum, over beta in support of c v, of c v of beta times f of beta, which equals a tau of u plus tau of v.
 
-Hence tau is linear. Suppose that tau is a linear map from V to W such that tau of b equals f of b for all b in B. Let v belong to V and let c v B from B to F be the representation of v in terms of B. It follows from Theorem 4.1.5 that tau of v equals tau of the sum over b in the support of c v B, of c v B of b times b, which equals the sum over b in the support of c v B, of c v B of b times tau of b, which equals the sum over b in the support of c v B, of c v B of b times f of b.
+Hence tau is linear. Suppose that tau is a linear map from V to W such that tau of beta equals f of beta for all beta in basis B. For v in V, it follows from Theorem 4.1.5 that tau of v, equals tau of the sum, over beta in support of c v, of c v of beta times beta, which equals the sum, over beta in support of c v, of c v of beta times tau of beta, which equals the sum, over beta in support of c v, of c v of beta times f of beta.
 
-Therefore, the condition tau of b equals f of b for all b in B determines the unique map tau in Hom V W. This completes the proof.
+Therefore, the condition tau of beta equals f of beta for all beta in basis B determines the unique map tau belongs to Hom V W. This completes the proof.

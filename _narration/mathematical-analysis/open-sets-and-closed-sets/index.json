@@ -2,11 +2,11 @@
   "url": "/mathematical-analysis/open-sets-and-closed-sets/",
   "title": "2.1 Open Sets and Closed Sets",
   "lang": "en",
-  "hash": "de73a9e5c07b8e515fb4e0cfc24ba29b993cdc2804f741c4d7d5af43c2bef503",
+  "hash": "1542846b332795594660b4946aee4f228dc5771449edead5ae3f261090a855e0",
   "skeleton": 4,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-06",
+  "updated": "2026-12-09",
   "sections": [
     {
       "id": "introduction",
@@ -351,12 +351,12 @@
       "title": "Theorem 2.1.15",
       "kind": "theorem",
       "level": 2,
-      "source": "bb36acdb87d63e1343600ab01734b7847fbb5f52d9a12449eed0b2f1a5356c5c",
+      "source": "87e1d7053319a15374fc2b5f7a5d5daf79fa626bbc6cc833ae7eba9c52122a03",
       "skip": null,
       "file": "theorem-2-1-15.md",
       "current": true,
       "edited": false,
-      "words": 114,
+      "words": 110,
       "math": 9
     },
     {

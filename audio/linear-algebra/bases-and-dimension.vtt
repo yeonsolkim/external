@@ -1,6 +1,6 @@
 WEBVTT
 
-NOTE page 2ead1c4dd2f8ea9c3dd2a7672abb8616917570394acd3c101c54652f15abb671, transcript v1
+NOTE page 6cdf52f324ceebb2782bcd8aba0485f85484fdf98b1e20b7384a0168ab342ae8, transcript v1
 
 00:00:00.000 --> 00:00:01.540
 Bases for a vector space.
@@ -47,521 +47,521 @@ The next theorem shows that extremeizing only one of the two conditions motivati
 00:01:20.100 --> 00:01:25.139
 Here, minimality and maximality are understood with respect to set inclusion.
 
-00:01:26.339 --> 00:01:27.764
+00:01:26.339 --> 00:01:27.862
 Theorem 3.1.4.
 
-00:01:27.764 --> 00:01:30.745
+00:01:27.862 --> 00:01:31.047
 Let B be a subset of a vector space V.
 
-00:01:30.745 --> 00:01:33.142
+00:01:31.047 --> 00:01:33.608
 The following are equivalent.
 
-00:01:33.142 --> 00:01:35.345
-First, B is a basis for V.
+00:01:34.208 --> 00:01:36.320
+One, B is a basis for V.
 
-00:01:35.345 --> 00:01:38.714
-Second, B is a minimal generating set for V.
+00:01:36.920 --> 00:01:40.540
+Two, B is a minimal generating set for V.
 
-00:01:38.714 --> 00:01:42.796
-Third, B is a maximal linearly independent subset of V.
+00:01:41.141 --> 00:01:46.229
+Three, B is a maximal linearly independent subset of V.
 
-00:01:43.996 --> 00:01:44.883
+00:01:47.429 --> 00:01:48.316
 Proof.
 
-00:01:44.883 --> 00:01:50.589
+00:01:48.316 --> 00:01:54.022
 Definition 2.5.2 immediately shows that the conditions one and two are equivalent.
 
-00:01:50.589 --> 00:01:54.962
+00:01:54.022 --> 00:01:58.395
 We now show that the conditions one and three are equivalent.
 
-00:01:54.962 --> 00:02:00.604
+00:01:58.395 --> 00:02:04.037
 If B is a basis for V, then the span of B equals V and B is linearly independent.
 
-00:02:00.604 --> 00:02:05.866
+00:02:04.037 --> 00:02:09.299
 By Theorem 2.5.5, every superset of B not equal to B is linearly dependent.
 
-00:02:05.866 --> 00:02:07.577
+00:02:09.299 --> 00:02:11.010
 Hence B is maximal.
 
-00:02:07.577 --> 00:02:12.712
+00:02:11.010 --> 00:02:16.145
 Conversely, suppose that B is a maximal linearly independent subset of V.
 
-00:02:12.712 --> 00:02:17.910
+00:02:16.145 --> 00:02:21.343
 Then, by Theorem 2.5.5, v belongs to the span of B for all v in V minus B.
 
-00:02:17.910 --> 00:02:21.333
+00:02:21.343 --> 00:02:24.766
 Hence V minus B is contained in the span of B.
 
-00:02:21.333 --> 00:02:26.594
+00:02:24.766 --> 00:02:30.027
 Since we also have B is contained in the span of B, the span of B equals V.
 
-00:02:26.594 --> 00:02:28.686
+00:02:30.027 --> 00:02:32.119
 This completes the proof.
 
-00:02:29.886 --> 00:02:34.153
+00:02:33.319 --> 00:02:37.586
 A basis provides an unambiguous representation of every vector.
 
-00:02:34.153 --> 00:02:42.086
+00:02:37.586 --> 00:02:45.519
 Generating guarantees that a representation exists, while linear independence ensures the uniqueness of that representation.
 
-00:02:43.286 --> 00:02:44.699
+00:02:46.719 --> 00:02:48.132
 Theorem 3.1.5.
 
-00:02:44.699 --> 00:02:49.516
+00:02:48.132 --> 00:02:52.949
 Let V be a vector space over a field F, and let B be a subset of V.
 
-00:02:49.516 --> 00:02:56.580
+00:02:52.949 --> 00:03:00.013
 Then, B is a basis for V if and only if every vector v in V has a unique representation in terms of B.
 
-00:02:57.780 --> 00:02:58.614
+00:03:01.213 --> 00:03:02.047
 Proof.
 
-00:02:58.614 --> 00:03:00.997
+00:03:02.047 --> 00:03:04.430
 Suppose that B is a basis for V.
 
-00:03:00.997 --> 00:03:06.238
+00:03:04.430 --> 00:03:09.671
 Since the span of B equals V, v belongs to V implies v belongs to the span of B.
 
-00:03:06.238 --> 00:03:11.718
+00:03:09.671 --> 00:03:15.151
 By Proposition 2.3.14, v has a representation in terms of B.
 
-00:03:11.718 --> 00:03:17.854
+00:03:15.151 --> 00:03:21.287
 Since B is linearly independent, Corollary 2.5.7 guarantees that this representation is unique.
 
-00:03:17.854 --> 00:03:19.879
+00:03:21.287 --> 00:03:23.312
 We now prove the converse.
 
-00:03:19.879 --> 00:03:27.980
+00:03:23.312 --> 00:03:31.413
 Since every v in V has a representation in terms of B, v belongs to the span of B by Proposition 2.3.14.
 
-00:03:27.980 --> 00:03:30.184
+00:03:31.413 --> 00:03:33.617
 Hence the span of B equals V.
 
-00:03:30.184 --> 00:03:37.808
+00:03:33.617 --> 00:03:41.241
 Since every vector has at most one representation in terms of B, Corollary 2.5.7 implies that B is linearly independent.
 
-00:03:37.808 --> 00:03:40.012
+00:03:41.241 --> 00:03:43.445
 Therefore B is a basis for V.
 
-00:03:40.012 --> 00:03:41.978
+00:03:43.445 --> 00:03:45.411
 This completes the proof.
 
-00:03:43.178 --> 00:03:44.972
+00:03:46.611 --> 00:03:48.304
 Definition 3.1.6.
 
-00:03:44.972 --> 00:03:49.350
+00:03:48.304 --> 00:03:52.435
 Let B be a basis for a vector space V over a field F.
 
-00:03:49.350 --> 00:04:01.049
-For each v in V, the unique representation a sub v superscript B, from B to F, of v in terms of B is called the coordinate function of v with respect to B.
+00:03:52.435 --> 00:04:02.120
+For each v in V, the unique representation c v from B to F of v in terms of B is called the coordinate function of v with respect to B.
 
-00:04:01.049 --> 00:04:16.766
-The associated coordinate map is the function, phi B from V to F superscript paren B, v maps to a sub v superscript B, where F superscript paren B denotes the set of all finitely supported functions from B to F.
+00:04:02.120 --> 00:04:15.936
+The associated coordinate map is the map, phi B from V to F finitely supported on B, v maps to c v, where F finitely supported on B denotes the set of all finitely supported functions from B to F.
 
-00:04:17.966 --> 00:04:19.443
+00:04:17.136 --> 00:04:18.633
 Theorem 3.1.7.
 
-00:04:19.443 --> 00:04:25.689
-Let V be a vector space, and let S be a subset of V be a finite generating set for V.
+00:04:18.633 --> 00:04:25.031
+Let V be a vector space, and let S be contained in V be a finite generating set for V.
 
-00:04:25.689 --> 00:04:29.987
-Then there exists a subset B of S that is a basis for V.
+00:04:25.031 --> 00:04:30.068
+Then there exists a subset B contained in S that is a basis for V.
 
-00:04:29.987 --> 00:04:32.338
+00:04:30.068 --> 00:04:32.450
 Hence V has a finite basis.
 
-00:04:33.539 --> 00:04:34.428
+00:04:33.650 --> 00:04:34.539
 Proof.
 
-00:04:34.428 --> 00:04:38.743
+00:04:34.539 --> 00:04:38.854
 Let C be the collection of all subsets of S that generate V.
 
-00:04:38.743 --> 00:04:43.503
+00:04:38.854 --> 00:04:43.614
 Since S is a finite generating set for V, C is nonempty and finite.
 
-00:04:43.503 --> 00:04:48.137
+00:04:43.614 --> 00:04:48.248
 Hence there exists a minimal element in C; let B be that element.
 
-00:04:48.137 --> 00:04:50.993
+00:04:48.248 --> 00:04:51.104
 By Theorem 3.1.4, B is a basis for V.
 
-00:04:50.993 --> 00:04:53.087
+00:04:51.104 --> 00:04:53.198
 This completes the proof.
 
-00:04:54.287 --> 00:04:59.819
+00:04:54.398 --> 00:04:59.930
 Theorem 3.1.7 guarantees the existence of a finite basis for every finitely generated vector space.
 
-00:04:59.819 --> 00:05:04.782
+00:04:59.930 --> 00:05:04.893
 However, it remains to determine whether different bases must have the same cardinality.
 
-00:05:04.782 --> 00:05:12.640
+00:05:04.893 --> 00:05:12.751
 To establish this invariance, it suffices to show that a finite linearly independent set cannot have more elements than a finite generating set.
 
-00:05:12.640 --> 00:05:21.222
+00:05:12.751 --> 00:05:21.333
 From a set-theoretic perspective, one way to establish this inequality is to construct an injection from the linearly independent set into the generating set.
 
-00:05:21.222 --> 00:05:33.939
+00:05:21.333 --> 00:05:34.050
 The exchange property suggests how such an injection might be obtained: introduce the linearly independent vectors one at a time, each time removing a distinct element of the original generating set without losing the generating property.
 
-00:05:33.939 --> 00:05:42.831
+00:05:34.050 --> 00:05:42.942
 If these replacements can always be carried out, the removed elements form a subset of the generating set with the same cardinality as the linearly independent set.
 
-00:05:42.831 --> 00:05:50.069
+00:05:42.942 --> 00:05:50.180
 The Steinitz replacement theorem establishes this stronger replacement principle, without requiring the generating set to be finite.
 
-00:05:51.269 --> 00:05:54.597
+00:05:51.380 --> 00:05:54.708
 Theorem 3.1.8, Steinitz replacement theorem.
 
-00:05:54.597 --> 00:06:04.006
+00:05:54.708 --> 00:06:04.117
 Let V be a vector space, let S be a subset of V be a generating set for V, and let L be a subset of V be a finite linearly independent set.
 
-00:06:04.006 --> 00:06:14.118
+00:06:04.117 --> 00:06:14.229
 Then there exists a subset R of S such that, the cardinality of R equals the cardinality of L, and the span of the union of S minus R and L, equals V.
 
-00:06:15.318 --> 00:06:15.870
+00:06:15.429 --> 00:06:15.981
 Proof.
 
-00:06:16.470 --> 00:06:20.271
+00:06:16.581 --> 00:06:20.382
 We proceed by induction on n equals the cardinality of L.
 
-00:06:20.271 --> 00:06:23.429
+00:06:20.382 --> 00:06:23.540
 If n equals zero, take R equals the empty set.
 
-00:06:23.429 --> 00:06:33.077
+00:06:23.540 --> 00:06:33.188
 Then the cardinality of R equals the cardinality of L, which equals zero, and the span of the union of S minus R and L, equals the span of S, which equals V.
 
-00:06:33.077 --> 00:06:36.585
+00:06:33.188 --> 00:06:36.696
 Now suppose that the statement holds for n equals k.
 
-00:06:36.585 --> 00:06:40.737
+00:06:36.696 --> 00:06:40.848
 Let the cardinality of L equal k plus one, and choose ell in L.
 
-00:06:40.737 --> 00:06:44.480
+00:06:40.848 --> 00:06:44.591
 Put L prime equals L minus the singleton containing ell.
 
-00:06:44.480 --> 00:07:01.145
+00:06:44.591 --> 00:07:01.256
 By Proposition 2.5.4, part two, L prime is linearly independent, so the induction hypothesis gives R prime contained in S such that the cardinality of R prime equals the cardinality of L prime, which equals k, and the span of the union of S minus R prime and L prime, equals V.
 
-00:07:01.745 --> 00:07:04.074
+00:07:01.856 --> 00:07:04.185
 Put A equals S minus R prime.
 
-00:07:04.074 --> 00:07:10.619
+00:07:04.185 --> 00:07:10.730
 Since L is linearly independent, Theorem 2.5.5 gives ell does not belong to the span of L prime.
 
-00:07:10.619 --> 00:07:15.025
+00:07:10.730 --> 00:07:15.136
 On the other hand, ell belongs to the span of A union L prime.
 
-00:07:15.025 --> 00:07:24.529
+00:07:15.136 --> 00:07:24.640
 By Proposition 2.4.11, there exists a finite subset T contained in A such that ell belongs to the span of T union L prime.
 
-00:07:24.529 --> 00:07:30.949
+00:07:24.640 --> 00:07:31.060
 Among the subsets of T satisfying this condition, choose a minimal one; denote it by T naught.
 
-00:07:30.949 --> 00:07:36.425
+00:07:31.060 --> 00:07:36.536
 Since ell does not belong to the span of L prime, the set T naught is nonempty.
 
-00:07:36.425 --> 00:07:43.600
+00:07:36.536 --> 00:07:43.711
 Choose t in T naught and put C equals the union of T naught minus the singleton containing t, and L prime.
 
-00:07:43.600 --> 00:07:52.537
+00:07:43.711 --> 00:07:52.648
 By the minimality of T naught, ell belongs to the set difference of the span of C union the singleton containing t, and the span of C.
 
-00:07:53.136 --> 00:08:02.904
+00:07:53.247 --> 00:08:03.015
 The exchange property therefore gives the span of C union the singleton containing t, equals the span of C union the singleton containing ell.
 
-00:08:03.504 --> 00:08:22.357
+00:08:03.615 --> 00:08:22.468
 In particular, since C union the singleton containing ell is contained in the union of A minus the singleton containing t, and L, we have, t belongs to the span of C union the singleton containing ell, which is contained in the span of the union of A minus the singleton containing t, and L.
 
-00:08:22.957 --> 00:08:31.369
+00:08:23.068 --> 00:08:31.480
 All other vectors of A union L prime already belong to the union of A minus the singleton containing t, and L.
 
-00:08:31.369 --> 00:08:39.282
+00:08:31.480 --> 00:08:39.393
 It therefore follows that the span of the union of A minus the singleton containing t, and L, equals V.
 
-00:08:39.882 --> 00:08:43.947
+00:08:39.993 --> 00:08:44.058
 Now put R equals R prime union the singleton containing t.
 
-00:08:43.947 --> 00:08:57.066
+00:08:44.058 --> 00:08:57.177
 Since t belongs to A, which equals S minus R prime, we have R contained in S and the cardinality of R equals the cardinality of R prime plus one, which equals k plus one, which equals the cardinality of L.
 
-00:08:57.666 --> 00:09:05.696
+00:08:57.777 --> 00:09:05.807
 Moreover, S minus R equals A minus the singleton containing t, so the span of the union of S minus R and L, equals V.
 
-00:09:05.696 --> 00:09:07.816
+00:09:05.807 --> 00:09:07.927
 This completes the proof.
 
-00:09:09.017 --> 00:09:13.148
+00:09:09.128 --> 00:09:13.259
 The main purpose of the proof was to replace an element of A with ell.
 
-00:09:13.148 --> 00:09:21.039
+00:09:13.259 --> 00:09:21.150
 By taking a minimal subset of A indispensable for generating ell, we could construct a local situation in which the replacement is justified.
 
-00:09:21.039 --> 00:09:30.360
+00:09:21.150 --> 00:09:30.471
 From the conclusion of this theorem, we have the cardinality inequality sought above: a finite linearly independent set cannot have more elements than a generating set.
 
-00:09:30.360 --> 00:09:39.310
+00:09:30.471 --> 00:09:39.421
 Since every basis is both linearly independent and generating, this inequality suggests a way to compare the cardinalities of two bases by reversing their roles.
 
-00:09:40.509 --> 00:09:42.324
+00:09:40.620 --> 00:09:42.435
 Corollary 3.1.9.
 
-00:09:42.324 --> 00:09:46.786
+00:09:42.435 --> 00:09:46.897
 Let V be a vector space that admits a finite basis.
 
-00:09:46.786 --> 00:09:52.155
+00:09:46.897 --> 00:09:52.266
 Then every basis for V is finite, and has the same cardinality.
 
-00:09:53.355 --> 00:09:54.111
+00:09:53.466 --> 00:09:54.230
 Proof.
 
-00:09:54.111 --> 00:09:57.782
-Let B be a finite basis for V, and let C be any basis for V.
+00:09:54.230 --> 00:09:58.161
+Let B be a finite basis for V, and let gamma be any basis for V.
 
-00:09:57.782 --> 00:10:02.047
-Suppose that the cardinality of C is greater than the cardinality of B.
+00:09:58.161 --> 00:10:02.692
+Suppose that the cardinality of gamma is greater than the cardinality of B.
 
-00:10:02.047 --> 00:10:08.903
-Then there exists a finite subset L contained in C such that the cardinality of L equals the cardinality of B plus one.
+00:10:02.692 --> 00:10:09.843
+Then there exists a finite subset L contained in gamma such that the cardinality of L equals the cardinality of B plus one.
 
-00:10:08.903 --> 00:10:22.831
-Since L is linearly independent and B generates V, the Steinitz replacement theorem gives a subset R contained in B such that, the cardinality of R equals the cardinality of L, which equals the cardinality of B plus one, contrary to R contained in B.
+00:10:09.843 --> 00:10:24.527
+Since the set L is linearly independent and B generates V, the Steinitz replacement theorem gives a subset R contained in B such that, the cardinality of R equals the cardinality of L, which equals the cardinality of B plus one, contrary to R is contained in B.
 
-00:10:22.831 --> 00:10:28.121
-Hence the cardinality of C is less than or equal to the cardinality of B, and C is finite.
+00:10:24.527 --> 00:10:30.259
+Hence the cardinality of gamma is less than or equal to the cardinality of B and gamma is finite.
 
-00:10:28.121 --> 00:10:39.620
-On the other hand, since B is finite and linearly independent and C generates V, the Steinitz replacement theorem gives a subset S contained in C such that the cardinality of S equals the cardinality of B.
+00:10:30.259 --> 00:10:42.323
+On the other hand, since B is finite and linearly independent and gamma generates V, the Steinitz replacement theorem gives a subset S contained in gamma such that the cardinality of S equals the cardinality of B.
 
-00:10:39.620 --> 00:10:44.209
-Therefore the cardinality of B is less than or equal to the cardinality of C.
+00:10:42.323 --> 00:10:47.182
+Therefore the cardinality of B is less than or equal to the cardinality of gamma.
 
-00:10:44.209 --> 00:10:49.553
-Combining the two inequalities, we obtain the cardinality of B equals the cardinality of C.
+00:10:47.182 --> 00:10:52.805
+Combining the two inequalities, we obtain the cardinality of B equals the cardinality of gamma.
 
-00:10:49.553 --> 00:10:51.335
+00:10:52.805 --> 00:10:54.606
 This completes the proof.
 
-00:10:52.535 --> 00:10:54.623
+00:10:55.806 --> 00:10:57.894
 The dimension of a vector space.
 
-00:10:54.623 --> 00:11:00.938
+00:10:57.894 --> 00:11:04.209
 Although the choice of a basis is generally not unique, its cardinality is determined by the vector space itself.
 
-00:11:00.938 --> 00:11:10.281
+00:11:04.209 --> 00:11:13.552
 This allows us to assign a well-defined numerical invariant to every finitely generated vector space, measuring the number of independent generators needed to describe it.
 
-00:11:11.480 --> 00:11:14.135
+00:11:14.751 --> 00:11:17.454
 Definition 3.1.10.
 
-00:11:14.135 --> 00:11:16.908
+00:11:17.454 --> 00:11:20.277
 Let V be a vector space over a field F.
 
-00:11:16.908 --> 00:11:21.155
+00:11:20.277 --> 00:11:24.602
 We say that V is finite-dimensional if it admits a finite basis.
 
-00:11:21.155 --> 00:11:29.591
-In this case, the dimension of V, denoted by dim of V, is defined by, dim of V equals the cardinality of B, where B is any basis for V.
+00:11:24.602 --> 00:11:33.552
+In this case, the dimension of V, denoted by dim of V, is defined by, dimension of V equals the cardinality of B, where B is any basis for V.
 
-00:11:29.591 --> 00:11:34.252
+00:11:33.552 --> 00:11:38.297
 If V admits no finite basis, then V is said to be infinite-dimensional.
 
-00:11:35.452 --> 00:11:42.957
+00:11:39.497 --> 00:11:47.002
 The dimension of a vector space is defined as the cardinality of a basis, but its significance extends beyond bases themselves.
 
-00:11:42.957 --> 00:11:52.742
+00:11:47.002 --> 00:11:56.787
 In a finite-dimensional vector space, dimension provides an upper bound on the cardinalities of linearly independent sets and a lower bound on those of generating sets.
 
-00:11:52.742 --> 00:11:55.077
+00:11:56.787 --> 00:11:59.122
 Both bounds are attained by bases.
 
-00:11:56.277 --> 00:11:58.569
+00:12:00.322 --> 00:12:02.614
 Theorem 3.1.11.
 
-00:11:58.569 --> 00:12:02.848
+00:12:02.614 --> 00:12:06.893
 Let V be a finite-dimensional vector space with the dimension of V equals n.
 
-00:12:03.448 --> 00:12:11.440
+00:12:07.493 --> 00:12:15.485
 First, if S is contained in V is linearly independent, then S is finite and the cardinality of S is less than or equal to n.
 
-00:12:12.040 --> 00:12:18.376
+00:12:16.085 --> 00:12:22.421
 Second, if S is contained in V generates V, then the cardinality of S is greater than or equal to n.
 
-00:12:19.576 --> 00:12:20.327
+00:12:23.620 --> 00:12:24.318
 Proof.
 
-00:12:20.327 --> 00:12:22.901
-Let B be a subset of V be a basis for V.
+00:12:24.318 --> 00:12:26.763
+Let B be contained in V be a basis for V.
 
-00:12:22.901 --> 00:12:27.352
+00:12:26.763 --> 00:12:30.903
 Then the cardinality of B equals n by Definition 3.1.10.
 
-00:12:27.352 --> 00:12:32.178
+00:12:30.903 --> 00:12:35.392
 Suppose that S is linearly independent and the cardinality of S is greater than n.
 
-00:12:32.178 --> 00:12:37.273
-Choose S naught contained in S such that the cardinality of S naught equals n plus one.
+00:12:35.392 --> 00:12:40.131
+Choose S nought contained in S such that the cardinality of S nought equals n plus one.
 
-00:12:37.273 --> 00:12:47.032
-Since S naught is finite and linearly independent, there exists a subset B naught of B with the cardinality of B naught equals n plus one by the Steinitz replacement theorem.
+00:12:40.131 --> 00:12:49.209
+Since S nought is finite and linearly independent, there exists a subset B nought of B with the cardinality of B nought equals n plus one by the Steinitz replacement theorem.
 
-00:12:47.032 --> 00:12:50.733
+00:12:49.209 --> 00:12:52.651
 This contradicts the fact that the cardinality of B equals n.
 
-00:12:50.733 --> 00:12:59.849
-If S generates V, then there exists S naught contained in S such that the cardinality of S naught equals the cardinality of B by the Steinitz replacement theorem.
+00:12:52.651 --> 00:13:01.131
+If S generates V, then there exists S nought contained in S such that the cardinality of S nought equals the cardinality of B by the Steinitz replacement theorem.
 
-00:12:59.849 --> 00:13:07.678
-Therefore the cardinality of S is greater than or equal to the cardinality of S naught, which equals the cardinality of B, which equals n.
+00:13:01.131 --> 00:13:08.414
+Therefore the cardinality of S is greater than or equal to the cardinality of S nought, which equals the cardinality of B, which equals n.
 
-00:13:07.678 --> 00:13:09.448
+00:13:08.414 --> 00:13:10.060
 This completes the proof.
 
-00:13:10.648 --> 00:13:16.861
+00:13:11.260 --> 00:13:17.473
 Theorem 3.1.4 characterizes bases in terms of minimality and maximality with respect to set inclusion.
 
-00:13:16.861 --> 00:13:23.413
+00:13:17.473 --> 00:13:24.025
 In a finite-dimensional vector space, dimension provides a numerical counterpart to these characterizations.
 
-00:13:23.413 --> 00:13:34.370
+00:13:24.025 --> 00:13:34.982
 In particular, if a subset has cardinality equal to the dimension of the space, either the generating property or linear independence alone is sufficient to guarantee that it is a basis.
 
-00:13:35.570 --> 00:13:38.383
+00:13:36.182 --> 00:13:38.995
 Corollary 3.1.12.
 
-00:13:38.383 --> 00:13:47.419
+00:13:38.995 --> 00:13:48.031
 Let V be a finite-dimensional vector space with the dimension of V equals n, and let S be contained in V satisfy the cardinality of S equals n.
 
-00:13:47.419 --> 00:13:51.548
+00:13:48.031 --> 00:13:52.160
 Then the following are equivalent: First, S is a basis for V.
 
-00:13:51.548 --> 00:13:53.343
+00:13:52.160 --> 00:13:53.955
 Second, S generates V.
 
-00:13:53.343 --> 00:13:55.797
+00:13:53.955 --> 00:13:56.409
 Third, S is linearly independent.
 
-00:13:56.996 --> 00:13:57.872
+00:13:57.609 --> 00:13:58.485
 Proof.
 
-00:13:57.872 --> 00:14:04.443
+00:13:58.485 --> 00:14:05.056
 If S is a basis for V, then S is a linearly independent set that generates V by Definition 3.1.1.
 
-00:14:04.443 --> 00:14:06.633
+00:14:05.056 --> 00:14:07.246
 Suppose that S generates V.
 
-00:14:06.633 --> 00:14:15.833
+00:14:07.246 --> 00:14:16.446
 If T is contained in S generates V, then the cardinality of T is greater than or equal to n by Theorem 3.1.11 part 2.
 
-00:14:15.833 --> 00:14:24.156
+00:14:16.446 --> 00:14:24.769
 Since the cardinality of S equals n, which equals the cardinality of T, we have T equals S, so S is a minimal generating set.
 
-00:14:24.156 --> 00:14:26.972
+00:14:24.769 --> 00:14:27.585
 By Theorem 3.1.4, S is a basis for V.
 
-00:14:26.972 --> 00:14:35.796
+00:14:27.585 --> 00:14:36.409
 Similarly, if S is linearly independent, then S is a maximal linearly independent set by Theorem 3.1.11 part 1.
 
-00:14:35.796 --> 00:14:38.925
+00:14:36.409 --> 00:14:39.538
 Hence S is a basis for V by Theorem 3.1.4.
 
-00:14:38.925 --> 00:14:40.990
+00:14:39.538 --> 00:14:41.603
 This completes the proof.
 
-00:14:42.190 --> 00:14:45.078
+00:14:42.803 --> 00:14:45.691
 Theorem 3.1.13.
 
-00:14:45.078 --> 00:14:50.363
+00:14:45.691 --> 00:14:50.976
 Let S be a linearly independent subset of a finite-dimensional vector space V.
 
-00:14:50.363 --> 00:14:54.787
+00:14:50.976 --> 00:14:55.400
 Then there exists a basis B for V such that S is contained in B.
 
-00:14:55.987 --> 00:14:56.815
+00:14:56.599 --> 00:14:57.457
 Proof.
 
-00:14:56.815 --> 00:15:00.719
-Let the dimension of V equal n and let B be a basis for V.
+00:14:57.457 --> 00:15:01.255
+Let dimension of V equal n and let B be a basis for V.
 
-00:15:00.719 --> 00:15:06.812
+00:15:01.255 --> 00:15:07.566
 Since S is linearly independent, S is finite by Theorem 3.1.11, part one.
 
-00:15:06.812 --> 00:15:15.685
-By the Steinitz replacement theorem, there exists B zero contained in B such that the span of the union of B set minus B zero and S, equals V.
+00:15:07.566 --> 00:15:16.143
+By the Steinitz replacement theorem, there exists B nought contained in B such that, the span of B minus B nought union S, equals V.
 
-00:15:16.285 --> 00:15:20.328
-Put T equal to the union of B set minus B zero and S.
+00:15:16.743 --> 00:15:19.401
+Put T equal to B minus B nought union S.
 
-00:15:20.328 --> 00:15:23.444
-Then the cardinality of T is at most n.
+00:15:19.401 --> 00:15:22.779
+Then the cardinality of T is less than or equal to n.
 
-00:15:23.444 --> 00:15:33.254
-Since T generates V, the cardinality of T is at least n by Theorem 3.1.11, part two, so the cardinality of T equals n.
+00:15:22.779 --> 00:15:31.860
+Since T generates V, the cardinality of T is greater than or equal to n by Theorem 3.1.11, part two, so the cardinality of T equals n.
 
-00:15:33.254 --> 00:15:39.088
+00:15:31.860 --> 00:15:36.733
 By Corollary 3.1.12, T is a basis for V, and T contains S.
 
-00:15:39.088 --> 00:15:41.275
+00:15:36.733 --> 00:15:38.560
 This completes the proof.
 
-00:15:42.474 --> 00:16:02.295
+00:15:39.760 --> 00:15:59.581
 Together, Theorems 3.1.7 and 3.1.13 reveal two complementary ways of obtaining a basis in a finite-dimensional vector space: a linearly independent set can be extended to a basis by adjoining vectors, while a generating set can be reduced to a basis by removing redundant vectors.
 
-00:16:03.495 --> 00:16:06.322
+00:16:00.781 --> 00:16:03.608
 Theorem 3.1.14.
 
-00:16:06.322 --> 00:16:10.353
+00:16:03.608 --> 00:16:07.639
 Let W be a subspace of a finite-dimensional vector space V.
 
-00:16:10.353 --> 00:16:16.189
+00:16:07.639 --> 00:16:13.475
 Then W is finite-dimensional and, dimension of W is less than or equal to dimension of V.
 
-00:16:16.189 --> 00:16:19.738
+00:16:13.475 --> 00:16:17.024
 Moreover, equality holds if and only if W equals V.
 
-00:16:20.939 --> 00:16:21.827
+00:16:18.224 --> 00:16:19.078
 Proof.
 
-00:16:21.827 --> 00:16:24.048
-Let dimension of V equal n.
+00:16:19.078 --> 00:16:21.030
+Let dimension V equal n.
 
-00:16:24.048 --> 00:16:32.806
+00:16:21.030 --> 00:16:29.446
 By Theorem 3.1.11, part one, every linearly independent subset of V has cardinality less than or equal to n.
 
-00:16:32.806 --> 00:16:42.261
-Since W is contained in V, we can define, N equals the set of cardinalities of S such that S is contained in W and S is linearly independent.
+00:16:29.446 --> 00:16:39.022
+Since W is contained in V, we can define, the set N equals the set of cardinalities of S such that S is contained in W and S is linearly independent.
 
-00:16:42.861 --> 00:16:46.457
-Since zero belongs to N, the set N is nonempty.
+00:16:39.622 --> 00:16:43.524
+Since zero belongs to the set N, the set N is nonempty.
 
-00:16:46.457 --> 00:16:52.734
-Furthermore, N is finite, since N is contained in the set zero, one, and so on, up to n.
+00:16:43.524 --> 00:16:50.461
+Furthermore, the set N is finite, since the set N is contained in the set zero, one, and so on, up to n.
 
-00:16:52.734 --> 00:16:57.050
-Therefore there is a maximal element of N; denote it by m.
+00:16:50.461 --> 00:16:55.044
+Therefore there is a maximal element of the set N; denote it by m.
 
-00:16:57.050 --> 00:17:03.065
-Then, we have a linearly independent subset B of W with cardinality of B equal to m.
+00:16:55.044 --> 00:17:00.867
+Then, we have a linearly independent subset B of W with the cardinality of B equals m.
 
-00:17:03.065 --> 00:17:09.015
-If span of B is not equal to W, then there is w belonging to W set minus span of B.
+00:17:00.867 --> 00:17:06.131
+If the span of B is not equal to W, then there is w in W minus the span of B.
 
-00:17:09.015 --> 00:17:19.804
-By Theorem 2.5.5, B union the singleton set w is linearly independent and its cardinality is m plus one, which contradicts the fact that m is a maximum of N.
+00:17:06.131 --> 00:17:16.908
+By Theorem 2.5.5, B union the set containing w is linearly independent and its cardinality is m plus one, which contradicts the fact that m is a maximum of the set N.
 
-00:17:19.804 --> 00:17:23.400
+00:17:16.908 --> 00:17:20.315
 Therefore B generates W so it is a basis for V.
 
-00:17:23.400 --> 00:17:32.750
-It follows that, dimension of W equals cardinality of B, which equals m, which is less than or equal to n, which equals dimension of V.
+00:17:20.315 --> 00:17:29.048
+It follows that, dimension W equals the cardinality of B, which equals m, which is less than or equal to n, which equals dimension V.
 
-00:17:33.351 --> 00:17:41.461
-If dimension of W equals dimension of V, which equals n, then B is also a basis for V by Corollary 3.1.12.
+00:17:29.648 --> 00:17:38.687
+If dimension W equals dimension V, which equals n, then B is also a basis for V by Corollary 3.1.12.
 
-00:17:41.461 --> 00:17:44.384
-Hence W equals span of B, which equals V.
+00:17:38.687 --> 00:17:42.372
+Hence W equals the span of B, which equals V.
 
-00:17:44.384 --> 00:17:46.292
+00:17:42.372 --> 00:17:44.597
 The converse is trivial.
 
-00:17:46.292 --> 00:17:48.260
+00:17:44.597 --> 00:17:46.891
 This completes the proof.

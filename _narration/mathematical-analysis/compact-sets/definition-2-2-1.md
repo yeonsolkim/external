@@ -3,17 +3,16 @@ section: definition-2-2-1
 title: Definition 2.2.1
 kind: definition
 document: 2.2 Compact Sets
-url: /2026/07/30/2.-Compact-Sets.html
-source: cf967a30e888abd2661c50a65459fe524d719fbcb51fdcd0e8265af455ba6a32
+url: /mathematical-analysis/compact-sets/
+source: cee079006b8b2c8744e93e2bd35f8fffe5d2f24c086c833bf0bb3df8dc35ed37
 skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-10-07
-body: f2ec3b924000dd9701e88c31248d74d2738c7fdb35899b2c1b3b513de5084afd
-words: 98
-phrased: 2026-11-15
+generated: 2026-12-09
+body: 2e4b5a338bc02e2e49c382f9e8c43d4251b7e52969a3c5354ddb9d4e745164c5
+words: 97
 ---
 
-Definition 2.2.1. Let M be a metric space and let A be contained in M. A collection, the family U i, for i in I, of subsets of M, is a cover of A if A is contained in the union, over i in I, of U i.
+Definition 2.2.1. Let M be a metric space and let A be a subset of M. A collection U i, for i in I, of subsets of M is a cover of A if A is contained in the union, over i in I, of U i.
 
 A cover of A whose elements are open sets is called an open cover of A. A subcollection of a cover of A that still covers A is called a subcover of A, and a subcover of A whose index set is finite is called a finite subcover of A.

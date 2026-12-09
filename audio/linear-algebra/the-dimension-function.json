@@ -5,15 +5,15 @@
   "guid": "https://yeonsolkim.com/linear-algebra/the-dimension-function/",
   "description": "We first demonstrate that the power set 𝒫(V) of a vector space V and the collection Sub(V) of all subspaces of V are lattices.",
   "published_at": "2026-11-03T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/549c60cb325ec55f9b9d1da31dd0de94b13a27bbf860976a1bedc06c8bc6fd9d.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/0b053457bbb15ec329bf00b782b087de2d66b0cdaebea00418a5e4ac1ad471e2.mp3",
   "stable": "https://audio.yeonsolkim.com/linear-algebra/the-dimension-function.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/linear-algebra/the-dimension-function.chapters.json",
-  "duration": 1046.849,
-  "bytes": 16751823,
+  "duration": 1047.106,
+  "bytes": 16756002,
   "voice": "cedar",
-  "page_key": "549c60cb325ec55f9b9d1da31dd0de94b13a27bbf860976a1bedc06c8bc6fd9d",
-  "skeleton_hash": "0bfc8ce3c7accbb0924e114954471f9c5474c6f3af951fcb9189cdc032b6eced",
-  "generated": "2026-12-07",
+  "page_key": "0b053457bbb15ec329bf00b782b087de2d66b0cdaebea00418a5e4ac1ad471e2",
+  "skeleton_hash": "6c4c7d375d4084a3f9ad4bf1f42177fdd0a65d428f0f51cc861d289f590eb7d9",
+  "generated": "2026-12-09",
   "podcast": true,
   "sections": [
     {
@@ -124,7 +124,7 @@
       "audio": "63c93bc755da8ff7a3eb847ffad72d02a6928a6b15a866c56590aef99ce1f9d5",
       "parent": null,
       "proves": null,
-      "span": 394.737
+      "span": 393.294
     },
     {
       "id": "definition-3-2-4",
@@ -204,9 +204,9 @@
       "kind": "proof",
       "level": 3,
       "start": 602.334,
-      "duration": 62.624,
-      "source": "f3d84e0a0d221a1108eb6b486f875851eb56057505ffb63654090c52cd43d1cc",
-      "audio": "5dc7a727b072a860798c6685dc4e337797908cdf572a9657da649f30e1cfcb3a",
+      "duration": 61.181,
+      "source": "af321bf29a7d668fbf3935af537b123fbfc2cf23de009c5d31e7d3230a3df616",
+      "audio": "de35cfb93846f0e8b0de69ce97eb0631a3f4e66349958a4def17c00ef3317e46",
       "parent": "par-galois-connections-between-the-two-lattices",
       "proves": "theorem-3-2-7"
     },
@@ -215,7 +215,7 @@
       "title": "The adjunction … gives a structural interpretation of the…",
       "kind": "prose",
       "level": 3,
-      "start": 666.158,
+      "start": 664.715,
       "duration": 19.797,
       "source": "bcae02c05a196328d8764cc1d4c0a145c8808486ce7e1a30063e02709754ccc3",
       "audio": "c61569c57c38626f670dbddc901a869b075abcd3fc18450389061ca9b0f42ee6",
@@ -227,7 +227,7 @@
       "title": "Remark 3.2.8",
       "kind": "remark",
       "level": 3,
-      "start": 687.155,
+      "start": 685.712,
       "duration": 31.859,
       "source": "9c27033d70ed3fdc6922cd29aa842ddfe9d5b1c7359551bf07bef716b83f4bbe",
       "audio": "e941edff030a72f01c597c8a0de2c8c4c2e250ccae75c4fd0375655ea1600e1b",
@@ -239,20 +239,20 @@
       "title": "Dimension as a rank function",
       "kind": "paragraph",
       "level": 2,
-      "start": 720.214,
+      "start": 718.771,
       "duration": 40.6,
       "source": "0a2f93c7cd6898b73d279432006b7f4faeb6a0edfad56ed34e753456862d21da",
       "audio": "c5b9b6cfaea8292cfe415a091712955551add7376efe71c96f355ef3b9ded911",
       "parent": null,
       "proves": null,
-      "span": 326.635
+      "span": 328.335
     },
     {
       "id": "theorem-3-2-9",
       "title": "Theorem 3.2.9",
       "kind": "theorem",
       "level": 3,
-      "start": 762.014,
+      "start": 760.571,
       "duration": 13.646,
       "source": "5cbb8b81342fcf1c2c766c8c558d2ba16f3a25eddf2b31304fdbdfbaa0967790",
       "audio": "31343e2ecffd1a239e2e526bc8678c8a22943d55b4e18213edf2eeac0655e8e4",
@@ -264,10 +264,10 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 776.861,
-      "duration": 66.64,
-      "source": "5f0df248a0ff312642d2a19d2b02edc1975c369c0825d546b32427be1880e8f7",
-      "audio": "7da4886112a4970b38ae7d7c2683877e6b8c2f00d545c0ad173bbd5d96077acf",
+      "start": 775.417,
+      "duration": 68.34,
+      "source": "ad4e37bb09155fd71911c4f37ea16c182f8357c35be725cd7f02601b755d2f5e",
+      "audio": "6d67d0bcda13aea6f2202fb65180d13e177f0d939bec2fe4714184651f7bba8d",
       "parent": "par-dimension-as-a-rank-function",
       "proves": "theorem-3-2-9"
     },
@@ -276,7 +276,7 @@
       "title": "Corollary 3.2.10 (Grassmann’s formula)",
       "kind": "corollary",
       "level": 3,
-      "start": 844.7,
+      "start": 844.957,
       "duration": 14.882,
       "source": "76f23c5971c92ab613b1e1585d366b88aa6724c334e23785ff892360abe55d8d",
       "audio": "0be640b72ec1076fb810f569aeea778b969e92cf7aa3d1fe7b47a15200fb7f19",
@@ -288,7 +288,7 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 860.782,
+      "start": 861.04,
       "duration": 35.144,
       "source": "ca38d35cc6cb42fda353cd7f60b1777744fb2db6c736f95ce565615416e2bdb7",
       "audio": "e28e0b69e683fc551715b1244b529478d51a4e266d7a1bb5e3f785037abed826",
@@ -300,7 +300,7 @@
       "title": "Definition 3.2.11",
       "kind": "definition",
       "level": 3,
-      "start": 897.126,
+      "start": 897.384,
       "duration": 15.869,
       "source": "7c4a3767405fa56556d8c09ead5b59c266830bef0213261ad614cdd5aa0c73dc",
       "audio": "c86ea085b8528b1f1a2a8dc3adb41e13f2be86455faff92df65b928a18cf9158",
@@ -312,7 +312,7 @@
       "title": "Proposition 3.2.12",
       "kind": "proposition",
       "level": 3,
-      "start": 914.195,
+      "start": 914.452,
       "duration": 14.458,
       "source": "e88d6b419f3539ccf8d5fd10195f156a56c5a0bce8a6756ea1d54b7f9a357499",
       "audio": "9d83ee3b58f9a31ad21e0b19776a9916853234707a802ba808713f2c34be8606",
@@ -324,7 +324,7 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 929.853,
+      "start": 930.11,
       "duration": 80.502,
       "source": "01b10d4fbaae504de96c7481acc2f95dc4e6bf5daef0a32b7f9c6307e3d8e7dd",
       "audio": "0f6a6f5812ba69750c20dcc04d519d711ed398cd0da092d1260119c499a4bb67",
@@ -336,7 +336,7 @@
       "title": "Remark 3.2.13",
       "kind": "remark",
       "level": 3,
-      "start": 1011.556,
+      "start": 1011.813,
       "duration": 35.293,
       "source": "fe920853b8b0f7f0fdaf30fd8b3562aab3744117428804fd41c95fe2452793f3",
       "audio": "7a5ba12026ca7baaf03fbcd00d4c05649b1e1e369b09fb837c3d8fa0bf3079e9",
@@ -397,49 +397,49 @@
       "id": "theorem-3-2-7",
       "title": "Theorem 3.2.7",
       "start": 577.664,
-      "end": 687.155
+      "end": 685.712
     },
     {
       "id": "remark-3-2-8",
       "title": "Remark 3.2.8",
-      "start": 687.155,
-      "end": 720.214
+      "start": 685.712,
+      "end": 718.771
     },
     {
       "id": "par-dimension-as-a-rank-function",
       "title": "Dimension as a rank function",
-      "start": 720.214,
-      "end": 762.014
+      "start": 718.771,
+      "end": 760.571
     },
     {
       "id": "theorem-3-2-9",
       "title": "Theorem 3.2.9",
-      "start": 762.014,
-      "end": 844.7
+      "start": 760.571,
+      "end": 844.957
     },
     {
       "id": "corollary-3-2-10",
       "title": "Corollary 3.2.10 (Grassmann’s formula)",
-      "start": 844.7,
-      "end": 897.126
+      "start": 844.957,
+      "end": 897.384
     },
     {
       "id": "definition-3-2-11",
       "title": "Definition 3.2.11",
-      "start": 897.126,
-      "end": 914.195
+      "start": 897.384,
+      "end": 914.452
     },
     {
       "id": "proposition-3-2-12",
       "title": "Proposition 3.2.12",
-      "start": 914.195,
-      "end": 1011.556
+      "start": 914.452,
+      "end": 1011.813
     },
     {
       "id": "remark-3-2-13",
       "title": "Remark 3.2.13",
-      "start": 1011.556,
-      "end": 1046.849
+      "start": 1011.813,
+      "end": 1047.106
     }
   ],
   "transcript_url": "https://yeonsolkim.com/audio/linear-algebra/the-dimension-function.vtt"

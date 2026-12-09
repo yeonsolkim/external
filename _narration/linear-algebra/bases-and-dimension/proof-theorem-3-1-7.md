@@ -4,11 +4,11 @@ title: Proof
 kind: proof
 document: 3.1 Bases and Dimension
 url: /linear-algebra/bases-and-dimension/
-source: 1617eac469d3271de0f7b343268112b5a55652fe96b35f9378d6cfb69c9ef164
+source: a4c22e71ebfaf2fea2fdbfd3d08356e6357dc937699a7dc3f8484c6a1c11f1fd
 skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-12-06
+generated: 2026-12-09
 body: 7e00144a2f933da3cf282e28068f48896efd8b82179a290ba1ed1e7a2f8a40ea
 words: 54
 ---

@@ -2,11 +2,11 @@
   "url": "/mathematical-analysis/convergent-sequences/",
   "title": "3.1 Convergent Sequences",
   "lang": "en",
-  "hash": "6cbee558f40f94f747006245d752c9e84106fd039aaa17cb84769dd2e3cd8d81",
+  "hash": "e064544b40896aae0995818e60b101d3332b2a9d21373eade1f33e9544449809",
   "skeleton": 4,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-06",
+  "updated": "2026-12-09",
   "sections": [
     {
       "id": "introduction",
@@ -130,12 +130,12 @@
       "title": "Proof",
       "kind": "proof",
       "level": 2,
-      "source": "a2e03bbbcf63c6bbe4ef3cd14bf22daf80a9542abaa6ac2b4a35e3bdc6ede84b",
+      "source": "4993824bbdc0c8339af501ea87cbe9786bbfd86f152b36456716cb93f6c21092",
       "skip": null,
       "file": "proof-theorem-3-1-5.md",
       "current": true,
       "edited": false,
-      "words": 102,
+      "words": 103,
       "math": 11
     },
     {

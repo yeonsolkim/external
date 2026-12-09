@@ -2,11 +2,11 @@
   "url": "/linear-algebra/vector-spaces/",
   "title": "2.1 Vector Spaces",
   "lang": "en",
-  "hash": "698fc5244141dd6b7cabdbc237a5d2c2326c1badc973366c735d5690e0d5beef",
+  "hash": "765aa1b257e6af3d5d986401c140d6c0ebee0245cd6c5ae05587ccf5894259b7",
   "skeleton": 4,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-06",
+  "updated": "2026-12-09",
   "sections": [
     {
       "id": "introduction",
@@ -52,20 +52,20 @@
       "title": "Example 2.1.2",
       "kind": "example",
       "level": 2,
-      "source": "9443a58df78dc83bad38a622dce4af737c10cf2adf7040af418535de4727326f",
+      "source": "96988b348d6faad4a360cffd682f45233efed26b9655eaf4ece9d71af98826e0",
       "skip": null,
       "file": "example-2-1-2.md",
       "current": true,
       "edited": false,
-      "words": 152,
-      "math": 16
+      "words": 126,
+      "math": 14
     },
     {
       "id": "example-2-1-3",
       "title": "Example 2.1.3",
       "kind": "example",
       "level": 2,
-      "source": "bd7eef21cacb225e2aeeb50b2e77d956fb4016108edbf4e645f7d36bf8b6a8c3",
+      "source": "d5a82165951c8a41c420bf18eff14e536f554d7c5e8ccf20a57234c6c7a0c7ae",
       "skip": null,
       "file": "example-2-1-3.md",
       "current": true,
@@ -91,12 +91,12 @@
       "title": "Example 2.1.5",
       "kind": "example",
       "level": 2,
-      "source": "ec432c94202258e6f13ae9548b1b5e021c595c2e9d6726001334657326532bc4",
+      "source": "3f413dad9daa1a4539ee68865b9074161e620e607c1812804fc73661c9098fb5",
       "skip": null,
       "file": "example-2-1-5.md",
       "current": true,
       "edited": false,
-      "words": 282,
+      "words": 284,
       "math": 23
     },
     {

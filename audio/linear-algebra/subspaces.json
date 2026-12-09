@@ -5,15 +5,15 @@
   "guid": "https://yeonsolkim.com/2026/06/18/2.-Subspaces.html",
   "description": "Subspaces and the subspace test, examples from matrices, polynomials, and continuous functions, sums and direct sums, cosets, and quotient spaces.",
   "published_at": "2026-06-18T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/ccaf407c8bb3e85ac1dcfad2b42f8fe45b14285e80df0505c31efece328598d4.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/3988681ddf7862dfa12f21d27b8630e1724f34e9bd4cde27ab2694b15b8777de.mp3",
   "stable": "https://audio.yeonsolkim.com/linear-algebra/subspaces.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/linear-algebra/subspaces.chapters.json",
-  "duration": 736.873,
-  "bytes": 11792110,
+  "duration": 725.172,
+  "bytes": 11604864,
   "voice": "cedar",
-  "page_key": "ccaf407c8bb3e85ac1dcfad2b42f8fe45b14285e80df0505c31efece328598d4",
-  "skeleton_hash": "64e851430826d41e67447be4522f7edffd141ca0a1eb8a899d8c899099298822",
-  "generated": "2026-12-08",
+  "page_key": "3988681ddf7862dfa12f21d27b8630e1724f34e9bd4cde27ab2694b15b8777de",
+  "skeleton_hash": "675e1a1e86434ed43ccd13005b8e9af3ade8d51e47dd3e1095368fb310bc30d1",
+  "generated": "2026-12-09",
   "podcast": true,
   "sections": [
     {
@@ -82,9 +82,9 @@
       "kind": "example",
       "level": 2,
       "start": 123.777,
-      "duration": 84.655,
-      "source": "ba20093bc8ab32ce042bfae6a3ce105b28f0583f0e5c2e59c997898b5dc0a6fc",
-      "audio": "de689f7a589c447c691a40408d0006bae201e9edbe12cbfc74d2490591e8e7de",
+      "duration": 72.3,
+      "source": "ed71a82e2c2449ea522b4cb145ce9fe42ad33f09b6e63523600d5d260d66a2e9",
+      "audio": "28b4ba754d1a3c8eb0ca3e85df18666489365ce1dca61835ed5453c4f8ab54e8",
       "parent": null,
       "proves": null
     },
@@ -93,10 +93,10 @@
       "title": "Example 2.2.4",
       "kind": "example",
       "level": 2,
-      "start": 209.632,
-      "duration": 41.889,
-      "source": "3dfe7a3b6198f32d487c554daab8f5d523b14a756a0878c2e47cfc30f54e813d",
-      "audio": "1df6618b5b37f9f5481538432f473502c07eb2cbb6840646a35bc7569cad4ee3",
+      "start": 197.277,
+      "duration": 45.675,
+      "source": "36ff4388567c78572946e91f13893b9eb2e59fb9f54cf0b3fd713749ddd58f2b",
+      "audio": "99bf095988e80f15c8362d674f376bcbb96ec2e52d4c305553dec4504966b24c",
       "parent": null,
       "proves": null
     },
@@ -105,7 +105,7 @@
       "title": "Example 2.2.5",
       "kind": "example",
       "level": 2,
-      "start": 252.721,
+      "start": 244.152,
       "duration": 29.881,
       "source": "fa5a25b8237be50c181ecffdc2dc05affa11fce10ecc0a755c50ee74386b1622",
       "audio": "4170deca0e05f3c6e7d203251ae533f5881e69d952bf8d6a280badf8da7e7914",
@@ -117,10 +117,10 @@
       "title": "Example 2.2.6",
       "kind": "example",
       "level": 2,
-      "start": 283.802,
-      "duration": 50.031,
-      "source": "24c69d0972d5575f126ec6e235f2d6192b45840af4a4686517318a886c1469e6",
-      "audio": "98cf395c7c1939a7a07d5d392c15ad29bce24d4baff3d3f6224ec4fe1b4fbe00",
+      "start": 275.233,
+      "duration": 48.244,
+      "source": "227fde420abe5e7fed9530b6f81af99ec2f73f6eb494abb68e68c65ad56ca468",
+      "audio": "8a64a82a19c98c7de305897421d11a7def48d052a6917873a6c5c3fc9e18e831",
       "parent": null,
       "proves": null
     },
@@ -129,10 +129,10 @@
       "title": "Example 2.2.7",
       "kind": "example",
       "level": 2,
-      "start": 335.033,
-      "duration": 27.682,
-      "source": "7be44c8b51241e86f30fdbd725b2da9d0544ec3d20b30dc49c67502c72f8fbed",
-      "audio": "56215898ccff023eca2f086ab61062b30b92abece27881fc093ce4809aeafa6d",
+      "start": 324.677,
+      "duration": 26.964,
+      "source": "32abc614917e3a6657964bb28da10de48f55efc0f4523889d7c8249675d1693f",
+      "audio": "95a6f15f8a47ddbc7425be19d1e7c3d9e0096da53d032852d8ab3b29d28b8263",
       "parent": null,
       "proves": null
     },
@@ -141,7 +141,7 @@
       "title": "Definition 2.2.8",
       "kind": "definition",
       "level": 2,
-      "start": 363.915,
+      "start": 352.841,
       "duration": 13.786,
       "source": "0bd63edba4c798e22e06954a1d11643177e126278f046fb656f8cf854b178347",
       "audio": "dfc69768899603ab2cc9bd2f0ea57290ab4bfc1b71034b3e0dbd882333a4eaf2",
@@ -153,7 +153,7 @@
       "title": "Theorem 2.2.9",
       "kind": "theorem",
       "level": 2,
-      "start": 378.901,
+      "start": 367.827,
       "duration": 7.398,
       "source": "9ff00937ae53c7dc145349f4cdeaea4bca7b4ddd214a9633d1d216a210e7017d",
       "audio": "e2b1cf7caa9369797beecf11f3b28669b409d589da3989a392e2cdd8b3c59fb7",
@@ -165,10 +165,10 @@
       "title": "Proof",
       "kind": "proof",
       "level": 2,
-      "start": 387.499,
-      "duration": 37.267,
-      "source": "cc23e339e2d9a1ae406e9a95fe4bbbab6c9a3f52329d4799b70c00575d7db5a0",
-      "audio": "26b86ffd25890faddd9e115abb897d90533e3d13c3fcefb642abb079455a6cf1",
+      "start": 376.425,
+      "duration": 36.64,
+      "source": "2038ea6dd99c84bc9274919dd3a30c963b21b1b41b095c285c2b973a20b18499",
+      "audio": "44e99e7331088ad907bcd75164a0f872353ab0a0348f826395778121388bc2b3",
       "parent": null,
       "proves": "theorem-2-2-9"
     },
@@ -177,7 +177,7 @@
       "title": "We now ask whether the union of subspaces of … is a…",
       "kind": "prose",
       "level": 2,
-      "start": 425.966,
+      "start": 414.265,
       "duration": 18.998,
       "source": "a75f92543de53541cfbafc1b6e46109223280e0813187134b6d5300f8146ff33",
       "audio": "d66009cce7885e8c72d37ec2660fd56b0152c8b0c4b0764f952e419835cfe7f5",
@@ -189,7 +189,7 @@
       "title": "Proposition 2.2.10",
       "kind": "proposition",
       "level": 2,
-      "start": 446.164,
+      "start": 434.463,
       "duration": 13.498,
       "source": "4b7005b1690bd20cf5eb984a708d746cf43aae6400050503d0d316dfabeb3802",
       "audio": "97fdfc29ffeadcaabe9f60d4a8f26c8b3c43c02d93e3f80f903c7622d027ca8f",
@@ -201,7 +201,7 @@
       "title": "Proof",
       "kind": "proof",
       "level": 2,
-      "start": 460.862,
+      "start": 449.161,
       "duration": 37.067,
       "source": "15dd91dc02606e7a16626f22d5a996e82dbf8bcc0ab7082f7d7baf4794dbe0c1",
       "audio": "6a8cdb9b015bc593bd65a3155873d574f840a47a3608b4a0edc78e1f8ccfcc70",
@@ -213,7 +213,7 @@
       "title": "We have seen that the union itself is not an operation that…",
       "kind": "prose",
       "level": 2,
-      "start": 499.128,
+      "start": 487.428,
       "duration": 18.824,
       "source": "31d7ea49f53f85cee4b47d6fcc6733c12482c983064d83cb5ddac8e5462768d3",
       "audio": "88eab1d8f38b305355ce8363e48fb5ff893f09573616427a8a5c078ea5e07b65",
@@ -225,7 +225,7 @@
       "title": "Definition 2.2.11",
       "kind": "definition",
       "level": 2,
-      "start": 519.152,
+      "start": 507.452,
       "duration": 16.627,
       "source": "7c110f7d8b66ef31f96cf1e96f64dcfe71a1a7bb0678cb25627d7f16cb9eff0c",
       "audio": "736cc0ba1229776dc9df600e76bcfed88dfe8e32d5bb17d767411417900bc311",
@@ -237,7 +237,7 @@
       "title": "The following theorem shows that … is the minimal subspace…",
       "kind": "prose",
       "level": 2,
-      "start": 536.98,
+      "start": 525.279,
       "duration": 6.341,
       "source": "a690bcf28569ef9d6b9aa22199ddc92972ef8e8b755f947bb925cbff80a67482",
       "audio": "6c2e295dc7b757b9ab7d05697fc817e5124e4ee05411669d6af395a6ece8a8aa",
@@ -249,7 +249,7 @@
       "title": "Theorem 2.2.12",
       "kind": "theorem",
       "level": 2,
-      "start": 544.52,
+      "start": 532.82,
       "duration": 18.49,
       "source": "63f89b76fe6585a7dfe5f75d3e1975d7d32dd9d0cf9ba4bd52e97844e4e0d29a",
       "audio": "29748c04ae4c6667f7fb676c6cf1ae5b49523f5c5a3c2142800cd5c2d5e68ad8",
@@ -261,7 +261,7 @@
       "title": "Proof",
       "kind": "proof",
       "level": 2,
-      "start": 564.21,
+      "start": 552.509,
       "duration": 76.795,
       "source": "5fa37d5b9708619e8256ccb01772f776134691ac00751a9f101ff1cc656a46b7",
       "audio": "41cad05c7cd235469617cea8a438d51cd0dfe961ee6ea0fd98dfcf71512f151e",
@@ -273,7 +273,7 @@
       "title": "Definition 1.3.13",
       "kind": "definition",
       "level": 2,
-      "start": 642.205,
+      "start": 630.504,
       "duration": 16.49,
       "source": "90da7a2c0ae240b934827a5d70cffedc20b7a8a5770e013b50b4c76a773ea8b0",
       "audio": "0097996c6018e382e7a1407e6e10361767e16c25e20ffeaba327368f75809401",
@@ -285,7 +285,7 @@
       "title": "Proposition 1.3.14",
       "kind": "proposition",
       "level": 2,
-      "start": 659.895,
+      "start": 648.194,
       "duration": 18.889,
       "source": "3f7766947bb093eeb0c0f8de81e8bb0500ffa05243b9b0767dc504e22977ac6a",
       "audio": "2d35e079ebe7016a94af59ead4eb04a4353a3eaf4505d02d0df661a39591778c",
@@ -297,7 +297,7 @@
       "title": "Proof",
       "kind": "proof",
       "level": 2,
-      "start": 679.984,
+      "start": 668.283,
       "duration": 56.889,
       "source": "4a406d7b169c67f5868b1d7dd968034ceb657e0b1eaab0682942e3a0dd8cd110",
       "audio": "f6cd29a74bd3c170e564c565828860303bba9f59d79d3629eb5319a2084166c4",
@@ -328,73 +328,73 @@
       "id": "example-2-2-3",
       "title": "Example 2.2.3",
       "start": 123.777,
-      "end": 209.632
+      "end": 197.277
     },
     {
       "id": "example-2-2-4",
       "title": "Example 2.2.4",
-      "start": 209.632,
-      "end": 252.721
+      "start": 197.277,
+      "end": 244.152
     },
     {
       "id": "example-2-2-5",
       "title": "Example 2.2.5",
-      "start": 252.721,
-      "end": 283.802
+      "start": 244.152,
+      "end": 275.233
     },
     {
       "id": "example-2-2-6",
       "title": "Example 2.2.6",
-      "start": 283.802,
-      "end": 335.033
+      "start": 275.233,
+      "end": 324.677
     },
     {
       "id": "example-2-2-7",
       "title": "Example 2.2.7",
-      "start": 335.033,
-      "end": 363.915
+      "start": 324.677,
+      "end": 352.841
     },
     {
       "id": "definition-2-2-8",
       "title": "Definition 2.2.8",
-      "start": 363.915,
-      "end": 378.901
+      "start": 352.841,
+      "end": 367.827
     },
     {
       "id": "theorem-2-2-9",
       "title": "Theorem 2.2.9",
-      "start": 378.901,
-      "end": 446.164
+      "start": 367.827,
+      "end": 434.463
     },
     {
       "id": "proposition-2-2-10",
       "title": "Proposition 2.2.10",
-      "start": 446.164,
-      "end": 519.152
+      "start": 434.463,
+      "end": 507.452
     },
     {
       "id": "definition-2-2-11",
       "title": "Definition 2.2.11",
-      "start": 519.152,
-      "end": 544.52
+      "start": 507.452,
+      "end": 532.82
     },
     {
       "id": "theorem-2-2-12",
       "title": "Theorem 2.2.12",
-      "start": 544.52,
-      "end": 642.205
+      "start": 532.82,
+      "end": 630.504
     },
     {
       "id": "definition-1-3-13",
       "title": "Definition 1.3.13",
-      "start": 642.205,
-      "end": 659.895
+      "start": 630.504,
+      "end": 648.194
     },
     {
       "id": "proposition-1-3-14",
       "title": "Proposition 1.3.14",
-      "start": 659.895,
-      "end": 736.873
+      "start": 648.194,
+      "end": 725.172
     }
   ],
   "transcript_url": "https://yeonsolkim.com/audio/linear-algebra/subspaces.vtt"

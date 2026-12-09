@@ -1,26 +1,30 @@
 ---
 document: 2.1 Vector Spaces
 url: /linear-algebra/vector-spaces/
-source: edefdc7936d76c1c2e7e524040d4d16e0ae7ab5852901ea3b64569100d837474
+source: 54e01e6e04c37d7b354f8a773f7d66d8dfa6cd248281320e5625739277cc6822
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-12-06
-body: 4974e5cdea0d702651e4395d60442bd6280c11c44c3893213f194cdcd1bdd022
+generated: 2026-12-09
+body: d7cb8ffa0cbd5d2893b562146b354f5faf368bde1d6b77a1eab9b1c4a08f36f0
 ---
 
-+_V — plus V (vector addition, before the text later writes both additions as plus)
-+_F — plus F (field addition, before the text later writes both additions as plus)
-0_V — zero V (the zero vector)
-1_F — one F (the multiplicative identity of the field)
-0_F — zero F (the additive identity of the field)
-\cdot — dot (scalar multiplication; later read by juxtaposition)
-F^n — F n (the vector space of n-tuples over F)
-O — O (the zero matrix)
-\operatorname{Mat}_{m\times n}(F) — Mat m by n of F (the vector space of m by n matrices over F)
-F^S — F to the S (the set of functions from S to F)
-\mathbf 0 — zero function (the function x maps to zero; distinguish from the scalar zero)
++_V — plus V (vector addition in the formal definition; later just plus)
++_F — plus F (field addition in the formal definition; later just plus)
+0_V — zero V (zero vector, the additive identity of V)
+0_F — zero F (zero of the field F)
+1_F — one F (multiplicative identity of the field F)
+\cdot — dot (scalar multiplication in the formal definition; later scalar multiplication is by juxtaposition)
+F^n — F to the n (set of n-tuples over F)
+m\times n — m by n (matrix size)
+\mathbf{O} — O (the zero matrix; say “the zero matrix O” where needed)
+\operatorname{Mat}_{m\times n}(F) — Mat m by n of F (set of m by n matrices over F)
+\mathbf{A} — A (a matrix; say “the matrix A” where entries A i j could be confused)
+\mathbf{B} — B (a matrix; say “the matrix B” where entries B i j could be confused)
+\mathbf{A}_{ij} — A i j (the i j entry of the matrix A)
+\mathbf{B}_{ij} — B i j (the i j entry of the matrix B)
+F^S — F to the S (set of functions from S to F)
+\mathbf 0 — zero function (the zero function in F to the S)
 \mathbb Z_{\ge 0} — the nonnegative integers
--\infty — negative infinity (degree assigned to the zero polynomial)
-F[x] — F adjoin x (the polynomial vector space over F)
-p(x) — p of x (a polynomial expression, not function evaluation unless context says so)
-q(x) — q of x (a polynomial expression, not function evaluation unless context says so)
+-\infty — minus infinity (degree of the zero polynomial)
+F[x] — F bracket x (polynomial ring/vector space of polynomials over F)
+q(x) — q of x (polynomial q written as a function-like expression here)

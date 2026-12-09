@@ -4,13 +4,13 @@ title: Proof
 kind: proof
 document: 3.2 The Dimension Function
 url: /linear-algebra/the-dimension-function/
-source: f3d84e0a0d221a1108eb6b486f875851eb56057505ffb63654090c52cd43d1cc
+source: af321bf29a7d668fbf3935af537b123fbfc2cf23de009c5d31e7d3230a3df616
 skeleton: 4
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-11-17
-body: cf87536b6fa6bc7dba51af2babf7a7bfad749f461fb66bce96ee5341fadf4c98
-words: 212
+generated: 2026-12-09
+body: 6673e6f3b37472b5060ff68e89f32656c4094d502ce350217ecd63bc8b9df6c6
+words: 203
 ---
 
-Proof. Let S belong to the power set of V and W belong to the subspaces of V. Suppose sigma of S is contained in W and let s belong to S. Since s belongs to the span of S, s belongs to sigma of S, which is contained in W. Hence S is contained in iota of W. Conversely, suppose S is contained in iota of W and let v belong to sigma of S. Then there exist a finite set I and indexed families, the family s i, for i in I, in S, and the family a i, for i in I, in F, such that v equals the sum over i in I of a i times s i. Since the set of s i such that i belongs to I is contained in S, which is contained in iota of W, which equals W, and W is a subspace, v equals the sum over i in I of a i times s i, belongs to W. Hence sigma of S is contained in W. By Definition 3.2.4, the pair sigma, iota is a Galois connection. Furthermore, by Theorem 3.2.5, iota composed with sigma is a closure operator on the power set of V. This completes the proof.
+Proof. Let S belong to P of V and W belong to Sub of V. Suppose sigma of S is contained in W and let s belong to S. Since s belongs to the span of S, s belongs to sigma of S, which is contained in W. Hence S is contained in iota of W. Conversely, suppose S is contained in iota of W and let v belong to sigma of S. Then there exist a finite set I and indexed families s i, for i in I, in S, and a i, for i in I, in the field F, such that v equals the sum over i in I of a i s i. Since the set of s i such that i belongs to I is contained in S, which is contained in iota of W, which equals W, and W is a subspace, v equals the sum over i in I of a i s i, belongs to W. Hence sigma of S is contained in W. By Definition 3.2.4, the pair sigma and iota is a Galois connection. Furthermore, by Theorem 3.2.5, iota after sigma is a closure operator on P of V. This completes the proof.

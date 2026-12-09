@@ -5,15 +5,15 @@
   "guid": "https://yeonsolkim.com/linear-algebra/bases-and-dimension/",
   "description": "Bases as independent generating sets, coordinates, the Steinitz replacement theorem, dimension, and extending an independent set to a basis.",
   "published_at": "2026-10-08T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/2ead1c4dd2f8ea9c3dd2a7672abb8616917570394acd3c101c54652f15abb671.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/6cdf52f324ceebb2782bcd8aba0485f85484fdf98b1e20b7384a0168ab342ae8.mp3",
   "stable": "https://audio.yeonsolkim.com/linear-algebra/bases-and-dimension.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/linear-algebra/bases-and-dimension.chapters.json",
-  "duration": 1068.259,
-  "bytes": 17094465,
+  "duration": 1066.891,
+  "bytes": 17072313,
   "voice": "cedar",
-  "page_key": "2ead1c4dd2f8ea9c3dd2a7672abb8616917570394acd3c101c54652f15abb671",
-  "skeleton_hash": "d74ce39bdac69a497a421e805ed1a21bbe435002e52daeda6246941b245095e3",
-  "generated": "2026-12-08",
+  "page_key": "6cdf52f324ceebb2782bcd8aba0485f85484fdf98b1e20b7384a0168ab342ae8",
+  "skeleton_hash": "56f22b1f80fe70ae6863a9e769fdeb4db64ea9808d941b970ad8242ba8238a1e",
+  "generated": "2026-12-09",
   "podcast": true,
   "sections": [
     {
@@ -27,7 +27,7 @@
       "audio": "b52b4d2142e33d15991fbf87d5b4a7d114d55b22626336554b014638b0c8141e",
       "parent": null,
       "proves": null,
-      "span": 651.335
+      "span": 654.606
     },
     {
       "id": "definition-3-1-1",
@@ -83,9 +83,9 @@
       "kind": "theorem",
       "level": 3,
       "start": 86.339,
-      "duration": 16.457,
-      "source": "9319175334199b9573b1f5843d2396ef42c8a6dd001f67ba6d4329c44f4cb043",
-      "audio": "e4ec9ffbad2837b7820300dba7d921a5b0ab02fa78323b661e921223613e9415",
+      "duration": 19.89,
+      "source": "5e9dafbd2225432629ad5c685cf7ad14aee5d7355b5c3245d41d8f275c4e3f18",
+      "audio": "92facb30cf648c5f9db8d0e47c256f81f1df048b4c53e79e97f4e90b9aa32092",
       "parent": "par-bases-for-a-vector-space",
       "proves": null
     },
@@ -94,9 +94,9 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 103.996,
+      "start": 107.429,
       "duration": 44.69,
-      "source": "4d955ba6f11d941b8bc14a45b97f32c6a79aa722cbaaff88876ed5c0f4744425",
+      "source": "adc3f6a36ce6993baba88ed16c37f80ca3d7b40beaa4495c87f81f480f6018c8",
       "audio": "a1d20dd736ad2bcebc76aed9926582e3c104d96378d891d07ff9d873fe43ad02",
       "parent": "par-bases-for-a-vector-space",
       "proves": "theorem-3-1-4"
@@ -106,7 +106,7 @@
       "title": "A basis provides an unambiguous representation of every…",
       "kind": "prose",
       "level": 3,
-      "start": 149.886,
+      "start": 153.319,
       "duration": 12.2,
       "source": "87c35f0294d650cbfabe095ba227886ee93644b5d1abff9b0cc619d85eccbf8e",
       "audio": "2e40dca2f5f1b0c8455cb9ba6d5554a6190078fbb58ce1cea6bd6c5e5edfd12b",
@@ -118,9 +118,9 @@
       "title": "Theorem 3.1.5",
       "kind": "theorem",
       "level": 3,
-      "start": 163.286,
+      "start": 166.719,
       "duration": 13.294,
-      "source": "5674950cab0bc61f20a6f220aea6ff957c2a88e3008b256b90aeb9b2d268896c",
+      "source": "dfdbb38d823956073601e589bc2596b76b36ed82e86e5475c5da368f967a46f6",
       "audio": "3b485ba69e6774f2fe996a0a6195e941f691cc657225c4b108de60fde94e4ef4",
       "parent": "par-bases-for-a-vector-space",
       "proves": null
@@ -130,9 +130,9 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 177.78,
+      "start": 181.213,
       "duration": 44.198,
-      "source": "bed64c725ba3c93551555c5a93c67d18bcf49e50b19e6ccf62c3728c3e348861",
+      "source": "73a40e96c5f4cb3b5877c98764639d7cbb32e8873811da8aaeda2b5bb7ced577",
       "audio": "7626f113d6fec13cef3af79434e7fee18a0e1a64c7874752089b59dbbd0e137f",
       "parent": "par-bases-for-a-vector-space",
       "proves": "theorem-3-1-5"
@@ -142,10 +142,10 @@
       "title": "Definition 3.1.6",
       "kind": "definition",
       "level": 3,
-      "start": 223.178,
-      "duration": 33.588,
-      "source": "e27465e2abe34a7a300ea1579b9da60aebe2a398beace0893a5886cc349299d3",
-      "audio": "0f6eb0bd62db156418036d78c5e5e2dd1d7e7caf4a577156ec6263c98563d7b5",
+      "start": 226.611,
+      "duration": 29.325,
+      "source": "dccabc3817b14ef396332d36b01a9d3144efe5baef480f0bfd53b88df5e209a4",
+      "audio": "8880dc742bc54d12a01e9ae702881cbfe6212b5233f9cb70c3e388dc51586464",
       "parent": "par-bases-for-a-vector-space",
       "proves": null
     },
@@ -154,10 +154,10 @@
       "title": "Theorem 3.1.7",
       "kind": "theorem",
       "level": 3,
-      "start": 257.966,
-      "duration": 14.372,
-      "source": "56fd6f641ff3b7bbc604d4cdbc939d3a6fd55a6f274cdc6f1c74aed77e08be85",
-      "audio": "03b16902eee6fe77ee075634772efa48cbfe3166407ad0d773fd678b2093d594",
+      "start": 257.136,
+      "duration": 15.314,
+      "source": "3f18cf1fe33c165d6319544d2023212c50df79a5fd39ecd658543c7d01b3b1eb",
+      "audio": "6d9fb6da8feb6e81b9642c5f591c3dd44291b4f4fff6cef1fb766522523c85df",
       "parent": "par-bases-for-a-vector-space",
       "proves": null
     },
@@ -166,9 +166,9 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 273.539,
+      "start": 273.65,
       "duration": 19.548,
-      "source": "1617eac469d3271de0f7b343268112b5a55652fe96b35f9378d6cfb69c9ef164",
+      "source": "a4c22e71ebfaf2fea2fdbfd3d08356e6357dc937699a7dc3f8484c6a1c11f1fd",
       "audio": "e99fb43e0fc2ea90f3db79920b7ddfe477f44f456a0440381ed0da29981f3ee4",
       "parent": "par-bases-for-a-vector-space",
       "proves": "theorem-3-1-7"
@@ -178,7 +178,7 @@
       "title": "Theorem 3.1.7 guarantees the existence of a finite basis…",
       "kind": "prose",
       "level": 3,
-      "start": 294.287,
+      "start": 294.398,
       "duration": 55.782,
       "source": "2d69b4a77257332c7e1db8bd14d79b031ebea1595f6c045bab3407c92a61d3ff",
       "audio": "a0f05b53721f4e67b547db33036081eb63205afb7a66b9419207a1edfd839b03",
@@ -190,7 +190,7 @@
       "title": "Theorem 3.1.8 (Steinitz replacement theorem)",
       "kind": "theorem",
       "level": 3,
-      "start": 351.269,
+      "start": 351.38,
       "duration": 22.849,
       "source": "cd46eccc29c2a4ac10e9c3192f95b81b98192e43c26821fafdf6a71dad9d0711",
       "audio": "112372cc2e709ae23123b91f801965255a6100fdb472b52060276c4c951e129a",
@@ -202,7 +202,7 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 375.318,
+      "start": 375.429,
       "duration": 172.498,
       "source": "3a71e2b704f06b3bd74b577b7e0fdd7bbc52291bd7c1d15c04e8fad03bfc7abe",
       "audio": "585ad05e7a52b1a708f1163c5ad046bc486dc2451f5b7eb83c9eb3841abe313b",
@@ -214,7 +214,7 @@
       "title": "The main purpose of the proof was to replace an element of…",
       "kind": "prose",
       "level": 3,
-      "start": 549.017,
+      "start": 549.128,
       "duration": 30.293,
       "source": "9ac68e0577343be2a3639a74ac21a142affd64487497d9099f77f93e93995691",
       "audio": "06d8b535dff7b7b1c7ae9e4b238e8961c54c0cecb3974def8ae44c66a3f46edf",
@@ -226,7 +226,7 @@
       "title": "Corollary 3.1.9",
       "kind": "corollary",
       "level": 3,
-      "start": 580.509,
+      "start": 580.62,
       "duration": 11.646,
       "source": "abaa3b22dcddbc865c4e36398d0c59ddcce24bbe1328b3cb88b7d4eb7752bdbb",
       "audio": "20091c145b1c9a1970fc82802657bd5a7f9aa7566519fe7563cdffe0e56419d5",
@@ -238,10 +238,10 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 593.355,
-      "duration": 57.98,
-      "source": "0fe268876be0d10a7936deb4f465993586308c6c5c97d0586d282f3b1077286e",
-      "audio": "7c4973fe409ba5d671a86f0ed860b603ce58103bf9c04fbe68b58943156743cd",
+      "start": 593.466,
+      "duration": 61.14,
+      "source": "fe9cae31a8269f2ba4518517b4c939e3d150fe7b3eac16e5a92264d772943f5a",
+      "audio": "5c8d99f01eaf088529226a7f407c280e60255d42fddc5c30b18a261dd7a7664e",
       "parent": "par-bases-for-a-vector-space",
       "proves": "corollary-3-1-9"
     },
@@ -250,23 +250,23 @@
       "title": "The dimension of a vector space",
       "kind": "paragraph",
       "level": 2,
-      "start": 652.535,
+      "start": 655.806,
       "duration": 17.746,
       "source": "90a94971fe12470abd2d43376ad7524ca93fbaca2b43f018aaf7f40508cdebcd",
       "audio": "b2aa19e4c80698051a78ceef2ee2d75d81d9ccd81cd6b8828c3bb5532a6506ba",
       "parent": null,
       "proves": null,
-      "span": 415.724
+      "span": 411.085
     },
     {
       "id": "definition-3-1-10",
       "title": "Definition 3.1.10",
       "kind": "definition",
       "level": 3,
-      "start": 671.48,
-      "duration": 22.772,
-      "source": "0131f7788cd5273a4808db32d26c9e642845a870cbe0212b9c083f90482530a0",
-      "audio": "8db970d1a800314495afc8fb6ea5d7fa2e2b17b3b180d1d7f5a0237eb6482a87",
+      "start": 674.751,
+      "duration": 23.546,
+      "source": "5d06939ff8a20778e8d884d44e8dffe14d9a91bf06a1f8a9e63db2cb899965e1",
+      "audio": "db3439e8cb6c93d8cb9886bd6471d9a2617f2a144ac2003529309ab3a4a27b8d",
       "parent": "par-the-dimension-of-a-vector-space",
       "proves": null
     },
@@ -275,7 +275,7 @@
       "title": "The dimension of a vector space is defined as the…",
       "kind": "prose",
       "level": 3,
-      "start": 695.452,
+      "start": 699.497,
       "duration": 19.625,
       "source": "8ce396b8f108c8947216570b8360d3b2fa844bf3d5ac57c2f416da7ad63770be",
       "audio": "aac137d5ae576f75090c489722e0c76d070ea1f011621048f9880c090af8dd3a",
@@ -287,7 +287,7 @@
       "title": "Theorem 3.1.11",
       "kind": "theorem",
       "level": 3,
-      "start": 716.277,
+      "start": 720.322,
       "duration": 22.099,
       "source": "c0ed623237d25b62a5babc29b474730bb1d3fea33799ccfab4dc8b22ec60f774",
       "audio": "3efdb13ba2f0a8df908909e23d868317c7cfb2d59702ebab4e11fa1f1a158135",
@@ -299,10 +299,10 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 739.576,
-      "duration": 49.872,
-      "source": "e4839439972a8818c3f188c064c706f706fca0c4e9fcc31c08f29454f625512d",
-      "audio": "66409eb52432a0353de8642b5e36f4291364c0db81c9cdd00539f8e289f8023f",
+      "start": 743.62,
+      "duration": 46.44,
+      "source": "a2649caf13011e94b2e135ab67bc7f23ab57bba6fe82002d57437cc8371f23db",
+      "audio": "c2e576dbf4ae68d6d25d79bacabac8d28d086c33b75d411050f6775cfe14f52b",
       "parent": "par-the-dimension-of-a-vector-space",
       "proves": "theorem-3-1-11"
     },
@@ -311,7 +311,7 @@
       "title": "Theorem 3.1.4 characterizes bases in terms of minimality…",
       "kind": "prose",
       "level": 3,
-      "start": 790.648,
+      "start": 791.26,
       "duration": 23.722,
       "source": "ede0841948cff0c82852f9912cf97ea7acb1e9cb228171921bb0871a6e34c273",
       "audio": "00e3ecdbd9f86d38a5bfe6070d01d6c3d6084798053ebea764e4ce204c823158",
@@ -323,7 +323,7 @@
       "title": "Corollary 3.1.12",
       "kind": "corollary",
       "level": 3,
-      "start": 815.57,
+      "start": 816.182,
       "duration": 20.227,
       "source": "d15476f95c476f29318d8e6f7f6392c4ba9bca63fab18b459bddc3f9562f8f76",
       "audio": "3ced0f49786787c9af3255e51c9703e73e402392fce99335ed8fdd3b0ac66d36",
@@ -335,7 +335,7 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 836.996,
+      "start": 837.609,
       "duration": 43.994,
       "source": "086c8d8914af4d158b58d2972a3c7079c93dcacc8bea9927033fef9eff3d0c61",
       "audio": "f5ea9580fdcce84e407877272cd09f2954b9e8338c135bc33083f62037bcfa31",
@@ -347,9 +347,9 @@
       "title": "Theorem 3.1.13",
       "kind": "theorem",
       "level": 3,
-      "start": 882.19,
+      "start": 882.803,
       "duration": 12.597,
-      "source": "a0133f6e3646bbc69fc47ca5716b9ece5cadc3718f0ee0adabfe234524482756",
+      "source": "7b3f44233c51976a390ad802cf3f41f92622612e8a2eed191a0ee92470055ba0",
       "audio": "af1f80a91d38ae31e95cd2c3eced3609f0bbb3af59851f272c6be1c583e13376",
       "parent": "par-the-dimension-of-a-vector-space",
       "proves": null
@@ -359,10 +359,10 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 895.987,
-      "duration": 45.288,
-      "source": "ba6099ad2f4d2ee8f12ae3d02fccc1be9db5bdbc22b47d0b501b40942c6e6490",
-      "audio": "a66a75a09c5b9ad726dc7e8b09f247421bd9c6b15f272afb20410a7b6a7614d2",
+      "start": 896.599,
+      "duration": 41.961,
+      "source": "ca563ccddd27a528686079bbd40867902ef87ce87f32c9d9dfd16337487d5f3a",
+      "audio": "761c030a8b6440ea75ebdfec2759445b63189b2da1e7ffabf6537260e0302ce2",
       "parent": "par-the-dimension-of-a-vector-space",
       "proves": "theorem-3-1-13"
     },
@@ -371,7 +371,7 @@
       "title": "Together, Theorems 3.1.7 and 3.1.13 reveal two…",
       "kind": "prose",
       "level": 3,
-      "start": 942.474,
+      "start": 939.76,
       "duration": 19.821,
       "source": "057eb841b23cb3e9b958a9d92b5d6dfe44e65230e9b4ef8c07a1486745c2f199",
       "audio": "9f8f75b43982ba772a17632d0223c0ede35db6c8984ace246bc1874880559176",
@@ -383,7 +383,7 @@
       "title": "Theorem 3.1.14",
       "kind": "theorem",
       "level": 3,
-      "start": 963.495,
+      "start": 960.781,
       "duration": 16.243,
       "source": "de1eee8afffa5dd05c2831509e86b2378b5a482139710074fe8631b202b2273e",
       "audio": "2b0f94193fbddcce250c19de62c808fef35a3453a75ccf08026ae52cbf6a0292",
@@ -395,10 +395,10 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 980.939,
-      "duration": 87.32,
-      "source": "2b5b816c44380554fe24851518826e447ee3389475b4491941bc34256cea3ddb",
-      "audio": "6a0f6fb2a22a12e05030a2696941d58f3ad7f25c2e2babc144ae1888e010ac4e",
+      "start": 978.224,
+      "duration": 88.667,
+      "source": "9df4cc015fbdd1c930fbde6c9be0488e10018196c8eed2df8e9abab32b5bed11",
+      "audio": "9fedf366160b6263b079d11b9c7faf73f4210fed2ab9fab85a16f83415c858f6",
       "parent": "par-the-dimension-of-a-vector-space",
       "proves": "theorem-3-1-14"
     }
@@ -432,73 +432,73 @@
       "id": "theorem-3-1-4",
       "title": "Theorem 3.1.4",
       "start": 86.339,
-      "end": 163.286
+      "end": 166.719
     },
     {
       "id": "theorem-3-1-5",
       "title": "Theorem 3.1.5",
-      "start": 163.286,
-      "end": 223.178
+      "start": 166.719,
+      "end": 226.611
     },
     {
       "id": "definition-3-1-6",
       "title": "Definition 3.1.6",
-      "start": 223.178,
-      "end": 257.966
+      "start": 226.611,
+      "end": 257.136
     },
     {
       "id": "theorem-3-1-7",
       "title": "Theorem 3.1.7",
-      "start": 257.966,
-      "end": 351.269
+      "start": 257.136,
+      "end": 351.38
     },
     {
       "id": "theorem-3-1-8",
       "title": "Theorem 3.1.8 (Steinitz replacement theorem)",
-      "start": 351.269,
-      "end": 580.509
+      "start": 351.38,
+      "end": 580.62
     },
     {
       "id": "corollary-3-1-9",
       "title": "Corollary 3.1.9",
-      "start": 580.509,
-      "end": 652.535
+      "start": 580.62,
+      "end": 655.806
     },
     {
       "id": "par-the-dimension-of-a-vector-space",
       "title": "The dimension of a vector space",
-      "start": 652.535,
-      "end": 671.48
+      "start": 655.806,
+      "end": 674.751
     },
     {
       "id": "definition-3-1-10",
       "title": "Definition 3.1.10",
-      "start": 671.48,
-      "end": 716.277
+      "start": 674.751,
+      "end": 720.322
     },
     {
       "id": "theorem-3-1-11",
       "title": "Theorem 3.1.11",
-      "start": 716.277,
-      "end": 815.57
+      "start": 720.322,
+      "end": 816.182
     },
     {
       "id": "corollary-3-1-12",
       "title": "Corollary 3.1.12",
-      "start": 815.57,
-      "end": 882.19
+      "start": 816.182,
+      "end": 882.803
     },
     {
       "id": "theorem-3-1-13",
       "title": "Theorem 3.1.13",
-      "start": 882.19,
-      "end": 963.495
+      "start": 882.803,
+      "end": 960.781
     },
     {
       "id": "theorem-3-1-14",
       "title": "Theorem 3.1.14",
-      "start": 963.495,
-      "end": 1068.259
+      "start": 960.781,
+      "end": 1066.891
     }
   ],
   "transcript_url": "https://yeonsolkim.com/audio/linear-algebra/bases-and-dimension.vtt"
