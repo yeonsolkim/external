@@ -380,6 +380,18 @@ class Publishing(unittest.TestCase):
         xml = feed.build([], dict(CFG, cover="https://cdn.test/cover.png"))
         self.assertIn('<itunes:image href="https://cdn.test/cover.png"/>', xml)
 
+    def test_feed_titles_carry_no_number(self):
+        self.assertEqual(feed.episode_title("1.2 Duality and Local Properties of Sets"),
+                         "Duality and Local Properties of Sets")
+        self.assertEqual(feed.episode_title("1. Groups"), "Groups")
+        self.assertEqual(feed.episode_title("1.1.1 Traders"), "Traders")
+        for kept in ("Lattices", "3-Manifolds", "1.2", "Theorem 1.2"):
+            self.assertEqual(feed.episode_title(kept), kept)
+        manifest = {"url": "/a/", "title": "3.2 The Dimension Function", "stable": "https://audio.test/a.mp3"}
+        xml = feed.build([manifest], CFG)
+        self.assertIn("<title>The Dimension Function</title>", xml)
+        self.assertIn("<description>The Dimension Function Read the page at", xml)
+
     def test_feed_category(self):
         self.assertIn('<itunes:category text="Science"/>', feed.build([], CFG))
         # a subcategory is nested in its category, as Apple asks

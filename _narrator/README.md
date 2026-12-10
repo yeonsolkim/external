@@ -298,10 +298,22 @@ or more after a point goes in words — "Theorem 2.1.18" → "Theorem two point 
 eighteen" — because the model read such a number digit by digit ("one eight") some of the time. The audio key is the script as written,
 so a change to this spelling never re-synthesises existing recordings.
 
-**Chapters** are every section except transitional `prose`, which folds into the chapter
-before it (the manifest still lists prose sections with their own offsets). The voice
-stage refuses to build a page whose scripts are missing or out of date with the skeleton —
-run `script` first.
+**Chapters** are a page's top-level units (`chapters_for`): its headings where it has them,
+each running to the next, and otherwise its statements, with transitional `prose` and proofs
+folded into the one before them. The manifest still lists every section with its own offsets,
+which is what the in-page player navigates by. Podcast apps list the chapters, and Apple
+Podcasts heads the transcript with their titles. Apple asks for chapters of two minutes or more,
+a few an hour, and it forms the transcript's paragraphs itself (a VTT marks none). Each header
+goes before the first of those paragraphs that starts at or after the chapter's start. A chapter
+for every statement (17 in *1.2*, most under a minute) therefore put headers inside statements:
+"This completes the proof. Proposition 1.2.3. Let X …" was one paragraph, and the header came
+after it. A page's few headings make chapters of a few minutes, and few headers to slip,
+though one still can. Changing what makes a chapter means bumping `PAGE_VERSION`: the mp3
+carries the chapters (ID3), so every page is assembled again, from the cached sections, with
+nothing synthesised.
+
+The voice stage refuses to build a page whose scripts are missing or out of date with the
+skeleton — run `script` first.
 
 ## Stage 4 — publish
 
@@ -351,7 +363,8 @@ itself (`scripts/move_post_urls.py`). The podcast episode's guid never moves:
 `_narration/podcast-guids.json` maps a page's new URL to the guid it was first published
 with, and the feed then marks it `isPermaLink="false"`; Publish writes that entry too.
 
-A post's `page_key` is its ordered section keys + `AUDIO_VERSION`. `publish` costs nothing
+A post's `page_key` is its ordered section keys + `PAGE_VERSION` (what assembling makes of them:
+mastering and chapters). `publish` costs nothing
 when `o/<page key>.json` already exists — one HEAD settles it, and nothing else is probed
 (a no-op whole-site run is ~5 s; it used to probe every section of every post, ~300
 requests, which is why the CI step took minutes); with
@@ -366,7 +379,12 @@ forbids the LLM); posts under 40 words are skipped.
 AND into the source tree, which Jekyll copies on every build and which is committed. So a
 local `jekyll serve` rebuild never loses them, and Pages serves them even when the
 narration step does not run. `--no-source` skips the source-tree copy. (RSS + iTunes + Podcasting 2.0 chapters and transcripts; episode = page,
-guid = the page URL it was first published at, enclosure = stable alias, newest first).
+guid = the page URL it was first published at, enclosure = stable alias, newest first,
+same-day pages by URL). An episode is titled by its page without the number
+(`feed.episode_title`: "1.2 Duality and Local Properties of Sets" → "Duality and Local
+Properties of Sets"), in the feed, the chapters file and the mp3's tags: the feed mixes books,
+so a book's numbering means nothing there, and Apple asks for titles without episode numbers.
+The site keeps the numbers.
 
 **Structure comes from the page.** `_plugins/document_structure.rb` builds a LaTeX-shaped
 tree at build time (`_docs/STRUCTURE.md`); the skeleton reads it instead of matching bold
@@ -504,7 +522,7 @@ Push its result with `[skip narration]` in the message so CI does not redo it.
   gapless-aware players land chapters exactly; others are a frame late, which is inaudible.
 - A chapter starts at its section's first spoken sample (stage 3), so a podcast app that jumps
   to a chapter, like the page's very first section, has no lead-in before the first word; only
-  the web player starts early. Giving the audio one means assembling every page again — without
-  synthesis, but `page_key` changes only with `AUDIO_VERSION`, which is in every section key too.
+  the web player starts early. Giving the audio one means assembling every page again, which
+  `PAGE_VERSION` does without synthesis.
 - The stable alias carries `Cache-Control: max-age=300`; a re-narrated page reaches podcast
   apps on their next refresh, the web player immediately (it uses the immutable URL).

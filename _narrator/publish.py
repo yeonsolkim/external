@@ -8,7 +8,7 @@ Bucket layout (all under S3_PREFIX):
     cache/<section key>.flac, .json         mirror of the section cache, so a fresh checkout
                                             (CI, a new machine) re-assembles pages for free
 
-A page's identity is `page_key` = the ordered section keys + AUDIO_VERSION. Publishing a
+A page's identity is `page_key` = the ordered section keys + PAGE_VERSION. Publishing a
 post therefore costs nothing when the bucket already holds `o/<page key>.json`: the
 manifest is fetched and the site files are written. Otherwise sections are pulled from
 the mirror where they exist, synthesised where they do not (guarded by --max-new-minutes),
@@ -124,7 +124,7 @@ class Publisher:
         # The in-page player gives every located section an id, so the fragment resolves there.
         chapters = [{"startTime": c["start"], "title": c["title"], "url": page + "#" + c["id"]}
                     for c in manifest["chapters"]]
-        return {"version": "1.2.0", "title": skel.title, "chapters": chapters}
+        return {"version": "1.2.0", "title": feedmod.episode_title(skel.title), "chapters": chapters}
 
     # -- mirror -----------------------------------------------------------------
     def fetch_section(self, key: str) -> bool:

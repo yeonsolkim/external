@@ -24,6 +24,16 @@ def _plain(text: str) -> str:
     return re.sub(r"\$([^$]+)\$", r"\1", text)
 
 
+_NUMBER = re.compile(r"^\s*\d+(?:\.\d+)*\.?\s+(?=\S)")
+
+
+def episode_title(title: str) -> str:
+    """A page's title as podcasts show it, without its number: "1.2 Duality and Local
+    Properties of Sets" -> "Duality and Local Properties of Sets". The number places a page
+    in its book, and the feed mixes books; Apple also asks for titles without episode numbers."""
+    return _NUMBER.sub("", title, count=1) or title
+
+
 def _duration(seconds: float) -> str:
     total = int(round(seconds))
     return "%d:%02d:%02d" % (total // 3600, total % 3600 // 60, total % 60)
@@ -40,7 +50,8 @@ def _category(category: str, subcategory: str) -> str:
 def build(manifests: list, cfg: dict) -> str:
     """`manifests` are site manifests (see publish.site_manifest); newest first in the feed."""
     site = cfg["site_url"]
-    items = sorted(manifests, key=lambda m: m.get("published_at") or "", reverse=True)
+    # Pages published the same day are ordered by URL, so every machine lists them alike.
+    items = sorted(manifests, key=lambda m: (m.get("published_at") or "", m["url"]), reverse=True)
     out = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"'
@@ -74,11 +85,11 @@ def build(manifests: list, cfg: dict) -> str:
         guid = m.get("guid") or page
         out += [
             "<item>",
-            "<title>%s</title>" % escape(m["title"]),
+            "<title>%s</title>" % escape(episode_title(m["title"])),
             "<link>%s</link>" % escape(page),
             '<guid isPermaLink="%s">%s</guid>' % ("true" if guid == page else "false", escape(guid)),
             "<pubDate>%s</pubDate>" % _rfc822(m.get("published_at") or ""),
-            "<description>%s</description>" % escape(_plain(m.get("description") or m["title"]) + " Read the page at " + page),
+            "<description>%s</description>" % escape(_plain(m.get("description") or episode_title(m["title"])) + " Read the page at " + page),
             '<enclosure url=%s length="%d" type="audio/mpeg"/>' % (quoteattr(m["stable"]), int(m.get("bytes") or 0)),
             "<itunes:duration>%s</itunes:duration>" % _duration(m.get("duration") or 0),
             "<itunes:episodeType>full</itunes:episodeType>",
