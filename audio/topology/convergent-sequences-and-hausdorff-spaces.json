@@ -5,15 +5,15 @@
   "guid": "https://yeonsolkim.com/topology/convergent-sequences-and-hausdorff-spaces/",
   "description": "The notion of neighborhoods, without any further structures, allows us to describe the asymptotic behavior of sequences of points.",
   "published_at": "2026-12-01T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/69b5c335f5ef5231f2932738e9e9c9aca3e6c6ec98feb6aa710c61958e6b89a8.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/10023298d955e796ac9643efc180a691b4356fffaf849049351ce8582131e98b.mp3",
   "stable": "https://audio.yeonsolkim.com/topology/convergent-sequences-and-hausdorff-spaces.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/topology/convergent-sequences-and-hausdorff-spaces.chapters.json",
   "duration": 739.954,
-  "bytes": 11841383,
+  "bytes": 11840687,
   "voice": "cedar",
-  "page_key": "69b5c335f5ef5231f2932738e9e9c9aca3e6c6ec98feb6aa710c61958e6b89a8",
-  "skeleton_hash": "7fe5cdf762dc07438a7585559421f42606b44996f5ab944791737f9923f49cb3",
-  "generated": "2026-12-06",
+  "page_key": "10023298d955e796ac9643efc180a691b4356fffaf849049351ce8582131e98b",
+  "skeleton_hash": "2c9e676767884d5a26f1021badacbe92c5df4e33d450ff773e94d09d344fa4df",
+  "generated": "2026-12-10",
   "podcast": true,
   "sections": [
     {
@@ -36,7 +36,7 @@
       "level": 3,
       "start": 11.489,
       "duration": 26.513,
-      "source": "fe7e23805f39d1ab2d1b37284c162fd474dad83a667f6fdd1c351529d530ac87",
+      "source": "311a682e204427ec478e7a0522bb185d39994744b923563d632e7be4147b2490",
       "audio": "8156517531cd6a8bf37712e0ceea97d5f0e5f1276e29b52e5e81456e6ce1c107",
       "parent": "par-convergent-sequences",
       "proves": null
@@ -60,7 +60,7 @@
       "level": 3,
       "start": 85.783,
       "duration": 12.522,
-      "source": "9205a726c7f0c6b50de92925974a0a41db30f41b2c62da0eead38db169886a0e",
+      "source": "ea4dc6f7286c55a8763f39148242ff7e5537c37f80bc5ce4f32c13c024c6816c",
       "audio": "f73d455b280f22ee885971c2d27cf9a4d542a76265708659a033da554336ccb2",
       "parent": "par-convergent-sequences",
       "proves": null
@@ -72,7 +72,7 @@
       "level": 3,
       "start": 99.504,
       "duration": 27.759,
-      "source": "e10a23192851d1a49d02bfbda1f5e4c1c8d5447a223628a73352b5c32a57daa2",
+      "source": "a3be0db6febec3081c25efa68a0756ad4bc32ec3c6f8f847e018542797106c90",
       "audio": "3218f01bbdc8d026dca6e61182a379e48a3cdf41b22221c4b4577df858293942",
       "parent": "par-convergent-sequences",
       "proves": "proposition-1-3-2"
@@ -84,7 +84,7 @@
       "level": 3,
       "start": 128.464,
       "duration": 31.831,
-      "source": "7230e9b6d59684a19bc8e96e9a1a8f405a2758e5388c7b25873de9a7a84f16d5",
+      "source": "a649e26d9346d21cc9e8022a1ebd53ccea553515d33cb334ba819a393df4507c",
       "audio": "04a4158e29a908ecf9bf81546787074a689ebd945e5bbe06cfe63c9564db7203",
       "parent": "par-convergent-sequences",
       "proves": null
@@ -96,7 +96,7 @@
       "level": 3,
       "start": 161.495,
       "duration": 52.628,
-      "source": "2d86db0eb60ac2950eefb95fc298995cddc1b5da5cf78588ac08b958cc8205ba",
+      "source": "dfcc21abc4ddde4657c9559190126f0d49c74d9cb3169b99d6066ed47277c68d",
       "audio": "86aaad1c499ac64d023b91d5e553edd5677c7564e9db9b475cc5fdf5176517c3",
       "parent": "par-convergent-sequences",
       "proves": "proposition-1-3-3"
@@ -108,7 +108,7 @@
       "level": 3,
       "start": 215.323,
       "duration": 15.447,
-      "source": "f96079e22cfd2b3c8e895f56a108ddd36bf2c849c8203a5608eff09860051872",
+      "source": "0037cf104aaa66bbd8a35c9e81f9f6115dcc611094e427bcbb32fb8c56b575e8",
       "audio": "c22ce6e2ee73350f9d1244369c75eb61da558a4140724f207df5f697f975882f",
       "parent": "par-convergent-sequences",
       "proves": null
@@ -120,19 +120,19 @@
       "level": 3,
       "start": 231.97,
       "duration": 56.343,
-      "source": "c3de9af76494e16075b3f7f89edd120348818695c988ee957f78a115caa36d04",
+      "source": "5323e58798e42cd8d95246143f6dec2d67b39f7e1cdc7b355f548dba3c09126e",
       "audio": "386cb144f4ec3daa80e649e278507f5933c07ed253586d720d9607837766fa1f",
       "parent": "par-convergent-sequences",
       "proves": "proposition-1-3-4"
     },
     {
       "id": "par-codex-inline-math-92-spaces-and-hausdorff-spaces",
-      "title": "\\(T_1\\) spaces and Hausdorff spaces",
+      "title": "\\(T_{1}\\) spaces and Hausdorff spaces",
       "kind": "paragraph",
       "level": 2,
       "start": 289.513,
       "duration": 42.223,
-      "source": "6a5fd9ffdce9b7f380f28caa691ffa40b2ade2976b22a5b535b6e5b0d5067a48",
+      "source": "4decf45d9ac820e53b74022cf35814a629e348ba7eeab5e6173e3c7055f162ba",
       "audio": "dedfec3cd748f2505b0f03bfdd0ce4ea89d5caee8791eccc4c5a09f8da63b30f",
       "parent": null,
       "proves": null,
@@ -145,7 +145,7 @@
       "level": 3,
       "start": 332.936,
       "duration": 14.636,
-      "source": "fba321c80f678535279a45d803fa0b78fd611f462b9fd2456926ce532fdcc951",
+      "source": "f3aa5305b212ed83991798cef217559772c74aa86c7af44320afda1a1aa46b66",
       "audio": "2103f6bbd5594b6ed4b41b1c71e7a5df99a10847560aca068d06db959cddf1d9",
       "parent": "par-codex-inline-math-92-spaces-and-hausdorff-spaces",
       "proves": null
@@ -157,7 +157,7 @@
       "level": 3,
       "start": 348.772,
       "duration": 16.628,
-      "source": "bdabd5157e6aae60031976bc12643a94784387c942ab6f0335cea5a83bd34a40",
+      "source": "fdef2e7c582e9a6d87463018c3b756b47008152c54f16f0c0edb3260e4d84ac4",
       "audio": "b59c6b4d66c7c09b3f149b8f4d0b6b2fe50310e57243ba28c14b6564a33025b9",
       "parent": "par-codex-inline-math-92-spaces-and-hausdorff-spaces",
       "proves": null
@@ -169,7 +169,7 @@
       "level": 3,
       "start": 366.6,
       "duration": 8.973,
-      "source": "b033f78d5f4a11395c38f4fc488ef4f608fa5eabbf25de2c3c0c10dd0189f49c",
+      "source": "af2a8fe4ab12cb06eb6926228fb24cafb6798579ad0bdea9ed3c5da51b96f772",
       "audio": "4d295c7491fa6cde79cde6b40f5b22783c256f027139fcf9ac55c75c52c3db51",
       "parent": "par-codex-inline-math-92-spaces-and-hausdorff-spaces",
       "proves": null
@@ -181,7 +181,7 @@
       "level": 3,
       "start": 376.773,
       "duration": 69.592,
-      "source": "8f273bd9d4bf4519aa81f99bb5d2d6e31ece6fbfdf04f3962b816533a68605d6",
+      "source": "2728af67506030a6fcdd206eed0f46d25b764b09df5c555716c65a439e0e84f5",
       "audio": "7ed9f755c0958d1022d139af8fc978285e26daa9a7a8224bcf7596d7fb9c264f",
       "parent": "par-codex-inline-math-92-spaces-and-hausdorff-spaces",
       "proves": "proposition-1-3-6"
@@ -193,7 +193,7 @@
       "level": 3,
       "start": 447.565,
       "duration": 12.522,
-      "source": "11aad521e05e3dd4fb409949139cc685f996c9bebebc46199dc09223f70704e2",
+      "source": "c10c9172eb805e6306fbe1a65e12144c5d4532151386e8fda7415058e488acb2",
       "audio": "64321a5069f616de83aa78b0a6596b388484f0d9b823564f6aa8e4a933993908",
       "parent": "par-codex-inline-math-92-spaces-and-hausdorff-spaces",
       "proves": null
@@ -205,7 +205,7 @@
       "level": 3,
       "start": 461.288,
       "duration": 57.842,
-      "source": "bd79d3654d9f7866fffb83da7cb6af36fbeae65df0bc1e287a253dd10c6f7b3f",
+      "source": "fdaeb846582b1e3f844af19407b0f0328740c50ee6b5ac42d041cfd8dd51d56c",
       "audio": "fbef1cfa8406fe9aa7c6800cdcf877ac468305082454c046f0e7eb899335d172",
       "parent": "par-codex-inline-math-92-spaces-and-hausdorff-spaces",
       "proves": "proposition-1-3-7"
@@ -217,7 +217,7 @@
       "level": 3,
       "start": 520.33,
       "duration": 22.78,
-      "source": "55f50617a5a44ebf56a92562ffb4b7739fac21822a3420864c0431474520c25d",
+      "source": "a0fb80aa0d0507d683ac17c679b6eb391808794e1acd93c2ab3878c83dc26f31",
       "audio": "71df3c0e28396525dcc07a8f3815000012008ebbd642db778acea32cdcd561ea",
       "parent": "par-codex-inline-math-92-spaces-and-hausdorff-spaces",
       "proves": null
@@ -229,7 +229,7 @@
       "level": 3,
       "start": 544.31,
       "duration": 24.69,
-      "source": "fe39ad1fa6417cb0b2349bc8346284d16697e9c9b22cdc3273d7a99f4c3bccb3",
+      "source": "3b4454f4f446e1be4beef44e8e2270acc15865e69d6711d0b60f41d26ce13853",
       "audio": "292ece8cb3f5d39187f2892270727a550941c88c288d911bbd4d27175b001e91",
       "parent": "par-codex-inline-math-92-spaces-and-hausdorff-spaces",
       "proves": null
@@ -241,7 +241,7 @@
       "level": 3,
       "start": 570.2,
       "duration": 6.067,
-      "source": "805e770472340cda1445efbad3e18d1a5a27678d13c6c19a075137b2f21c13d2",
+      "source": "88402924e86ec039bb0e3a9644761264687f4ddd2413af1113672a4fa42e7b19",
       "audio": "acafc431b7cb38ee8efc199041629868c9af7f4fa12d425538239c71a7b3eb86",
       "parent": "par-codex-inline-math-92-spaces-and-hausdorff-spaces",
       "proves": null
@@ -253,7 +253,7 @@
       "level": 3,
       "start": 577.467,
       "duration": 22.057,
-      "source": "b3cfa0190d48eccd3589adaa27bd19edc60d47e5eb8aeef015f49924a2d25fc4",
+      "source": "042f5caad051b1f6e0841c0b7004ab57eb05a96b28326e7dba05c582195a8e75",
       "audio": "b7dbfbf47fe6c57a2580b75b9a47183dc62f7d24c261f311f4f4f6b375f63c4e",
       "parent": "par-codex-inline-math-92-spaces-and-hausdorff-spaces",
       "proves": "proposition-1-3-9"
@@ -265,7 +265,7 @@
       "level": 3,
       "start": 600.724,
       "duration": 30.069,
-      "source": "6a40023f406b46a54133311c7810121dd6e1d4bc23ba0bb8724ee27b18dc02b4",
+      "source": "5d02d548efa7593eac38992ca4a9355febe2e961ea9fb84ecabf08a37d3e7af6",
       "audio": "b9c87a290c3c9318abedebfed47644c82807f3e8b92ad54804ad77ca9f98adff",
       "parent": "par-codex-inline-math-92-spaces-and-hausdorff-spaces",
       "proves": null
@@ -289,7 +289,7 @@
       "level": 3,
       "start": 641.167,
       "duration": 46.343,
-      "source": "60f01a15a341db80588cf28584011ef4e053ccd48b9332d64d5b6b8a26b34b30",
+      "source": "6fd6bef7941ee888442365f6df3389506d27ee3f319bbb85eee03ccb9dad0df4",
       "audio": "a017498daadb7102db753e663b4b2f40ee9ef3f07c8fed2dded0c798eb46005d",
       "parent": "par-codex-inline-math-92-spaces-and-hausdorff-spaces",
       "proves": "theorem-1-3-10"
@@ -325,7 +325,7 @@
       "level": 3,
       "start": 711.41,
       "duration": 28.544,
-      "source": "b18fc60911fd4ea3ba0a6599ef8e27e523aff75ecd6756fa16faeadeb914be51",
+      "source": "d603f2d9d36b49a37f917cf523a7e921943f6238280d10350da1a6bd23b4b40b",
       "audio": "820c190a7ced08c232a5f9f064c6e58f86aedeff9c8d7f1c1eec94af7bf4b0a5",
       "parent": "par-codex-inline-math-92-spaces-and-hausdorff-spaces",
       "proves": "proposition-1-3-11"
@@ -336,78 +336,12 @@
       "id": "par-convergent-sequences",
       "title": "Convergent sequences",
       "start": 0.0,
-      "end": 11.489
-    },
-    {
-      "id": "definition-1-3-1",
-      "title": "Definition 1.3.1",
-      "start": 11.489,
-      "end": 85.783
-    },
-    {
-      "id": "proposition-1-3-2",
-      "title": "Proposition 1.3.2",
-      "start": 85.783,
-      "end": 128.464
-    },
-    {
-      "id": "proposition-1-3-3",
-      "title": "Proposition 1.3.3",
-      "start": 128.464,
-      "end": 215.323
-    },
-    {
-      "id": "proposition-1-3-4",
-      "title": "Proposition 1.3.4",
-      "start": 215.323,
       "end": 289.513
     },
     {
       "id": "par-codex-inline-math-92-spaces-and-hausdorff-spaces",
-      "title": "\\(T_1\\) spaces and Hausdorff spaces",
+      "title": "\\(T_{1}\\) spaces and Hausdorff spaces",
       "start": 289.513,
-      "end": 332.936
-    },
-    {
-      "id": "definition-1-3-5",
-      "title": "Definition 1.3.5",
-      "start": 332.936,
-      "end": 366.6
-    },
-    {
-      "id": "proposition-1-3-6",
-      "title": "Proposition 1.3.6",
-      "start": 366.6,
-      "end": 447.565
-    },
-    {
-      "id": "proposition-1-3-7",
-      "title": "Proposition 1.3.7",
-      "start": 447.565,
-      "end": 544.31
-    },
-    {
-      "id": "definition-1-3-8",
-      "title": "Definition 1.3.8",
-      "start": 544.31,
-      "end": 570.2
-    },
-    {
-      "id": "proposition-1-3-9",
-      "title": "Proposition 1.3.9",
-      "start": 570.2,
-      "end": 631.993
-    },
-    {
-      "id": "theorem-1-3-10",
-      "title": "Theorem 1.3.10",
-      "start": 631.993,
-      "end": 701.737
-    },
-    {
-      "id": "proposition-1-3-11",
-      "title": "Proposition 1.3.11",
-      "start": 701.737,
       "end": 739.954
     }
   ],

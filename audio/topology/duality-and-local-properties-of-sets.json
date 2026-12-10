@@ -5,13 +5,13 @@
   "guid": "https://yeonsolkim.com/topology/duality-and-local-properties-of-sets/",
   "description": "The axioms of a topology single out a particular collection of subsets of a set X, namely the open sets.",
   "published_at": "2026-11-24T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/35ddf7449251644b8c21d44e827842c86994e258ca634b2bc4778a7388202243.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/2f544c578edf7bc26e48eecebf7d8d5cf25d40d6289769075255edb005635572.mp3",
   "stable": "https://audio.yeonsolkim.com/topology/duality-and-local-properties-of-sets.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/topology/duality-and-local-properties-of-sets.chapters.json",
   "duration": 936.141,
-  "bytes": 14980544,
+  "bytes": 14979705,
   "voice": "cedar",
-  "page_key": "35ddf7449251644b8c21d44e827842c86994e258ca634b2bc4778a7388202243",
+  "page_key": "2f544c578edf7bc26e48eecebf7d8d5cf25d40d6289769075255edb005635572",
   "skeleton_hash": "a36778d5e154e1ec9a81c64f6dcbed5535aef02bbabd89ec9fff758efd79b4fd",
   "generated": "2026-12-10",
   "podcast": true,
@@ -362,102 +362,24 @@
       "id": "par-closed-sets-and-the-duality-principle",
       "title": "Closed sets and the duality principle",
       "start": 0.0,
-      "end": 35.159
-    },
-    {
-      "id": "definition-1-2-1",
-      "title": "Definition 1.2.1",
-      "start": 35.159,
-      "end": 46.853
-    },
-    {
-      "id": "proposition-1-2-2",
-      "title": "Proposition 1.2.2",
-      "start": 46.853,
-      "end": 103.814
-    },
-    {
-      "id": "proposition-1-2-3",
-      "title": "Proposition 1.2.3",
-      "start": 103.814,
-      "end": 178.551
-    },
-    {
-      "id": "theorem-1-2-4",
-      "title": "Theorem 1.2.4 (Duality principle)",
-      "start": 178.551,
-      "end": 318.73
-    },
-    {
-      "id": "corollary-1-2-5",
-      "title": "Corollary 1.2.5",
-      "start": 318.73,
       "end": 360.151
     },
     {
       "id": "par-local-equivalence-of-sets",
       "title": "Local equivalence of sets",
       "start": 360.151,
-      "end": 391.586
-    },
-    {
-      "id": "definition-1-2-6",
-      "title": "Definition 1.2.6",
-      "start": 391.586,
-      "end": 443.272
-    },
-    {
-      "id": "theorem-1-2-7",
-      "title": "Theorem 1.2.7",
-      "start": 443.272,
       "end": 550.253
     },
     {
       "id": "par-interior-and-closure",
       "title": "Interior and closure",
       "start": 550.253,
-      "end": 574.38
-    },
-    {
-      "id": "definition-1-2-8",
-      "title": "Definition 1.2.8",
-      "start": 574.38,
-      "end": 614.432
-    },
-    {
-      "id": "proposition-1-2-9",
-      "title": "Proposition 1.2.9",
-      "start": 614.432,
-      "end": 667.863
-    },
-    {
-      "id": "theorem-1-2-10",
-      "title": "Theorem 1.2.10",
-      "start": 667.863,
-      "end": 792.06
-    },
-    {
-      "id": "example-1-2-11",
-      "title": "Example 1.2.11",
-      "start": 792.06,
       "end": 828.524
     },
     {
       "id": "par-limit-points-and-isolated-points",
       "title": "Limit points and isolated points",
       "start": 828.524,
-      "end": 860.642
-    },
-    {
-      "id": "definition-1-2-12",
-      "title": "Definition 1.2.12",
-      "start": 860.642,
-      "end": 886.134
-    },
-    {
-      "id": "proposition-1-2-13",
-      "title": "Proposition 1.2.13",
-      "start": 886.134,
       "end": 936.141
     }
   ],

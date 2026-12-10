@@ -5,15 +5,15 @@
   "guid": "https://yeonsolkim.com/2026/09/03/4.-Connected-Sets.html",
   "description": "Separated sets and connected sets in a metric space, a characterization by relatively open sets, and the connected subsets of the real line.",
   "published_at": "2026-09-03T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/4bf5eef629d2acfdad0ce1d2ba02857a6ad4b48114e1346d16759b89c32e8694.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/615d8f2f982204b95b64fddf53a6060519f448388dc8d6cb418d79c3acf963f9.mp3",
   "stable": "https://audio.yeonsolkim.com/mathematical-analysis/connected-sets.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/mathematical-analysis/connected-sets.chapters.json",
   "duration": 366.236,
-  "bytes": 5861073,
+  "bytes": 5861069,
   "voice": "cedar",
-  "page_key": "4bf5eef629d2acfdad0ce1d2ba02857a6ad4b48114e1346d16759b89c32e8694",
-  "skeleton_hash": "b8cd8eb39df398d5c173d13c68f913e9eeca752a01dd284eb0e40b9ad08aecad",
-  "generated": "2026-12-06",
+  "page_key": "615d8f2f982204b95b64fddf53a6060519f448388dc8d6cb418d79c3acf963f9",
+  "skeleton_hash": "07ef827ab8eb14179ff84727508bc4303016e463ae37f41701de5b0ca287d8a4",
+  "generated": "2026-12-10",
   "podcast": true,
   "sections": [
     {
@@ -23,7 +23,7 @@
       "level": 2,
       "start": 0.0,
       "duration": 32.464,
-      "source": "aa419bb287d1b355dbb6c16c18b256b833320b95df4b50081c997d8c0d78dcb3",
+      "source": "a73ed0d1fcbcf6d7d902f440bef74858f90361cc9becb998718d205f192af8af",
       "audio": "4d5f802c2d4993db1737d069282fc32124a10fd8f04834f0939aadce229e1581",
       "parent": null,
       "proves": null
@@ -35,7 +35,7 @@
       "level": 2,
       "start": 33.664,
       "duration": 18.246,
-      "source": "625ae618c61dd2c83e2dfc47b60cf1996daf38b03c3d19937ff9343e0021f927",
+      "source": "d1c34fdc324b3f10b0c5a6bb96df21b5b7a5e20bdde6a7afb2131f5da269f92a",
       "audio": "1d47d263b6d3542fa0b1066793296b1167409f5b77362e9f5f3dd2a1c0120a42",
       "parent": null,
       "proves": null
@@ -59,7 +59,7 @@
       "level": 2,
       "start": 60.459,
       "duration": 15.376,
-      "source": "a2b1eccea9a08862d4ab5bd82306b363e7147d21140ef00c08e20a6eb399f467",
+      "source": "2bca366dfce889df1922d49f83ba23de8067fa64674c72daf662ae412cbd1533",
       "audio": "f91d5cb02656ac60292b2cb53b635e0a5b9a46a02d952f37e273f0a9194d63b3",
       "parent": null,
       "proves": null
@@ -71,7 +71,7 @@
       "level": 2,
       "start": 77.035,
       "duration": 13.799,
-      "source": "670cbb03b7ecef8c7c424caaa2106ff95e2ec9c2696c1809d83e55058c84fbb3",
+      "source": "6761fbd8423f93e3741aa62b5014ddd9107dfb98ca25547e38224b23efe47db1",
       "audio": "4053e867fd262826bcb6e09f7af29a7fdce721ce0cf6d40d3a52a3fad677a5aa",
       "parent": null,
       "proves": null
@@ -83,7 +83,7 @@
       "level": 2,
       "start": 92.034,
       "duration": 116.819,
-      "source": "315b9a27765a7f12eed0112265ba0162a0b4403741d1969fee93274035b7c465",
+      "source": "748f2ae3a29b4cd075dcc68b78e05b3524bf09401d1eead0e351a1d138009d9f",
       "audio": "537113558345ec915e1c8e5538ef01a417f16cbedad8dd35724d4f07dff990d6",
       "parent": null,
       "proves": "theorem-2-4-3"
@@ -107,7 +107,7 @@
       "level": 2,
       "start": 221.32,
       "duration": 13.073,
-      "source": "2b04f4d80eff04c977e55af2eab9958f42f0510eb78c8f61973baea65b987131",
+      "source": "8768f1fcfdc0ca73ce4b19fbaf73a7adc1d8099c66806427bda88e00d239c91e",
       "audio": "bee961794f0328a24d2185bbf33682a7dc15488e661394960c9e697c91216c61",
       "parent": null,
       "proves": null
@@ -119,7 +119,7 @@
       "level": 2,
       "start": 235.592,
       "duration": 130.644,
-      "source": "5ecc215b1d50abbdc87e33f7689fc0a8dae2070d256968577488119f1d51d9fc",
+      "source": "5f26e7e519f48520bb55af6b6b29b04ed8873e4f01cc12e3f422d7d6cd0ccb45",
       "audio": "68575c31534468ebe362612f5a1df114a766dcfcc49ae7e7da8c23da68bb92b9",
       "parent": null,
       "proves": "theorem-2-4-4"

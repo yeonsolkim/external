@@ -5,15 +5,15 @@
   "guid": "https://yeonsolkim.com/2026/07/24/1.-Open-Sets-and-Closed-Sets.html",
   "description": "Metric spaces: open balls, interior, boundary, limit, and closure points, open and closed sets, interiors and closures, and openness relative to a subspace.",
   "published_at": "2026-07-24T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/95fc385f46a004ef42e38ba5914c1e5bc42922a122ddf870850e68d0a848dcf7.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/f640c301f2c9e4251e9cb7f2347c967668d72448a38a5b82493286a142d1244b.mp3",
   "stable": "https://audio.yeonsolkim.com/mathematical-analysis/open-sets-and-closed-sets.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/mathematical-analysis/open-sets-and-closed-sets.chapters.json",
   "duration": 1413.608,
-  "bytes": 22620150,
+  "bytes": 22620146,
   "voice": "cedar",
-  "page_key": "95fc385f46a004ef42e38ba5914c1e5bc42922a122ddf870850e68d0a848dcf7",
-  "skeleton_hash": "1542846b332795594660b4946aee4f228dc5771449edead5ae3f261090a855e0",
-  "generated": "2026-12-09",
+  "page_key": "f640c301f2c9e4251e9cb7f2347c967668d72448a38a5b82493286a142d1244b",
+  "skeleton_hash": "731f74c70e6e22c782d24f8cbc4b2b60cba8bec078219cc485546e08d91cf4b4",
+  "generated": "2026-12-10",
   "podcast": true,
   "sections": [
     {
@@ -23,7 +23,7 @@
       "level": 2,
       "start": 0.0,
       "duration": 53.925,
-      "source": "fe0692bdf410aac74268d9e11ec16a9920dc561ff147b26d2c6ff8169c2eeb8d",
+      "source": "ce513bd1c41980965fa03f89c3a56df0a7df1c70642e810cf8dcec5c3682d9e5",
       "audio": "3dd88298ad22a2012ec4f289b6cbb6ed88026fe090f9e05c50b84a337da9e9b0",
       "parent": null,
       "proves": null
@@ -35,7 +35,7 @@
       "level": 2,
       "start": 55.125,
       "duration": 36.306,
-      "source": "993831ece913258030ce64f54f3c1537cd1c26772100656b417a298d7c8c9520",
+      "source": "d11405e42e14750a39fd8f405609deace0b0ee33ec9ed475fceb1750f626c95d",
       "audio": "0e3d4c057d8584b772d413c66755a55bfeab17290d8f429485d82a1022580467",
       "parent": null,
       "proves": null
@@ -47,7 +47,7 @@
       "level": 2,
       "start": 92.631,
       "duration": 58.213,
-      "source": "0a643e6fee044a39aae33f472112924cb807db3ce9233b8358856a118eb3cdda",
+      "source": "75fb559cadf015c30fd1f5bd92c7805af201a4f5ff6b45969436cdf44a1a2d41",
       "audio": "54f706696a6c79e468e339579d4539d91bb1b51ba892899512985e6edfe6a4bf",
       "parent": null,
       "proves": null
@@ -71,7 +71,7 @@
       "level": 2,
       "start": 164.829,
       "duration": 47.93,
-      "source": "9028fec6b13c70c674fc21632b803cb3ea1e91b2c15eb53aa1042fe9b313d802",
+      "source": "509b582e8f9e10d22371c71a740632b65ce86c2362603d83f213b25e305f5a2e",
       "audio": "f018b5c222d006c87e592c2c84bb831795abde01d6d80308adb2677097860a8d",
       "parent": null,
       "proves": null
@@ -95,7 +95,7 @@
       "level": 2,
       "start": 229.542,
       "duration": 59.252,
-      "source": "9397cb90e0ad627d50158977e5cd66df069b21906a72b154526f3676f38757f3",
+      "source": "494df1d47d6640bb8295405801ab9d1b601435266498cbef4b14beea970d44b8",
       "audio": "800f9633f9187d8300d86697f67d12129bdaa462c032f3aa446103cdc80092af",
       "parent": null,
       "proves": null
@@ -107,7 +107,7 @@
       "level": 2,
       "start": 289.994,
       "duration": 21.248,
-      "source": "e53c972731e23aa68e7d68ed2477edbfd73a280f2e8ee47e0190b41bd135b546",
+      "source": "015736e7bc29f99f253864205057e402ee5413fa6b34d73f94db5a15f387ab11",
       "audio": "e32ea25bd6c5d7c0f5cd6d3990f243baa830474685d411c9c71220d1d3639e86",
       "parent": null,
       "proves": null
@@ -119,7 +119,7 @@
       "level": 2,
       "start": 312.442,
       "duration": 124.118,
-      "source": "a1d78d5edd63775ecaafbf6a3c3dc53e841fdd3600bb1a1147e06de036365cf9",
+      "source": "ded4dbbd2e3940bd01ace2db708b506d7794cc7b74d7ae799c99b275ec2212af",
       "audio": "e9aac89644245cd729a75838e56feb0915d7faaf265c9886d422d996d33645f5",
       "parent": null,
       "proves": "theorem-2-1-5"
@@ -143,7 +143,7 @@
       "level": 2,
       "start": 449.229,
       "duration": 51.852,
-      "source": "132fc7992be62544a55ece3f1f6ae2adb230db955a952c35fc2088aec772971f",
+      "source": "d2c3635d7ee3ba7197f18749222d0f330e133d233d16f65aa4c5588a89988c56",
       "audio": "8d5f9f7005258f65413714443f4c7e0507b893390c223772d0c8de2c12c7cfd9",
       "parent": null,
       "proves": null
@@ -155,7 +155,7 @@
       "level": 2,
       "start": 502.281,
       "duration": 26.843,
-      "source": "d32b4dcb3d3853b639c1bbaed43e2bad4ab16ad69f309d523867d694f66359f6",
+      "source": "5b6412786d39b890bc59b7d87de653863c2361369f03c7dbb2b649a45e5d0d4d",
       "audio": "915f7d5c7f9723c642a9107d707566d6b3fddfd2805c5dcdccdf223bcb862aed",
       "parent": null,
       "proves": null
@@ -167,7 +167,7 @@
       "level": 2,
       "start": 530.324,
       "duration": 10.475,
-      "source": "da4cbf670be42759eaddec736d86771bdfe05dd204dfcac07d93f7c1d49839e2",
+      "source": "8960dbae3038c764a9b08df9dc26666015cae3f833e9c7f3a9c768d2d64f1efd",
       "audio": "a30420a61643ca260bc0328279dbb89a0fcae076ef2e078cfc699fea087d9b73",
       "parent": null,
       "proves": null
@@ -179,7 +179,7 @@
       "level": 2,
       "start": 541.998,
       "duration": 32.604,
-      "source": "224c9e9b3439b73807abaaa777f9b514c0d0685a65b22331c928b16d88a02352",
+      "source": "2c56288a8425c3713a3408543f675dd54df3cf435a0bd038f719d538917a82ac",
       "audio": "9daf65f73a42dd5c4abb0c6f0ebf64af0003cd1237acefe9bebc1dcebebe36b5",
       "parent": null,
       "proves": "theorem-2-1-8"
@@ -191,7 +191,7 @@
       "level": 2,
       "start": 575.802,
       "duration": 9.197,
-      "source": "3694e18514d64284bca1f9eaf2191608fca6602c7113b1cfb4aa4a0f34e304b6",
+      "source": "75bb5d4787e197c8122e8a3f68a0e2711709e2916735bd48a2439a3f89b455cd",
       "audio": "65486754f764e44355b7ea86dc814566be2204613acbb395a3aceba925d9362e",
       "parent": null,
       "proves": null
@@ -215,7 +215,7 @@
       "level": 2,
       "start": 597.274,
       "duration": 22.041,
-      "source": "74dfbbeaa2a84036303b842757ffe267f9ea57c7ee40ad2f9e31aebee9408da1",
+      "source": "5d2fd89b0524235c7e5bb72441dc71c4c1152630530c93d74a850d45cfa2ba55",
       "audio": "d61cb029371a2f553b85d5ad88a30315a35543ff8e50f242eb72bf44ffc6f162",
       "parent": null,
       "proves": "theorem-2-1-10"
@@ -227,7 +227,7 @@
       "level": 2,
       "start": 620.514,
       "duration": 21.727,
-      "source": "bbd8296fdc5b5ac41e9e1481b16627950023c395a9513bb059a8a1e4db90f3bc",
+      "source": "7b3d580396fba2190d5627160f4323148e3952fa9b35c8201a781c5a2f11cb5b",
       "audio": "4c800957ff3e3878c6c995f1e2c81d10850da7f283d9db8bd079a0e191463dcc",
       "parent": null,
       "proves": null
@@ -239,7 +239,7 @@
       "level": 2,
       "start": 643.441,
       "duration": 64.678,
-      "source": "234879528c0dc04b3992291cf5290073042b4ab460fb08b8f44842c371582d8f",
+      "source": "123d93e126f3a74a546c06bb1e3747f6e35ebf04b9e7784092e5c26c77e4ddbd",
       "audio": "0b44f2b1cc5ad5d9304794dc4d7a5022cc130184d7093a69420fff1207c93453",
       "parent": null,
       "proves": "proposition-2-1-11"
@@ -251,7 +251,7 @@
       "level": 2,
       "start": 709.319,
       "duration": 29.874,
-      "source": "a8b0560b924276c93c227446d82c357235b5242d4af28b5c48855b61953c221c",
+      "source": "2880aacd695e89dd72c7ae89c1c75ddcd1bddfc7ae28b3741b778441fdbcc792",
       "audio": "8854e3cc1ea0bf66338778a9df01cbe80ca322348c0083166108446866ed85df",
       "parent": null,
       "proves": null
@@ -263,7 +263,7 @@
       "level": 2,
       "start": 740.394,
       "duration": 34.609,
-      "source": "1d8e7d12145206087c400f532f6745c5f2e15484c745f9b650584ae28b5933f6",
+      "source": "321c170f305448f06a49168f7e18f029d4bfe999540d9e72b80174ce9d7ab0ec",
       "audio": "021b8be02409d7df7af622514cc8fbb830e83d6ee5ea044cb2645d8c70d00bf9",
       "parent": null,
       "proves": null
@@ -287,7 +287,7 @@
       "level": 2,
       "start": 782.133,
       "duration": 40.718,
-      "source": "210b46a76c5f08547a663153d0312da5ba32f753b21f2393e49dbbb860d33c5a",
+      "source": "2d3c5b7fae4a862128b9b740eda92b3481055f40617c2e583cbb88aa0675dd37",
       "audio": "b40c81877cb9845d0a3b9c4c46f583e47dc3c00d470bc77046148d5f22dfaadf",
       "parent": null,
       "proves": "theorem-2-1-13"
@@ -299,7 +299,7 @@
       "level": 2,
       "start": 824.051,
       "duration": 11.564,
-      "source": "79ba589292fc635154cca8559222cc1a7a7183963a6db698e8d1b2bafe14af1e",
+      "source": "a2b642febf6f9a3f5747a2d71474dac357611b355d5257c3b2ae1d0bdb1d50e5",
       "audio": "9c9f0335c75a07ca36910d76dc6b93cf0941f8040973bd4b107bb53e0d09df07",
       "parent": null,
       "proves": null
@@ -311,7 +311,7 @@
       "level": 2,
       "start": 836.815,
       "duration": 44.899,
-      "source": "e0ca7c651cf71af54fb506766eed26509b57c260453738b34c5c336eb87c2518",
+      "source": "df82768fc9d05f36e7809b399ae4f0f9b1b1c7808111b4c2fcf73a47667e58e8",
       "audio": "0cf2cdb8968b5f38974f0b6d9f8cbb3d16572bb24c773c2fc8ab96507f6a0f8d",
       "parent": null,
       "proves": "theorem-2-1-14"
@@ -335,7 +335,7 @@
       "level": 2,
       "start": 890.764,
       "duration": 41.356,
-      "source": "87e1d7053319a15374fc2b5f7a5d5daf79fa626bbc6cc833ae7eba9c52122a03",
+      "source": "48fc631a27392f9330afeba119270d3283187b362397f49d9a48a422c611b7a1",
       "audio": "725643701ecc496688bf94254b11f8134b33e19b574fa74b4d40d85bcbc0258a",
       "parent": null,
       "proves": null
@@ -347,7 +347,7 @@
       "level": 2,
       "start": 933.32,
       "duration": 118.908,
-      "source": "1dc90ad7e2080e626bd425d75fcdcbce43fbac2639898b0e77545f73aeab097b",
+      "source": "61f2e5edf2dbce65b996b331dee4d96d41b3705f8934b3ceb493a9ac0185080c",
       "audio": "5a2833be2c9b2f73cfbee11329363faeb6fe44af30b177503f3d7b962ae194a3",
       "parent": null,
       "proves": "theorem-2-1-15"
@@ -359,7 +359,7 @@
       "level": 2,
       "start": 1053.428,
       "duration": 18.63,
-      "source": "2f5bd161367eacc332f9f1c001e384a4122c3660291a017ca2770eaa3fc90a65",
+      "source": "b00a9deda0239f963fd6995767d9f840c7851c5b39f46a11ed11f0ac560b0416",
       "audio": "a2f051a847b51f329d5904b0d3f82732b18ed9d7de49e245133a1878b3020ee7",
       "parent": null,
       "proves": null
@@ -371,7 +371,7 @@
       "level": 2,
       "start": 1073.258,
       "duration": 92.123,
-      "source": "b54d8cccf55b7dee59ced42334be2804911a39d5f1182f948ab0b753586e9fd5",
+      "source": "174108535a3731f62c9228d2eec53567cd26fbf6a1f871efb0868fdbcc45529d",
       "audio": "361f08dc27af10207c7a6a84409870bbf001eac0dbc8fb6efc0fe2da5ebc95ef",
       "parent": null,
       "proves": "theorem-2-1-16"
@@ -383,7 +383,7 @@
       "level": 2,
       "start": 1166.581,
       "duration": 11.433,
-      "source": "7d5e38b9d3fb093daaa5450d3755b64fbe6d7ae5c5baafc94e7e204523eaf187",
+      "source": "ad125542b8d824b0ff9243eee9cee31639dd4f47f2916b1ff38b07251360077a",
       "audio": "961d6160a1c93a71dcf87d4e4fc64d25f64400359f4bc20cad7ba9d8374fb686",
       "parent": null,
       "proves": null
@@ -395,7 +395,7 @@
       "level": 2,
       "start": 1179.214,
       "duration": 20.596,
-      "source": "52f2a945d41fd750bf632b497cf8eb9147bae8231147efea2eb32182c369cdec",
+      "source": "4be64ca66714b59728db77632530ac9921f55c81986ed5eef386c8086f8bf6cc",
       "audio": "0e6b3d80af5fefd39215052d29a2808e715bb6ce74bd6cd8ebbc0fdf0212c8b3",
       "parent": null,
       "proves": null
@@ -407,7 +407,7 @@
       "level": 2,
       "start": 1201.01,
       "duration": 17.248,
-      "source": "e95531fb81384e44d501220e613909bbf5e7e160b5019308d8541282636bcb9c",
+      "source": "c133bab87639d6c6f8679219e9b6ac02fa0af582130fd41631a20a60cfe41c38",
       "audio": "d5fc1728343fcd777f9a49d28dc6bdb036521c571d9f08135dc8fa559622b5f8",
       "parent": null,
       "proves": null
@@ -419,7 +419,7 @@
       "level": 2,
       "start": 1219.458,
       "duration": 92.948,
-      "source": "278603bc0b1c956039ceef3ad75d5d31f60b514d2f5c7eb1a65a863b0cde49fd",
+      "source": "dd1d6e4ada70d66890a865e41d7b6d13ba11470b12f30e2194cabff8c550ed80",
       "audio": "47f6e99d27365889e75c14a44bf3df6cd492b279937b2647e0d19fd9f823db55",
       "parent": null,
       "proves": "theorem-2-1-18"
@@ -431,7 +431,7 @@
       "level": 2,
       "start": 1313.607,
       "duration": 16.595,
-      "source": "3e8e00c1b4c42ba6183a6fbba82935b64467b3c1c7a20fd59ef6a1312fada346",
+      "source": "8be5746009cdbfd5f45994bde8f9b375c3c1a2f2e6964927846bab220e926d61",
       "audio": "4dbdb0193798ffbe8d112f68f792825ceb412df906ce576be32eb1c73b4dc093",
       "parent": null,
       "proves": null
@@ -443,7 +443,7 @@
       "level": 2,
       "start": 1331.402,
       "duration": 42.59,
-      "source": "182c3fa120256ba9984cad7f4b71e1bfab25e60481cb481d2b82ad59c7aa8bf2",
+      "source": "ac7b4bea78ca11743d9d62e33392725f2a48b9713f1eb6ca88420d813e9b8488",
       "audio": "899576e89c4c21134f8b8db8c4fbb1a107ec9dbf82c40cdb733bd1546b5e1b12",
       "parent": null,
       "proves": "theorem-2-1-19"
@@ -455,7 +455,7 @@
       "level": 2,
       "start": 1375.192,
       "duration": 38.417,
-      "source": "f24fa73c0e08902408146ef21ac9e9c83c0d876573a88d1cb546d85269bc2102",
+      "source": "a07e24eaa089de62d4d63d06b41a3bdafda86106e9fa694e54206f2587d05b77",
       "audio": "4eaafce67bd966abe28e9876d7fff5fb056b157935d473794c247f3f922dd0ea",
       "parent": null,
       "proves": null

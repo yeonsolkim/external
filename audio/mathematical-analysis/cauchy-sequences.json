@@ -5,15 +5,15 @@
   "guid": "https://yeonsolkim.com/2026/09/09/3.-Cauchy-Sequences.html",
   "description": "Cauchy sequences and diameters, why convergent sequences are Cauchy, Cauchy sequences in compact spaces, the completeness of ℝᵏ, and complete metric spaces.",
   "published_at": "2026-09-09T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/6b7ad6a4d78ed564d02fced4f477740e9de5495e3ab0a33730efc5b8c411ecce.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/2dcc818be98180dc2e0561831bbc117bba87bef2e4d2eddffa4e4cdaef0bbcf5.mp3",
   "stable": "https://audio.yeonsolkim.com/mathematical-analysis/cauchy-sequences.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/mathematical-analysis/cauchy-sequences.chapters.json",
   "duration": 556.389,
-  "bytes": 8903998,
+  "bytes": 8903994,
   "voice": "cedar",
-  "page_key": "6b7ad6a4d78ed564d02fced4f477740e9de5495e3ab0a33730efc5b8c411ecce",
-  "skeleton_hash": "d97e25d2823059cdef37908ad1640e51bcd6adba403952ae81d977101861eba5",
-  "generated": "2026-12-06",
+  "page_key": "2dcc818be98180dc2e0561831bbc117bba87bef2e4d2eddffa4e4cdaef0bbcf5",
+  "skeleton_hash": "18cef4c40a1e034178a2afa2b48871944454e0382e16cce0c229e6ccfa0754e6",
+  "generated": "2026-12-10",
   "podcast": true,
   "sections": [
     {
@@ -23,7 +23,7 @@
       "level": 2,
       "start": 0.0,
       "duration": 31.698,
-      "source": "9279a843a803749dcec4eb667cca4878d9ef28ce07eeb05ae975f7bf79fa113a",
+      "source": "ee242defba1a3d200f065c2b44effea87c924afad084fd3d4feca8a6b6ee4aed",
       "audio": "1cd96ef3849803d0e63db82fae9df4ae880d2af05c7ec31c2b47016f210d0f2d",
       "parent": null,
       "proves": null
@@ -35,7 +35,7 @@
       "level": 2,
       "start": 32.898,
       "duration": 20.896,
-      "source": "fbdb5bb49be1888ce7666204deb80b12f87104e594c889f658b6fcc9c7dd65c7",
+      "source": "6bc840483aab0b1b3d67cb2c907aee52175766290f2e5ca6096b29851417068b",
       "audio": "4649f72260a56017f3dc611189c29f305cce794602aee59ff4d9ef21af57989c",
       "parent": null,
       "proves": null
@@ -59,7 +59,7 @@
       "level": 2,
       "start": 67.031,
       "duration": 15.926,
-      "source": "af861721788285ee0aabd92b95537149fdcaa0d871844db51d62b4ce7980e12e",
+      "source": "4092d246b711af76e5cb18046c85c078c19329d537ccc54e50fe8683ea3f3c3b",
       "audio": "c053632cdb3383321580b1d85ff3238008bd05001eb30735cbe065e487ca01e1",
       "parent": null,
       "proves": null
@@ -71,7 +71,7 @@
       "level": 2,
       "start": 84.157,
       "duration": 19.384,
-      "source": "ad4243a2fb43780c9c9181fba2a7db19cd11a222f0c710fc35cdb9c2b826abc6",
+      "source": "859712b56dca6c4b0aa1bc288f9055ee2bbed640e3e0f75fd841c4e682081092",
       "audio": "afcbf469ae932c78f73661a2a3f705c2bd80d527483ca4c256682fb49516e832",
       "parent": null,
       "proves": null
@@ -83,7 +83,7 @@
       "level": 2,
       "start": 104.741,
       "duration": 71.248,
-      "source": "6b56e7c3d46e42beee9b9a196ebc420d578b2ea7fa7df757a1f428c5f4a8bcd0",
+      "source": "c6dcb4b125459b374a263478b6e88ae19b2dc3bd1b075a888002604b5845167e",
       "audio": "1610709cc4c9ec851802c973ebbe89a50287453653f3e935a8d0c09e9307756c",
       "parent": null,
       "proves": "theorem-3-3-3"
@@ -107,7 +107,7 @@
       "level": 2,
       "start": 202.193,
       "duration": 32.2,
-      "source": "a97cf4ed319b34007613dd4403382c7bc9425c648049b5cfac76b1a5083ae37a",
+      "source": "8125f81ca984cf56ca40a8c4d7e77f7f5580cb237e2fa870f9f42ded3aad4dab",
       "audio": "d64faac04b25b35872690e255bf2843057888f65004010193ac0c61df112b3d1",
       "parent": null,
       "proves": null
@@ -119,7 +119,7 @@
       "level": 2,
       "start": 235.593,
       "duration": 84.153,
-      "source": "3cce40f33ca137f34eb5e844ab2eb7022db0968ec7aee29f7990af7bbb102456",
+      "source": "cc6c9a66e214fef6cb5a05ae893fe6502cf3a67b4272b04ecf031bee5a08157b",
       "audio": "c04931f9e2415282376bb1352d077cd159ddc8818bc0f1b10f333425f6ab39bd",
       "parent": null,
       "proves": "lemma-3-3-4"
@@ -131,7 +131,7 @@
       "level": 2,
       "start": 320.946,
       "duration": 19.4,
-      "source": "a659176e58f9dd1943bde4d36fa8545f0226c63ddac930977471516a42b7ae7c",
+      "source": "8be15c82dfcb618481e4cf9927fa0f7e7b8ad6079ef260566e5a87f379ed1e2e",
       "audio": "f49acb37887ccbe9136326bc3c05350179589fa2548ce9300a950bd730e2a42d",
       "parent": null,
       "proves": null
@@ -143,7 +143,7 @@
       "level": 2,
       "start": 341.546,
       "duration": 100.94,
-      "source": "7e2026b21cc38301e0173bcdcf912f2a3b9d27fbc7d87d9d1120b3836cf0a2d6",
+      "source": "5c4dd07e3d6754998a1dd874d33ddb3586ca272facac8d38ab4b55e669ba594c",
       "audio": "4c2e58834f0ddb35ca43c0305bc1e6e02e7aa2088b7c4a0a5b92d3501e10d8c6",
       "parent": null,
       "proves": "theorem-3-3-5"
@@ -155,7 +155,7 @@
       "level": 2,
       "start": 443.686,
       "duration": 18.819,
-      "source": "1260087d57e1adec81c3c0e8cc0387056d88609ad9f2ddd1cc59704e26f81661",
+      "source": "1081e720c762d97a2258a37843457c4a1858284442ab04148fcea29f4350d1f4",
       "audio": "79de6d7fe82c464e1f506d6c65334e12d5bf17200cfbec0fddf9885ce9ad05fe",
       "parent": null,
       "proves": null
@@ -167,7 +167,7 @@
       "level": 2,
       "start": 463.705,
       "duration": 12.097,
-      "source": "6c1166b76a0534dcc01d84c0c875199342dc366e67bc97921d6ee7fb8fa08a91",
+      "source": "a49b3e9c47223bd2464d0c3f0297edae7599a2e5ed33b2d3745e3726ae03d40e",
       "audio": "e703bf5987b97262b356fe760bfe64c0a007301fd8e0127ae191b634fe23f683",
       "parent": null,
       "proves": null
@@ -179,7 +179,7 @@
       "level": 2,
       "start": 477.001,
       "duration": 38.477,
-      "source": "28315fdd24673d634ddd6014eb9fc82d2e3bac1b011ba13d5564c380088ad115",
+      "source": "ce9810c252655146217de442c7fa1f95977b93300a439a0a2fcd2def930d3a98",
       "audio": "dda12cdfc83ebb4d93ab4b793e87119cd5207c5a71bc89b9dc21f21e9f6f87f6",
       "parent": null,
       "proves": "corollary-3-3-6"
@@ -191,7 +191,7 @@
       "level": 2,
       "start": 516.678,
       "duration": 29.024,
-      "source": "d989ab9e981e0d589735bbf3066379e91ae7b299e8333ec43544157a94a1b9a9",
+      "source": "31b4c68f97d343fe212a03ff895ac2aa186bf83d9eee7ad669c4cb1acc525417",
       "audio": "d44539d51da953b7aa8fc1f7414fc7c92b34b6cbea8b891cac9beaa014972186",
       "parent": null,
       "proves": null

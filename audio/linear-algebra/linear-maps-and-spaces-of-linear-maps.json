@@ -5,13 +5,13 @@
   "guid": "https://yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps/",
   "description": "We suppose that V and W are vector spaces over the same field F, and that τ is a map from V to W.",
   "published_at": "2026-10-20T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/3567992c02d3f14c2deb4ef564c37002a0fd5628fb8bc7fbbb49021b92c088d5.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/785672b63a0bee5e6930b9ef920d6bdde4f0190147160a981e8dd1e0b025bb5e.mp3",
   "stable": "https://audio.yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps.chapters.json",
   "duration": 1035.137,
-  "bytes": 16564238,
+  "bytes": 16564048,
   "voice": "cedar",
-  "page_key": "3567992c02d3f14c2deb4ef564c37002a0fd5628fb8bc7fbbb49021b92c088d5",
+  "page_key": "785672b63a0bee5e6930b9ef920d6bdde4f0190147160a981e8dd1e0b025bb5e",
   "skeleton_hash": "fad59ecf7c1926afb9b20a9d885340d8118f35f85aaf5e2e64508edfa6db719e",
   "generated": "2026-12-10",
   "podcast": true,
@@ -371,24 +371,6 @@
       "id": "par-spaces-of-linear-maps-and-endomorphism-algebras",
       "title": "Spaces of linear maps and endomorphism algebras",
       "start": 743.158,
-      "end": 756.982
-    },
-    {
-      "id": "theorem-4-1-8",
-      "title": "Theorem 4.1.8",
-      "start": 756.982,
-      "end": 859.933
-    },
-    {
-      "id": "proposition-4-1-9",
-      "title": "Proposition 4.1.9",
-      "start": 859.933,
-      "end": 909.212
-    },
-    {
-      "id": "theorem-4-1-10",
-      "title": "Theorem 4.1.10",
-      "start": 909.212,
       "end": 1035.137
     }
   ],

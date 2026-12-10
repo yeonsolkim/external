@@ -5,15 +5,15 @@
   "guid": "https://yeonsolkim.com/2026/08/05/3.-Perfect-Sets.html",
   "description": "Isolated points and perfect sets, why every nonempty perfect subset of ℝᵏ is uncountable, and the Cantor set as a perfect, uncountable set.",
   "published_at": "2026-08-05T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/ae9bf0103c637b36bf003c0fef07cb0ffd04ad33a6ab03b61586ce6821b2cada.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/4edea499d60bd765f3ce97158be2f5e22c1034b155035d732d826d7b597fae39.mp3",
   "stable": "https://audio.yeonsolkim.com/mathematical-analysis/perfect-sets.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/mathematical-analysis/perfect-sets.chapters.json",
   "duration": 382.372,
-  "bytes": 6119382,
+  "bytes": 6119378,
   "voice": "cedar",
-  "page_key": "ae9bf0103c637b36bf003c0fef07cb0ffd04ad33a6ab03b61586ce6821b2cada",
-  "skeleton_hash": "2cacb44ec9ccb276fbef3200ceaa1ed98b00f0be058b634549f4dedde5f4ba4d",
-  "generated": "2026-12-06",
+  "page_key": "4edea499d60bd765f3ce97158be2f5e22c1034b155035d732d826d7b597fae39",
+  "skeleton_hash": "c215e39641cca4b79a551d3230512e94919e7ecef6a5f69040ce0e6ad4432f3a",
+  "generated": "2026-12-10",
   "podcast": true,
   "sections": [
     {
@@ -35,7 +35,7 @@
       "level": 2,
       "start": 27.309,
       "duration": 34.477,
-      "source": "ffdfc041948527e8bdadf769a63d72a0a0b318ebf422cd5c6df20de908d63aa9",
+      "source": "7229de04249cabe1b4106aa9a49a827a9c5cf39dd6f9259c00912b4202b48c8f",
       "audio": "ea896cff2ca5fa38dd58f3e8c77d3245a4498e1a9f89fb9c12eaa9780a2d2af3",
       "parent": null,
       "proves": null
@@ -47,7 +47,7 @@
       "level": 2,
       "start": 62.986,
       "duration": 39.549,
-      "source": "d840644888290d8447db02b6d571413960eccad5857466dc4d903a41a4054045",
+      "source": "2c37487b085cf9e173a2dfe2ad97db713299ff475121342264258096341f3e4a",
       "audio": "ee53bf975816292ad07934dc3b67cde651b1ce85737b678f469e1d04588ef24c",
       "parent": null,
       "proves": null
@@ -71,7 +71,7 @@
       "level": 2,
       "start": 123.529,
       "duration": 6.25,
-      "source": "1eda1ff1a5e44d5953d7097f6687cffa52cc867a5b9bde6068471bcfb1bb347b",
+      "source": "e1078762a3d4addbb6e6163f8677c39c43d262a1faaaf4dd1559711e946ed833",
       "audio": "ef0889d7f85205f91a371f1653cdddb1e7c3a933793e30d90955839e026944b8",
       "parent": null,
       "proves": null
@@ -83,7 +83,7 @@
       "level": 2,
       "start": 130.979,
       "duration": 106.873,
-      "source": "3023ec2d09a39544248539f188ac66a4e37c6555b079771b0f3daa68b9cf5b79",
+      "source": "032e547e6761fa8581cd41590abba6f943112986bc875c00348a543dd300308e",
       "audio": "2b4a957bb5574839ce66047ac2b0ed90e4b546ee2916729adab027b8a5b9c751",
       "parent": null,
       "proves": "theorem-2-3-3"
@@ -107,7 +107,7 @@
       "level": 2,
       "start": 253.642,
       "duration": 54.04,
-      "source": "89e81d2703328611c82c12a9ba0f23d1d2c3668c8800218bc3fd7acc0afc1fff",
+      "source": "2fa448329c6ed270eab21630b5337ab0ed269f4e5843a1b5243b771252abdbd8",
       "audio": "a4cd98b354ac4e0c00fb7af3df2d3eab2757dbd292a74abe36b85a555d21d77c",
       "parent": null,
       "proves": null
@@ -119,7 +119,7 @@
       "level": 2,
       "start": 308.881,
       "duration": 73.491,
-      "source": "6ca840db6bc96164576a45d5c499fca530ec2e98be21a4ede93c6ef76bfb68c1",
+      "source": "ee0615674e2a8989daee9364db1c3c9d88e71953a59eae9ce7af7b0a7d0e7655",
       "audio": "11e4054164c17629bc0850d541429dcecdee84baf5a24a2cd0f03d8b86ce9975",
       "parent": null,
       "proves": null

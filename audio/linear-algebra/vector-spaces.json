@@ -5,15 +5,15 @@
   "guid": "https://yeonsolkim.com/2026/06/01/1.-Vector-Spaces.html",
   "description": "Vector spaces over a field, with the standard examples of n-tuples, matrices, functions, and polynomials, and the first consequences of the axioms.",
   "published_at": "2026-06-01T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/fc5e65a1607bb614d11eb636ebbdc39a2b64ca9530959e3dcf6ff15b61d1981f.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/234f120f64ac2493d41c240e85b83558af7a216c07397107d59ce7e46784b51d.mp3",
   "stable": "https://audio.yeonsolkim.com/linear-algebra/vector-spaces.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/linear-algebra/vector-spaces.chapters.json",
   "duration": 521.753,
-  "bytes": 8349782,
+  "bytes": 8349778,
   "voice": "cedar",
-  "page_key": "fc5e65a1607bb614d11eb636ebbdc39a2b64ca9530959e3dcf6ff15b61d1981f",
-  "skeleton_hash": "765aa1b257e6af3d5d986401c140d6c0ebee0245cd6c5ae05587ccf5894259b7",
-  "generated": "2026-12-09",
+  "page_key": "234f120f64ac2493d41c240e85b83558af7a216c07397107d59ce7e46784b51d",
+  "skeleton_hash": "d8650743e05cbbe1653cef6aaeb84643ab7d8af064b1d9d94954101e95a96cde",
+  "generated": "2026-12-10",
   "podcast": true,
   "sections": [
     {
@@ -35,7 +35,7 @@
       "level": 2,
       "start": 31.95,
       "duration": 48.768,
-      "source": "c4a15e57ec37a48d41e6d48cc66b283b16ca70b906e200bc28e0b286396fd243",
+      "source": "e0fb689379cac2c6e566bc308fe3ddf66daa298cbba0cd1743f65ccfa2c7c9b2",
       "audio": "13498f40c0ca896ecc89da4eb68299c5d0b2dbd1ce637ed9a38c17729c0c8a5d",
       "parent": null,
       "proves": null
@@ -59,7 +59,7 @@
       "level": 2,
       "start": 96.507,
       "duration": 41.177,
-      "source": "96988b348d6faad4a360cffd682f45233efed26b9655eaf4ece9d71af98826e0",
+      "source": "f42481fdc094d1ecf126ecfdf9189228b0bea3d83d0f9873b9d494f2daef1b35",
       "audio": "52fb386728b9077c17ebaa47cd6381ea794a9308edd5e38375232cd23375637b",
       "parent": null,
       "proves": null
@@ -71,7 +71,7 @@
       "level": 2,
       "start": 138.884,
       "duration": 76.467,
-      "source": "d5a82165951c8a41c420bf18eff14e536f554d7c5e8ccf20a57234c6c7a0c7ae",
+      "source": "6c25087c3ca7a73e76146733783eb2ebceb9536017a03b30980f70e022f1948e",
       "audio": "bf217861ba1beee46f1bae064e9404ab4c0865dd8cdef5b862d200078899951b",
       "parent": null,
       "proves": null
@@ -83,7 +83,7 @@
       "level": 2,
       "start": 216.551,
       "duration": 41.675,
-      "source": "264d151897dde091642acc89637fb967c54d4c336399672b883ad36748818a09",
+      "source": "105e8a66566921d0c4b6a38f1cf1a8899f19577d09a80cd9121133bcc69b1a62",
       "audio": "196b7ed569d439b39ed8def890acd46c67b8ca36f94c3899e28d74e8e5cbe72e",
       "parent": null,
       "proves": null
@@ -95,7 +95,7 @@
       "level": 2,
       "start": 259.426,
       "duration": 126.378,
-      "source": "3f413dad9daa1a4539ee68865b9074161e620e607c1812804fc73661c9098fb5",
+      "source": "8107e84d61e5b4201880e4dcd424377ef784ac44cf4848fb93dc970f4dac3df6",
       "audio": "fdf822225eca57fac8b1f86425de0d4b00f58d288fe02546fa5689e8835f8ed3",
       "parent": null,
       "proves": null
@@ -107,7 +107,7 @@
       "level": 2,
       "start": 387.003,
       "duration": 25.521,
-      "source": "cf0bba8079d7f1a2f44327fc30bfa62ff72d08884614d78c78b384a471a7dc2b",
+      "source": "f67249d849f8b1638682cf12c4f50025a0e9de7a6145b2801514e0ba88e46d12",
       "audio": "cac747b10c7adb391249d6f7700e74a5d7563750d0b460774b71e7956c321b4a",
       "parent": null,
       "proves": null
@@ -119,7 +119,7 @@
       "level": 2,
       "start": 413.725,
       "duration": 84.231,
-      "source": "2901573fff2db4faa9920f781121585ea21d0c7d4f781b01dcc89892e711ddd0",
+      "source": "8307571ed8dc82d7d436d0c71aa0cd5b5cbc3babd3b95e66147b911042b3c4ff",
       "audio": "e4ecdaf1062536ab6a69e8fea1564942bcdc8bc6c4d93d3f972286ab5c9b85ab",
       "parent": null,
       "proves": "proposition-2-1-6"
@@ -131,7 +131,7 @@
       "level": 2,
       "start": 499.156,
       "duration": 22.597,
-      "source": "1d3fcbf5b77c67372cac46b0b1d59f55041a4288920220f35314d8f18afcd5a4",
+      "source": "c218ec8692c26bdad1760fa1cd855301bb7a75bd97c3ab2114ca5f961559e667",
       "audio": "26507b9e0e0bfaa2a496d9e305262f2d795c45d0c29d60d97ee57f83e5643650",
       "parent": null,
       "proves": null
