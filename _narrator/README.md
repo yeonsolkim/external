@@ -379,7 +379,12 @@ forbids the LLM); posts under 40 words are skipped.
 AND into the source tree, which Jekyll copies on every build and which is committed. So a
 local `jekyll serve` rebuild never loses them, and Pages serves them even when the
 narration step does not run. `--no-source` skips the source-tree copy. (RSS + iTunes + Podcasting 2.0 chapters and transcripts; episode = page,
-guid = the page URL it was first published at, enclosure = stable alias, newest first).
+guid = the page URL it was first published at, enclosure = stable alias, newest first,
+same-day pages by URL). An episode is titled by its page without the number
+(`feed.episode_title`: "1.2 Duality and Local Properties of Sets" → "Duality and Local
+Properties of Sets"), in the feed, the chapters file and the mp3's tags: the feed mixes books,
+so a book's numbering means nothing there, and Apple asks for titles without episode numbers.
+The site keeps the numbers.
 
 **Structure comes from the page.** `_plugins/document_structure.rb` builds a LaTeX-shaped
 tree at build time (`_docs/STRUCTURE.md`); the skeleton reads it instead of matching bold

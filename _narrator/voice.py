@@ -29,7 +29,7 @@ import threading
 from concurrent.futures import ThreadPoolExecutor
 from typing import NamedTuple, Optional
 
-from . import realtime, tts
+from . import feed, realtime, tts
 from .prompts import PROMPT_VERSION
 from .script import _sha, post_dir, read_md
 from .skeleton import Section, Skeleton
@@ -37,7 +37,8 @@ from .skeleton import Section, Skeleton
 AUDIO_VERSION = 1
 # What assembling makes of the recordings — mastering and the chapters the mp3 carries. It is in
 # the page key and in no section key, so a change assembles every page again from the cached
-# sections and synthesises nothing. 2: chapters are a page's top-level units (chapters_for).
+# sections and synthesises nothing. 2: chapters are a page's top-level units (chapters_for),
+# and the title has no number (feed.episode_title).
 PAGE_VERSION = 2
 # gpt-4o-mini-tts is shut down on 2027-01-06 (`--model gpt-4o-mini-tts` works until then). What
 # it recorded is recorded again with Realtime: the engine is part of every key, so `publish`
@@ -440,7 +441,7 @@ def assemble_page(skel: Skeleton, scripts: list, metas: list, cache_dir: str, ou
             handle.write(page)
         meta_path = os.path.join(tmp, "chapters.ffmeta")
         with open(meta_path, "w", encoding="utf-8") as handle:
-            handle.write(ffmetadata(skel.title, artist, album, chapters))
+            handle.write(ffmetadata(feed.episode_title(skel.title), artist, album, chapters))
         log("mastering %.1f min: loudness pass 1" % (total / 60))
         measured = measure_loudness(pcm_path)
         log("  measured %s LUFS, true peak %s dBTP -> encoding mp3" % (measured["input_i"], measured["input_tp"]))

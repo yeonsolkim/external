@@ -14,7 +14,7 @@
 <itunes:image href="https://yeonsolkim.com/assets/images/podcast-cover-2.png"/>
 <image><url>https://yeonsolkim.com/assets/images/podcast-cover-2.png</url><title>External</title><link>https://yeonsolkim.com/</link></image>
 <item>
-<title>1.3 Convergent Sequences and Hausdorff Spaces</title>
+<title>Convergent Sequences and Hausdorff Spaces</title>
 <link>https://yeonsolkim.com/topology/convergent-sequences-and-hausdorff-spaces/</link>
 <guid isPermaLink="true">https://yeonsolkim.com/topology/convergent-sequences-and-hausdorff-spaces/</guid>
 <pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
@@ -26,7 +26,7 @@
 <podcast:transcript url="https://yeonsolkim.com/audio/topology/convergent-sequences-and-hausdorff-spaces.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
-<title>1.2 Duality and Local Properties of Sets</title>
+<title>Duality and Local Properties of Sets</title>
 <link>https://yeonsolkim.com/topology/duality-and-local-properties-of-sets/</link>
 <guid isPermaLink="true">https://yeonsolkim.com/topology/duality-and-local-properties-of-sets/</guid>
 <pubDate>Tue, 24 Nov 2026 15:00:00 +0000</pubDate>
@@ -38,7 +38,7 @@
 <podcast:transcript url="https://yeonsolkim.com/audio/topology/duality-and-local-properties-of-sets.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
-<title>1.1 Topological Spaces</title>
+<title>Topological Spaces</title>
 <link>https://yeonsolkim.com/topology/topological-spaces/</link>
 <guid isPermaLink="true">https://yeonsolkim.com/topology/topological-spaces/</guid>
 <pubDate>Fri, 20 Nov 2026 15:00:00 +0000</pubDate>
@@ -50,19 +50,7 @@
 <podcast:transcript url="https://yeonsolkim.com/audio/topology/topological-spaces.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
-<title>1.3 Lattices</title>
-<link>https://yeonsolkim.com/linear-algebra/lattices/</link>
-<guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/lattices/</guid>
-<pubDate>Tue, 03 Nov 2026 15:00:00 +0000</pubDate>
-<description>An order relation tells us when one element lies below another, but it does not specify how many steps separate them. Read the page at https://yeonsolkim.com/linear-algebra/lattices/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/lattices.mp3" length="23213471" type="audio/mpeg"/>
-<itunes:duration>0:24:11</itunes:duration>
-<itunes:episodeType>full</itunes:episodeType>
-<podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/lattices.chapters.json" type="application/json+chapters"/>
-<podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/lattices.vtt" type="text/vtt" language="en"/>
-</item>
-<item>
-<title>3.2 The Dimension Function</title>
+<title>The Dimension Function</title>
 <link>https://yeonsolkim.com/linear-algebra/the-dimension-function/</link>
 <guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/the-dimension-function/</guid>
 <pubDate>Tue, 03 Nov 2026 15:00:00 +0000</pubDate>
@@ -74,7 +62,19 @@
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/the-dimension-function.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
-<title>4.1 Linear Maps and Spaces of Linear Maps</title>
+<title>Lattices</title>
+<link>https://yeonsolkim.com/linear-algebra/lattices/</link>
+<guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/lattices/</guid>
+<pubDate>Tue, 03 Nov 2026 15:00:00 +0000</pubDate>
+<description>An order relation tells us when one element lies below another, but it does not specify how many steps separate them. Read the page at https://yeonsolkim.com/linear-algebra/lattices/</description>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/lattices.mp3" length="23213471" type="audio/mpeg"/>
+<itunes:duration>0:24:11</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/lattices.chapters.json" type="application/json+chapters"/>
+<podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/lattices.vtt" type="text/vtt" language="en"/>
+</item>
+<item>
+<title>Linear Maps and Spaces of Linear Maps</title>
 <link>https://yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps/</link>
 <guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps/</guid>
 <pubDate>Tue, 20 Oct 2026 15:00:00 +0000</pubDate>
@@ -86,7 +86,7 @@
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/linear-maps-and-spaces-of-linear-maps.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
-<title>2.4 The Span Operator</title>
+<title>The Span Operator</title>
 <link>https://yeonsolkim.com/linear-algebra/the-span-operator/</link>
 <guid isPermaLink="false">https://yeonsolkim.com/2026/10/14/4.-The-Span-Operator.html</guid>
 <pubDate>Wed, 14 Oct 2026 15:00:00 +0000</pubDate>
@@ -98,7 +98,7 @@
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/the-span-operator.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
-<title>3.1 Bases and Dimension</title>
+<title>Bases and Dimension</title>
 <link>https://yeonsolkim.com/linear-algebra/bases-and-dimension/</link>
 <guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/bases-and-dimension/</guid>
 <pubDate>Thu, 08 Oct 2026 15:00:00 +0000</pubDate>
@@ -110,7 +110,7 @@
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/bases-and-dimension.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
-<title>3.4 Limit Superior and Limit Inferior</title>
+<title>Limit Superior and Limit Inferior</title>
 <link>https://yeonsolkim.com/mathematical-analysis/limit-superior-and-limit-inferior/</link>
 <guid isPermaLink="false">https://yeonsolkim.com/2026/09/12/4.-Limit-Superior-and-Limit-Inferior.html</guid>
 <pubDate>Sat, 12 Sep 2026 15:00:00 +0000</pubDate>
@@ -122,7 +122,7 @@
 <podcast:transcript url="https://yeonsolkim.com/audio/mathematical-analysis/limit-superior-and-limit-inferior.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
-<title>3.3 Cauchy Sequences</title>
+<title>Cauchy Sequences</title>
 <link>https://yeonsolkim.com/mathematical-analysis/cauchy-sequences/</link>
 <guid isPermaLink="false">https://yeonsolkim.com/2026/09/09/3.-Cauchy-Sequences.html</guid>
 <pubDate>Wed, 09 Sep 2026 15:00:00 +0000</pubDate>
@@ -134,19 +134,7 @@
 <podcast:transcript url="https://yeonsolkim.com/audio/mathematical-analysis/cauchy-sequences.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
-<title>2.4 Connected Sets</title>
-<link>https://yeonsolkim.com/mathematical-analysis/connected-sets/</link>
-<guid isPermaLink="false">https://yeonsolkim.com/2026/09/03/4.-Connected-Sets.html</guid>
-<pubDate>Thu, 03 Sep 2026 15:00:00 +0000</pubDate>
-<description>Separated sets and connected sets in a metric space, a characterization by relatively open sets, and the connected subsets of the real line. Read the page at https://yeonsolkim.com/mathematical-analysis/connected-sets/</description>
-<enclosure url="https://audio.yeonsolkim.com/mathematical-analysis/connected-sets.mp3" length="5861073" type="audio/mpeg"/>
-<itunes:duration>0:06:06</itunes:duration>
-<itunes:episodeType>full</itunes:episodeType>
-<podcast:chapters url="https://audio.yeonsolkim.com/mathematical-analysis/connected-sets.chapters.json" type="application/json+chapters"/>
-<podcast:transcript url="https://yeonsolkim.com/audio/mathematical-analysis/connected-sets.vtt" type="text/vtt" language="en"/>
-</item>
-<item>
-<title>3.2 Subsequences</title>
+<title>Subsequences</title>
 <link>https://yeonsolkim.com/mathematical-analysis/subsequences/</link>
 <guid isPermaLink="false">https://yeonsolkim.com/2026/09/03/2.-Subsequences.html</guid>
 <pubDate>Thu, 03 Sep 2026 15:00:00 +0000</pubDate>
@@ -158,7 +146,19 @@
 <podcast:transcript url="https://yeonsolkim.com/audio/mathematical-analysis/subsequences.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
-<title>3.1 Convergent Sequences</title>
+<title>Connected Sets</title>
+<link>https://yeonsolkim.com/mathematical-analysis/connected-sets/</link>
+<guid isPermaLink="false">https://yeonsolkim.com/2026/09/03/4.-Connected-Sets.html</guid>
+<pubDate>Thu, 03 Sep 2026 15:00:00 +0000</pubDate>
+<description>Separated sets and connected sets in a metric space, a characterization by relatively open sets, and the connected subsets of the real line. Read the page at https://yeonsolkim.com/mathematical-analysis/connected-sets/</description>
+<enclosure url="https://audio.yeonsolkim.com/mathematical-analysis/connected-sets.mp3" length="5861073" type="audio/mpeg"/>
+<itunes:duration>0:06:06</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<podcast:chapters url="https://audio.yeonsolkim.com/mathematical-analysis/connected-sets.chapters.json" type="application/json+chapters"/>
+<podcast:transcript url="https://yeonsolkim.com/audio/mathematical-analysis/connected-sets.vtt" type="text/vtt" language="en"/>
+</item>
+<item>
+<title>Convergent Sequences</title>
 <link>https://yeonsolkim.com/mathematical-analysis/convergent-sequences/</link>
 <guid isPermaLink="false">https://yeonsolkim.com/2026/08/31/1.-Convergent-Sequences.html</guid>
 <pubDate>Mon, 31 Aug 2026 15:00:00 +0000</pubDate>
@@ -170,7 +170,7 @@
 <podcast:transcript url="https://yeonsolkim.com/audio/mathematical-analysis/convergent-sequences.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
-<title>2.5 Linear Dependence and Linear Independence</title>
+<title>Linear Dependence and Linear Independence</title>
 <link>https://yeonsolkim.com/linear-algebra/linear-dependence-and-linear-independence/</link>
 <guid isPermaLink="false">https://yeonsolkim.com/2026/08/17/5.-Linear-Dependence-and-Linear-Independence.html</guid>
 <pubDate>Mon, 17 Aug 2026 15:00:00 +0000</pubDate>
@@ -182,7 +182,7 @@
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/linear-dependence-and-linear-independence.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
-<title>2.3 Perfect Sets</title>
+<title>Perfect Sets</title>
 <link>https://yeonsolkim.com/mathematical-analysis/perfect-sets/</link>
 <guid isPermaLink="false">https://yeonsolkim.com/2026/08/05/3.-Perfect-Sets.html</guid>
 <pubDate>Wed, 05 Aug 2026 15:00:00 +0000</pubDate>
@@ -194,7 +194,7 @@
 <podcast:transcript url="https://yeonsolkim.com/audio/mathematical-analysis/perfect-sets.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
-<title>2.2 Compact Sets</title>
+<title>Compact Sets</title>
 <link>https://yeonsolkim.com/mathematical-analysis/compact-sets/</link>
 <guid isPermaLink="false">https://yeonsolkim.com/2026/07/30/2.-Compact-Sets.html</guid>
 <pubDate>Thu, 30 Jul 2026 15:00:00 +0000</pubDate>
@@ -206,7 +206,7 @@
 <podcast:transcript url="https://yeonsolkim.com/audio/mathematical-analysis/compact-sets.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
-<title>2.1 Open Sets and Closed Sets</title>
+<title>Open Sets and Closed Sets</title>
 <link>https://yeonsolkim.com/mathematical-analysis/open-sets-and-closed-sets/</link>
 <guid isPermaLink="false">https://yeonsolkim.com/2026/07/24/1.-Open-Sets-and-Closed-Sets.html</guid>
 <pubDate>Fri, 24 Jul 2026 15:00:00 +0000</pubDate>
@@ -218,7 +218,7 @@
 <podcast:transcript url="https://yeonsolkim.com/audio/mathematical-analysis/open-sets-and-closed-sets.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
-<title>2.3 Linear Combinations and Spans</title>
+<title>Linear Combinations and Spans</title>
 <link>https://yeonsolkim.com/linear-algebra/linear-combinations-and-spans/</link>
 <guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/linear-combinations-and-spans/</guid>
 <pubDate>Sun, 21 Jun 2026 15:00:00 +0000</pubDate>
@@ -230,7 +230,7 @@
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/linear-combinations-and-spans.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
-<title>2.2 Subspaces</title>
+<title>Subspaces</title>
 <link>https://yeonsolkim.com/linear-algebra/subspaces/</link>
 <guid isPermaLink="false">https://yeonsolkim.com/2026/06/18/2.-Subspaces.html</guid>
 <pubDate>Thu, 18 Jun 2026 15:00:00 +0000</pubDate>
@@ -242,7 +242,7 @@
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/subspaces.vtt" type="text/vtt" language="en"/>
 </item>
 <item>
-<title>2.1 Vector Spaces</title>
+<title>Vector Spaces</title>
 <link>https://yeonsolkim.com/linear-algebra/vector-spaces/</link>
 <guid isPermaLink="false">https://yeonsolkim.com/2026/06/01/1.-Vector-Spaces.html</guid>
 <pubDate>Mon, 01 Jun 2026 15:00:00 +0000</pubDate>

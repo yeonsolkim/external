@@ -124,7 +124,7 @@ class Publisher:
         # The in-page player gives every located section an id, so the fragment resolves there.
         chapters = [{"startTime": c["start"], "title": c["title"], "url": page + "#" + c["id"]}
                     for c in manifest["chapters"]]
-        return {"version": "1.2.0", "title": skel.title, "chapters": chapters}
+        return {"version": "1.2.0", "title": feedmod.episode_title(skel.title), "chapters": chapters}
 
     # -- mirror -----------------------------------------------------------------
     def fetch_section(self, key: str) -> bool:
