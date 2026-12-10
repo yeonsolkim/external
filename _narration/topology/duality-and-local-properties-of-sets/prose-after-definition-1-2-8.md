@@ -4,8 +4,8 @@ title: It immediately follows from definitions that … is open and…
 kind: prose
 document: 1.2 Duality and Local Properties of Sets
 url: /topology/duality-and-local-properties-of-sets/
-source: 34b6de31ad76e7679e78699b9a78dc1991eeaef36a50504a5e22b2ad598edcd7
-skeleton: 4
+source: 38ef057e5fc8606245bdbbc0c6d8dc5290bacfcd3ac096e6e1ff2bcfe12869f2
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-04

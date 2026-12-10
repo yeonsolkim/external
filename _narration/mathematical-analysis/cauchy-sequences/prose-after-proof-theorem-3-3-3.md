@@ -5,7 +5,7 @@ kind: prose
 document: 3.3 Cauchy Sequences
 url: /2026/09/09/3.-Cauchy-Sequences.html
 source: 95fe75a021705d11b85bb36a440b3fa45210f0d84ce4601020c0dd0a5b167a99
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-08

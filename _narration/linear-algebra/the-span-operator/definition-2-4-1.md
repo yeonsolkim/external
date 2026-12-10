@@ -4,8 +4,8 @@ title: Definition 2.4.1
 kind: definition
 document: 2.4 The Span Operator
 url: /linear-algebra/the-span-operator/
-source: b8117936281d4b80442436c1f06cad70856b8f1e3f07a6fa21a3619af6d12bbb
-skeleton: 4
+source: 30bf1b15fcc9cad1e0b747edefa5763a73a27196faf2ed8f9843a52ab4910d34
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

@@ -5,7 +5,7 @@ kind: prose
 document: 3.1 Convergent Sequences
 url: /2026/08/31/1.-Convergent-Sequences.html
 source: c5ce252d724b289f60646923757964c483aca3140e9e0e31403d5cf7e3575ea7
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

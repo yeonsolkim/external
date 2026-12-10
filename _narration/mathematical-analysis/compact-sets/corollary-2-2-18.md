@@ -4,8 +4,8 @@ title: Corollary 2.2.18 (Bolzano–Weierstrass theorem)
 kind: corollary
 document: 2.2 Compact Sets
 url: /2026/07/30/2.-Compact-Sets.html
-source: f3bae1a0e34298d3bea568beaabbc1ee9aef98a24c89cc746d2ab918efb012a8
-skeleton: 4
+source: 60df2fdc008c1ef3debde832af39ef46c5f8976810a3a4e99c5a64abc254292d
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

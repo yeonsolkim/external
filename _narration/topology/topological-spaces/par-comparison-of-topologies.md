@@ -4,8 +4,8 @@ title: Comparison of topologies
 kind: paragraph
 document: 1.1 Topological Spaces
 url: /topology/topological-spaces/
-source: 7c163962cb1da5e7c9f0e48fb031a483dc580171acea839257beed2043434ced
-skeleton: 4
+source: c83453bb9445645e5b7a5b3a57caeb0c0b690be486f61379c81a75ce1e162d5e
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-02

@@ -4,8 +4,8 @@ title: Corollary 2.5.7
 kind: corollary
 document: 2.5 Linear Dependence and Linear Independence
 url: /linear-algebra/linear-dependence-and-linear-independence/
-source: f1b8c746b58cf2eebb9658f440be5ad8e7b3fa9a726b8bfb61adb178392bfc00
-skeleton: 4
+source: 39fec06edc45d808e6bcc363a58e73e17f4b76476400056c78b5382b8b847c46
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

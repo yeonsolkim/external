@@ -4,8 +4,8 @@ title: Example 2.1.3
 kind: example
 document: 2.1 Vector Spaces
 url: /linear-algebra/vector-spaces/
-source: d5a82165951c8a41c420bf18eff14e536f554d7c5e8ccf20a57234c6c7a0c7ae
-skeleton: 4
+source: 6c25087c3ca7a73e76146733783eb2ebceb9536017a03b30980f70e022f1948e
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

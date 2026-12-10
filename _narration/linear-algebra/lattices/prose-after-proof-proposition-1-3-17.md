@@ -5,7 +5,7 @@ kind: prose
 document: 1.3 Lattices
 url: /linear-algebra/lattices/
 source: 5eca3f1183cfd2b621a750a039da17775c76475393947f0eec15d8888352fad7
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-11-17

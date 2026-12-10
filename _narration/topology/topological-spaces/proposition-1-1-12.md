@@ -4,8 +4,8 @@ title: Proposition 1.1.12
 kind: proposition
 document: 1.1 Topological Spaces
 url: /topology/topological-spaces/
-source: 8ac00f73355831c72383cac6e17d7dd2437609a1fa357592f0c971a01238c06f
-skeleton: 4
+source: e0aaf475a652fbc1d99f1b1406d64463b34b449ebf3d31479d5adc2c5ff7acad
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-02

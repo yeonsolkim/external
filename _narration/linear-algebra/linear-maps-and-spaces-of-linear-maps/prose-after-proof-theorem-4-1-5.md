@@ -5,7 +5,7 @@ kind: prose
 document: 4.1 Linear Maps and Spaces of Linear Maps
 url: /linear-algebra/linear-maps-and-spaces-of-linear-maps/
 source: 3b5fcb1c4b59cec6a8407c17b5884bffe6bf266ad8ac5bddb46c1c00ad96716c
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

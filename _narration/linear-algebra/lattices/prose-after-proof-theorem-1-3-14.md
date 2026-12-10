@@ -4,8 +4,8 @@ title: The interval isomorphism in Theorem 1.3.14 preserves…
 kind: prose
 document: 1.3 Lattices
 url: /linear-algebra/lattices/
-source: 7169b2b0ae85a77af4f6f51568518b2abf25a1f5f0de9f33bb8450ab712c8dba
-skeleton: 4
+source: 77ab0b56983895f6067c22a863c4961b0b2e015de337a2824bb4ceaff7a9375b
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-11-17

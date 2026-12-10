@@ -4,8 +4,8 @@ title: When both the domain and codomain are …, composition…
 kind: prose
 document: 4.1 Linear Maps and Spaces of Linear Maps
 url: /linear-algebra/linear-maps-and-spaces-of-linear-maps/
-source: 0e5aff17cacfdc5c54cd49bf2dbfee0fde14bd6c32695893c7b0c6b2f95570da
-skeleton: 4
+source: 031169863790f358254c1ee58a2f0020b25cbf067f55de20724e215ef55005fa
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

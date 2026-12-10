@@ -4,8 +4,8 @@ title: The following theorem shows that … is the minimal subspace…
 kind: prose
 document: 2.2 Subspaces
 url: /linear-algebra/subspaces/
-source: a690bcf28569ef9d6b9aa22199ddc92972ef8e8b755f947bb925cbff80a67482
-skeleton: 4
+source: 3110485358a17646074e0bd190b48711a331b529700e242f1f11f705f464a9d6
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

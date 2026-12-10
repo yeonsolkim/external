@@ -4,8 +4,8 @@ title: Definition 2.4.1
 kind: definition
 document: 2.4 Connected Sets
 url: /2026/09/03/4.-Connected-Sets.html
-source: 625ae618c61dd2c83e2dfc47b60cf1996daf38b03c3d19937ff9343e0021f927
-skeleton: 4
+source: d1c34fdc324b3f10b0c5a6bb96df21b5b7a5e20bdde6a7afb2131f5da269f92a
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

@@ -4,8 +4,8 @@ title: Introduction
 kind: introduction
 document: 3.3 Cauchy Sequences
 url: /2026/09/09/3.-Cauchy-Sequences.html
-source: 9279a843a803749dcec4eb667cca4878d9ef28ce07eeb05ae975f7bf79fa113a
-skeleton: 4
+source: ee242defba1a3d200f065c2b44effea87c924afad084fd3d4feca8a6b6ee4aed
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

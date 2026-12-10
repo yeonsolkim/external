@@ -4,8 +4,8 @@ title: If we select an arbitrary collection … and take all…
 kind: prose
 document: 1.1 Topological Spaces
 url: /topology/topological-spaces/
-source: 7cbe164161198eccd69df83a7a21a16b2cf5f8b3cb74bae0d6d5820145074118
-skeleton: 4
+source: 5efc2586942ad5d2382a0c0d2d34cd3a99ef1c58ba26b11d6bde5f70d2c59720
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-02

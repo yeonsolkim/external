@@ -4,8 +4,8 @@ title: The sequence … is monotonically decreasing, while … is…
 kind: prose
 document: 3.4 Limit Superior and Limit Inferior
 url: /2026/09/12/4.-Limit-Superior-and-Limit-Inferior.html
-source: 7d8d0a65739be8ea26bfd6ba63e4214ac4c373e3ad8086e2490060039fcf7079
-skeleton: 4
+source: bab752ed47972af6f3b2c35cdda2e39a4ac1f2767496e42d3e5d1e48232dc809
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-08

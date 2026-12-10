@@ -36,7 +36,7 @@ from typing import Optional
 from . import lint, llm
 from .prompts import (PROMPT_VERSION, GLOSSARY_SYSTEM, LECTURE_SYSTEM, PHRASE_RETRY, PHRASE_SYSTEM,
                       glossary_user, section_user, macros_from_mathjax_config)
-from .skeleton import SKELETON_VERSION, Skeleton, Section, glossary_source
+from .skeleton import SKELETON_VERSION, Skeleton, Section, glossary_source, layout_free
 
 DEFAULT_MODEL = "gpt-5.5"
 MATHJAX_CONFIG = os.path.join("assets", "js", "mathjax-config.js")
@@ -162,13 +162,14 @@ def plan(skel: Skeleton, out_dir: str, force: bool = False, only: Optional[set] 
 
 
 def glossary_key(skel: Skeleton) -> str:
-    """Distinct equations of the narrated document, sorted — prose edits don't move it."""
+    """Distinct equations of the narrated document, sorted — prose edits don't move it, nor does the
+    way an equation is typed."""
     equations = set()
     for section in skel.sections:
         if section.skip:
             continue
         for match in re.finditer(r"\[MATH \d+; TeX(?: display)?\] (.*?) \[/MATH\]", section.text, re.S):
-            equations.add(match.group(1))
+            equations.add(layout_free(match.group(1)))
     return _sha("\n".join(sorted(equations)))
 
 

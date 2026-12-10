@@ -4,8 +4,8 @@ title: Remark 2.3.2
 kind: remark
 document: 2.3 Perfect Sets
 url: /mathematical-analysis/perfect-sets/
-source: d840644888290d8447db02b6d571413960eccad5857466dc4d903a41a4054045
-skeleton: 4
+source: 2c37487b085cf9e173a2dfe2ad97db713299ff475121342264258096341f3e4a
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

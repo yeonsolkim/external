@@ -4,8 +4,8 @@ title: Corollary 3.2.4 (Bolzano–Weierstrass theorem)
 kind: corollary
 document: 3.2 Subsequences
 url: /2026/09/03/2.-Subsequences.html
-source: e0823f6fce5fc21ceabacf66ac64d921d41bcab9c42808a1bdb46abe8003b75c
-skeleton: 4
+source: 99d0da58a17ce75a12fd6c4d1995a92c8a62915648e25916d3e5cdbc7f25547a
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-08

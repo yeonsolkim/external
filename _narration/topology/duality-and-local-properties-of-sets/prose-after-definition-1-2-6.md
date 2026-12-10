@@ -4,8 +4,8 @@ title: The relation … is reflexive because … is a neighborhood of…
 kind: prose
 document: 1.2 Duality and Local Properties of Sets
 url: /topology/duality-and-local-properties-of-sets/
-source: 3e9276de08e03b45591379d292a6eeb6eb7bd734e7fee6d7c9a4a9c9c9b431bc
-skeleton: 4
+source: 0f2ad36013d9ef124bedda7cd8a3035e953553356074247f8b0ca6487dc1d790
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-04

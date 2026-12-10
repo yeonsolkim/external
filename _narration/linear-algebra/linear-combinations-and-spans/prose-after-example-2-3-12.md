@@ -4,8 +4,8 @@ title: By definition, a vector … belongs to … if and only if it…
 kind: prose
 document: 2.3 Linear Combinations and Spans
 url: /linear-algebra/linear-combinations-and-spans/
-source: 7c1bd604397fee2a1cd84c0ddc8d507c28b737c58cefab6f9f98dd576d69f43d
-skeleton: 4
+source: 5eee8c9b967f52a7dd480f8d027249b5895f1d14269c45287a352c62942f2c84
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

@@ -4,8 +4,8 @@ title: Proposition 1.3.7
 kind: proposition
 document: 1.3 Convergent Sequences and Hausdorff Spaces
 url: /topology/convergent-sequences-and-hausdorff-spaces/
-source: 11aad521e05e3dd4fb409949139cc685f996c9bebebc46199dc09223f70704e2
-skeleton: 4
+source: c10c9172eb805e6306fbe1a65e12144c5d4532151386e8fda7415058e488acb2
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

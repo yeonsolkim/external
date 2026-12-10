@@ -4,8 +4,8 @@ title: Proposition 2.4.3
 kind: proposition
 document: 2.4 The Span Operator
 url: /linear-algebra/the-span-operator/
-source: 67424f5ed676672dd6856091689a7b9a9c90276a9d4d93d80c132cfdba15128c
-skeleton: 4
+source: 1ed4ae6713dc05a0157d44abeb7d016a9442ab1117549b6be9771a0e453724af
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

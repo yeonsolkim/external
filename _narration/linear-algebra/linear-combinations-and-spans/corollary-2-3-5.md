@@ -4,8 +4,8 @@ title: Corollary 2.3.5
 kind: corollary
 document: 2.3 Linear Combinations and Spans
 url: /linear-algebra/linear-combinations-and-spans/
-source: 2c7153b3fa39927923e81926a2171b26716c919aa3fd8916a44b9aa4362ff8a7
-skeleton: 4
+source: a20e40e5e1967d2d598ea9da97f47e006ec68ffed088a2154400bf1f1734bd8a
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

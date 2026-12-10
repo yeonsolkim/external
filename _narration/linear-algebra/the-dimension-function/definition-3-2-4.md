@@ -4,8 +4,8 @@ title: Definition 3.2.4
 kind: definition
 document: 3.2 The Dimension Function
 url: /linear-algebra/the-dimension-function/
-source: 577dada72037913311fb9774bc5743558eaec992d540e00748fed313b159c936
-skeleton: 4
+source: 700333819e97d6086664c269fed3e1a059d2bf7d294d3c3a5ab995fc8022491e
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-11-17

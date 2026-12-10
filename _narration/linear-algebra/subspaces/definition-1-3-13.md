@@ -4,8 +4,8 @@ title: Definition 1.3.13
 kind: definition
 document: 2.2 Subspaces
 url: /linear-algebra/subspaces/
-source: 90da7a2c0ae240b934827a5d70cffedc20b7a8a5770e013b50b4c76a773ea8b0
-skeleton: 4
+source: 2df27920498c75883b4b04e67ec0c364449d9d877885d380a22b4df37f4b85a5
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-08

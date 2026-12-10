@@ -4,8 +4,8 @@ title: Theorem 2.5.5
 kind: theorem
 document: 2.5 Linear Dependence and Linear Independence
 url: /linear-algebra/linear-dependence-and-linear-independence/
-source: 12004475b209f3953aacd37a6008d0923da627e52e142b9f46ea1aae56eebb1d
-skeleton: 4
+source: d77fcf8a19ab2af995b2a4824783a662f87613be0b3f63fa87fd7c62003a0f58
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

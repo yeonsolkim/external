@@ -4,8 +4,8 @@ title: Since … uses the operations of …, the algebraic laws…
 kind: prose
 document: 2.2 Subspaces
 url: /linear-algebra/subspaces/
-source: ac10524c45d0eac1cbd53a37ebb011908369948f651db6cc170621bf96dd2000
-skeleton: 4
+source: fe6458c90ca51ea886692abe9f88a6f72ee94b0bfb16c6cc110174f4b99f7c5f
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

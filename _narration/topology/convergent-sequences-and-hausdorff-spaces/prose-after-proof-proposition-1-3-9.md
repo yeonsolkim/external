@@ -4,8 +4,8 @@ title: We now return to the question of uniqueness of limits.
 kind: prose
 document: 1.3 Convergent Sequences and Hausdorff Spaces
 url: /topology/convergent-sequences-and-hausdorff-spaces/
-source: 6a40023f406b46a54133311c7810121dd6e1d4bc23ba0bb8724ee27b18dc02b4
-skeleton: 4
+source: 5d02d548efa7593eac38992ca4a9355febe2e961ea9fb84ecabf08a37d3e7af6
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

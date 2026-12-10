@@ -4,8 +4,8 @@ title: Definition 2.3.1
 kind: definition
 document: 2.3 Perfect Sets
 url: /2026/08/05/3.-Perfect-Sets.html
-source: ffdfc041948527e8bdadf769a63d72a0a0b318ebf422cd5c6df20de908d63aa9
-skeleton: 4
+source: 7229de04249cabe1b4106aa9a49a827a9c5cf39dd6f9259c00912b4202b48c8f
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

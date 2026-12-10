@@ -4,8 +4,8 @@ title: Theorem 3.2.9
 kind: theorem
 document: 3.2 The Dimension Function
 url: /linear-algebra/the-dimension-function/
-source: 5cbb8b81342fcf1c2c766c8c558d2ba16f3a25eddf2b31304fdbdfbaa0967790
-skeleton: 4
+source: 7fd73a3932d13c0c58fcaf4ab955eca24523bcf305a4405f5ffecbef440c893a
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-07

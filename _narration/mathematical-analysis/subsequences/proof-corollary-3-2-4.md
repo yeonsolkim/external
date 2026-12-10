@@ -4,8 +4,8 @@ title: Proof
 kind: proof
 document: 3.2 Subsequences
 url: /2026/09/03/2.-Subsequences.html
-source: 122feade80becd397ad05509c53d52d4549522b1dddff11d9442fdcbd12e535b
-skeleton: 4
+source: 4b47c9a7908f01ff4c1c1e08f59aced67e63c550ca71ebeb4cdda70556c1acff
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-08

@@ -4,8 +4,8 @@ title: Corollary 1.3.12
 kind: corollary
 document: 1.3 Lattices
 url: /linear-algebra/lattices/
-source: d17dc14a4b7cfb802e5a2fc1d8980b1b91b835f12b423d6ad2e75b369946ee75
-skeleton: 4
+source: c8f464e697ed50f40c8138d565cc7fc56374e5154b8515480924575b30ac9b2d
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-11-17

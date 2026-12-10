@@ -4,8 +4,8 @@ title: Proof
 kind: proof
 document: 3.3 Cauchy Sequences
 url: /2026/09/09/3.-Cauchy-Sequences.html
-source: 7e2026b21cc38301e0173bcdcf912f2a3b9d27fbc7d87d9d1120b3836cf0a2d6
-skeleton: 4
+source: 5c4dd07e3d6754998a1dd874d33ddb3586ca272facac8d38ab4b55e669ba594c
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-08

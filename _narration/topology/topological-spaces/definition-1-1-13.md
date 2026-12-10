@@ -4,8 +4,8 @@ title: Definition 1.1.13
 kind: definition
 document: 1.1 Topological Spaces
 url: /topology/topological-spaces/
-source: dd50a58d010ca19043c02af1fd23c1442f450c440dd1d917262b0ba57cec8373
-skeleton: 4
+source: 72baf60eb84f00de21b4d838a9aa94ee3ec8ecb294fc2e406e25cfb86979afcf
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-02

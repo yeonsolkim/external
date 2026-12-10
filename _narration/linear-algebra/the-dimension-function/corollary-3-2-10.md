@@ -4,8 +4,8 @@ title: Corollary 3.2.10 (Grassmann’s formula)
 kind: corollary
 document: 3.2 The Dimension Function
 url: /linear-algebra/the-dimension-function/
-source: 76f23c5971c92ab613b1e1585d366b88aa6724c334e23785ff892360abe55d8d
-skeleton: 4
+source: df67cd9abd22a352816b4dcbb22de06919ea86b428f54dde4657b97182ecdd15
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-07

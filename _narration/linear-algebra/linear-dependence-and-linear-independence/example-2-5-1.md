@@ -4,8 +4,8 @@ title: Example 2.5.1
 kind: example
 document: 2.5 Linear Dependence and Linear Independence
 url: /linear-algebra/linear-dependence-and-linear-independence/
-source: fa1bd12080d0b92b802dc1e029a4f679274d5a10c164d4d0ee249505f96a241d
-skeleton: 4
+source: 4cd8a5b7de829e0deb66f2a6252b9eff70acf34b8513057caec2513baf317ae1
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

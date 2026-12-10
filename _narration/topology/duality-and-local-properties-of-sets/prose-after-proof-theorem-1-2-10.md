@@ -4,8 +4,8 @@ title: Thus an interior point of … is a point at which … locally…
 kind: prose
 document: 1.2 Duality and Local Properties of Sets
 url: /topology/duality-and-local-properties-of-sets/
-source: 1da8417671284dbb4ca4ef97dce758fba9f9ff7f5c55c5ff6edeae73669128c5
-skeleton: 4
+source: e7277b3d34ac0f81d8dc25f41ccf2682b1df72a1a95f4be30160a23a88821fb8
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-04

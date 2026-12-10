@@ -4,8 +4,8 @@ title: Proof
 kind: proof
 document: 2.4 Connected Sets
 url: /2026/09/03/4.-Connected-Sets.html
-source: 5ecc215b1d50abbdc87e33f7689fc0a8dae2070d256968577488119f1d51d9fc
-skeleton: 4
+source: 5f26e7e519f48520bb55af6b6b29b04ed8873e4f01cc12e3f422d7d6cd0ccb45
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

@@ -4,8 +4,8 @@ title: Proof
 kind: proof
 document: 2.3 Perfect Sets
 url: /2026/08/05/3.-Perfect-Sets.html
-source: 3023ec2d09a39544248539f188ac66a4e37c6555b079771b0f3daa68b9cf5b79
-skeleton: 4
+source: 032e547e6761fa8581cd41590abba6f943112986bc875c00348a543dd300308e
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

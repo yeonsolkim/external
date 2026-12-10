@@ -4,8 +4,8 @@ title: Proposition 2.5.3
 kind: proposition
 document: 2.5 Linear Dependence and Linear Independence
 url: /linear-algebra/linear-dependence-and-linear-independence/
-source: 5e6db945d3eda28ce223317a204ebf85e007fa56748fd401af85270831d24c59
-skeleton: 4
+source: d0a0447e26d3f7fa760911cb26b4bbd5ef14681bea793b8d9355f0c1fc752a7f
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

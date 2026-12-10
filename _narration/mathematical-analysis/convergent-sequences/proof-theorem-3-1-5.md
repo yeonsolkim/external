@@ -4,8 +4,8 @@ title: Proof
 kind: proof
 document: 3.1 Convergent Sequences
 url: /mathematical-analysis/convergent-sequences/
-source: 4993824bbdc0c8339af501ea87cbe9786bbfd86f152b36456716cb93f6c21092
-skeleton: 4
+source: 9876885349e8cbf31814a1f3457dbe422ba4031332fe3d85df316d9971cbc037
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

@@ -5,7 +5,7 @@ kind: prose
 document: 2.4 Connected Sets
 url: /2026/09/03/4.-Connected-Sets.html
 source: 77a207349c4c02feeb80fba9f19790ab42ffdb6533c5c2a2d3e8c42653c290a1
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

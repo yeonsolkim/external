@@ -4,8 +4,8 @@ title: Corollary 1.2.5
 kind: corollary
 document: 1.2 Duality and Local Properties of Sets
 url: /topology/duality-and-local-properties-of-sets/
-source: 7859d39d6e839e0fd8139237f86fcf16b0e07af71ca0b421401220accbf7284f
-skeleton: 4
+source: 378a3c0863e37efff43c9921b0b822820f87b3928c809938b9b654949096e4ba
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-04

@@ -5,7 +5,7 @@ kind: introduction
 document: 1.1 Vector Spaces
 url: /2026/06/01/1.-Vector-Spaces.html
 source: 7cf6f89c1837657aef7c88a07a119b66606b816ab1ed12d7aecbc5a536afc5bb
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

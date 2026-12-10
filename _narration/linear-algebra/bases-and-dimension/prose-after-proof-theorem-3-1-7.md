@@ -5,7 +5,7 @@ kind: prose
 document: 3.1 Bases and Dimension
 url: /linear-algebra/bases-and-dimension/
 source: 2d69b4a77257332c7e1db8bd14d79b031ebea1595f6c045bab3407c92a61d3ff
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

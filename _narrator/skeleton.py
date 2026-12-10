@@ -15,6 +15,9 @@ Stream format, per section (compatible with the old extension's extract.js):
 Math is numbered per SECTION, not per document, so inserting an equation in one
 section does not renumber — and re-hash — every section after it.
 
+The hash is of what is read, not of how its formulas are typed: `a^n+b` and `a^{n} + b` are one
+formula (`layout_free`), so laying out a post's TeX (scripts/format_math.py) costs no recording.
+
 Structure comes from the page itself. `_plugins/document_structure.rb` wraps every
 sectioning unit and environment in a `<section data-doc="...">` at build time
 (see `_docs/STRUCTURE.md`), so this module reads a tree rather than matching bold text.
@@ -41,7 +44,7 @@ from typing import Optional
 
 from .htmltree import Node, parse_html
 
-SKELETON_VERSION = 4
+SKELETON_VERSION = 5
 
 # Environment kinds this site writes as `**Kind N.N.N.**` at the start of a paragraph.
 ENV_KINDS = {
@@ -64,6 +67,19 @@ INLINE_MATH_SPAN = re.compile(r"\A\s*\\\((.*)\\\)(.*)\Z", re.S)
 QED_TAG = re.compile(r"\\tag\*?\{\s*(?:\\\(|\$)?\s*\\(black)?square\s*(?:\\\)|\$)?\s*\}")
 TRAILING_PUNCT = re.compile(r"^(.*?[^\\\s])\s*([.,;:!?])\s*$", re.S)
 TOKEN = re.compile(r"\x00(\d+)\x00")
+# One token of TeX, for layout_free.
+TEX_TOKEN = re.compile(r"\\[A-Za-z]+|\\.|\s+|.", re.S)
+# Their argument is words, whose spaces are read.
+TEX_WORDS = re.compile(r"(\\(?:text(?:rm|it|bf|sf|tt|normal|up|sl|sc|md)?|[mhf]box|(?:short)?intertext))\s*(?=\{)")
+# The commands a script may hold without braces of its own, as in `x^\mathrm{T}`, with the number of
+# arguments each takes.
+TEX_ARGUMENTS = {"\\" + name: count for count, names in {
+    1: "mathbb mathbf mathcal mathfrak mathit mathrm mathsf mathscr mathtt mathnormal "
+       "operatorname text textrm textit textbf textsf texttt textnormal textup hat widehat check tilde "
+       "widetilde acute grave dot ddot breve bar vec mathring overline underline overrightarrow overleftarrow "
+       "mathbin mathrel mathord sqrt",
+    2: "frac binom overset underset stackrel",
+}.items() for name in names.split()}
 CUE_WORDS = re.compile(r"\[(?:END (?:SUB)?PROOF|FIGURE[^\]]*|DIAGRAM[^\]]*|TABLE omitted|CODE omitted|UNREADABLE EQUATION)\]")
 
 
@@ -145,6 +161,84 @@ def clean_tex(tex: str) -> tuple:
     tex = normalize(tex)
     tex = re.sub(r"^\\(?:display|text|script)style\s+", "", tex)
     return tex, ended
+
+
+def layout_free(tex: str) -> str:
+    """The TeX without its layout: no white space but what words are separated by, and no braces
+    around a single token. `a^n+b` and `a^{n} + b`, `\\mathcal P` and `\\mathcal{P}` come out the same.
+    Part of the cache key, like `normalize`; treat it as frozen."""
+    tokens: list = []
+    at = 0
+    while at < len(tex):
+        words = TEX_WORDS.match(tex, at)
+        if words:                                # \text{ if } is one word, spaces and all
+            tokens.append(words.group(1))
+            end = _closing_brace(tex, words.end())
+            tokens.append(tex[words.end():end])
+            at = end
+            continue
+        token = TEX_TOKEN.match(tex, at).group()
+        at += len(token)
+        if not token.isspace():
+            tokens.append(token)
+
+    braced: list = []                            # with the braces x^\mathrm{T} leaves out
+    closings: list = []
+    for i, token in enumerate(tokens):
+        braced += ["}"] * closings.count(i)
+        if i and tokens[i - 1] in ("^", "_") and token in TEX_ARGUMENTS:
+            braced.append("{")
+            closings.append(_argument_end(tokens, i))
+        braced.append(token)
+    braced += ["}"] * sum(1 for end in closings if end >= len(tokens))
+
+    out: list = []
+    opened: list = []
+    for token in braced:
+        if token == "{":
+            opened.append(len(out))
+        elif token == "}" and opened:
+            start = opened.pop()
+            if len(out) - start == 2:            # {n} -> n
+                del out[start]
+                continue
+        out.append(token)
+    return " ".join(out)
+
+
+def _closing_brace(tex: str, at: int) -> int:
+    """The end of the group that opens at `at`."""
+    depth = 0
+    for match in TEX_TOKEN.finditer(tex, at):
+        depth += (match.group() == "{") - (match.group() == "}")
+        if depth == 0:
+            return match.end()
+    return len(tex)
+
+
+def _argument_end(tokens: list, at: int) -> int:
+    """The index after the argument at `at`: a group, or a token with the arguments it takes."""
+    if at < len(tokens) and tokens[at] == "{":
+        depth = 0
+        for i in range(at, len(tokens)):
+            depth += (tokens[i] == "{") - (tokens[i] == "}")
+            if depth == 0:
+                return i + 1
+        return len(tokens)
+    count = TEX_ARGUMENTS.get(tokens[at], 0) if at < len(tokens) else 0
+    at += 1
+    for _ in range(count):
+        at = _argument_end(tokens, at)
+    return at
+
+
+def reading_key(tex: str, display: bool) -> tuple:
+    """What a section's hash takes from a formula: two ways of typing one formula have one key."""
+    tex, ended = clean_tex(tex)
+    trailing = ""
+    if not display:
+        tex, trailing = split_trailing_punct(tex)
+    return layout_free(tex), trailing, ended
 
 
 def split_trailing_punct(tex: str) -> tuple:
@@ -678,14 +772,20 @@ def _mark_skipped(sections: list) -> None:
 
 
 def _finish(section: Section, math: list) -> None:
-    """Number the section's math from 1, splice the TeX in, hash the result."""
+    """Number the section's math from 1, splice the TeX in, hash the result — with the TeX's
+    layout left out of the hash (`layout_free`)."""
     count = [0]
 
-    def splice(match: "re.Match") -> str:
-        tex, display = math[int(match.group(1))]
-        count[0] += 1
-        fmt = "TeX display" if display else "TeX"
-        return "[MATH %d; %s] %s [/MATH]" % (count[0], fmt, tex)
+    def spliced(body: str, written) -> str:
+        count[0] = 0
+
+        def splice(match: "re.Match") -> str:
+            tex, display = math[int(match.group(1))]
+            count[0] += 1
+            fmt = "TeX display" if display else "TeX"
+            return "[MATH %d; %s] %s [/MATH]" % (count[0], fmt, written(tex))
+
+        return TOKEN.sub(splice, body)
 
     parts = []
     for block in section.blocks:
@@ -699,11 +799,10 @@ def _finish(section: Section, math: list) -> None:
         if text:
             parts.append(text)
     body = "\n\n".join(parts)
-    body = TOKEN.sub(splice, body)
-    section.text = body
+    section.text = spliced(body, lambda tex: tex)
     section.math = count[0]
-    section.words = word_count(body)
-    section.hash = hashlib.sha256(body.encode("utf-8")).hexdigest()
+    section.words = word_count(section.text)
+    section.hash = hashlib.sha256(spliced(body, layout_free).encode("utf-8")).hexdigest()
     section.blocks = []
 
 

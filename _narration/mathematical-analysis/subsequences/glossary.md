@@ -1,7 +1,7 @@
 ---
 document: 3.2 Subsequences
 url: /2026/09/03/2.-Subsequences.html
-source: 85d57e84e73a678f28a075f4063ad1e0221e4a10add7d6ecd39ca254d8c9595c
+source: 245cd574a96e9edc521c57cb8f0417b95c4b7b9dd40cfb456b547b6e3e8935fb
 prompt: lecture-v4
 model: gpt-5.5
 generated: 2026-10-08

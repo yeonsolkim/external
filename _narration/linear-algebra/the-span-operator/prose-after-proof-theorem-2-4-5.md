@@ -4,8 +4,8 @@ title: "We now reverse the point of view: once … is known, the…"
 kind: prose
 document: 2.4 The Span Operator
 url: /linear-algebra/the-span-operator/
-source: b793ac3b104c05c2dd1f81d5a18e015ff6fb3d8cd7537abad05d0709f8edf7bc
-skeleton: 4
+source: 115389d5e289fa808b66a869c54de8c6ce38733c3ad039e8990541411d5b9d4f
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

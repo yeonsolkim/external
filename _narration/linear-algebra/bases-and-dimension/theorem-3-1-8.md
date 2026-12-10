@@ -4,8 +4,8 @@ title: Theorem 3.1.8 (Steinitz replacement theorem)
 kind: theorem
 document: 3.1 Bases and Dimension
 url: /linear-algebra/bases-and-dimension/
-source: cd46eccc29c2a4ac10e9c3192f95b81b98192e43c26821fafdf6a71dad9d0711
-skeleton: 4
+source: d683719ee8259a2c4b8eb4ffcf5267c17c469940b6b10aae7756c0bc032d6773
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

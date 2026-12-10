@@ -4,8 +4,8 @@ title: A Euclidean space … is not compact, so Theorem 3.3.5 cannot…
 kind: prose
 document: 3.3 Cauchy Sequences
 url: /2026/09/09/3.-Cauchy-Sequences.html
-source: 1260087d57e1adec81c3c0e8cc0387056d88609ad9f2ddd1cc59704e26f81661
-skeleton: 4
+source: 1081e720c762d97a2258a37843457c4a1858284442ab04148fcea29f4350d1f4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

@@ -5,7 +5,7 @@ kind: prose
 document: 3.2 The Dimension Function
 url: /linear-algebra/the-dimension-function/
 source: 51ffadce6aad76c96a471a658141b77d772fd006e571fe5a9d85e4a8ca4a5170
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-11-17

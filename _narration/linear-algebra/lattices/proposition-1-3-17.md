@@ -4,8 +4,8 @@ title: Proposition 1.3.17
 kind: proposition
 document: 1.3 Lattices
 url: /linear-algebra/lattices/
-source: 7feea80af758a563f55ef0371137afe5acd122c959284fe78cff583da68a55aa
-skeleton: 4
+source: 6ce7c2dd570eb518ca4cbdc8d1a68a039ccd2bb3a5ff87b1a2ab99aab0a655f0
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-11-17

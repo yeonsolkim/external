@@ -4,8 +4,8 @@ title: Proof
 kind: proof
 document: 2.2 Compact Sets
 url: /2026/07/30/2.-Compact-Sets.html
-source: db33561e410cc09c2ab8a172a2db241948fc20aa1ee0718a72c5e1a539658fc0
-skeleton: 4
+source: 016112fe02a816cfd5d6325c951a083f4a6035be51bd3c7f1d27e2f51b2d41db
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

@@ -4,8 +4,8 @@ title: Lemma 3.1.7
 kind: lemma
 document: 3.1 Convergent Sequences
 url: /2026/08/31/1.-Convergent-Sequences.html
-source: 3b45a938f7eee4f009d31c65947e6c24db38ecdef6bdf092db548f70fe2a6823
-skeleton: 4
+source: 253990ef0a1c63f7ac609713d0003afc50225d5a5be18415d9bcfb32a4338070
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

@@ -4,8 +4,8 @@ title: Theorem 2.2.12
 kind: theorem
 document: 2.2 Subspaces
 url: /linear-algebra/subspaces/
-source: 63f89b76fe6585a7dfe5f75d3e1975d7d32dd9d0cf9ba4bd52e97844e4e0d29a
-skeleton: 4
+source: 2dabaa5218381508522d00f9b9a05a634758dd68c66049f667e5399521b27d03
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

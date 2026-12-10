@@ -4,8 +4,8 @@ title: Proposition 1.3.11
 kind: proposition
 document: 3.1 Convergent Sequences
 url: /mathematical-analysis/convergent-sequences/
-source: 3378f06215805cd0bbfbf73e3faba2c20b02d1d9f6878b6cb58340a3f777b9ad
-skeleton: 4
+source: f25ae6788582bd56ec95aa6ea9553b627c8b7916af13e7614e220107a56fd9ec
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

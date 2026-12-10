@@ -4,8 +4,8 @@ title: Definition 2.3.4 (Cantor set)
 kind: definition
 document: 2.3 Perfect Sets
 url: /2026/08/05/3.-Perfect-Sets.html
-source: 89e81d2703328611c82c12a9ba0f23d1d2c3668c8800218bc3fd7acc0afc1fff
-skeleton: 4
+source: 2fa448329c6ed270eab21630b5337ab0ed269f4e5843a1b5243b771252abdbd8
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

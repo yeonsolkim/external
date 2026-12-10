@@ -4,8 +4,8 @@ title: Definition 2.3.8
 kind: definition
 document: 2.3 Linear Combinations and Spans
 url: /linear-algebra/linear-combinations-and-spans/
-source: 5c987bca05be153902487cfaa0f6889dc5fb23a41cf5885b1824608a29f83d30
-skeleton: 4
+source: eeb7fcd40cf39d20c88faffac3de03cfd9f475a1dd191f89d043d06c308bddab
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

@@ -4,8 +4,8 @@ title: The adjunction … gives a structural interpretation of the…
 kind: prose
 document: 3.2 The Dimension Function
 url: /linear-algebra/the-dimension-function/
-source: bcae02c05a196328d8764cc1d4c0a145c8808486ce7e1a30063e02709754ccc3
-skeleton: 4
+source: 0015ea84735650eaf7b330080d9ef9f42398f0b2afe34e1e23d23e9add33f3b4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-11-17

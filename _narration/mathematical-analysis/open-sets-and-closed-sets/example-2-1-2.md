@@ -4,8 +4,8 @@ title: Example 2.1.2
 kind: example
 document: 2.1 Open Sets and Closed Sets
 url: /introduction-to-analysis/open-sets-and-closed-sets/
-source: 0a643e6fee044a39aae33f472112924cb807db3ce9233b8358856a118eb3cdda
-skeleton: 4
+source: 75fb559cadf015c30fd1f5bd92c7805af201a4f5ff6b45969436cdf44a1a2d41
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-22

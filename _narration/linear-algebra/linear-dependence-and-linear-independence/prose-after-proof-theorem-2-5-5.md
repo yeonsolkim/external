@@ -4,8 +4,8 @@ title: In the language of linear algebra, the redundancy of a…
 kind: prose
 document: 2.5 Linear Dependence and Linear Independence
 url: /linear-algebra/linear-dependence-and-linear-independence/
-source: 37b89c00e107f6e001eb4e0ae4f022801ca337905c41b06c88b6348ac77b27d6
-skeleton: 4
+source: 7e11abe6fffeb4b73edcdda210f011f32847ad0d64e29b020a4e1bb0080a42dc
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

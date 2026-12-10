@@ -4,8 +4,8 @@ title: So far, our notions have described the local relations of…
 kind: prose
 document: 2.1 Open Sets and Closed Sets
 url: /2026/07/24/1.-Open-Sets-and-Closed-Sets.html
-source: a8b0560b924276c93c227446d82c357235b5242d4af28b5c48855b61953c221c
-skeleton: 4
+source: 2880aacd695e89dd72c7ae89c1c75ddcd1bddfc7ae28b3741b778441fdbcc792
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

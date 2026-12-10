@@ -4,8 +4,8 @@ title: Definition 2.5.2
 kind: definition
 document: 2.5 Linear Dependence and Linear Independence
 url: /linear-algebra/linear-dependence-and-linear-independence/
-source: edd4fb67edf3593e78ea7a42b1e4928b6f62a723da28da01fa792b1118c7bfed
-skeleton: 4
+source: 007d77e6ccd49b10f5470edb9634c9608be61af279432153101b95bdef4b69e3
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

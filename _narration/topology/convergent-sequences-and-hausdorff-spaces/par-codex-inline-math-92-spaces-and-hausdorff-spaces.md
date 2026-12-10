@@ -4,8 +4,8 @@ title: \(T_1\) spaces and Hausdorff spaces
 kind: paragraph
 document: 1.3 Convergent Sequences and Hausdorff Spaces
 url: /topology/convergent-sequences-and-hausdorff-spaces/
-source: 6a5fd9ffdce9b7f380f28caa691ffa40b2ade2976b22a5b535b6e5b0d5067a48
-skeleton: 4
+source: 4decf45d9ac820e53b74022cf35814a629e348ba7eeab5e6173e3c7055f162ba
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

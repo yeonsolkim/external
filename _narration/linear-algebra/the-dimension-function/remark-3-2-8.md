@@ -4,8 +4,8 @@ title: Remark 3.2.8
 kind: remark
 document: 3.2 The Dimension Function
 url: /linear-algebra/the-dimension-function/
-source: 9c27033d70ed3fdc6922cd29aa842ddfe9d5b1c7359551bf07bef716b83f4bbe
-skeleton: 4
+source: 3f00b79ca48a02fec31a7b544d1b073513bf606dae039ae49ae7f18078ded290
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-11-17

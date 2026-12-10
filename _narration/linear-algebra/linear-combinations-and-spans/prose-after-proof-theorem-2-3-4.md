@@ -5,7 +5,7 @@ kind: prose
 document: 2.3 Linear Combinations and Spans
 url: /linear-algebra/linear-combinations-and-spans/
 source: 86f5b6b5dd8faef08246cfcbeaa919284a397869b831e531b32fc9acdb57a659
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

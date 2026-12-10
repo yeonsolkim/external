@@ -1,7 +1,7 @@
 ---
 document: 3.2 The Dimension Function
 url: /linear-algebra/the-dimension-function/
-source: 0b235aa117375dcf3d99caff952a86ee9de15924d09ed9cee3440cec5417c944
+source: 6d43c026f762b859666115db8fba7fb0985ef74880c1096ddd762e7f76accde2
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

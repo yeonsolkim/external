@@ -4,8 +4,8 @@ title: Theorem 3.1.11
 kind: theorem
 document: 3.1 Bases and Dimension
 url: /linear-algebra/bases-and-dimension/
-source: c0ed623237d25b62a5babc29b474730bb1d3fea33799ccfab4dc8b22ec60f774
-skeleton: 4
+source: ba369bf9c961df1499674c2b47c04ab5ec2eb6b5d1f0a719dd2b753a1a0716d5
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-07

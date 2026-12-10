@@ -4,8 +4,8 @@ title: Example 2.2.6
 kind: example
 document: 2.2 Subspaces
 url: /linear-algebra/subspaces/
-source: 227fde420abe5e7fed9530b6f81af99ec2f73f6eb494abb68e68c65ad56ca468
-skeleton: 4
+source: 8accf23639ff8f51a84fd5f6ed8fe59b4877f1c5848aab7239281014058510dd
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

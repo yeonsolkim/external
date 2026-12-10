@@ -4,8 +4,8 @@ title: Proof
 kind: proof
 document: 2.2 Compact Sets
 url: /mathematical-analysis/compact-sets/
-source: 9f6352766918f3011e1f7d630efe5652e97805e5c2f6f1bd6fdc09e87b23466f
-skeleton: 4
+source: 4f648446f00a0f58f87578fdb6a200caef41272f516033d4e8d1720e66e2f88d
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

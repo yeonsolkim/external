@@ -4,8 +4,8 @@ title: Proof
 kind: proof
 document: 2.1 Open Sets and Closed Sets
 url: /2026/07/24/1.-Open-Sets-and-Closed-Sets.html
-source: b54d8cccf55b7dee59ced42334be2804911a39d5f1182f948ab0b753586e9fd5
-skeleton: 4
+source: 174108535a3731f62c9228d2eec53567cd26fbf6a1f871efb0868fdbcc45529d
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

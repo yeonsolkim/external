@@ -4,8 +4,8 @@ title: Lemma 3.3.4
 kind: lemma
 document: 3.3 Cauchy Sequences
 url: /2026/09/09/3.-Cauchy-Sequences.html
-source: a97cf4ed319b34007613dd4403382c7bc9425c648049b5cfac76b1a5083ae37a
-skeleton: 4
+source: 8125f81ca984cf56ca40a8c4d7e77f7f5580cb237e2fa870f9f42ded3aad4dab
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-21

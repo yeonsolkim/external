@@ -4,8 +4,8 @@ title: Theorem 2.4.3
 kind: theorem
 document: 2.4 Connected Sets
 url: /2026/09/03/4.-Connected-Sets.html
-source: 670cbb03b7ecef8c7c424caaa2106ff95e2ec9c2696c1809d83e55058c84fbb3
-skeleton: 4
+source: 6761fbd8423f93e3741aa62b5014ddd9107dfb98ca25547e38224b23efe47db1
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

@@ -4,8 +4,8 @@ title: Definition 3.3.2
 kind: definition
 document: 3.3 Cauchy Sequences
 url: /2026/09/09/3.-Cauchy-Sequences.html
-source: af861721788285ee0aabd92b95537149fdcaa0d871844db51d62b4ce7980e12e
-skeleton: 4
+source: 4092d246b711af76e5cb18046c85c078c19329d537ccc54e50fe8683ea3f3c3b
+skeleton: 5
 prompt: lecture-v4
 model: gpt-5.5
 generated: 2026-10-07

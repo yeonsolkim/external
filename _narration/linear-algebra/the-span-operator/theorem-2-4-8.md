@@ -4,8 +4,8 @@ title: Theorem 2.4.8
 kind: theorem
 document: 2.4 The Span Operator
 url: /linear-algebra/the-span-operator/
-source: 451165b0ceba7dc798fd1f0e0172a5d7e06417bddbcf3fed3df913a4c7081a8e
-skeleton: 4
+source: 13b4ca8c4659f24eeab08bebb5f228839b35a0405fbcd5c137b3d75a1568a0f9
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

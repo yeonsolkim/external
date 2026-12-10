@@ -4,8 +4,8 @@ title: Definition 4.1.1
 kind: definition
 document: 4.1 Linear Maps and Spaces of Linear Maps
 url: /linear-algebra/linear-maps-and-spaces-of-linear-maps/
-source: 00fa6a6469308612b26564358abd810146233fcf453b3327e984edcbbe29e954
-skeleton: 4
+source: 0a93f74936a1c53b8131beb1346fd2f610628478601875d090b691a98dbe7e6f
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-08

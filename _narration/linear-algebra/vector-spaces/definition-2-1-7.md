@@ -4,8 +4,8 @@ title: Definition 2.1.7
 kind: definition
 document: 2.1 Vector Spaces
 url: /linear-algebra/vector-spaces/
-source: 1d3fcbf5b77c67372cac46b0b1d59f55041a4288920220f35314d8f18afcd5a4
-skeleton: 4
+source: c218ec8692c26bdad1760fa1cd855301bb7a75bd97c3ab2114ca5f961559e667
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

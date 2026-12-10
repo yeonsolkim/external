@@ -4,8 +4,8 @@ title: Proof
 kind: proof
 document: 3.2 The Dimension Function
 url: /linear-algebra/the-dimension-function/
-source: 3ee6de985159f8ce5c593c9d2131387f1a709c456e086816ebd26098057b09f8
-skeleton: 4
+source: 6f416c8055a262ec17377f1c632175700f07246d9cd52548637cc342b9f9d6fa
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-11-17

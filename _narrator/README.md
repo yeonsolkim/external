@@ -50,6 +50,11 @@ Proof. … Therefore [MATH 43; TeX] A [/MATH] is compact in [MATH 44; TeX] M [/M
   content.
 - Normalisation happens in exactly one function (`normalize`): NFC, every whitespace run
   (including NBSP) → one space. It is part of the cache key; treat it as frozen.
+- A section's `hash` is of its text with the layout of its formulas left out (`layout_free`, as
+  frozen): no white space outside `\text`, no braces around a single token, so that `a^n+b` and
+  `a^{n} + b` are one equation to it. Preview and Publish lay the posts' TeX out
+  (`scripts/format_math.py`), and that must not write a script again. The glossary's key leaves
+  the layout out too. `text`, which the script is written from, keeps the TeX as it stands.
 
 **Sectioning rule.** A section opens at every heading (`h2`–`h6`) and at every numbered
 environment paragraph (`<strong>Theorem 2.2.16.</strong> …`, kinds in `ENV_KINDS`;
@@ -75,8 +80,11 @@ which is a one-line change in the site's plugin when we get there.
 
 **Frozen by a test.** `tests/test_skeleton.py` pins the live *2.2. Compact Sets* page
 (fixture fetched 2026-09-15): 33 sections / 32 narrated (11 of them `prose`) / 351
-equations / 3 726 words / document hash `94b54ab2…`. If a change to this module moves that hash, every recording
-would regenerate — bump `SKELETON_VERSION` and update the golden on purpose only.
+equations / 3 726 words / document hash `42afca76…`. If a change to this module moves that hash, every
+script would be out of date, and written and recorded again — on purpose only: bump `SKELETON_VERSION`,
+update the golden, and stamp the scripts that are current with their page (`source:`, and the glossary's)
+with the hash the new version gives that page. Version 5, which took the layout of formulas out of the
+hash, was stamped that way on 2026-12-10, and no script was written again.
 
 ## Stage 2 — script
 

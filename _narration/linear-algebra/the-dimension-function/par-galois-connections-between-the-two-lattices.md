@@ -4,8 +4,8 @@ title: Galois connections between the two lattices
 kind: paragraph
 document: 3.2 The Dimension Function
 url: /linear-algebra/the-dimension-function/
-source: 985520530df1c2175353382db1c179fc4700d9aaed639524e848e69ee258b960
-skeleton: 4
+source: 517add5bb21a9994e93c1042ab308046c76d0a56ae32b3f5b3671624328f83ed
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-11-17

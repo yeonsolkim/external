@@ -1,7 +1,7 @@
 ---
 document: 3.1 Bases and Dimension
 url: /linear-algebra/bases-and-dimension/
-source: e7f76cde46843e6fa920837d8ad1dc911f4dc019acb911915957cc97117fd9e8
+source: acbf340bd2e1076cce111e821fd44a4fcb64408e05756e427d32b422e702eef6
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

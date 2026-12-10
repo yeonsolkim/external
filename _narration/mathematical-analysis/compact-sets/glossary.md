@@ -1,7 +1,7 @@
 ---
 document: 2.2 Compact Sets
 url: /mathematical-analysis/compact-sets/
-source: 9fd22214448fb023657fa81ea3bee7eca77c309a12c02da20a21c10aef4d57a3
+source: 599e8a500db3831717c1dc0db8bcd193937f7edea77649a322ea7b58594d0a3a
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

@@ -5,7 +5,7 @@ kind: introduction
 document: 3.2 Subsequences
 url: /2026/09/03/2.-Subsequences.html
 source: 2f130de9f7c9373a06c86230ea5d13c7c8108923694cdda550df35aee53abf9e
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-08

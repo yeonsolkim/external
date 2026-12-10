@@ -4,8 +4,8 @@ title: Introduction
 kind: introduction
 document: 2.4 Connected Sets
 url: /2026/09/03/4.-Connected-Sets.html
-source: aa419bb287d1b355dbb6c16c18b256b833320b95df4b50081c997d8c0d78dcb3
-skeleton: 4
+source: a73ed0d1fcbcf6d7d902f440bef74858f90361cc9becb998718d205f192af8af
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

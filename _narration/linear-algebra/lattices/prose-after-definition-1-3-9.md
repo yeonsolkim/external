@@ -4,8 +4,8 @@ title: In a lattice …, the join and meet operations each determine…
 kind: prose
 document: 1.3 Lattices
 url: /linear-algebra/lattices/
-source: e2dae516ece0524cb4d4b3e16a9cc06607b24439e96adf7616c319eca0cc9530
-skeleton: 4
+source: ec67fe3e2662502647521bf1941bf4ddcbe2e4eeae6649fef9272a31b6077015
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-11-17

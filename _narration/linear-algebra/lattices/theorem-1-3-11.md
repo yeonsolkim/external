@@ -4,8 +4,8 @@ title: Theorem 1.3.11
 kind: theorem
 document: 1.3 Lattices
 url: /linear-algebra/lattices/
-source: e86b03e39a4e5e7fb8546904092a0b4546f33dfde4cdc337be150f4ebb222b47
-skeleton: 4
+source: 6c9529d6e3a585f6ebeaca48fa36b91a1ea5dfe08ac5700734a0b4bec9f2a168
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-11-17

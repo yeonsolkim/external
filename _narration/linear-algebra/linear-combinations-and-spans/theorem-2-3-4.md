@@ -4,8 +4,8 @@ title: Theorem 2.3.4
 kind: theorem
 document: 2.3 Linear Combinations and Spans
 url: /linear-algebra/linear-combinations-and-spans/
-source: 7af5a719e813720beeff81cbcdf92483cb356bf027f12214aaa6e323ff06e810
-skeleton: 4
+source: 98947044107329b107c5fd421c11e1c27fba137f36bca6141dc227fd3f960cf8
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

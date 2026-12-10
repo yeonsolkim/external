@@ -2,18 +2,19 @@
 Pins the skeleton. The skeleton is a cache-key dimension: if its output changes for
 unchanged HTML, every recording downstream is regenerated (and paid for). The golden
 hash below is the live "2.2. Compact Sets" page as fetched on 2026-09-15; change it only
-on purpose, with a skeleton version bump.
+on purpose, with a skeleton version bump, and stamp the scripts in _narration/ that are
+current with the new hashes (README.md, Stage 1), or every one of them is written again.
 
     python3 -m unittest _narrator.tests.test_skeleton
 """
 import os
 import unittest
 
-from _narrator.skeleton import build, glossary_source
+from _narrator.skeleton import build, glossary_source, layout_free
 
 FIXTURE = os.path.join(os.path.dirname(__file__), "fixtures", "compact-sets.html")
-GOLDEN_DOC_HASH = "94b54ab26a9d29610c829187b95c2cce476babb65b95cbd0337fbcbe45eefabe"
-GOLDEN_THEOREM_2_2_3 = "61386823ca3342dc22411d348ce623ca80870c5ade0c45cfb9d5f71bb8e6a919"
+GOLDEN_DOC_HASH = "42afca76bff70dce8873a187cf61e3fc0de00fb606f89f4545f7aec6ee96e3e9"
+GOLDEN_THEOREM_2_2_3 = "11c922764caf8b52198e1a632c5e58b952bbb3b211239bde4b1c7db8cc0a709b"
 
 
 def wrap(body: str) -> str:
@@ -152,6 +153,25 @@ class Synthetic(unittest.TestCase):
         b = build(wrap("<p>café au   lait</p>")).sections[0]
         self.assertEqual(a.hash, b.hash)
 
+    def test_the_layout_of_a_formula_is_not_in_the_hash(self):
+        # scripts/format_math.py lays the posts' TeX out; that must not cost a recording.
+        for typed, laid_out in [("a^n+b_1", "a^{n} + b_{1}"), ("\\mathcal P(X)", "\\mathcal{P}(X)"),
+                                ("\\frac12x", "\\frac{1}{2}x"), ("x^\\mathrm{T}", "x^{\\mathrm{T}}"),
+                                ("f\\colon X\\to Y.", "f\\colon X \\to Y."), ("\\sqrt[n]a", "\\sqrt[n]{a}")]:
+            before, after = (build(wrap("<p>Let \\(%s\\) be.</p>\\[\n%s\n\\]" % (tex, tex))).sections[0]
+                             for tex in (typed, laid_out))
+            self.assertEqual(before.hash, after.hash, typed)
+            self.assertNotEqual(before.text, after.text)   # the script is written from the TeX as it stands
+
+    def test_what_a_formula_says_is_in_the_hash(self):
+        for one, other in [("a^{n+1}", "a^n+1"), ("a^{12}", "a^12"), ("\\alpha b", "\\alphab"), ("xy", "yx"),
+                           ("\\text{if one}", "\\text{ifone}"), ("\\frac1{23}", "\\frac12 3"), ("{ab}^2", "ab^2")]:
+            self.assertNotEqual(layout_free(one), layout_free(other), one)
+
+    def test_layout_free_takes_broken_tex(self):
+        for tex in ("a^", "{a", "a}", "x^\\mathrm", "\\text{a", "\\", "^{", "x_\\frac1"):
+            self.assertIsInstance(layout_free(tex), str)
+
     def test_not_a_post(self):
         from _narrator.skeleton import SkeletonError
         with self.assertRaises(SkeletonError):
@@ -195,9 +215,9 @@ class StructuredTree(unittest.TestCase):
             return build(handle.read(), path)
 
     def test_golden(self):
-        self.assertEqual(self.compact.hash, "69c5ac0cd80e20430ede2343925b9cb59bf2bb525d07cba25acefb5c3ce5cfb5")
+        self.assertEqual(self.compact.hash, "d6fdc3e2ff3aba1008fda560f9fe4014a1588e48a4728605be5eaeadce381e0d")
         self.assertEqual((len(self.compact.sections), self.compact.math, self.compact.words), (47, 351, 3723))
-        self.assertEqual(self.categorical.hash, "80e509c69d7c2fcc188b19c6311cb6f6f28e5d94eefe8ad148cf4af27c45340e")
+        self.assertEqual(self.categorical.hash, "23b1c20796a3c1bbee00f7bcf485f1630d75156a15429ff71fe4fd632a02e859")
 
     def test_statement_and_proof_are_separate_and_linked(self):
         named = {s.id: s for s in self.compact.sections}

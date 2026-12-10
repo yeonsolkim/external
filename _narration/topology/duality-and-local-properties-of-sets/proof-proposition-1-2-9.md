@@ -4,8 +4,8 @@ title: Proof
 kind: proof
 document: 1.2 Duality and Local Properties of Sets
 url: /topology/duality-and-local-properties-of-sets/
-source: 5f01ba8536cbc613224d159266dbe42707c57c8d7b52ac9ee7407c698794765b
-skeleton: 4
+source: 4abf7905db73daf43ac3d2e55bae1d02fd8e84f1ca6716f9992c6eef8863b91c
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-04

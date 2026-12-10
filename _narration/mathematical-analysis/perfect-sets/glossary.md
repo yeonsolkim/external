@@ -1,7 +1,7 @@
 ---
 document: 2.3 Perfect Sets
 url: /2026/08/05/3.-Perfect-Sets.html
-source: ef2279dd958098f395bfb27061033b32447d074fb0440ceaff8f37d4bfb80999
+source: 53328999dacb56f63bc57ba3643a9a4efc4947ced5f1552c96917802d4ce0e12
 prompt: lecture-v4
 model: gpt-5.5
 generated: 2026-10-07

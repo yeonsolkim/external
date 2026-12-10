@@ -5,7 +5,7 @@ kind: prose
 document: 2.5 Linear Dependence and Linear Independence
 url: /linear-algebra/linear-dependence-and-linear-independence/
 source: ecd50b44c86669ed94603933fc303532921a3d282c05213bea6070bc6f2d456c
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

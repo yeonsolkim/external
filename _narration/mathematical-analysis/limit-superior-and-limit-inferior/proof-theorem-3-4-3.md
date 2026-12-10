@@ -4,8 +4,8 @@ title: Proof
 kind: proof
 document: 3.4 Limit Superior and Limit Inferior
 url: /2026/09/12/4.-Limit-Superior-and-Limit-Inferior.html
-source: d200489f8df76f09749c629bc641e9c16a8d578acdd1710bdf0990fb0d6f38c7
-skeleton: 4
+source: d350027989554d1b7c5e77f81b68cbf46c0c60820dc6d36a5e6ee5a158f930c8
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-08

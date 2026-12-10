@@ -4,8 +4,8 @@ title: Theorem 3.4.6
 kind: theorem
 document: 3.4 Limit Superior and Limit Inferior
 url: /2026/09/12/4.-Limit-Superior-and-Limit-Inferior.html
-source: 0e7e2f43bbb81bb45d958fc401acfb36a676dee8a9cb522d421d69d7c7f0582f
-skeleton: 4
+source: 4e40082a3aa903b301265f1219f6240258863624f06140a09c111f0569fd2104
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-08

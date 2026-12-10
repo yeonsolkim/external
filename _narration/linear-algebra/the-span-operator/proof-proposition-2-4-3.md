@@ -4,8 +4,8 @@ title: Proof
 kind: proof
 document: 2.4 The Span Operator
 url: /linear-algebra/the-span-operator/
-source: 3d18becc845a5b6c80ea481748f0e5b6e4b624d59a5b4b812456986d5c9401bf
-skeleton: 4
+source: f5cf15ab0e3d815671ad3a976a35108fec57273d00c122aab4621a57d9e348d5
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

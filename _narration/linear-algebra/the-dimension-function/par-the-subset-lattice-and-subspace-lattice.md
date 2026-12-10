@@ -4,8 +4,8 @@ title: The subset lattice and subspace lattice
 kind: paragraph
 document: 3.2 The Dimension Function
 url: /linear-algebra/the-dimension-function/
-source: 6fc204da8f9bfc5c8f9aa6c48d7dca80b68b43ace796a596bceabde55808e257
-skeleton: 4
+source: f290cf7855737b8913075083666f130b3ce1df5fbe13f8f690e9c22e847dfd49
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-11-17

@@ -5,7 +5,7 @@ kind: paragraph
 document: 1.3 Linear Combinations and Spans
 url: /2026/06/21/3.-Linear-Combinations-and-Spans.html
 source: 4acfd1e047134bea85e7ab57e696ec2397008fbabfef1a7ebba16a8520be18c3
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-19

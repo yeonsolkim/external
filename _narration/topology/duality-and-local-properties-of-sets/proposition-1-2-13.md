@@ -4,8 +4,8 @@ title: Proposition 1.2.13
 kind: proposition
 document: 1.2 Duality and Local Properties of Sets
 url: /topology/duality-and-local-properties-of-sets/
-source: 4111f542943556589ef352d8b9103d6b9408862a80ad0bbcdea832794e33a499
-skeleton: 4
+source: b163457e3c49a77b5b73e420bf4a3beb0885e882c42501ba9c2b05fb5c13a9b0
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-04

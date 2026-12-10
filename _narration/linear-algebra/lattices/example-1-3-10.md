@@ -4,8 +4,8 @@ title: Example 1.3.10
 kind: example
 document: 1.3 Lattices
 url: /linear-algebra/lattices/
-source: b23e6d1dff05320af750c71f3bbdf87b490691a241dbde83ec86b23694b95b4e
-skeleton: 4
+source: 88204a5301dbf0f5c5ac9c55e684e1bb1aa655ecfafa9e743781a41ce9b95ad0
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-11-17

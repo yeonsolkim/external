@@ -5,7 +5,7 @@ kind: paragraph
 document: 1.4 The Span Operator
 url: /2026/10/14/4.-The-Span-Operator.html
 source: e4694b41af7d18cc178801e3e0d4c8105dfcf6794189985c0ef7318063f24550
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-19

@@ -4,8 +4,8 @@ title: Introduction
 kind: introduction
 document: 2.1 Open Sets and Closed Sets
 url: /introduction-to-analysis/open-sets-and-closed-sets/
-source: fe0692bdf410aac74268d9e11ec16a9920dc561ff147b26d2c6ff8169c2eeb8d
-skeleton: 4
+source: ce513bd1c41980965fa03f89c3a56df0a7df1c70642e810cf8dcec5c3682d9e5
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-22

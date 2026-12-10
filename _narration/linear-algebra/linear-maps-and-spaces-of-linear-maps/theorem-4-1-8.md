@@ -4,8 +4,8 @@ title: Theorem 4.1.8
 kind: theorem
 document: 4.1 Linear Maps and Spaces of Linear Maps
 url: /linear-algebra/linear-maps-and-spaces-of-linear-maps/
-source: c845df347ff8f961503dc6bd94d8203322d4513fc2796608d98670412bd1c731
-skeleton: 4
+source: e371528cbd2fcd74eb6e96c123a4d96d02ec866a6515c78dd8dbc67c1ecfebba
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

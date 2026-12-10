@@ -5,7 +5,7 @@ kind: prose
 document: 2.1 Vector Spaces
 url: /linear-algebra/vector-spaces/
 source: 0e3cf1a3d180388bb0661de84a3a999184d2632f0c0b3632a5d5931999729e41
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

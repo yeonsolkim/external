@@ -4,8 +4,8 @@ title: Corollary 2.2.8
 kind: corollary
 document: 2.2 Compact Sets
 url: /2026/07/30/2.-Compact-Sets.html
-source: 831f3f4519651202a9d8f1df26d7907e6beec465a3bce3366481c13c05735c39
-skeleton: 4
+source: bf0e23299bfc71e4cc760251dcfe37d5cf655262b675ae852b23dbbbfc581c0b
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

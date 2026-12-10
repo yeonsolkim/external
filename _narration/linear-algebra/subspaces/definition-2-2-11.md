@@ -4,8 +4,8 @@ title: Definition 2.2.11
 kind: definition
 document: 2.2 Subspaces
 url: /linear-algebra/subspaces/
-source: 7c110f7d8b66ef31f96cf1e96f64dcfe71a1a7bb0678cb25627d7f16cb9eff0c
-skeleton: 4
+source: d57eefe2235896c8382662ba50f18969a425a08f2674a7aa6de2c9a3e6c3c47e
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

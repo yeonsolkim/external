@@ -4,8 +4,8 @@ title: Although the … condition allows us to exclude either of two…
 kind: prose
 document: 1.3 Convergent Sequences and Hausdorff Spaces
 url: /topology/convergent-sequences-and-hausdorff-spaces/
-source: 55f50617a5a44ebf56a92562ffb4b7739fac21822a3420864c0431474520c25d
-skeleton: 4
+source: a0fb80aa0d0507d683ac17c679b6eb391808794e1acd93c2ab3878c83dc26f31
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

@@ -1,7 +1,7 @@
 ---
 document: 1.3 Lattices
 url: /linear-algebra/lattices/
-source: 6766661322378e394bcc76e61efeff5bc5cdb629c78fe9a4579b0e4e6801ba77
+source: d49b739cb69ab64b21d7c0c4d0623e2ea4cb8e86863c35b5e7137869f7315e53
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-11-17

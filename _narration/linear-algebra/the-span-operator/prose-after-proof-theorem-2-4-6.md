@@ -4,8 +4,8 @@ title: For a fixed …, Theorem 2.4.6 also has a pointwise…
 kind: prose
 document: 2.4 The Span Operator
 url: /linear-algebra/the-span-operator/
-source: 7e012a8b0adea080453132b93e065ad8544753ae422582bd506c54d2aed67db5
-skeleton: 4
+source: 39b51dbda243c757d347cf01667e97f065026b8bf6849deb6cca0abddd34b28c
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

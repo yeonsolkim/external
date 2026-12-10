@@ -4,8 +4,8 @@ title: Proof
 kind: proof
 document: 2.1 Vector Spaces
 url: /linear-algebra/vector-spaces/
-source: 2901573fff2db4faa9920f781121585ea21d0c7d4f781b01dcc89892e711ddd0
-skeleton: 4
+source: 8307571ed8dc82d7d436d0c71aa0cd5b5cbc3babd3b95e66147b911042b3c4ff
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

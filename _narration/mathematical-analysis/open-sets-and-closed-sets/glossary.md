@@ -1,7 +1,7 @@
 ---
 document: 2.1 Open Sets and Closed Sets
 url: /mathematical-analysis/open-sets-and-closed-sets/
-source: e22a61be658b530c3db47281364ad736472f0524fbc3d1c7edb7c3a3cdd9a1ae
+source: 5be7089b33b529c18971130cfa8a44b71594788f66cfcc07d0adce3f760ac8c5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

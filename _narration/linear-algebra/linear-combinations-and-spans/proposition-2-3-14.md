@@ -4,8 +4,8 @@ title: Proposition 2.3.14
 kind: proposition
 document: 2.3 Linear Combinations and Spans
 url: /linear-algebra/linear-combinations-and-spans/
-source: 8205bcbe2ecd2cf203973ef0aae8002373b8bfc7038937562686ebd6e76dfd1e
-skeleton: 4
+source: e4ed50ae09bcb092b7cfdc675db424533c3b0be2467927ff7ff1a68d0c9af302
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

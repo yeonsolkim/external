@@ -4,8 +4,8 @@ title: Proof
 kind: proof
 document: 4.1 Linear Maps and Spaces of Linear Maps
 url: /linear-algebra/linear-maps-and-spaces-of-linear-maps/
-source: d4154e124092e814031115ec056e6c4062a8a536a87d661488468dea8937a1ce
-skeleton: 4
+source: 98c2aad84689cb934daa41f1de519a40b3e3e7c3e84e38f3a540365d43140e05
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

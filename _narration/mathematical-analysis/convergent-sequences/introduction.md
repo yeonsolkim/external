@@ -5,7 +5,7 @@ kind: introduction
 document: 3.1 Convergent Sequences
 url: /mathematical-analysis/convergent-sequences/
 source: 69694a6829d989520d69932a216604a7745eb09474992840dc76e968fc0de069
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

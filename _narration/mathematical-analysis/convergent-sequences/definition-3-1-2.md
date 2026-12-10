@@ -4,8 +4,8 @@ title: Definition 3.1.2
 kind: definition
 document: 3.1 Convergent Sequences
 url: /2026/08/31/1.-Convergent-Sequences.html
-source: 5420374a95fad91674f7a19163b6b7a994cf9738a2169f7e160f421be18a024e
-skeleton: 4
+source: 4d69fd4ff71b44fe97b7b872246f17e5dfa9eb896aca8541c93cc08f55fc2be3
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

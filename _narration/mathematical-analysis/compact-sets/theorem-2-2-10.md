@@ -4,8 +4,8 @@ title: Theorem 2.2.10
 kind: theorem
 document: 2.2 Compact Sets
 url: /mathematical-analysis/compact-sets/
-source: c6fba388c7c9f7880f6f30c7578966196d67dcf9ced35ac74233e5e246ab38b8
-skeleton: 4
+source: 3b1373a56c9f14ba367e9d1d6802fa73aa27080165edbe7eba0af94f42ed0494
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

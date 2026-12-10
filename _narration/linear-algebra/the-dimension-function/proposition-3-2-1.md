@@ -4,8 +4,8 @@ title: Proposition 3.2.1
 kind: proposition
 document: 3.2 The Dimension Function
 url: /linear-algebra/the-dimension-function/
-source: 3eaf72f960568a07ebe45c967dd3164e790584878c7f08d7a65a72ae337faac9
-skeleton: 4
+source: e4397f3a5cd105b3ea355f6751779bc4d5977610d0b852c6344673e48dee5770
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-11-17

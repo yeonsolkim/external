@@ -4,8 +4,8 @@ title: Theorem 2.1.8
 kind: theorem
 document: 2.1 Open Sets and Closed Sets
 url: /2026/07/24/1.-Open-Sets-and-Closed-Sets.html
-source: da4cbf670be42759eaddec736d86771bdfe05dd204dfcac07d93f7c1d49839e2
-skeleton: 4
+source: 8960dbae3038c764a9b08df9dc26666015cae3f833e9c7f3a9c768d2d64f1efd
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

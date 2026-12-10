@@ -4,8 +4,8 @@ title: Theorem 2.2.13 (Nested intervals theorem)
 kind: theorem
 document: 2.2 Compact Sets
 url: /2026/07/30/2.-Compact-Sets.html
-source: 1b6f99f571db131e2668d738f70f50d6e04dad06d72e79c25b51c52b4216eb4a
-skeleton: 4
+source: 2544fdcaa4c071df084833a8446562d43b3db9cda60a6d9cb0486297220ed0dd
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

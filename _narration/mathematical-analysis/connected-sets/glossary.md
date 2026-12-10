@@ -1,7 +1,7 @@
 ---
 document: 2.4 Connected Sets
 url: /2026/09/03/4.-Connected-Sets.html
-source: 806e484ef8e67ddf2c04a607ffcd93a86916a938422ace75b584c0892193a85a
+source: c303eba294af81b659e5a352f20e463af3b85cf06edf35281d3f7c027be90b80
 prompt: lecture-v4
 model: gpt-5.5
 generated: 2026-10-07

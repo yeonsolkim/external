@@ -4,8 +4,8 @@ title: Theorem 1.2.4 (Duality principle)
 kind: theorem
 document: 1.2 Duality and Local Properties of Sets
 url: /topology/duality-and-local-properties-of-sets/
-source: 86af55c9541373e2a6e6cf71deeed40721799bbb75537b610eceefc425bd2a24
-skeleton: 4
+source: 84ad823c9e6d8ab8162a028f553b47e8e5ccba732dee8cc54623e8af9258b950
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-04

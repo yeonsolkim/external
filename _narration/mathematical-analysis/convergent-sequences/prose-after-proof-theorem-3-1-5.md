@@ -4,8 +4,8 @@ title: For … with the usual metric …, taking limits is compatible…
 kind: prose
 document: 3.1 Convergent Sequences
 url: /2026/08/31/1.-Convergent-Sequences.html
-source: ff6e9ee6db9b496e60a103886cb203c5a8e292b40ba0fe06f383cd014aa29ae0
-skeleton: 4
+source: dd4e9301febecc03dbef424f7a442250ac6784c843f1ad45cf791f4052ebfb00
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

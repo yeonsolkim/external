@@ -4,8 +4,8 @@ title: Proposition 2.1.6
 kind: proposition
 document: 2.1 Vector Spaces
 url: /linear-algebra/vector-spaces/
-source: cf0bba8079d7f1a2f44327fc30bfa62ff72d08884614d78c78b384a471a7dc2b
-skeleton: 4
+source: f67249d849f8b1638682cf12c4f50025a0e9de7a6145b2801514e0ba88e46d12
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

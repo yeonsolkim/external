@@ -4,8 +4,8 @@ title: Example 1.1.5
 kind: example
 document: 1.1 Topological Spaces
 url: /topology/topological-spaces/
-source: e2387391fa23f08285cc1a303d2e3f0ace69f9636f9965f391d4778cc47f14db
-skeleton: 4
+source: 66d8bd85b3fe6b2424b1462ac6e4cf5d3d318945c84049f7d7d15ea9ac76ef43
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-02

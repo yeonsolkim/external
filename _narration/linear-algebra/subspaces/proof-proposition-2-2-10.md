@@ -4,8 +4,8 @@ title: Proof
 kind: proof
 document: 2.2 Subspaces
 url: /linear-algebra/subspaces/
-source: 15dd91dc02606e7a16626f22d5a996e82dbf8bcc0ab7082f7d7baf4794dbe0c1
-skeleton: 4
+source: 7db80372590ccda2d9c29eaa4390109e53432346574e4f7558f15093c2defbee
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

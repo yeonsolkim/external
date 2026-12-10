@@ -4,8 +4,8 @@ title: Definition 2.2.4
 kind: definition
 document: 2.2 Compact Sets
 url: /2026/07/30/2.-Compact-Sets.html
-source: 607999a83c42d627c04b0f24fbd568494cb3c8420abdcbfd856354bab94461d9
-skeleton: 4
+source: e9ea60535d3eb762e404a7528b8a9a1bb93055aef1541632f43da03de2da5bb2
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

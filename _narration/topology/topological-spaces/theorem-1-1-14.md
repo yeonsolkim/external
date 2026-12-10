@@ -4,8 +4,8 @@ title: Theorem 1.1.14
 kind: theorem
 document: 1.1 Topological Spaces
 url: /topology/topological-spaces/
-source: f8397b6449bab6b71f2d383887f05877d0af4d7b372c9692705dd4e9f91b8f8b
-skeleton: 4
+source: 5172aa324c0e8a240fe781ee9e442444ea3d588f9182a4fbc6e6de350abbc464
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

@@ -4,8 +4,8 @@ title: Theorem 1.2.10
 kind: theorem
 document: 1.2 Duality and Local Properties of Sets
 url: /topology/duality-and-local-properties-of-sets/
-source: 63369b1c8e3ecfc4340821fe9c8eafa5ac1d1c6e00e61fdc14455ebb95499d43
-skeleton: 4
+source: b81c2b5fe84f2f7be7f3ba31e911994fbaebd1cd0425931b2452b8f6105d7e06
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-04

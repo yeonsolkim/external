@@ -5,7 +5,7 @@ kind: theorem
 document: 2.2 Compact Sets
 url: /2026/07/30/2.-Compact-Sets.html
 source: ddb870b94b4bcc68373f89455211aa96aafd0886d5f95320776a5923a78065a5
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

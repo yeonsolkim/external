@@ -5,7 +5,7 @@ kind: theorem
 document: 2.1 Open Sets and Closed Sets
 url: /2026/07/24/1.-Open-Sets-and-Closed-Sets.html
 source: e8b49720826f8e8da888a9b589d71ca3f0ccb6a63017fcbae0cbb6838b330e84
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

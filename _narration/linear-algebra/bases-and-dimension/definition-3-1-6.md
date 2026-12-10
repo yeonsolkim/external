@@ -4,8 +4,8 @@ title: Definition 3.1.6
 kind: definition
 document: 3.1 Bases and Dimension
 url: /linear-algebra/bases-and-dimension/
-source: dccabc3817b14ef396332d36b01a9d3144efe5baef480f0bfd53b88df5e209a4
-skeleton: 4
+source: d5e8f7294131e7f80169cdae8ab8e8e6c37a2e98fd64118baaa402264587460c
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

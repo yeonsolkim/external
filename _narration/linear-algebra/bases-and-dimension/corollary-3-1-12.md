@@ -4,8 +4,8 @@ title: Corollary 3.1.12
 kind: corollary
 document: 3.1 Bases and Dimension
 url: /linear-algebra/bases-and-dimension/
-source: d15476f95c476f29318d8e6f7f6392c4ba9bca63fab18b459bddc3f9562f8f76
-skeleton: 4
+source: eae7891af9ced3c57afd4ec82dfcec7b0386d60a34a0ffb1370edb2cf4e740b1
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-07

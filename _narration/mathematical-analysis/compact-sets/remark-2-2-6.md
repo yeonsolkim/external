@@ -4,8 +4,8 @@ title: Remark 2.2.6
 kind: remark
 document: 2.2 Compact Sets
 url: /2026/07/30/2.-Compact-Sets.html
-source: 1fbed0ca11bf5b213412f728bad74efa11517ff2e1aaffa405d04314d59fdd8a
-skeleton: 4
+source: 6a43a48b70949d3f0e32d8c60b0bc974464639c41c82522ae928f3c5a1c6784f
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-08

@@ -1,7 +1,7 @@
 ---
 document: 2.4 The Span Operator
 url: /linear-algebra/the-span-operator/
-source: 41de9e5bcc282514bc8756cbbc1e38201b082a1a52588bff8667bc5d753b7098
+source: b44aed0e36b154d132a33480ecf7060ffb9d9dd6550a0fa4b19485d3a659ac0f
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

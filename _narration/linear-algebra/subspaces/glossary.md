@@ -1,7 +1,7 @@
 ---
 document: 2.2 Subspaces
 url: /linear-algebra/subspaces/
-source: c168f0541e7748e992a3dea64309fea319123d311ea7c3f6650cfd5e6aa4431f
+source: e151e7db55de0d0ce2ac5f832de2020a94f78ce2960d690af461695ba373d331
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

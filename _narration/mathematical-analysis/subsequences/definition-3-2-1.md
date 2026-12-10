@@ -4,8 +4,8 @@ title: Definition 3.2.1
 kind: definition
 document: 3.2 Subsequences
 url: /2026/09/03/2.-Subsequences.html
-source: c08350925fd46047216fee7cda6856e383dd49cc3db49534348b030d1dbdd612
-skeleton: 4
+source: a75376270b66af2b102da08ff5f9516532a851fd765a8427965fcc11d6447380
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-08

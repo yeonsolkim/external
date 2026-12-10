@@ -4,8 +4,8 @@ title: Theorem 2.2.20 (Heine–Borel theorem)
 kind: theorem
 document: 2.2 Compact Sets
 url: /2026/07/30/2.-Compact-Sets.html
-source: c967a284eda746f6e7e52f5795f142a28cfb5b321a65ced0438cf6f204689162
-skeleton: 4
+source: 82575e378937dcd2956a20f935e72e438ea4cf2d73bdab8e378ceba280caa741
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

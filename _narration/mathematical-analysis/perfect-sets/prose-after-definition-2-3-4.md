@@ -4,8 +4,8 @@ title: At every finite stage it becomes increasingly fragmented,…
 kind: prose
 document: 2.3 Perfect Sets
 url: /2026/08/05/3.-Perfect-Sets.html
-source: 6ca840db6bc96164576a45d5c499fca530ec2e98be21a4ede93c6ef76bfb68c1
-skeleton: 4
+source: ee0615674e2a8989daee9364db1c3c9d88e71953a59eae9ce7af7b0a7d0e7655
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

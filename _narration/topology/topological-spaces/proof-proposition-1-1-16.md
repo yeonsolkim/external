@@ -4,8 +4,8 @@ title: Proof
 kind: proof
 document: 1.1 Topological Spaces
 url: /topology/topological-spaces/
-source: 65982119b3ba845b6f8d3a860470adc7d2475d2732f32e5fde110a4923db702e
-skeleton: 4
+source: ccf9277b7b88bebe497b3ee3e73635c8c5d944e0f7df0f800038b9980bc35760
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

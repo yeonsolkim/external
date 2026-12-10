@@ -4,8 +4,8 @@ title: Definition 2.1.1
 kind: definition
 document: 2.1 Open Sets and Closed Sets
 url: /mathematical-analysis/open-sets-and-closed-sets/
-source: 993831ece913258030ce64f54f3c1537cd1c26772100656b417a298d7c8c9520
-skeleton: 4
+source: d11405e42e14750a39fd8f405609deace0b0ee33ec9ed475fceb1750f626c95d
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

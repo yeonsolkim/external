@@ -5,7 +5,7 @@ kind: proof
 document: 1.2 Duality and Local Properties of Sets
 url: /topology/duality-and-local-properties-of-sets/
 source: 772e525063335a72c7657d78a4c9f181a15ccc119f9e88e84e7f7e77175622d6
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-04

@@ -4,8 +4,8 @@ title: Definition 1.3.15
 kind: definition
 document: 1.3 Lattices
 url: /linear-algebra/lattices/
-source: 061b8dc803bbd8f23dc4794332fa8c12decdd5f0eafb8bf3170e0a3541ed8301
-skeleton: 4
+source: 28382f56c568f3165d2c3a8373e33a53baa7506ef1ce30b53e9d2dc85d326a83
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-11-17

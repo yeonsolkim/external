@@ -5,7 +5,7 @@ kind: introduction
 document: 2.2 Compact Sets
 url: /2026/07/30/2.-Compact-Sets.html
 source: 85acd2802d2805b87610fc35a6780ee4130d468ca4aaf7f2594116db86f4ff8e
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

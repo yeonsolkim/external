@@ -4,8 +4,8 @@ title: Since …, we have ….
 kind: prose
 document: 3.1 Convergent Sequences
 url: /2026/08/31/1.-Convergent-Sequences.html
-source: 74d128c9fbe2b1d8d5b0979a79c51bed45aee577d9f1236a0f455b1d40cedd86
-skeleton: 4
+source: cae44bedee991caad4066c0d76e583bc6dca821c7a5b9fc14c955cbe43195bba
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

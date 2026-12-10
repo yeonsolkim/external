@@ -4,8 +4,8 @@ title: So far, all notions have been considered within one ambient…
 kind: prose
 document: 2.1 Open Sets and Closed Sets
 url: /2026/07/24/1.-Open-Sets-and-Closed-Sets.html
-source: 52f2a945d41fd750bf632b497cf8eb9147bae8231147efea2eb32182c369cdec
-skeleton: 4
+source: 4be64ca66714b59728db77632530ac9921f55c81986ed5eef386c8086f8bf6cc
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

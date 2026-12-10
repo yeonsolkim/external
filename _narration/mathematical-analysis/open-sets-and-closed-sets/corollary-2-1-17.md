@@ -4,8 +4,8 @@ title: Corollary 2.1.17
 kind: corollary
 document: 2.1 Open Sets and Closed Sets
 url: /2026/07/24/1.-Open-Sets-and-Closed-Sets.html
-source: 7d5e38b9d3fb093daaa5450d3755b64fbe6d7ae5c5baafc94e7e204523eaf187
-skeleton: 4
+source: ad125542b8d824b0ff9243eee9cee31639dd4f47f2916b1ff38b07251360077a
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

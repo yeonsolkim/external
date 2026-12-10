@@ -4,8 +4,8 @@ title: Proposition 1.3.14
 kind: proposition
 document: 2.2 Subspaces
 url: /linear-algebra/subspaces/
-source: 3f7766947bb093eeb0c0f8de81e8bb0500ffa05243b9b0767dc504e22977ac6a
-skeleton: 4
+source: 65c5a6d29510e1a894c0f63bbef594247bf0116f6c0334c6f3cb8bceb3dcdfb1
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-08

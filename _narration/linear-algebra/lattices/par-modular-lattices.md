@@ -4,8 +4,8 @@ title: Modular lattices
 kind: paragraph
 document: 1.3 Lattices
 url: /linear-algebra/lattices/
-source: 0d7426ca45d5eafc0822e3c422e17dffe2aa305bd4bfb2c6eac6543f54db8258
-skeleton: 4
+source: 9490763c4f71ee1951bb0576a6c2e390e0c2b9cbd3f0938a886538f6f33efb0c
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-11-17

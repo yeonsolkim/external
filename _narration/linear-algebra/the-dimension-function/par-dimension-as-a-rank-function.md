@@ -4,8 +4,8 @@ title: Dimension as a rank function
 kind: paragraph
 document: 3.2 The Dimension Function
 url: /linear-algebra/the-dimension-function/
-source: 0a2f93c7cd6898b73d279432006b7f4faeb6a0edfad56ed34e753456862d21da
-skeleton: 4
+source: 67ae92cfe8e01b4ecb06e94050f8dc7e171eb1ce2cba46b8ad2096d19a53fae1
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-07

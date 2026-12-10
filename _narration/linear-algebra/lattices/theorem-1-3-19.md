@@ -5,7 +5,7 @@ kind: theorem
 document: 1.3 Lattices
 url: /linear-algebra/lattices/
 source: 588ece37977ffaa4ce54a7de5fb0ea95916dece66d2877234aab2a6f8903df9d
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-11-17

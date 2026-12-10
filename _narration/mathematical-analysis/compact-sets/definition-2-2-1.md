@@ -4,8 +4,8 @@ title: Definition 2.2.1
 kind: definition
 document: 2.2 Compact Sets
 url: /mathematical-analysis/compact-sets/
-source: cee079006b8b2c8744e93e2bd35f8fffe5d2f24c086c833bf0bb3df8dc35ed37
-skeleton: 4
+source: 405fa5a8ca1349aa7d549b9ec9bdab6a2b7c892a429d276a1bc2c9719c244d3e
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

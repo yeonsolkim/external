@@ -5,7 +5,7 @@ kind: prose
 document: 1.3 Convergent Sequences and Hausdorff Spaces
 url: /topology/convergent-sequences-and-hausdorff-spaces/
 source: 1458865951f5f1478392026d93006dfbe318576ae9f3d84d845a359b3eb4d416
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

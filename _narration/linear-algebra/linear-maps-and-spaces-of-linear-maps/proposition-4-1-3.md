@@ -4,8 +4,8 @@ title: Proposition 4.1.3
 kind: proposition
 document: 4.1 Linear Maps and Spaces of Linear Maps
 url: /linear-algebra/linear-maps-and-spaces-of-linear-maps/
-source: f63e4e9ec8fa29d59be3d155dadc74a611044c12bd4d11fb2013a0ac6f4691d5
-skeleton: 4
+source: 8bca9969a058e5b8575f2aaab482b391aecf62d1f0afc801d745e514f2a4a19f
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

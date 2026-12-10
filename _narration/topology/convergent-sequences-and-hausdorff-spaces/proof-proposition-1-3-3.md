@@ -4,8 +4,8 @@ title: Proof
 kind: proof
 document: 1.3 Convergent Sequences and Hausdorff Spaces
 url: /topology/convergent-sequences-and-hausdorff-spaces/
-source: 2d86db0eb60ac2950eefb95fc298995cddc1b5da5cf78588ac08b958cc8205ba
-skeleton: 4
+source: dfcc21abc4ddde4657c9559190126f0d49c74d9cb3169b99d6066ed47277c68d
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

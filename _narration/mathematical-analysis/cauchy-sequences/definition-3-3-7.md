@@ -5,7 +5,7 @@ kind: definition
 document: 3.3 Cauchy Sequences
 url: /2026/09/09/3.-Cauchy-Sequences.html
 source: 26b1f23413b9a22cb98eda2d1e418585e17ca2ab3433412f9401d9585a1a2097
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

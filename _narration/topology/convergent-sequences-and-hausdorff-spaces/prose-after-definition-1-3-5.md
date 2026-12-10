@@ -4,8 +4,8 @@ title: In terms of local equivalence, the … condition requires…
 kind: prose
 document: 1.3 Convergent Sequences and Hausdorff Spaces
 url: /topology/convergent-sequences-and-hausdorff-spaces/
-source: bdabd5157e6aae60031976bc12643a94784387c942ab6f0335cea5a83bd34a40
-skeleton: 4
+source: fdef2e7c582e9a6d87463018c3b756b47008152c54f16f0c0edb3260e4d84ac4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

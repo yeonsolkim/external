@@ -4,8 +4,8 @@ title: Proposition 2.1.11
 kind: proposition
 document: 2.1 Open Sets and Closed Sets
 url: /2026/07/24/1.-Open-Sets-and-Closed-Sets.html
-source: bbd8296fdc5b5ac41e9e1481b16627950023c395a9513bb059a8a1e4db90f3bc
-skeleton: 4
+source: 7b3d580396fba2190d5627160f4323148e3952fa9b35c8201a781c5a2f11cb5b
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-21

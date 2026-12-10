@@ -4,8 +4,8 @@ title: Proof
 kind: proof
 document: 3.1 Bases and Dimension
 url: /linear-algebra/bases-and-dimension/
-source: ca563ccddd27a528686079bbd40867902ef87ce87f32c9d9dfd16337487d5f3a
-skeleton: 4
+source: 96c52cbc8e0734f772ffcb98bbf1220da04971719930a7517f7717bfca300e13
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

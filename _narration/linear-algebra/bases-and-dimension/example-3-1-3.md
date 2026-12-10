@@ -4,8 +4,8 @@ title: Example 3.1.3
 kind: example
 document: 3.1 Bases and Dimension
 url: /linear-algebra/bases-and-dimension/
-source: 922c2a09c50ee011ce21bc0d5a221e2c5016d30cafe77c5f9c05923d9359a12b
-skeleton: 4
+source: 4429252cf01b7d4f0b6dad117e16d8da7317a781decc5db12ed3c6cf7f9a2aab
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

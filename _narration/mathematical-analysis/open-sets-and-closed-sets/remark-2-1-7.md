@@ -4,8 +4,8 @@ title: Remark 2.1.7
 kind: remark
 document: 2.1 Open Sets and Closed Sets
 url: /2026/07/24/1.-Open-Sets-and-Closed-Sets.html
-source: d32b4dcb3d3853b639c1bbaed43e2bad4ab16ad69f309d523867d694f66359f6
-skeleton: 4
+source: 5b6412786d39b890bc59b7d87de653863c2361369f03c7dbb2b649a45e5d0d4d
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

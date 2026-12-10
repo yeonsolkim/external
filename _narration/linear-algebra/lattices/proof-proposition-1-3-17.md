@@ -4,8 +4,8 @@ title: Proof
 kind: proof
 document: 1.3 Lattices
 url: /linear-algebra/lattices/
-source: 6bc04e47cbaca2f90ae9e3550e8ee413bc9b3a966a0c0493f64fb7afc2bba630
-skeleton: 4
+source: 0303d1e50e9bbf8f66eb3589e7148a4b309bfd73464267c656663b6156fd80f1
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-11-17

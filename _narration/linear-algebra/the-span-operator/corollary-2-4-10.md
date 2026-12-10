@@ -4,8 +4,8 @@ title: Corollary 2.4.10
 kind: corollary
 document: 2.4 The Span Operator
 url: /linear-algebra/the-span-operator/
-source: ab040c7859f1e52739f679da51cd8a94ca19654c580bc536366dc4deb5f56ddc
-skeleton: 4
+source: 24cc9faa10974dd08461e59c28a6ff26b14655fbb6dee5250a4e217942e2a17f
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

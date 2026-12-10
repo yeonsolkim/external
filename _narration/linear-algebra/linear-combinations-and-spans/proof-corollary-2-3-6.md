@@ -4,8 +4,8 @@ title: Proof
 kind: proof
 document: 2.3 Linear Combinations and Spans
 url: /linear-algebra/linear-combinations-and-spans/
-source: 8a2177339d770fe95aed99b95c583ac266182b7ec3e4b09891064584a3ee5501
-skeleton: 4
+source: 5ffd1fbf0c44294f240af2f9ebb27ef402682c3dcd5a4f8407580f56af18edda
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

@@ -1,7 +1,7 @@
 ---
 document: 3.1 Convergent Sequences
 url: /mathematical-analysis/convergent-sequences/
-source: f9827b4d6ca3ca882edec2fbe46d88ae1f7bdea77a06799a306945423fed3685
+source: 35cb5702a6c2db14a6560a652801385411e745aa15c73f25e353cd63177a0af9
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

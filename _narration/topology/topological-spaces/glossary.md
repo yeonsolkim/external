@@ -1,7 +1,7 @@
 ---
 document: 1.1 Topological Spaces
 url: /topology/topological-spaces/
-source: 75d5b5340829c8bc17272701cd91dfecb97374511ad59f33f3e5abbaf6447664
+source: dbac2295e9a06016a2ed203dbe493a19efec7ba7e722cb07db2102685ddce2b6
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

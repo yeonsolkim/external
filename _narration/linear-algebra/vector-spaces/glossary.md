@@ -1,7 +1,7 @@
 ---
 document: 2.1 Vector Spaces
 url: /linear-algebra/vector-spaces/
-source: 54e01e6e04c37d7b354f8a773f7d66d8dfa6cd248281320e5625739277cc6822
+source: dde261a46645f6f9ae2943c48752e789d96619f7fbabf0154760fb1234db4e97
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-09

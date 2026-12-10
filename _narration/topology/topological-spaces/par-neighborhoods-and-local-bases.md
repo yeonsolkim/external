@@ -4,8 +4,8 @@ title: Neighborhoods and local bases
 kind: paragraph
 document: 1.1 Topological Spaces
 url: /topology/topological-spaces/
-source: 5631898649a5e8bb837ed6856162921bab1e5bc97fa630ccaa1dfdf738313162
-skeleton: 4
+source: b6a178204030b0395a8a0572c16856ab6ef9643301fe0d2a8f2d988ff1e887b1
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-02

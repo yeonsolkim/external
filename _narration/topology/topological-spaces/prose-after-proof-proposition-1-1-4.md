@@ -5,7 +5,7 @@ kind: prose
 document: 1.1 Topological Spaces
 url: /topology/topological-spaces/
 source: 7739a04eeacd6a08f5fad446301622ee9963555bbb412bf10e567f2a1191eabc
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-02

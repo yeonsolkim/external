@@ -4,8 +4,8 @@ title: Example 1.2.11
 kind: example
 document: 1.2 Duality and Local Properties of Sets
 url: /topology/duality-and-local-properties-of-sets/
-source: c011549240ec881ab1b04eb6eb256db5b7010b659f7deb77214585764d52eb81
-skeleton: 4
+source: af1ae01b09a371182f336ced0d090e5820c58abf024c65e61123c000afbdc576
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-04

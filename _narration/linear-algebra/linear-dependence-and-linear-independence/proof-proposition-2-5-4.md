@@ -4,8 +4,8 @@ title: Proof
 kind: proof
 document: 2.5 Linear Dependence and Linear Independence
 url: /linear-algebra/linear-dependence-and-linear-independence/
-source: 995f53ab739249151ce2a6805776a13d800e329e8f464b3a6745929aa9f53237
-skeleton: 4
+source: d077673763f3fff5ab2a985abc9fbad2a15c1e38c486a9070e5903dd753b3841
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

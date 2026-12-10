@@ -4,8 +4,8 @@ title: Theorem 3.2.3
 kind: theorem
 document: 3.2 Subsequences
 url: /2026/09/03/2.-Subsequences.html
-source: 1964ac6b8619ad1d562c92af81aad704d0e5a0e607c674582f5706191bfaddb1
-skeleton: 4
+source: 4a472c65488811e38bf5e1028613ed5cd73cceb7604d2b9e887154ed84f0042b
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-08

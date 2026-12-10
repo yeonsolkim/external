@@ -5,7 +5,7 @@ kind: prose
 document: 2.2 Compact Sets
 url: /2026/07/30/2.-Compact-Sets.html
 source: f5931129f9c25feb7422647c86ed5d25bde260d4b7ab7b2c8c9d4aa5b3de749e
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

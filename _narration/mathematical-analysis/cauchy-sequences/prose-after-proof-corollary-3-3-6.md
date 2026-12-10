@@ -4,8 +4,8 @@ title: The argument in … reveals a distinction that is more…
 kind: prose
 document: 3.3 Cauchy Sequences
 url: /2026/09/09/3.-Cauchy-Sequences.html
-source: d989ab9e981e0d589735bbf3066379e91ae7b299e8333ec43544157a94a1b9a9
-skeleton: 4
+source: 31b4c68f97d343fe212a03ff895ac2aa186bf83d9eee7ad669c4cb1acc525417
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-07

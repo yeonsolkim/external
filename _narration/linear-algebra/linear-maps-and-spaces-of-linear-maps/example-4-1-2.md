@@ -4,8 +4,8 @@ title: Example 4.1.2
 kind: example
 document: 4.1 Linear Maps and Spaces of Linear Maps
 url: /linear-algebra/linear-maps-and-spaces-of-linear-maps/
-source: c20ac5e503b2ef9c0397ae8bcbb387fc42a1dc639ca51502b658bf6e2bdcf5b8
-skeleton: 4
+source: 65c0cb8267fd70bb8f10544161940719b0b1452b899582206dfffb539d696ef8
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

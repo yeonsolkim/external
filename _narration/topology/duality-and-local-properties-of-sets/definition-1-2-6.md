@@ -4,8 +4,8 @@ title: Definition 1.2.6
 kind: definition
 document: 1.2 Duality and Local Properties of Sets
 url: /topology/duality-and-local-properties-of-sets/
-source: 858d9ac7e353ad27432e7ce867a79d1538d0d16be636add7847fd8109e256ba0
-skeleton: 4
+source: b174d906e689cd1915a01846226ba57e74a45aa75ec9437afcb34ad58be43708
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-04

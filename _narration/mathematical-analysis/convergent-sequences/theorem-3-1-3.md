@@ -4,8 +4,8 @@ title: Theorem 3.1.3
 kind: theorem
 document: 3.1 Convergent Sequences
 url: /2026/08/31/1.-Convergent-Sequences.html
-source: 3355e2af282f69daced684ce148bf85aa073b06303306c14c43734c696ea7c53
-skeleton: 4
+source: 1ccd3d4ef1e0131f85ea1307029f11938ba52702c1c48d7ef5ef338d1e21fb79
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-13

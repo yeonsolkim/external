@@ -5,7 +5,7 @@ kind: prose
 document: 2.4 The Span Operator
 url: /linear-algebra/the-span-operator/
 source: ae7eb030b9b336cd0d178ebfdcd9c6899e7cbbe6141fc942c7550f36110b7f11
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

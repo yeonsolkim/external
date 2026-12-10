@@ -4,8 +4,8 @@ title: Taken together, these assertions describe several basic…
 kind: prose
 document: 3.1 Convergent Sequences
 url: /mathematical-analysis/convergent-sequences/
-source: 4f31f605f145787e5b810176b788ba13a3e63bc0691c11e885ac0c127f768081
-skeleton: 4
+source: 909700d2aef6927296b02ba04b344daadaf25e70d97b92e9ee34afb6c12a320f
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

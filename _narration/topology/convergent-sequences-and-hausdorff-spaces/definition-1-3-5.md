@@ -4,8 +4,8 @@ title: Definition 1.3.5
 kind: definition
 document: 1.3 Convergent Sequences and Hausdorff Spaces
 url: /topology/convergent-sequences-and-hausdorff-spaces/
-source: fba321c80f678535279a45d803fa0b78fd611f462b9fd2456926ce532fdcc951
-skeleton: 4
+source: f3aa5305b212ed83991798cef217559772c74aa86c7af44320afda1a1aa46b66
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

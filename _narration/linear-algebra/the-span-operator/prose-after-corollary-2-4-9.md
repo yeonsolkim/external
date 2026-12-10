@@ -4,8 +4,8 @@ title: In general closure-operator theory, to combine two closed…
 kind: prose
 document: 2.4 The Span Operator
 url: /linear-algebra/the-span-operator/
-source: 2ae9fb63d1f182a4db1e489b929d9a6b6e79c976f5c75caf7e6a13b3652e019d
-skeleton: 4
+source: 40e0e2bca0ad2f471218474f0fc807006b52afd8e1db8e3b21015ce26f387236
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

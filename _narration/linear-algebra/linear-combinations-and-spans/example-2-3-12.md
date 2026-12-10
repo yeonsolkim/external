@@ -4,8 +4,8 @@ title: Example 2.3.12
 kind: example
 document: 2.3 Linear Combinations and Spans
 url: /linear-algebra/linear-combinations-and-spans/
-source: 29112e6b782204ecd983a3784ba23bd5e1abf7f77c4bdc57fe2b245e629ede64
-skeleton: 4
+source: 4993704b7d5ff3024b0e0a6b4c2fcc99e9e29c562a6128abe6d28b6ab97edc05
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

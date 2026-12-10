@@ -4,8 +4,8 @@ title: Definition 2.1.12
 kind: definition
 document: 2.1 Open Sets and Closed Sets
 url: /2026/07/24/1.-Open-Sets-and-Closed-Sets.html
-source: 1d8e7d12145206087c400f532f6745c5f2e15484c745f9b650584ae28b5933f6
-skeleton: 4
+source: 321c170f305448f06a49168f7e18f029d4bfe999540d9e72b80174ce9d7ab0ec
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-10-13

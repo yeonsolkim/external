@@ -5,7 +5,7 @@ kind: introduction
 document: 2.2 Subspaces
 url: /linear-algebra/subspaces/
 source: 39f0e965fa8ed095ebdcdb7a02386a342b621530cb1da0c4ba7d28e4cc7a11e9
-skeleton: 4
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-06

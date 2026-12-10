@@ -4,8 +4,8 @@ title: Topologies and bases
 kind: paragraph
 document: 1.1 Topological Spaces
 url: /topology/topological-spaces/
-source: ac6e4beb8fe9924ba9ee27ff26ff880cc1d929f15fa8fa593ef4e165165d5e94
-skeleton: 4
+source: 1789039035385a06a073317f9dc11b76e66e9a2a8ebcb08236bb776385d67dea
+skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
 generated: 2026-12-02
