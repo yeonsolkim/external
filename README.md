@@ -658,16 +658,36 @@ Two Quick Actions in `~/Library/Services` run `scripts/site.zsh`; the same comma
 from a terminal (`zsh scripts/site.zsh preview`).
 
 - **Site - Preview** (`preview`): catch up with `origin/main` (CI's narration commits),
-  sync the post front matter, check the spelling of the posts, regenerate the dark-mode
-  CSS, rebuild, and restart `jekyll serve` on :4000, with the posts that are not
-  `published` yet among the others. It reports build warnings and what CI would change in the audio. It never
-  commits and never spends anything.
-- **Site - Publish** (`publish`): catch up, sync the front matter, check the spelling,
-  regenerate the dark-mode CSS, validate (a build into `~/Library/Caches/External-Jekyll/publish-site` and every test),
+  sync the post front matter, lay out the TeX of the formulas, check the spelling of the
+  posts, regenerate the dark-mode CSS, rebuild, and restart `jekyll serve` on :4000, with
+  the posts that are not `published` yet among the others. It reports build warnings and
+  what CI would change in the audio. It never commits and never spends anything.
+- **Site - Publish** (`publish`): catch up, sync the front matter, lay out the TeX of the
+  formulas, check the spelling, regenerate the dark-mode CSS, validate (a build into `~/Library/Caches/External-Jekyll/publish-site` and every test),
   stage everything, commit with a message summarised from the staged files
   (`scripts/commit_summary.py`), and push. The local server is left alone. A background
   `follow` then waits for the CI run, reports the deploy, and pulls the narration commit CI
   makes back.
+
+The TeX of the posts' formulas is laid out in one form that typesets the same
+(`scripts/format_math.py`): `$a^n+b_1$` becomes `$a^{n} + b_{1}$`, and `$\mathcal P(X)$`
+`$\mathcal{P}(X)$`.
+
+- Scripts and the arguments of commands stand in braces. Spaces go where TeX sets space:
+  around an operation or a relation, after a comma, after `\sum` or `\sup`. A script of a few
+  symbols stays one word: `x_{n+1}`, `\sum_{k=1}^{n}`, but `\sum_{i \in I}`.
+- A display on several lines has its `$$` on lines of their own, each row of an environment on
+  a line, and what the environment holds indented. The columns of a matrix or of `cases` line
+  up; a matrix typed on one line stays on it.
+- A space between two factors and a line break that reads well are the author's and stay. An
+  operator alone on its line, or at the end of one, goes to the line after it.
+
+A formula changes only when its tokens stay the same to TeX and to the narration, whose hashes
+leave the layout out (`_narrator/README.md`), so a new layout never costs a recording. One the
+script cannot read (an unbalanced brace, a comment, an unknown environment) stays as typed and
+is named in `site.log`; so does a whole post in which a `$$` is not closed. Diagrams are left
+alone, and `last_modified_at` does not move. `python3 scripts/format_math.py --diff` shows what
+would change; a post's path after it narrows it to that post.
 
 The spelling check (`scripts/check_spelling.py`) asks the macOS spelling dictionary, in US
 and British English, about every word of each post: its file name, title and text. Only

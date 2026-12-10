@@ -3,15 +3,17 @@
 # "Site - Publish" (~/Library/Services), which only call this file:
 #
 #   zsh scripts/site.zsh preview   Catch up with origin (CI's narration commits), sync the post
-#                                  front matter, check the spelling of the posts, regenerate the
-#                                  dark-mode CSS (scripts/dark_mode_css.py), rebuild, restart
-#                                  `jekyll serve` on :4000, with the posts that are not
-#                                  `published` yet among the others.
+#                                  front matter, lay out the TeX of the formulas
+#                                  (scripts/format_math.py), check the spelling of the posts,
+#                                  regenerate the dark-mode CSS (scripts/dark_mode_css.py),
+#                                  rebuild, restart `jekyll serve` on :4000, with the posts that
+#                                  are not `published` yet among the others.
 #                                  Costs nothing and commits nothing.
-#   zsh scripts/site.zsh publish   Catch up with origin, sync the front matter, carry over the
-#                                  post URLs that changed (scripts/move_post_urls.py), check the
-#                                  spelling (a word not reported before stops it), regenerate
-#                                  the dark-mode CSS, validate (a build into a scratch directory
+#   zsh scripts/site.zsh publish   Catch up with origin, sync the front matter, lay out the TeX
+#                                  of the formulas, carry over the post URLs that changed
+#                                  (scripts/move_post_urls.py), check the spelling (a word not
+#                                  reported before stops it), regenerate the dark-mode CSS,
+#                                  validate (a build into a scratch directory
 #                                  + the tests), commit what changed with a summarised message
 #                                  (scripts/commit_summary.py), push, and follow the CI run in
 #                                  the background. The local server is left alone.
@@ -144,6 +146,26 @@ sync_front_matter() {
   python3 scripts/sync_posts_front_matter.py --stabilize "$@" >>"$log" 2>&1 ||
     fail "Obsidian is still saving a post. Stop editing and run again."
   step_done
+}
+
+# The TeX of the posts' formulas takes one layout (scripts/format_math.py): braces, spaces and
+# line breaks change, what it typesets does not. Only once the front matter has settled, when no
+# editor is saving a post any more. It is about how the source reads, so it never stops a run.
+# Prints a note when something was left as it was typed, or the script failed.
+lay_out_formulas() {
+  step "formulas"
+  local found rc
+  found=$(python3 scripts/format_math.py 2>>"$log"); rc=$?
+  [[ -n "$found" ]] && print -r -- "$found" >>"$log"
+  local posts=$(print -r -- "$found" | /usr/bin/grep -c '^Laid out: ')
+  local left=$(print -r -- "$found" | /usr/bin/grep -c '^Left as written: ')
+  step_done "$posts post(s) laid out$( (( left )) && print ", $left place(s) left as written")$( (( rc )) && print ", failed")"
+  if (( rc )); then
+    print -r -- "formulas not all laid out — see site.log"
+  elif (( left )); then
+    print -r -- "$left formula(s) could not be read — see site.log"
+  fi
+  return 0
 }
 
 # A post's URL changes when its title or textbook no longer gives the one in its `permalink:`,
@@ -288,6 +310,9 @@ preview() {
   (( rc )) && notes+=("not synced: $(catch_up_message $rc)")
 
   sync_front_matter
+  local formulas
+  formulas=$(lay_out_formulas)
+  [[ -n "$formulas" ]] && notes+=("$formulas")
   local urls
   urls=$(post_urls) || urls=""
 
@@ -372,6 +397,8 @@ publish() {
   (( rc )) && fail "$(catch_up_message $rc)"
 
   sync_front_matter --freeze-permalinks
+  local formulas
+  formulas=$(lay_out_formulas)
 
   # The freeze gave each post whose title no longer gave its URL (or whose permalink was
   # deleted) the URL of its title; carry over what hangs on the old one before the build checks
@@ -449,7 +476,7 @@ publish() {
 
   local sha=$(git rev-parse HEAD)
   /usr/bin/nohup /bin/zsh "$repo/scripts/site.zsh" follow "$sha" >/dev/null 2>&1 </dev/null &!
-  notify "Pushed${subject:+: $subject} · watching the deploy${urls:+ · ${(j: · :)${(@f)urls}}}"
+  notify "Pushed${subject:+: $subject} · watching the deploy${urls:+ · ${(j: · :)${(@f)urls}}}${formulas:+ · $formulas}"
   say "pushed ${sha:0:8}; following CI in the background"
 }
 
