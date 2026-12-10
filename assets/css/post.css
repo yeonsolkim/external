@@ -276,10 +276,27 @@ stroke: currentColor;
 paint-order: stroke fill;
 }
 
+/* TeX's own rules, as in a fraction or an \hline: dvisvgm gives them a colour only where TeX does. */
+.post-body .commutative-diagram__svg rect:not([fill]) {
+fill: currentColor;
+}
+
 /* The groups at the default width of TikZ and of tikz-cd; a line with a width of its own sits in a group of that width. */
 .post-body .commutative-diagram__svg [stroke-width="0.4"],
 .post-body .commutative-diagram__svg [stroke-width="0.39998"] {
 stroke-width: 0.33px;
+}
+
+/*
+ * A matrix of nicematrix (tikzcd_renderer.rb) is math, as MathJax's is, and no diagram: its
+ * rules and dotted lines take the colour of the text.
+ */
+.post-body .commutative-diagram__svg--matrix [fill="#000"] {
+fill: currentColor;
+}
+
+.post-body .commutative-diagram__svg--matrix [stroke="#000"] {
+stroke: currentColor;
 }
 
 /* dvisvgm hard-codes black for arrows; follow the text colour so they turn light in dark mode. */
@@ -1261,6 +1278,15 @@ figcaption {
   }
   .post-body .commutative-diagram__svg use {
     fill: currentColor;
+    stroke: currentColor;
+  }
+  .post-body .commutative-diagram__svg rect:not([fill]) {
+    fill: currentColor;
+  }
+  .post-body .commutative-diagram__svg--matrix [fill="#000"] {
+    fill: currentColor;
+  }
+  .post-body .commutative-diagram__svg--matrix [stroke="#000"] {
     stroke: currentColor;
   }
   .hr,

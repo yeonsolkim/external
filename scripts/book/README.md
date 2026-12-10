@@ -74,12 +74,13 @@ PDF target. A standalone post titled `Exercises` is also excluded.
    the chapter and section counters are set from the folders' and titles' numbers.
 3. `book.tex` (written by the script) loads the selected design class and
    `tikz-preamble.tex`, which is `TIKZ_PREAMBLE` read out of
-   `_plugins/tikzcd_renderer.rb`. latexmk runs LuaLaTeX and makeindex; the Springer
-   profile selects `springer-hyperref.ist` without changing the default profile's
-   index settings. This local adaptation keeps the official `svind.ist` formatting
-   but separates page numbers with comma-space so hyperref can link them correctly.
-   The vendor original stays unchanged. If the local style is newer than a cached
-   `.ind`, the stale Springer index is regenerated on the next build.
+   `_plugins/tikzcd_renderer.rb`; the class itself loads nicematrix. latexmk runs
+   LuaLaTeX and makeindex; the Springer profile selects `springer-hyperref.ist` without
+   changing the default profile's index settings. This local adaptation keeps the
+   official `svind.ist` formatting but separates page numbers with comma-space so
+   hyperref can link them correctly. The vendor original stays unchanged. If the local
+   style is newer than a cached `.ind`, the stale Springer index is regenerated on the
+   next build.
 
 ## What it reports
 

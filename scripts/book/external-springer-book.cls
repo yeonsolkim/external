@@ -99,6 +99,9 @@
 \setlist[enumerate,3]{label=(\roman*)}
 \setlist[enumerate,4]{label=(\Alph*)}
 \RequirePackage{tikz-cd}
+% Matrices of nicematrix, as the site sets them (_plugins/tikzcd_renderer.rb).
+\RequirePackage{nicematrix}
+\usetikzlibrary{decorations.pathreplacing}
 % A figure is numbered as its label reads; SNmono sets the caption.
 \newcommand\figurecaption[2]{\renewcommand\thefigure{#1}\caption{#2}}
 \RequirePackage[bottom,splitrule]{footmisc}

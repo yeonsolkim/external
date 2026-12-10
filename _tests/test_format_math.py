@@ -142,6 +142,14 @@ class Display(unittest.TestCase):
                     if line.lstrip()[:1] in tuple("->:+*") and line != typed.split("\n")[0]:
                         self.fail(repr(line))
 
+    def test_a_matrix_of_nicematrix_stays(self):
+        for environment in ("pNiceMatrix", "NiceArray", "NiceArrayWithDelims"):
+            text = ("$$\n\\begin{%s}{cc|c}[first-row,last-col]\n\\Block{2-1}{A}&b&x^2\\\\\n&&\\Cdots\n\\end{%s}\n$$\n"
+                    % (environment, environment))
+            with self.subTest(environment):
+                result = format_text(text)
+                self.assertEqual((result.text, result.left), (text, []))
+
     def test_a_diagram_stays(self):
         text = "$$\n\\begin{tikzcd}\nX \\ar[rr, bend right, \"g\\circ f\", swap] & Y\n\\end{tikzcd}\n\\mathpunct{.}\n$$\n"
         result = format_text(text)

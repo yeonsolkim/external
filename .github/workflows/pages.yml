@@ -60,7 +60,8 @@ jobs:
             dvisvgm \
             texlive-latex-base \
             texlive-latex-extra \
-            texlive-pictures
+            texlive-pictures \
+            texlive-science  # nicematrix
 
       - name: Build with Jekyll
         if: steps.cached-build.outputs.cache-complete != 'true'

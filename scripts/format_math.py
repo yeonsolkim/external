@@ -30,8 +30,8 @@ Only white space and braces that TeX does not see ever change. Each formula is r
 is laid out, and kept as it was written unless the two have the same tokens (`signature`) and the
 narration reads them alike (_narrator/skeleton.py), so that laying a formula out never costs a
 recording. A formula the script cannot read (an unbalanced brace, a comment, an environment it does
-not know, a diagram) stays as it is, and so does a post in which a `$$` is not closed, where
-nothing tells the formulas from the text between them.
+not know) stays as it is, and so does a post in which a `$$` is not closed, where nothing tells the
+formulas from the text between them. A diagram and a matrix of nicematrix are laid out by hand.
 
 What counts as a formula is what the site typesets as one (_plugins/inline_math_preprocessor.rb).
 A post keeps its modification time, from which `last_modified_at` is taken: a new layout is no edit.
@@ -1152,7 +1152,10 @@ def closes(line: str, at: int, limit: int) -> bool:
             not line[at - 1].isspace() and not following.isdigit())
 
 
-DIAGRAM_RE = re.compile(r"\\begin\s*\{(tikzcd|tikzpicture)\}.*?\\end\s*\{\1\}", re.S)
+# What LaTeX typesets in place of MathJax (_plugins/tikzcd_renderer.rb): a diagram, or a matrix of
+# nicematrix, whose options and commands such as \Block{2-2}{A} have a syntax of their own.
+DIAGRAM_RE = re.compile(r"\\begin\s*\{(tikzcd|tikzpicture|[pbBvV]?Nice(?:Matrix|Array)|NiceArrayWithDelims)\}"
+                        r".*?\\end\s*\{\1\}", re.S)
 # A formula has no words outside \text and its kin, and no Markdown. Where there are some, the dollars
 # are those of two prices, or a $$ above is not closed and this is the text between two displays.
 NOT_LETTERS_RE = re.compile(
@@ -1265,7 +1268,7 @@ def format_text(text: str) -> Result:
     for formula in found:
         old = body[formula.start:formula.end]
         new = old
-        if not DIAGRAM_RE.search(old) and (formula.display or not is_text(old)):  # a diagram is laid out by hand
+        if not DIAGRAM_RE.search(old) and (formula.display or not is_text(old)):  # those are laid out by hand
             try:
                 if is_text(old):
                     raise Unreadable("words outside \\text")

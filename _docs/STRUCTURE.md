@@ -22,7 +22,7 @@ as `\begin{proof}` is in LaTeX, and carries a pointer back to it.
 | `\begin{theorem}[N]` … | `**Theorem 1.1.6 (N).** …` | same, `data-name="N"`; in the label, `<span class="math-statement-name">(N)</span>` |
 | `\begin{proof}` … `\qed` | `*Proof.* … $\square$` | `<section class="math-environment math-environment--proof" data-proves="…">` |
 | `\begin{enumerate}` | `1. …` | `<ol>` (unchanged) |
-| a diagram in display math | tikzcd block | `<figure class="commutative-diagram">` (unchanged) |
+| a diagram or a matrix of nicematrix in display math | tikzcd block, `$$…\begin{pNiceMatrix}…$$` | `<figure class="commutative-diagram">` (unchanged) |
 | `\begin{figure}` + `\caption{T}` | the block, then `**Figure 1.1.1.** T` | `<figure class="captioned-figure" data-number="1.1.1">`: the diagram, now a `<div class="commutative-diagram">`, and a `<figcaption>` |
 | `\begin{equation}` + `\tag` | `$$…\tag{…}$$` | display math (unchanged) |
 | `\ref{…}` | `Theorem 1.3.3` in prose | `<a class="math-ref-link">` (unchanged, `main.js`) |

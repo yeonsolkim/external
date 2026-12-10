@@ -4,6 +4,7 @@ require "digest"
 require "fileutils"
 require "json"
 require "open3"
+require "rexml/document"
 require "tmpdir"
 
 module ExternalTikzcdRenderer
@@ -26,6 +27,13 @@ module ExternalTikzcdRenderer
   # One diagram environment and nothing else: the body may not end another one.
   TIKZ_ENVIRONMENT_PATTERN = /\A\s*(?<environment>\\begin\s*\{(?<name>tikzcd|tikzpicture)\}(?:\[[^\]\r\n]*\])?(?:(?!\\end\s*\{\k<name>\}).)*\\end\s*\{\k<name>\})\s*\z/m
   TIKZ_BEGIN_PATTERN = /\\begin\s*\{(?:tikzcd|tikzpicture)\}/
+  # The matrices and arrays of nicematrix, which MathJax cannot typeset. A formula holding one is
+  # typeset by LaTeX, as one holding a diagram is, with the package loaded. The Obsidian plugin's
+  # main.js looks for the same environments.
+  NICEMATRIX_BEGIN_PATTERN = /\\begin\s*\{(?:[pbBvV]?Nice(?:Matrix|Array)|NiceArrayWithDelims)\}/
+  # nicematrix draws its dotted lines and blocks from where the run before put the cells, which it
+  # reads back from the aux file: LaTeX runs until that file stops changing, at most this often.
+  LATEX_RUNS = 4
   HASSE_PATTERN = /\\begin\s*\{tikzpicture\}\s*\[[^\]]*\bhasse\b/
   # What every diagram's document adds to TikZ. A post has no preamble of its own, and the
   # `hasse` style gives a tikzpicture what tikz-cd gives its diagrams: it sits centred on the
@@ -39,6 +47,45 @@ module ExternalTikzcdRenderer
         dot/.style={circle, fill, inner sep=0pt, minimum size=3pt},
       },
     }
+  LATEX
+
+  # What a document with a matrix of nicematrix adds: the package, with the TikZ library its
+  # \Hbrace and \Vbrace need, and what MathJax has of its own, as LaTeX sets the formula in
+  # MathJax's place: mathtools and the site's macros (assets/js/mathjax-config.js). The star is
+  # the book's (scripts/book/site-macros.tex) without the invisible character that makes it copy
+  # as a star. The Obsidian plugin's main.js has the same; test_tikzcd_renderer.rb keeps all
+  # three alike.
+  NICEMATRIX_PREAMBLE = <<~'LATEX'.strip
+    \usepackage{mathtools}
+    \usepackage{nicematrix}
+    \usetikzlibrary{decorations.pathreplacing}
+    \makeatletter
+    \newcommand\ext@whitestar@draw{%
+      \pgfpicture
+        \pgfsetlinewidth{.0436em}\pgfsetmiterjoin\pgfsetmiterlimit{4}%
+        \pgfpathmoveto{\pgfpoint{.2877em}{.4720em}}%
+        \pgfpathlineto{\pgfpoint{.2336em}{.3147em}}%
+        \pgfpathlineto{\pgfpoint{.0653em}{.3126em}}%
+        \pgfpathlineto{\pgfpoint{.2002em}{.2132em}}%
+        \pgfpathlineto{\pgfpoint{.1502em}{.0545em}}%
+        \pgfpathlineto{\pgfpoint{.2877em}{.1505em}}%
+        \pgfpathlineto{\pgfpoint{.4252em}{.0545em}}%
+        \pgfpathlineto{\pgfpoint{.3752em}{.2132em}}%
+        \pgfpathlineto{\pgfpoint{.5102em}{.3126em}}%
+        \pgfpathlineto{\pgfpoint{.3418em}{.3147em}}%
+        \pgfpathclose
+        \pgfusepath{stroke}%
+        \pgfresetboundingbox
+        \pgfpathrectanglecorners{\pgfpoint{.0054em}{-.0146em}}{\pgfpoint{.5700em}{.5391em}}%
+        \pgfusepath{use as bounding box}%
+      \endpgfpicture}
+    \newcommand\ext@whitestar[1]{\vcenter{\hbox{\fontsize{#1}{#1}\selectfont\ext@whitestar@draw}}}
+    \newcommand\whitestar{\mathbin{\mathchoice
+      {\ext@whitestar\tf@size}{\ext@whitestar\tf@size}%
+      {\ext@whitestar\sf@size}{\ext@whitestar\ssf@size}}}
+    \newcommand\lowparen[1]{%
+      \mathinner{\mathopen{\lower.3em\hbox{$\bigg($}}#1\mathclose{\lower.3em\hbox{$\bigg)$}}}}
+    \makeatother
   LATEX
 
   # A picture's text has fonts of its own, TeX's under another name, so that it can be told from
@@ -55,9 +102,17 @@ module ExternalTikzcdRenderer
     "newcmti10" => %(font-style="italic" font-weight="normal"),
     "newcmbx10" => %(font-style="normal" font-weight="bold")
   }.freeze
+  # The pieces TeX builds a tall delimiter from, as around a matrix (cmex10's bars, parentheses,
+  # brackets and braces). New Computer Modern's are of other lengths, so they stay Computer
+  # Modern's, which are a little heavier and need no stroke to make up for their weight.
+  DELIMITER_PIECES = [12, 13, *48..67].map(&:to_s).freeze
   GLYPH_USE = %r{\A<use x=["'](?<x>[^"']*)["'] y=["'](?<y>[^"']*)["'] (?:xlink:)?href=["']#g(?<font>\d+)-(?<char>\d+)["']/>$}
   # In thousandths of an em: more than any kern, less than any space between words.
   WORD_GAP = 160
+  # Half the width of a line as PGF draws it, about, in bp: how far it reaches past its points.
+  HALF_LINE = 0.2
+  # An SVG matrix [a, b, c, d, e, f] takes (x, y) to (ax + cy + e, bx + dy + f).
+  IDENTITY = [1.0, 0.0, 0.0, 1.0, 0.0, 0.0].freeze
   # The characters of TeX's text fonts (OT1), but for the accents, which have no place in a <text>.
   TEXT_CHARACTERS = (33..122).to_h { |code| [code, code.chr] }.except(94, 95).merge(
     (0..10).zip("ΓΔΘΛΞΠΣΥΦΨΩ".chars).to_h,
@@ -88,7 +143,7 @@ module ExternalTikzcdRenderer
     end
 
     def render(content)
-      return content unless content&.include?("tikz")
+      return content unless content&.include?("tikz") || content&.include?("Nice")
 
       lines = content.lines
       output = +""
@@ -155,7 +210,7 @@ module ExternalTikzcdRenderer
 
         if environment_match
           render_diagram(environment_match[:environment], indentation)
-        elsif body.match?(TIKZ_BEGIN_PATTERN)
+        elsif body.match?(TIKZ_BEGIN_PATTERN) || nicematrix?(body)
           render_diagram(display_formula(body), indentation)
         else
           display_math
@@ -165,7 +220,8 @@ module ExternalTikzcdRenderer
 
     # Diagrams set among other math, as in
     #   \begin{tikzcd}...\end{tikzcd} \quad \text{or} \quad \begin{tikzcd}...\end{tikzcd},
-    # form one display formula. Blank lines are dropped: TeX would end the formula there.
+    # form one display formula, and so does a matrix of nicematrix, alone or not. Blank lines are
+    # dropped: TeX would end the formula there.
     def display_formula(body)
       "$\\displaystyle\n#{body.strip.gsub(/\n\s*\n/, "\n")}\n$"
     end
@@ -184,7 +240,7 @@ module ExternalTikzcdRenderer
     def render_diagram(environment, indentation = "")
       @diagram_index += 1
       svg, digest = cached_svg(environment)
-      svg = prepare_inline_svg(svg, digest, @diagram_index, diagram_name(environment))
+      svg = prepare_inline_svg(svg, digest, @diagram_index, environment)
 
       <<~HTML.gsub(/^(?=.)/) { indentation }
 
@@ -212,11 +268,7 @@ module ExternalTikzcdRenderer
         File.write(File.join(directory, "diagram.tex"), latex_document(environment))
         write_fonts(directory)
 
-        run_command(
-          ["latex", "-interaction=nonstopmode", "-halt-on-error", "-file-line-error", "-no-shell-escape", "diagram.tex"],
-          directory,
-          "LaTeX"
-        )
+        typeset(directory, environment)
         run_command(
           ["dvisvgm", "--fontmap=+diagram.map", "--no-fonts", "--bbox=papersize", "--exact-bbox", "--output=diagram.svg", "diagram.dvi"],
           directory,
@@ -230,15 +282,35 @@ module ExternalTikzcdRenderer
           "dvisvgm"
         )
 
-        draw_characters(
+        svg = draw_characters(
           File.read(File.join(directory, "diagram.svg")),
           # Only its ASCII style sheet is read; the embedded glyphs may not be UTF-8.
           File.binread(File.join(directory, "fonts.svg"))
         )
+        nicematrix?(environment) ? fit_to_drawing(svg) : svg
       end
     rescue Errno::ENOENT => error
       raise RenderError,
             "#{error.message}. Install a TeX distribution providing latex and dvisvgm to render TikZ diagrams."
+    end
+
+    # One run sets a diagram. A matrix of nicematrix takes a second, which reads where the first
+    # put the cells, and a third only if that moved them.
+    def typeset(directory, environment)
+      aux = nil
+      LATEX_RUNS.times do
+        run_command(
+          ["latex", "-interaction=nonstopmode", "-halt-on-error", "-file-line-error", "-no-shell-escape", "diagram.tex"],
+          directory,
+          "LaTeX"
+        )
+        break unless nicematrix?(environment)
+
+        written = File.read(File.join(directory, "diagram.aux"))
+        break if written == aux
+
+        aux = written
+      end
     end
 
     def run_command(command, directory, label)
@@ -322,7 +394,8 @@ module ExternalTikzcdRenderer
     # the stroke per em, and the <use> scaling carries it to every size, as
     # MathJax's own glyph strokes scale with its script sizes. A glyph without
     # an outline in New Computer Modern (scripts/diagram_glyphs.py) stays
-    # Computer Modern's, with the stroke that makes up for its weight.
+    # Computer Modern's, with the stroke that makes up for its weight, unless
+    # it is a piece of a tall delimiter.
     def draw_glyphs(svg, fonts)
       outlines = ExternalTikzcdRenderer.glyphs["glyphs"]
 
@@ -333,13 +406,96 @@ module ExternalTikzcdRenderer
         family, size = fonts[font]
         own = outlines.dig(family, char) || outlines.dig(family.delete_prefix("new"), char)
         outline = scale_outline(own, size.to_f / 1000) if own
-        stroke = own ? "--tikzcd-glyph-stroke" : "--tikzcd-cm-glyph-stroke"
+        as_heavy = own || (family == "cmex10" && DELIMITER_PIECES.include?(char))
+        stroke = as_heavy ? "--tikzcd-glyph-stroke" : "--tikzcd-cm-glyph-stroke"
         %(<path id=#{quote}g#{font}-#{char}#{quote} style="stroke-width:calc(var(#{stroke}, 0px) * #{size})" d=#{quote}#{outline}#{quote})
       end
     end
 
     def scale_outline(outline, factor)
       outline.gsub(/-?\d+(?:\.\d+)?/) { |number| format_number(number.to_f * factor) }
+    end
+
+    # nicematrix leaves no room for what it draws outside a matrix, such as \OverBrace, and an SVG
+    # shows nothing outside its box. The formula's box grows to take in all that is drawn.
+    def fit_to_drawing(svg)
+      root = REXML::Document.new(svg).root
+      left, top, width, height = root.attributes["viewBox"].split.map(&:to_f)
+      definitions = REXML::XPath.match(root, "//defs/*").to_h { |element| [element.attributes["id"], element] }
+      points = drawn_points(root, IDENTITY, definitions)
+      return svg if points.empty?
+
+      xs, ys = points.transpose
+      x0, y0 = [left, *xs].min, [top, *ys].min
+      x1, y1 = [left + width, *xs].max, [top + height, *ys].max
+      box = [x0, y0, x1 - x0, y1 - y0].map { |value| format_number(value) }
+      svg.sub(/<svg\b[^>]*>/) do |tag|
+        tag.sub(/\bwidth=(["'])[^"']*\1/, "width='#{box[2]}pt'")
+           .sub(/\bheight=(["'])[^"']*\1/, "height='#{box[3]}pt'")
+           .sub(/\bviewBox=(["'])[^"']*\1/, "viewBox='#{box.join(' ')}'")
+      end
+    end
+
+    # The points an element's outlines run through (and their control points), on the page; a line
+    # reaches past its own by half its width. A glyph's outline has an id.
+    def drawn_points(element, matrix, definitions)
+      matrix = transformed(matrix, element.attributes["transform"])
+      case element.name
+      when "defs" then []
+      when "svg", "g" then element.elements.flat_map { |child| drawn_points(child, matrix, definitions) }
+      when "use"
+        target = definitions[(element.attributes["xlink:href"] || element.attributes["href"]).to_s.delete_prefix("#")]
+        return [] unless target
+
+        place = [1.0, 0.0, 0.0, 1.0, element.attributes["x"].to_f, element.attributes["y"].to_f]
+        drawn_points(target, times(matrix, place), definitions)
+      when "rect"
+        x, y, width, height = %w[x y width height].map { |name| element.attributes[name].to_f }
+        [[x, y], [x + width, y], [x, y + height], [x + width, y + height]].map { |point| placed(matrix, point) }
+      when "path"
+        line = element.attributes["id"].nil? && element.attributes["stroke"] != "none"
+        points = path_points(element.attributes["d"].to_s)
+        points = points.flat_map { |x, y| [[x - HALF_LINE, y - HALF_LINE], [x + HALF_LINE, y + HALF_LINE]] } if line
+        points.map { |point| placed(matrix, point) }
+      else []
+      end
+    end
+
+    # dvisvgm and PGF write paths with absolute coordinates.
+    def path_points(path)
+      at = [0.0, 0.0]
+      path.scan(/([MLHVCSQT])([^A-Za-z]*)/).flat_map do |command, rest|
+        numbers = rest.scan(/-?\d*\.?\d+/).map(&:to_f)
+        points = case command
+                 when "H" then numbers.map { |x| at = [x, at[1]] }
+                 when "V" then numbers.map { |y| at = [at[0], y] }
+                 else numbers.each_slice(2).to_a
+                 end
+        at = points.last if points.any?
+        points
+      end
+    end
+
+    def transformed(matrix, transform)
+      transform.to_s.scan(/(matrix|translate|scale)\s*\(([^)]*)\)/).reduce(matrix) do |result, (kind, values)|
+        a, b, c, d, e, f = values.split(/[\s,]+/).map(&:to_f)
+        times(result, case kind
+                      when "matrix" then [a, b, c, d, e, f]
+                      when "translate" then [1.0, 0.0, 0.0, 1.0, a, b || 0.0]
+                      else [a, 0.0, 0.0, b || a, 0.0, 0.0]
+                      end)
+      end
+    end
+
+    def times(one, other)
+      a, b, c, d, e, f = one
+      p, q, r, s, t, u = other
+      [a * p + c * q, b * p + d * q, a * r + c * s, b * r + d * s, a * t + c * u + e, b * t + d * u + f]
+    end
+
+    def placed(matrix, point)
+      a, b, c, d, e, f = matrix
+      [a * point[0] + c * point[1] + e, b * point[0] + d * point[1] + f]
     end
 
     # MathJax draws sub- and superscripts by scaling its 10pt glyphs by 0.707,
@@ -351,6 +507,9 @@ module ExternalTikzcdRenderer
     # stay on one page, which the tikz option (a page per tikzpicture) would
     # prevent. A picture's box leaves out half of a line along its edge, a
     # frame's, so a picture has a border of half TikZ's line width.
+    #
+    # Only a document with a matrix of nicematrix loads the package and what
+    # goes with it, so that no diagram's document changes.
     def latex_document(environment)
       diagram = environment[TIKZ_ENVIRONMENT_PATTERN, :name]
       <<~LATEX
@@ -373,6 +532,7 @@ module ExternalTikzcdRenderer
         \\usepackage{amsmath,amssymb}
         \\usepackage{tikz-cd}
         #{TIKZ_PREAMBLE}
+        #{NICEMATRIX_PREAMBLE if nicematrix?(environment)}
         \\makeatletter
         \\def\\pgfsys@papersize#1#2{}
         \\let\\tikzcd@typesetpicturebox\\pgfsys@typesetpicturebox
@@ -387,15 +547,26 @@ module ExternalTikzcdRenderer
       LATEX
     end
 
+    def nicematrix?(environment)
+      environment.match?(NICEMATRIX_BEGIN_PATTERN)
+    end
+
+    # A formula with a matrix of nicematrix and no diagram is math, as MathJax's is. post.css gives
+    # its rules and dots the colour of the text.
+    def matrix?(environment)
+      nicematrix?(environment) && !environment.match?(TIKZ_BEGIN_PATTERN)
+    end
+
     def diagram_name(environment)
       return "Hasse diagram" if environment.match?(HASSE_PATTERN)
+      return "Commutative diagram" if environment.include?("{tikzcd}")
 
-      environment.include?("{tikzcd}") ? "Commutative diagram" : "Diagram"
+      matrix?(environment) ? "Matrix" : "Diagram"
     end
 
     # The name, for screen readers and the narration, is an aria-label: a browser shows the
     # text of a <title> in a tooltip over the diagram.
-    def prepare_inline_svg(svg, digest, index, name)
+    def prepare_inline_svg(svg, digest, index, environment)
       svg = svg.sub(/\A\s*<\?xml[^>]*>\s*/m, "")
       svg = svg.sub(/\A\s*<!DOCTYPE.*?>\s*/m, "")
 
@@ -404,7 +575,8 @@ module ExternalTikzcdRenderer
       svg.sub(/<svg\b([^>]*)>/m) do
         attributes = normalize_svg_dimensions(Regexp.last_match(1))
 
-        %(<svg class="commutative-diagram__svg" role="img" aria-label="#{name}"#{attributes}>)
+        classes = "commutative-diagram__svg#{' commutative-diagram__svg--matrix' if matrix?(environment)}"
+        %(<svg class="#{classes}" role="img" aria-label="#{diagram_name(environment)}"#{attributes}>)
       end.strip
     end
 

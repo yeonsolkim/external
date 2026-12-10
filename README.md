@@ -83,6 +83,35 @@ $$
 $$
 ````
 
+A matrix of [nicematrix](https://ctan.org/pkg/nicematrix) goes the same way, as
+MathJax cannot typeset it. A display formula that holds one of the package's
+matrices or arrays (`pNiceMatrix`, `bNiceArray`, `NiceArrayWithDelims`, ...) is
+typeset whole by LaTeX, as diagrams among other math are:
+
+````markdown
+$$
+[\tau]^{\mathrm{B}}_{\Gamma} =
+\begin{pNiceMatrix}[first-row,last-col]
+  \beta_{1} & \Cdots & \beta_{n} & \\
+  a_{11} & \Cdots & a_{1n} & \gamma_{1} \\
+  \Vdots & \Ddots & \Vdots & \Vdots \\
+  a_{m1} & \Cdots & a_{mn} & \gamma_{m}
+\end{pNiceMatrix}.
+$$
+````
+
+Such a formula takes no `\tag`, and so no QED at its end (`\tag*{\(\square\)}`),
+and one on several lines takes `aligned`, not `align`. Its document also has
+`mathtools` and the site's macros, `\whitestar` and `\lowparen`, which MathJax
+has, and the TikZ library that `\Hbrace` and `\Vbrace` need. LaTeX runs until
+the positions nicematrix keeps in the aux file stop changing, at most four
+times. nicematrix leaves no room for what `\CodeAfter` draws outside the matrix,
+as `\OverBrace` does; the SVG grows to take it in. On the page its rules and
+dotted lines take the colour of the text, as MathJax's do. CI installs the
+package with Ubuntu's `texlive-science`, which may be older than the TeX Live
+here: a feature new to nicematrix can work here and fail there.
+`scripts/format_math.py` leaves the formula as it was typed.
+
 A caption makes a diagram a figure. It is the paragraph right under the diagram,
 opening with a bold label:
 
@@ -110,10 +139,12 @@ label alone, `**Figure 1.1.1**`. `_docs/STRUCTURE.md` has the details.
 
 A post has no preamble of its own, so every diagram's document loads `amsmath`,
 `amssymb`, and TikZ's `positioning` library. `TIKZ_PREAMBLE` in
-`_plugins/tikzcd_renderer.rb` holds what is added to TikZ, and the Obsidian
-plugin's `main.js` keeps a copy, which `_tests/test_tikzcd_renderer.rb` checks
-against it. A change to it has to raise `CACHE_VERSION` in both files, since
-the caches are keyed by the diagram's source alone.
+`_plugins/tikzcd_renderer.rb` holds what is added to TikZ, and
+`NICEMATRIX_PREAMBLE` what a formula with a matrix of nicematrix adds; its star
+is the one `scripts/white_star.py` draws for the book. The Obsidian plugin's
+`main.js` keeps a copy of both, which `_tests/test_tikzcd_renderer.rb` checks
+against them. A change to either has to raise `CACHE_VERSION` in both files,
+since the caches are keyed by the diagram's source alone.
 
 Lines take the weight of `tikz-cd`'s arrows unless the picture gives them a
 width of its own, as `\draw[thick]` does. On the site, a colour reaches lines
@@ -146,7 +177,8 @@ A diagram's math is matched to the MathJax math around it:
 - Each glyph path carries a stroke proportional to its font size, MathJax's own:
   `--tikzcd-glyph-stroke` in `assets/css/post.css` is the `--math-blacker` that
   `assets/js/mathjax-config.js` publishes. A glyph of Computer Modern takes
-  `--tikzcd-cm-glyph-stroke`, which makes up for its thinner outline.
+  `--tikzcd-cm-glyph-stroke`, which makes up for its thinner outline, except a
+  piece of a tall delimiter, as around a matrix, which is heavy enough.
 
 The text of a `tikzpicture`, what its nodes hold outside `$...$`, is matched to
 the page's text instead. It is text in the SVG too, set by the browser in the
@@ -155,11 +187,11 @@ as the math, which is how much larger the page's text is than MathJax's math, so
 `\normalsize` in a picture is the size of the text around it.
 
 For Obsidian preview, enable the tracked `TikZ-cd Preview` plugin and install a
-TeX distribution that provides `latex`, `dvisvgm`, and `tikz-cd`. The plugin
-runs before the normal Markdown post-processors, diverts display math holding
-`tikzcd` or `tikzpicture` environments to the same TeX-to-SVG pipeline used by
-the site, and leaves all other display math for MathJax. Its SVG output is
-scaled to match the surrounding MathJax typography.
+TeX distribution that provides `latex`, `dvisvgm`, `tikz-cd`, and `nicematrix`.
+The plugin runs before the normal Markdown post-processors, diverts display math
+holding `tikzcd` or `tikzpicture` environments or a matrix of nicematrix to the
+same TeX-to-SVG pipeline used by the site, and leaves all other display math for
+MathJax. Its SVG output is scaled to match the surrounding MathJax typography.
 
 This site contains many Markdown posts with inline LaTeX math written as
 `$...$`. Plain GitHub Pages/Jekyll rendering can confuse characters inside

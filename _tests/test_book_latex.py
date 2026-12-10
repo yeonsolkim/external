@@ -275,6 +275,12 @@ class FigureTests(unittest.TestCase):
                 source = (ROOT / "scripts" / "book" / (name + ".cls")).read_text(encoding="utf-8")
                 self.assertIn("\\newcommand\\figurecaption[2]", source)
 
+    def test_every_design_sets_the_matrices_of_nicematrix(self):
+        for name in build_book.BOOK_STYLES.values():
+            with self.subTest(name=name):
+                source = (ROOT / "scripts" / "book" / (name + ".cls")).read_text(encoding="utf-8")
+                self.assertIn("\\RequirePackage{nicematrix}\n\\usetikzlibrary{decorations.pathreplacing}\n", source)
+
 
 class BuildTests(unittest.TestCase):
     def test_book_projection_omits_exercise_sections_without_mutating_the_site_tree(self):

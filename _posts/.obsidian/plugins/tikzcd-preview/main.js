@@ -13,6 +13,15 @@ const SVG_SCALE = 1.2;
 const TIKZ_ENVIRONMENT_PATTERN =
   /^\s*(\\begin\s*\{(tikzcd|tikzpicture)\}(?:\[[^\]\r\n]*\])?(?:(?!\\end\s*\{\2\})[\s\S])*\\end\s*\{\2\})\s*$/;
 const TIKZ_BEGIN_PATTERN = /\\begin\s*\{(?:tikzcd|tikzpicture)\}/;
+// The matrices and arrays of nicematrix, which MathJax cannot typeset. A formula
+// holding one is typeset by LaTeX, as one holding a diagram is, with the package
+// loaded. The site's _plugins/tikzcd_renderer.rb looks for the same environments.
+const NICEMATRIX_BEGIN_PATTERN =
+  /\\begin\s*\{(?:[pbBvV]?Nice(?:Matrix|Array)|NiceArrayWithDelims)\}/;
+// nicematrix draws its dotted lines and blocks from where the run before put the
+// cells, which it reads back from the aux file: LaTeX runs until that file stops
+// changing, at most this often.
+const LATEX_RUNS = 4;
 const HASSE_PATTERN = /\\begin\s*\{tikzpicture\}\s*\[[^\]]*\bhasse\b/;
 // What every diagram's document adds to TikZ. The site's
 // _plugins/tikzcd_renderer.rb defines the same, and its tests keep them together.
@@ -24,6 +33,41 @@ const TIKZ_PREAMBLE = String.raw`
     dot/.style={circle, fill, inner sep=0pt, minimum size=3pt},
   },
 }
+`;
+// What a document with a matrix of nicematrix adds: the package, with the TikZ
+// library its \Hbrace and \Vbrace need, and what MathJax has of its own,
+// mathtools and the site's macros. The site's renderer defines the same.
+const NICEMATRIX_PREAMBLE = String.raw`
+\usepackage{mathtools}
+\usepackage{nicematrix}
+\usetikzlibrary{decorations.pathreplacing}
+\makeatletter
+\newcommand\ext@whitestar@draw{%
+  \pgfpicture
+    \pgfsetlinewidth{.0436em}\pgfsetmiterjoin\pgfsetmiterlimit{4}%
+    \pgfpathmoveto{\pgfpoint{.2877em}{.4720em}}%
+    \pgfpathlineto{\pgfpoint{.2336em}{.3147em}}%
+    \pgfpathlineto{\pgfpoint{.0653em}{.3126em}}%
+    \pgfpathlineto{\pgfpoint{.2002em}{.2132em}}%
+    \pgfpathlineto{\pgfpoint{.1502em}{.0545em}}%
+    \pgfpathlineto{\pgfpoint{.2877em}{.1505em}}%
+    \pgfpathlineto{\pgfpoint{.4252em}{.0545em}}%
+    \pgfpathlineto{\pgfpoint{.3752em}{.2132em}}%
+    \pgfpathlineto{\pgfpoint{.5102em}{.3126em}}%
+    \pgfpathlineto{\pgfpoint{.3418em}{.3147em}}%
+    \pgfpathclose
+    \pgfusepath{stroke}%
+    \pgfresetboundingbox
+    \pgfpathrectanglecorners{\pgfpoint{.0054em}{-.0146em}}{\pgfpoint{.5700em}{.5391em}}%
+    \pgfusepath{use as bounding box}%
+  \endpgfpicture}
+\newcommand\ext@whitestar[1]{\vcenter{\hbox{\fontsize{#1}{#1}\selectfont\ext@whitestar@draw}}}
+\newcommand\whitestar{\mathbin{\mathchoice
+  {\ext@whitestar\tf@size}{\ext@whitestar\tf@size}%
+  {\ext@whitestar\sf@size}{\ext@whitestar\ssf@size}}}
+\newcommand\lowparen[1]{%
+  \mathinner{\mathopen{\lower.3em\hbox{$\bigg($}}#1\mathclose{\lower.3em\hbox{$\bigg)$}}}}
+\makeatother
 `;
 // Obsidian renders math with MathJax 3's CHTML output, which differs from the
 // site's SVG output in two ways that matter for \whitestar:
@@ -87,7 +131,7 @@ module.exports = class TikzcdPreviewPlugin extends Plugin {
       .split("\n")
       .slice(section.lineStart, section.lineEnd + 1)
       .join("\n");
-    const sourceHasTikz = sectionText && TIKZ_BEGIN_PATTERN.test(sectionText);
+    const sourceHasTikz = sectionText && this.needsTex(sectionText);
     let environments = [];
 
     if (sourceHasTikz) {
@@ -142,15 +186,22 @@ module.exports = class TikzcdPreviewPlugin extends Plugin {
     return blocks;
   }
 
+  // Whether LaTeX has to typeset a formula: it holds a diagram, or a matrix of
+  // nicematrix.
+  needsTex(text) {
+    return TIKZ_BEGIN_PATTERN.test(text) || NICEMATRIX_BEGIN_PATTERN.test(text);
+  }
+
   // What a display math body is typeset from: its diagram environment when that
   // is all it holds, or else one display formula setting the diagrams among
   // the other math, as in
   //   \begin{tikzcd}...\end{tikzcd} \quad \text{or} \quad \begin{tikzcd}...\end{tikzcd}.
-  // Blank lines are dropped from a formula: TeX would end it there.
+  // A matrix of nicematrix is a formula too, alone or not. Blank lines are dropped
+  // from a formula: TeX would end it there.
   tikzSource(body) {
     const environmentMatch = body.match(TIKZ_ENVIRONMENT_PATTERN);
     if (environmentMatch) return environmentMatch[1];
-    if (!TIKZ_BEGIN_PATTERN.test(body)) return null;
+    if (!this.needsTex(body)) return null;
 
     return `$\\displaystyle\n${body.trim().replace(/\n\s*\n/g, "\n")}\n$`;
   }
@@ -248,10 +299,16 @@ module.exports = class TikzcdPreviewPlugin extends Plugin {
       const source = environment.replaceAll("\u00a0", " ").trim();
       const { svg, digest } = await this.cachedSvg(source);
 
-      status.remove();
-      viewport.appendChild(
-        this.prepareSvg(svg, digest, this.diagramName(source), el.ownerDocument)
+      const diagram = this.prepareSvg(
+        svg,
+        digest,
+        this.diagramName(source),
+        el.ownerDocument
       );
+      if (NICEMATRIX_BEGIN_PATTERN.test(source)) this.fitToDrawing(diagram);
+
+      status.remove();
+      viewport.appendChild(diagram);
     } catch (error) {
       console.error("TikZ-cd preview failed", error);
 
@@ -313,6 +370,26 @@ module.exports = class TikzcdPreviewPlugin extends Plugin {
       const texPath = path.join(directory, "diagram.tex");
       await fs.writeFile(texPath, this.latexDocument(environment), "utf8");
 
+      await this.typeset(environment, directory);
+      await this.runTexTool(
+        "dvisvgm",
+        ["--no-fonts", "--exact-bbox", "--output=diagram.svg", "diagram.dvi"],
+        directory
+      );
+
+      return await fs.readFile(path.join(directory, "diagram.svg"), "utf8");
+    } finally {
+      await fs.rm(directory, { recursive: true, force: true });
+    }
+  }
+
+  // One run sets a diagram. A matrix of nicematrix takes a second, which reads
+  // where the first put the cells, and a third only if that moved them.
+  async typeset(environment, directory) {
+    const auxPath = path.join(directory, "diagram.aux");
+    let aux = null;
+
+    for (let run = 0; run < LATEX_RUNS; run += 1) {
       await this.runTexTool(
         "latex",
         [
@@ -324,15 +401,11 @@ module.exports = class TikzcdPreviewPlugin extends Plugin {
         ],
         directory
       );
-      await this.runTexTool(
-        "dvisvgm",
-        ["--no-fonts", "--exact-bbox", "--output=diagram.svg", "diagram.dvi"],
-        directory
-      );
+      if (!NICEMATRIX_BEGIN_PATTERN.test(environment)) return;
 
-      return await fs.readFile(path.join(directory, "diagram.svg"), "utf8");
-    } finally {
-      await fs.rm(directory, { recursive: true, force: true });
+      const written = await fs.readFile(auxPath, "utf8");
+      if (written === aux) return;
+      aux = written;
     }
   }
 
@@ -362,15 +435,17 @@ module.exports = class TikzcdPreviewPlugin extends Plugin {
 
   // A lone diagram is typeset as its own tikzpicture. A display formula has to
   // stay on one page, which the tikz option (a page per tikzpicture) would
-  // prevent.
+  // prevent. Only a document with a matrix of nicematrix loads the package.
   latexDocument(environment) {
     const formula = !TIKZ_ENVIRONMENT_PATTERN.test(environment);
+    const nicematrix = NICEMATRIX_BEGIN_PATTERN.test(environment);
     return [
       "\\def\\pgfsysdriver{pgfsys-dvisvgm.def}",
       `\\documentclass[${formula ? "" : "tikz,"}border=2pt]{standalone}`,
       "\\usepackage{amsmath,amssymb}",
       "\\usepackage{tikz-cd}",
       TIKZ_PREAMBLE.trim(),
+      ...(nicematrix ? [NICEMATRIX_PREAMBLE.trim()] : []),
       "\\begin{document}",
       environment,
       "\\end{document}",
@@ -380,8 +455,10 @@ module.exports = class TikzcdPreviewPlugin extends Plugin {
 
   diagramName(environment) {
     if (HASSE_PATTERN.test(environment)) return "Hasse diagram";
+    if (environment.includes("{tikzcd}")) return "Commutative diagram";
 
-    return environment.includes("{tikzcd}") ? "Commutative diagram" : "Diagram";
+    // A formula with a matrix of nicematrix and no diagram is math.
+    return TIKZ_BEGIN_PATTERN.test(environment) ? "Diagram" : "Matrix";
   }
 
   prepareSvg(source, digest, name, ownerDocument) {
@@ -411,6 +488,33 @@ module.exports = class TikzcdPreviewPlugin extends Plugin {
     svg.setAttribute("aria-labelledby", desc.id);
 
     return ownerDocument.importNode(svg, true);
+  }
+
+  // nicematrix leaves no room for what it draws outside a matrix, such as
+  // \OverBrace, and dvisvgm does not know where PGF draws it. The box is
+  // measured on the drawing itself.
+  fitToDrawing(svg) {
+    const viewBox = svg.getAttribute("viewBox")?.split(/\s+/).map(Number);
+    if (viewBox?.length !== 4) return;
+
+    const holder = svg.ownerDocument.body.createDiv({
+      cls: "tikzcd-preview__measure",
+    });
+    holder.appendChild(svg);
+    const { x, y, width, height } = svg.getBBox();
+    holder.remove();
+    if (!(width > 0 && height > 0)) return;
+
+    const pad = 1;
+    const box = [x - pad, y - pad, width + 2 * pad, height + 2 * pad];
+    svg.setAttribute("viewBox", box.map((value) => value.toFixed(3)).join(" "));
+    ["width", "height"].forEach((attribute, index) => {
+      const match = svg.getAttribute(attribute)?.match(/^([\d.]+)(.*)$/);
+      if (!match) return;
+
+      const size = (Number(match[1]) / viewBox[2 + index]) * box[2 + index];
+      svg.setAttribute(attribute, `${size.toFixed(3)}${match[2]}`);
+    });
   }
 
   scaleSvgDimensions(svg) {

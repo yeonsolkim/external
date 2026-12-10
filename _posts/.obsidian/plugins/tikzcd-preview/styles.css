@@ -37,6 +37,13 @@
   paint-order: stroke fill;
 }
 
+/* Where the box of a drawing is measured, out of sight (fitToDrawing in main.js). */
+.tikzcd-preview__measure {
+  position: absolute;
+  visibility: hidden;
+  pointer-events: none;
+}
+
 .tikzcd-preview__error {
   padding: 0.75rem 1rem;
   color: var(--text-error);
