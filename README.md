@@ -179,6 +179,12 @@ A diagram's math is matched to the MathJax math around it:
   `assets/js/mathjax-config.js` publishes. A glyph of Computer Modern takes
   `--tikzcd-cm-glyph-stroke`, which makes up for its thinner outline, except a
   piece of a tall delimiter, as around a matrix, which is heavy enough.
+- The pieces TeX builds a tall delimiter from (a bracket's top, the lengths of
+  its bar, its bottom) are drawn as one path. Drawn apart, a length of bar, a
+  plain rectangle, came out wider in Safari on an iPad than the pieces around
+  it, its sides rounded out to whole pixels, so that the middle of a bracket
+  looked darker than its ends; other browsers left a faint seam where two
+  pieces met.
 
 The text of a `tikzpicture`, what its nodes hold outside `$...$`, is matched to
 the page's text instead. It is text in the SVG too, set by the browser in the

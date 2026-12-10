@@ -8,7 +8,7 @@ require "rexml/document"
 require "tmpdir"
 
 module ExternalTikzcdRenderer
-  CACHE_VERSION = "7"
+  CACHE_VERSION = "8"
   DEFAULT_CACHE_DIR = ".jekyll-cache/tikzcd"
   # The diagrams' 10pt math size in the SVG user unit, the big point.
   TEX_EM_BP = 10 * 72 / 72.27
@@ -339,7 +339,8 @@ module ExternalTikzcdRenderer
       fonts = font_svg.scan(/\btext\.f(\d+)\s*\{[^}]*\bfont-family:\s*([^;}\s]+)[^}]*\bfont-size:\s*(\d+(?:\.\d+)?)px/)
                       .to_h { |number, family, size| [number, [family, size]] }
 
-      draw_glyphs(drop_unused(set_text(svg, fonts)), fonts)
+      svg = draw_glyphs(drop_unused(set_text(svg, fonts)), fonts)
+      drop_unused(join_delimiters(svg, fonts))
     end
 
     # dvisvgm draws a character as <use x='…' y='…' xlink:href='#g<font>-<char>'/>, one to a line.
@@ -406,14 +407,84 @@ module ExternalTikzcdRenderer
         family, size = fonts[font]
         own = outlines.dig(family, char) || outlines.dig(family.delete_prefix("new"), char)
         outline = scale_outline(own, size.to_f / 1000) if own
-        as_heavy = own || (family == "cmex10" && DELIMITER_PIECES.include?(char))
+        as_heavy = own || delimiter_piece?(family, char)
         stroke = as_heavy ? "--tikzcd-glyph-stroke" : "--tikzcd-cm-glyph-stroke"
-        %(<path id=#{quote}g#{font}-#{char}#{quote} style="stroke-width:calc(var(#{stroke}, 0px) * #{size})" d=#{quote}#{outline}#{quote})
+        %(<path id=#{quote}g#{font}-#{char}#{quote} #{stroke_style(stroke, size)} d=#{quote}#{outline}#{quote})
       end
+    end
+
+    def stroke_style(stroke, size)
+      %(style="stroke-width:calc(var(#{stroke}, 0px) * #{size})")
+    end
+
+    def delimiter_piece?(family, char)
+      family == "cmex10" && DELIMITER_PIECES.include?(char)
     end
 
     def scale_outline(outline, factor)
       outline.gsub(/-?\d+(?:\.\d+)?/) { |number| format_number(number.to_f * factor) }
+    end
+
+    # TeX builds a tall delimiter, as around a matrix, from pieces set one under another: a
+    # bracket from its top and its bottom, with as many lengths of bar between them as it needs.
+    # Drawn apart, a length of bar, a plain rectangle, comes out wider in Safari on an iPad than
+    # the pieces around it, its sides rounded out to whole pixels, and the middle of the bracket
+    # looks darker than its ends. The pieces of a delimiter, one under another at one place, are
+    # drawn as one path instead, filled and stroked as one shape, with the stroke of its pieces.
+    def join_delimiters(svg, fonts)
+      outlines = glyph_outlines(svg)
+      joined = {}
+
+      svg = svg.lines.chunk_while do |line, following|
+        piece, other = placed_piece(line, fonts), placed_piece(following, fonts)
+        piece && other && piece[:font] == other[:font] && piece[:x] == other[:x]
+      end.map do |lines|
+        pieces = lines.map { |line| placed_piece(line, fonts) }
+        next lines.join if pieces.size < 2 || pieces.any? { |piece| !outlines.key?(piece[:id]) }
+
+        first = pieces.first
+        outline = pieces.map do |piece|
+          path, scale = outlines[piece[:id]]
+          placed_outline(path, scale, piece[:y].to_f - first[:y].to_f)
+        end.join
+        id = joined[[outline, fonts[first[:font]][1]]] ||= "delimiter#{joined.size + 1}"
+        "<use x='#{first[:x]}' y='#{first[:y]}' xlink:href='##{id}'/>\n"
+      end.join
+
+      paths = joined.map do |(outline, size), id|
+        "<path id='#{id}' #{stroke_style('--tikzcd-glyph-stroke', size)} d='#{outline}'/>\n"
+      end
+      svg.sub("</defs>") { "#{paths.join}</defs>" }
+    end
+
+    def placed_piece(line, fonts)
+      use = line.match(GLYPH_USE)
+      return unless use && delimiter_piece?(fonts.dig(use[:font], 0), use[:char])
+
+      { id: "g#{use[:font]}-#{use[:char]}", font: use[:font], x: use[:x], y: use[:y] }
+    end
+
+    # Each glyph's outline, and the scale it is drawn at: dvisvgm draws a font at another size
+    # through a scaled <use> of its glyphs.
+    def glyph_outlines(svg)
+      outlines = svg.scan(/<path id=(["'])(g\d+-\d+)\1[^>]*?\sd=(["'])([^"']*)\3/)
+                    .to_h { |_, id, _, outline| [id, [outline, 1.0]] }
+      svg.scan(/<use id=(["'])(g\d+-\d+)\1 (?:xlink:)?href=(["'])#(g\d+-\d+)\3 transform=(["'])scale\(([\d.]+)\)\5/)
+         .each { |_, id, _, glyph, _, scale| outlines[id] = [outlines[glyph][0], scale.to_f] if outlines.key?(glyph) }
+      outlines
+    end
+
+    # An outline at `scale` times its size, `shift` lower down. dvisvgm writes absolute commands:
+    # the numbers of an H are x, those of a V are y, and the others' come in pairs of x and y.
+    def placed_outline(outline, scale, shift)
+      outline.gsub(/([A-Za-z])([^A-Za-z]*)/) do
+        command = Regexp.last_match(1)
+        numbers = Regexp.last_match(2).scan(/-?\d*\.?\d+/).each_with_index.map do |number, index|
+          y = command == "V" || (command != "H" && index.odd?)
+          format_number(number.to_f * scale + (y ? shift : 0))
+        end
+        command + numbers.join(" ")
+      end
     end
 
     # nicematrix leaves no room for what it draws outside a matrix, such as \OverBrace, and an SVG

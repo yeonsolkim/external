@@ -324,6 +324,42 @@ check("a piece of a tall delimiter stays Computer Modern's, heavy enough with Ma
     %(<path id='g3-48' style="stroke-width:calc(var(--tikzcd-glyph-stroke, 0px) * 10)" d='M1 1H2Z'/>)
   )
 end
+# A bracket as TeX builds one: its top, a length of its bar, its bottom, the bar a rectangle.
+def bracket(*uses, scaled: nil)
+  pieces = { "g3-50" => "M3 18H4V0H7V-1H3V18Z", "g3-54" => "M3 6H4V0H3V6Z", "g3-52" => "M3 18H7V17H4V0H3V18Z" }
+  glyphs = pieces.map { |glyph, outline| "<path id='#{glyph}' d='#{outline}'/>\n" }
+  glyphs += pieces.keys.map { |glyph| "<use id='#{glyph.sub('g3', 'g4')}' xlink:href='##{glyph}' transform='scale(#{scaled})'/>\n" } if scaled
+  places = uses.map { |x, y, glyph| "<use x='#{x}' y='#{y}' xlink:href='##{glyph}'/>\n" }
+  fonts = "#{DVISVGM_FONTS}  text.f4 {font-family:cmex10;font-size:5px}\n"
+  processor.send(:draw_characters, "<defs>\n#{glyphs.join}</defs>\n<g>\n#{places.join}</g>\n", fonts)
+end
+
+tall = bracket([1, 2, "g3-50"], [1, 20, "g3-54"], [1, 26, "g3-52"])
+check("the pieces of a tall delimiter are drawn as one, where its top was") do
+  tall.scan("<use").size == 1 && tall.include?("<use x='1' y='2' xlink:href='#delimiter1'/>")
+end
+check("its path runs through each piece in its place, with MathJax's stroke") do
+  tall.include?(
+    %(<path id='delimiter1' style="stroke-width:calc(var(--tikzcd-glyph-stroke, 0px) * 10)" ) +
+    %(d='M3 18H4V0H7V-1H3V18ZM3 24H4V18H3V24ZM3 42H7V41H4V24H3V42Z'/>)
+  )
+end
+check("and the pieces drawn apart are gone") { !tall.include?("g3-") }
+check("a delimiter at another size is drawn at that size") do
+  bracket([1, 2, "g4-50"], [1, 11, "g4-54"], [1, 14, "g4-52"], scaled: 0.5).include?(
+    %(<path id='delimiter1' style="stroke-width:calc(var(--tikzcd-glyph-stroke, 0px) * 5)" ) +
+    %(d='M1.5 9H2V0H3.5V-0.5H1.5V9ZM1.5 12H2V9H1.5V12ZM1.5 21H3.5V20.5H2V12H1.5V21Z'/>)
+  )
+end
+check("two delimiters alike share a path, and one beside another stays apart") do
+  pair = bracket([1, 2, "g3-50"], [1, 20, "g3-54"], [1, 26, "g3-52"], [9, 2, "g3-50"], [9, 20, "g3-54"], [9, 26, "g3-52"])
+  pair.scan("<path id='delimiter").size == 1 &&
+    pair.include?("<use x='1' y='2' xlink:href='#delimiter1'/>\n<use x='9' y='2' xlink:href='#delimiter1'/>")
+end
+check("a lone piece is drawn as it was") do
+  bracket([1, 2, "g3-54"]).include?("<use x='1' y='2' xlink:href='#g3-54'/>")
+end
+
 words = drawn([0, 5, "g1-65"], [7.5, 5, "g1-38"], [20, 5, "g1-66"], [0, 17, "g1-12"])
 check("text is text again, its characters where TeX put them, its words apart, a line to an element") do
   attributes = %(font-size="10" font-style="normal" font-weight="normal" fill="currentColor")
