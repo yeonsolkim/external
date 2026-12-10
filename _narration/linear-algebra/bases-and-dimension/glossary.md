@@ -1,29 +1,29 @@
 ---
 document: 3.1 Bases and Dimension
 url: /linear-algebra/bases-and-dimension/
-source: acbf340bd2e1076cce111e821fd44a4fcb64408e05756e427d32b422e702eef6
+source: 7573f25513c741f895524017f53cf359402e36ca38cef7d991298aaad1d552f0
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-12-09
-body: fcc47e6f0049184ffd68c4655de13cf38bfc8e495b66453a2ab11ca8aaa9881c
+generated: 2026-12-10
+body: 3c2fc6e0c00af7275f2b81b22de34c7b9e51556e3a9762d206d49276f0cf46b0
 ---
 
-\mathrm{B} — B (a basis; includes \mathrm{B}_0 as B nought)
-\mathcal C — C (the collection of generating subsets of S)
-\mathcal N — N (the set of possible cardinalities of linearly independent subsets of W; say "the set N" against n)
-\Gamma — gamma (an arbitrary basis)
-L — L (a finite linearly independent set; say "the set L" where \ell could be meant)
-\ell — ell (an element of L)
-\varnothing — the empty set
-0_V — zero V (the zero vector of V)
-F_n[x] — F n of x (polynomials in x of degree at most n)
-F[x] — F of x (polynomials in x)
-\mathbb Z_{\ge 0} — the nonnegative integers
-\dim(V) — dimension of V (as written in the defining sentence: dim of V)
-\dim V — dimension V
-c_v — c v (the coordinate function of v)
-\phi_{\mathrm{B}} — phi B (the coordinate map with respect to B)
-F^{(\mathrm{B})} — F finitely supported on B (finitely supported functions from B to F)
-Steinitz replacement theorem — Steinitz replacement theorem (named theorem)
-|R|=|L| — the cardinality of R equals the cardinality of L
-\operatorname{span}((S\setminus R)\cup L) — the span of S minus R union L (parentheses are grouping only)
+\mathrm{B} — B (a basis or candidate basis)
+\mathrm{B}_{0} — B zero (a subset of B)
+\mathcal{C} — C (the collection of generating subsets of S; say “the collection C” to distinguish from the set C)
+C — C (the set \((T_{0}\setminus\{t\})\cup L'\); say “the set C” to distinguish from the collection C)
+\Gamma — Gamma (an arbitrary basis)
+\ell — ell (a vector in L; distinguish from the set L)
+L' — L prime (L with ell removed)
+R' — R prime (the induction subset of S)
+T_{0} — T zero (a minimal subset of T)
+F_{n}[x] — F n of x (polynomials over F of degree at most n)
+F[x] — F of x (polynomials over F)
+\mathbb{Z}_{\ge 0} — the nonnegative integers
+0_{V} — zero V (the zero vector of V)
+\operatorname{span}(S) — span of S
+c_{v} — c v (the coordinate function of v with respect to B)
+\phi_{\mathrm{B}} — phi B (the coordinate map associated to B)
+F^{(\mathrm{B})} — F paren B (finitely supported functions from B to F)
+\dim(V) — dimension of V (as written in the defining sentence: “dim of V”)
+N — N (the set of cardinalities of linearly independent subsets of W)

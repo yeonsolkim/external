@@ -1,6 +1,6 @@
 WEBVTT
 
-NOTE page 2fd731c730dc45217c6e7cdabc2b2f8fed6587130137979a1a6ffe8d43ce8792, transcript v1
+NOTE page 35ddf7449251644b8c21d44e827842c86994e258ca634b2bc4778a7388202243, transcript v1
 
 00:00:00.000 --> 00:00:02.625
 Closed sets and the duality principle.
@@ -311,89 +311,89 @@ Hence, by part one and Theorem 1.2.7, x belongs to the closure of S if and only 
 00:12:25.113 --> 00:12:27.207
 This completes the proof.
 
-00:12:28.407 --> 00:12:37.396
+00:12:28.407 --> 00:12:37.203
 Thus an interior point of S is a point at which S locally fills the space, and a closure point of S is a point at which S is locally nonempty.
 
-00:12:37.396 --> 00:12:50.639
+00:12:37.203 --> 00:12:50.162
 Therefore, the two sets the interior of S and the closure of S, obtained by order-theoretic extremal constructions, can each be characterized as the set of points at which S takes on the corresponding local state.
 
-00:12:50.639 --> 00:12:56.572
+00:12:50.162 --> 00:12:55.967
 Note that S is locally empty at x if and only if x belongs to the interior of S complement.
 
-00:12:56.572 --> 00:13:11.194
-Indeed, by Theorem 1.2.7 and Theorem 1.2.10 part one, S is locally equivalent at x to the empty set, if and only if S complement is locally equivalent at x to X, if and only if x belongs to the interior of S complement.
+00:12:55.967 --> 00:13:10.861
+Indeed, by Theorem 1.2.7 and Theorem 1.2.10, part one, we have, S is locally equivalent at x to the empty set, if and only if S complement is locally equivalent at x to X, if and only if x belongs to the interior of S complement.
 
-00:13:12.394 --> 00:13:15.146
+00:13:12.060 --> 00:13:14.812
 Example 1.2.11.
 
-00:13:15.146 --> 00:13:31.210
+00:13:14.812 --> 00:13:30.876
 Let X equals the set consisting of x, y, and z consist of three distinct points and give it the topology T equals the collection consisting of the empty set, the singleton x, the set consisting of x and y, the set consisting of x and z, and X.
 
-00:13:31.210 --> 00:13:38.058
+00:13:30.876 --> 00:13:37.724
 Every neighborhood of y contains the set consisting of x and y and therefore meets the singleton x.
 
-00:13:38.058 --> 00:13:42.410
+00:13:37.724 --> 00:13:42.076
 It follows that y belongs to the closure of the singleton x.
 
-00:13:42.410 --> 00:13:47.658
+00:13:42.076 --> 00:13:47.324
 Since y does not belong to the singleton x, the singleton x is not closed.
 
-00:13:48.858 --> 00:13:51.286
+00:13:48.524 --> 00:13:50.952
 Limit points and isolated points.
 
-00:13:51.286 --> 00:13:55.847
+00:13:50.952 --> 00:13:55.513
 A closure point of a set S is a point at which S is locally nonempty.
 
-00:13:55.847 --> 00:14:06.567
+00:13:55.513 --> 00:14:06.233
 This condition, however, does not distinguish whether the local nonemptiness of S is attributable solely to the presence of the point itself or persists independently of it.
 
-00:14:06.567 --> 00:14:13.675
+00:14:06.233 --> 00:14:13.341
 To make this distinction, we consider whether S is locally equivalent to the singleton consisting of that point.
 
-00:14:13.675 --> 00:14:19.775
+00:14:13.341 --> 00:14:19.441
 This leads to a further classification of closure points into limit points and isolated points.
 
-00:14:20.975 --> 00:14:23.900
+00:14:20.642 --> 00:14:23.567
 Definition 1.2.12.
 
-00:14:23.900 --> 00:14:27.143
+00:14:23.567 --> 00:14:26.810
 Let S be a subset of a topological space X.
 
-00:14:27.143 --> 00:14:40.943
+00:14:26.810 --> 00:14:40.610
 Then, x belongs to the closure of S is called a limit point of S if S is not locally equivalent at x to the singleton x, and is called an isolated point of S if S is locally equivalent at x to the singleton x.
 
-00:14:40.943 --> 00:14:45.267
+00:14:40.610 --> 00:14:44.934
 The derived set S prime is the set of all limit points of S.
 
-00:14:46.467 --> 00:14:49.554
+00:14:46.134 --> 00:14:49.221
 Proposition 1.2.13.
 
-00:14:49.554 --> 00:14:52.768
+00:14:49.221 --> 00:14:52.435
 Let S be a subset of a topological space X.
 
-00:14:52.768 --> 00:14:57.871
+00:14:52.435 --> 00:14:57.538
 Then the following hold: First, the closure of S, equals S union S prime.
 
-00:14:57.871 --> 00:15:02.219
+00:14:57.538 --> 00:15:01.886
 Second, S is closed if and only if S prime is contained in S.
 
-00:15:03.419 --> 00:15:04.026
+00:15:03.086 --> 00:15:03.693
 Proof.
 
-00:15:04.626 --> 00:15:09.006
+00:15:04.293 --> 00:15:08.673
 First, if x in X is an isolated point of S, then x belongs to S.
 
-00:15:09.006 --> 00:15:14.116
+00:15:08.673 --> 00:15:13.783
 Since every isolated point is contained in S, x belongs to the closure of S.
 
-00:15:14.116 --> 00:15:22.086
+00:15:13.783 --> 00:15:21.753
 Since x is a closure point if and only if x is a limit point or an isolated point, the closure of S equals S union S prime.
 
-00:15:22.686 --> 00:15:27.429
+00:15:22.353 --> 00:15:27.096
 Second, the set S is closed if and only if the closure of S is contained in S.
 
-00:15:27.429 --> 00:15:34.654
+00:15:27.096 --> 00:15:34.321
 Since the closure of S equals S union S prime, the closure of S is contained in S if and only if S prime is contained in S.
 
-00:15:34.654 --> 00:15:36.474
+00:15:34.321 --> 00:15:36.141
 This completes the proof.

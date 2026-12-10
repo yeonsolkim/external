@@ -4,13 +4,13 @@ title: Corollary 3.1.12
 kind: corollary
 document: 3.1 Bases and Dimension
 url: /linear-algebra/bases-and-dimension/
-source: eae7891af9ced3c57afd4ec82dfcec7b0386d60a34a0ffb1370edb2cf4e740b1
+source: f90ea2f93a2aeb26fafb1d9fe41b67efc1fd6e2380e4a4190b94620eadd89d87
 skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-12-07
-body: d2fd462d41a19664eb2ebe0ab1689f2cefdede56d696e4bb20c59779d46e1b49
-words: 51
+generated: 2026-12-10
+body: cba6d8126b66083f9cd11324bf9b8d1005c388633ed971da2cfd2178e8ece31a
+words: 50
 ---
 
-Corollary 3.1.12. Let V be a finite-dimensional vector space with the dimension of V equals n, and let S be contained in V satisfy the cardinality of S equals n. Then the following are equivalent: First, S is a basis for V. Second, S generates V. Third, S is linearly independent.
+Corollary 3.1.12. Let V be a finite-dimensional vector space with dimension of V equals n, and let B be contained in V satisfy the cardinality of B equals n. Then the following are equivalent: First, B is a basis for V. Second, B generates V. Third, B is linearly independent.

@@ -2,11 +2,11 @@
   "url": "/linear-algebra/subspaces/",
   "title": "2.2 Subspaces",
   "lang": "en",
-  "hash": "d5e1837ca2c729558bb6379524d2718f11f7273ceaff6a100416cc669f6d0269",
+  "hash": "85e4ddad9fc0f7ce725108b386caf542807ad93281907372bdd6e759eaafa691",
   "skeleton": 5,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "sections": [
     {
       "id": "introduction",
@@ -52,12 +52,12 @@
       "title": "Theorem 2.2.2",
       "kind": "theorem",
       "level": 2,
-      "source": "730fdf5e410c116495a53efd20c8d8e3f7ad655ce3fdcaab3e7d84b1e4aa715f",
+      "source": "551f1011b30fa593dc3ce9614d59c64a3eb80553f278c8fa6609497ab76c9dbe",
       "skip": null,
       "file": "theorem-2-2-2.md",
       "current": true,
       "edited": false,
-      "words": 107,
+      "words": 113,
       "math": 13
     },
     {
@@ -70,7 +70,7 @@
       "file": "proof-theorem-2-2-2.md",
       "current": true,
       "edited": false,
-      "words": 128,
+      "words": 134,
       "math": 13
     },
     {
@@ -78,13 +78,13 @@
       "title": "Example 2.2.3",
       "kind": "example",
       "level": 2,
-      "source": "e3bd3621afbbab8080ca2c1c772ee34b9c86c0d1b762d615abb6998fa7555027",
+      "source": "6ec5dfa863c05b9e7b4030f872fbc7dd56232cbfaeb5c1c722ce9acc2e62f122",
       "skip": null,
       "file": "example-2-2-3.md",
       "current": true,
       "edited": false,
-      "words": 291,
-      "math": 35
+      "words": 304,
+      "math": 33
     },
     {
       "id": "example-2-2-4",
@@ -96,7 +96,7 @@
       "file": "example-2-2-4.md",
       "current": true,
       "edited": false,
-      "words": 138,
+      "words": 148,
       "math": 15
     },
     {
@@ -109,7 +109,7 @@
       "file": "example-2-2-5.md",
       "current": true,
       "edited": false,
-      "words": 131,
+      "words": 120,
       "math": 12
     },
     {
@@ -122,7 +122,7 @@
       "file": "example-2-2-6.md",
       "current": true,
       "edited": false,
-      "words": 153,
+      "words": 179,
       "math": 20
     },
     {
@@ -135,7 +135,7 @@
       "file": "example-2-2-7.md",
       "current": true,
       "edited": false,
-      "words": 90,
+      "words": 94,
       "math": 8
     },
     {
@@ -148,7 +148,7 @@
       "file": "definition-2-2-8.md",
       "current": true,
       "edited": false,
-      "words": 66,
+      "words": 62,
       "math": 6
     },
     {
@@ -174,7 +174,7 @@
       "file": "proof-theorem-2-2-9.md",
       "current": true,
       "edited": false,
-      "words": 160,
+      "words": 168,
       "math": 19
     },
     {
@@ -200,7 +200,7 @@
       "file": "proposition-2-2-10.md",
       "current": true,
       "edited": false,
-      "words": 58,
+      "words": 61,
       "math": 7
     },
     {
@@ -213,7 +213,7 @@
       "file": "proof-proposition-2-2-10.md",
       "current": true,
       "edited": false,
-      "words": 140,
+      "words": 159,
       "math": 17
     },
     {
@@ -239,7 +239,7 @@
       "file": "definition-2-2-11.md",
       "current": true,
       "edited": false,
-      "words": 56,
+      "words": 59,
       "math": 6
     },
     {
@@ -252,7 +252,7 @@
       "file": "prose-after-definition-2-2-11.md",
       "current": true,
       "edited": false,
-      "words": 27,
+      "words": 28,
       "math": 3
     },
     {
@@ -265,7 +265,7 @@
       "file": "theorem-2-2-12.md",
       "current": true,
       "edited": false,
-      "words": 85,
+      "words": 87,
       "math": 11
     },
     {
@@ -278,7 +278,7 @@
       "file": "proof-theorem-2-2-12.md",
       "current": true,
       "edited": false,
-      "words": 232,
+      "words": 275,
       "math": 30
     },
     {
@@ -291,7 +291,7 @@
       "file": "definition-1-3-13.md",
       "current": true,
       "edited": false,
-      "words": 63,
+      "words": 65,
       "math": 7
     },
     {
@@ -304,7 +304,7 @@
       "file": "proposition-1-3-14.md",
       "current": true,
       "edited": false,
-      "words": 70,
+      "words": 77,
       "math": 8
     },
     {
@@ -317,7 +317,7 @@
       "file": "proof-proposition-1-3-14.md",
       "current": true,
       "edited": false,
-      "words": 184,
+      "words": 213,
       "math": 24
     },
     {
@@ -343,7 +343,7 @@
       "file": null,
       "current": false,
       "edited": false,
-      "words": 28,
+      "words": 34,
       "math": 3
     },
     {
@@ -356,7 +356,7 @@
       "file": null,
       "current": false,
       "edited": false,
-      "words": 55,
+      "words": 54,
       "math": 4
     },
     {
@@ -369,7 +369,7 @@
       "file": null,
       "current": false,
       "edited": false,
-      "words": 19,
+      "words": 20,
       "math": 2
     }
   ]

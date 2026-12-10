@@ -2,11 +2,11 @@
   "url": "/linear-algebra/bases-and-dimension/",
   "title": "3.1 Bases and Dimension",
   "lang": "en",
-  "hash": "ca884f562517201825943068e65b9d9482f5e1da053ad98131c8aa47b52e7113",
+  "hash": "f02f78e65268d4c649b9978ff5637478a551ad728465860cea5f888b59ca4b93",
   "skeleton": 5,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "sections": [
     {
       "id": "par-bases-for-a-vector-space",
@@ -26,12 +26,12 @@
       "title": "Definition 3.1.1",
       "kind": "definition",
       "level": 3,
-      "source": "ebb873d104b841d9cd9e1e31e9a4b41c31bf9c40de31264827412e49d2eb4e10",
+      "source": "508498f67f849dc6fd3a72812c65ec29dda2033a03a26d52be2afdce2b38cbe6",
       "skip": null,
       "file": "definition-3-1-1.md",
       "current": true,
       "edited": false,
-      "words": 50,
+      "words": 51,
       "math": 6
     },
     {
@@ -44,7 +44,7 @@
       "file": "example-3-1-2.md",
       "current": true,
       "edited": false,
-      "words": 33,
+      "words": 34,
       "math": 3
     },
     {
@@ -57,7 +57,7 @@
       "file": "example-3-1-3.md",
       "current": true,
       "edited": false,
-      "words": 65,
+      "words": 67,
       "math": 6
     },
     {
@@ -96,7 +96,7 @@
       "file": "proof-theorem-3-1-4.md",
       "current": true,
       "edited": false,
-      "words": 147,
+      "words": 154,
       "math": 14
     },
     {
@@ -122,7 +122,7 @@
       "file": "theorem-3-1-5.md",
       "current": true,
       "edited": false,
-      "words": 67,
+      "words": 69,
       "math": 7
     },
     {
@@ -135,7 +135,7 @@
       "file": "proof-theorem-3-1-5.md",
       "current": true,
       "edited": false,
-      "words": 153,
+      "words": 160,
       "math": 16
     },
     {
@@ -148,7 +148,7 @@
       "file": "definition-3-1-6.md",
       "current": true,
       "edited": false,
-      "words": 123,
+      "words": 127,
       "math": 13
     },
     {
@@ -161,7 +161,7 @@
       "file": "theorem-3-1-7.md",
       "current": true,
       "edited": false,
-      "words": 62,
+      "words": 64,
       "math": 6
     },
     {
@@ -174,7 +174,7 @@
       "file": "proof-theorem-3-1-7.md",
       "current": true,
       "edited": false,
-      "words": 93,
+      "words": 90,
       "math": 10
     },
     {
@@ -200,7 +200,7 @@
       "file": "theorem-3-1-8.md",
       "current": true,
       "edited": false,
-      "words": 71,
+      "words": 78,
       "math": 6
     },
     {
@@ -213,7 +213,7 @@
       "file": "proof-theorem-3-1-8.md",
       "current": true,
       "edited": false,
-      "words": 338,
+      "words": 429,
       "math": 38
     },
     {
@@ -252,7 +252,7 @@
       "file": "proof-corollary-3-1-9.md",
       "current": true,
       "edited": false,
-      "words": 189,
+      "words": 203,
       "math": 22
     },
     {
@@ -278,7 +278,7 @@
       "file": "definition-3-1-10.md",
       "current": true,
       "edited": false,
-      "words": 99,
+      "words": 100,
       "math": 10
     },
     {
@@ -304,7 +304,7 @@
       "file": "theorem-3-1-11.md",
       "current": true,
       "edited": false,
-      "words": 66,
+      "words": 71,
       "math": 8
     },
     {
@@ -317,7 +317,7 @@
       "file": "proof-theorem-3-1-11.md",
       "current": true,
       "edited": false,
-      "words": 144,
+      "words": 157,
       "math": 17
     },
     {
@@ -338,12 +338,12 @@
       "title": "Corollary 3.1.12",
       "kind": "corollary",
       "level": 3,
-      "source": "eae7891af9ced3c57afd4ec82dfcec7b0386d60a34a0ffb1370edb2cf4e740b1",
+      "source": "f90ea2f93a2aeb26fafb1d9fe41b67efc1fd6e2380e4a4190b94620eadd89d87",
       "skip": null,
       "file": "corollary-3-1-12.md",
       "current": true,
       "edited": false,
-      "words": 74,
+      "words": 77,
       "math": 9
     },
     {
@@ -351,12 +351,12 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "source": "2852420cb13dd500555a1eea34b7b4e921dea26f3b4fb8b5e0ae89dd2ed9d17b",
+      "source": "d0db9283c96165357127ceb7fa6e32a1d4ec7b4fb0f28cef9fd1518314d6ddd2",
       "skip": null,
       "file": "proof-corollary-3-1-12.md",
       "current": true,
       "edited": false,
-      "words": 157,
+      "words": 162,
       "math": 18
     },
     {
@@ -369,7 +369,7 @@
       "file": "theorem-3-1-13.md",
       "current": true,
       "edited": false,
-      "words": 47,
+      "words": 48,
       "math": 5
     },
     {
@@ -382,7 +382,7 @@
       "file": "proof-theorem-3-1-13.md",
       "current": true,
       "edited": false,
-      "words": 133,
+      "words": 143,
       "math": 16
     },
     {
@@ -403,12 +403,12 @@
       "title": "Theorem 3.1.14",
       "kind": "theorem",
       "level": 3,
-      "source": "cb594aa0385dcd5987189aa7b1acb180ecd10b24613a0c9072e0eb48a88fb79b",
+      "source": "c69df07b1b64ce82d0163bd0b998cca97ac00baa5f292db5f606effcfe66e571",
       "skip": null,
       "file": "theorem-3-1-14.md",
       "current": true,
       "edited": false,
-      "words": 50,
+      "words": 51,
       "math": 5
     },
     {
@@ -416,12 +416,12 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "source": "d21ea01568f07c7c8297b3742b0d4da60cd8062074060c9c86558e8b2d42604b",
+      "source": "aacf913be70653b7a352feb94747b4caa88120c74203558fa84a1ba97e524a85",
       "skip": null,
       "file": "proof-theorem-3-1-14.md",
       "current": true,
       "edited": false,
-      "words": 271,
+      "words": 277,
       "math": 28
     }
   ]

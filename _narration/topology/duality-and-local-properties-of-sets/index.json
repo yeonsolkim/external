@@ -2,11 +2,11 @@
   "url": "/topology/duality-and-local-properties-of-sets/",
   "title": "1.2 Duality and Local Properties of Sets",
   "lang": "en",
-  "hash": "f59a702ec1a4eb08f0608f11c26e2f64ddc8942591adb344c3c3ecba2a260742",
+  "hash": "a36778d5e154e1ec9a81c64f6dcbed5535aef02bbabd89ec9fff758efd79b4fd",
   "skeleton": 5,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-06",
+  "updated": "2026-12-10",
   "sections": [
     {
       "id": "par-closed-sets-and-the-duality-principle",
@@ -31,7 +31,7 @@
       "file": "definition-1-2-1.md",
       "current": true,
       "edited": false,
-      "words": 38,
+      "words": 39,
       "math": 4
     },
     {
@@ -70,7 +70,7 @@
       "file": "proposition-1-2-3.md",
       "current": true,
       "edited": false,
-      "words": 103,
+      "words": 98,
       "math": 9
     },
     {
@@ -83,7 +83,7 @@
       "file": "proof-proposition-1-2-3.md",
       "current": true,
       "edited": false,
-      "words": 84,
+      "words": 88,
       "math": 8
     },
     {
@@ -96,7 +96,7 @@
       "file": "theorem-1-2-4.md",
       "current": true,
       "edited": false,
-      "words": 103,
+      "words": 111,
       "math": 6
     },
     {
@@ -109,7 +109,7 @@
       "file": "proof-theorem-1-2-4.md",
       "current": true,
       "edited": false,
-      "words": 205,
+      "words": 211,
       "math": 10
     },
     {
@@ -122,7 +122,7 @@
       "file": "corollary-1-2-5.md",
       "current": true,
       "edited": false,
-      "words": 91,
+      "words": 92,
       "math": 9
     },
     {
@@ -161,7 +161,7 @@
       "file": "definition-1-2-6.md",
       "current": true,
       "edited": false,
-      "words": 45,
+      "words": 50,
       "math": 3
     },
     {
@@ -174,7 +174,7 @@
       "file": "prose-after-definition-1-2-6.md",
       "current": true,
       "edited": false,
-      "words": 129,
+      "words": 137,
       "math": 16
     },
     {
@@ -187,7 +187,7 @@
       "file": "theorem-1-2-7.md",
       "current": true,
       "edited": false,
-      "words": 70,
+      "words": 81,
       "math": 6
     },
     {
@@ -200,7 +200,7 @@
       "file": "proof-theorem-1-2-7.md",
       "current": true,
       "edited": false,
-      "words": 116,
+      "words": 164,
       "math": 10
     },
     {
@@ -226,7 +226,7 @@
       "file": "definition-1-2-8.md",
       "current": true,
       "edited": false,
-      "words": 78,
+      "words": 80,
       "math": 8
     },
     {
@@ -239,7 +239,7 @@
       "file": "prose-after-definition-1-2-8.md",
       "current": true,
       "edited": false,
-      "words": 71,
+      "words": 77,
       "math": 7
     },
     {
@@ -265,7 +265,7 @@
       "file": "proof-proposition-1-2-9.md",
       "current": true,
       "edited": false,
-      "words": 55,
+      "words": 59,
       "math": 2
     },
     {
@@ -278,7 +278,7 @@
       "file": "theorem-1-2-10.md",
       "current": true,
       "edited": false,
-      "words": 50,
+      "words": 57,
       "math": 5
     },
     {
@@ -291,7 +291,7 @@
       "file": "proof-theorem-1-2-10.md",
       "current": true,
       "edited": false,
-      "words": 128,
+      "words": 155,
       "math": 14
     },
     {
@@ -299,12 +299,12 @@
       "title": "Thus an interior point of … is a point at which … locally…",
       "kind": "prose",
       "level": 3,
-      "source": "e7277b3d34ac0f81d8dc25f41ccf2682b1df72a1a95f4be30160a23a88821fb8",
+      "source": "34141507fc881c51229018a2e973842c3c302fe7fcebe66b45779f1ef4fccf48",
       "skip": null,
       "file": "prose-after-proof-theorem-1-2-10.md",
       "current": true,
       "edited": false,
-      "words": 139,
+      "words": 141,
       "math": 11
     },
     {
@@ -317,7 +317,7 @@
       "file": "example-1-2-11.md",
       "current": true,
       "edited": false,
-      "words": 69,
+      "words": 84,
       "math": 8
     },
     {
@@ -343,7 +343,7 @@
       "file": "definition-1-2-12.md",
       "current": true,
       "edited": false,
-      "words": 88,
+      "words": 89,
       "math": 9
     },
     {
@@ -356,7 +356,7 @@
       "file": "proposition-1-2-13.md",
       "current": true,
       "edited": false,
-      "words": 52,
+      "words": 53,
       "math": 5
     },
     {
@@ -369,7 +369,7 @@
       "file": "proof-proposition-1-2-13.md",
       "current": true,
       "edited": false,
-      "words": 130,
+      "words": 135,
       "math": 13
     }
   ]
