@@ -203,6 +203,9 @@ check("no diagram has a title, which a browser would show in a tooltip") do
   [DIAGRAM, FENCED_DIAGRAM, DIAGRAMS_AMONG_MATH, PICTURE, HASSE_DIAGRAM, PICTURES_AMONG_MATH, MATRIX]
     .none? { |markdown| html(markdown).match?(/<title|\btitle=/) }
 end
+check("a diagram begins with a box as big as it, which draws nothing, for an iPad's selection") do
+  html(DIAGRAM).match?(%r{<svg [^>]*viewBox="0 0 20 10">\s*<rect class="selection-box" x="0" y="0" width="20" height="10" fill="none"\s*/>\s*<path })
+end
 check("the Obsidian plugin gives a diagram nothing Obsidian or Chromium shows in a tooltip") do
   plugin = File.read(File.expand_path("../_posts/.obsidian/plugins/tikzcd-preview/main.js", __dir__), encoding: "UTF-8")
   !plugin.match?(/createElementNS\([^)]*"title"|setAttribute\(\s*"(?:aria-label|title)"/)
@@ -338,18 +341,32 @@ tall = bracket([1, 2, "g3-50"], [1, 20, "g3-54"], [1, 26, "g3-52"])
 check("the pieces of a tall delimiter are drawn as one, where its top was") do
   tall.scan("<use").size == 1 && tall.include?("<use x='1' y='2' xlink:href='#delimiter1'/>")
 end
-check("its path runs through each piece in its place, with MathJax's stroke") do
+check("its path is one polygon around the pieces in their places, with MathJax's stroke") do
   tall.include?(
     %(<path id='delimiter1' style="stroke-width:calc(var(--tikzcd-glyph-stroke, 0px) * 10)" ) +
-    %(d='M3 18H4V0H7V-1H3V18ZM3 24H4V18H3V24ZM3 42H7V41H4V24H3V42Z'/>)
+    %(d='M4 0H7V-1H3V42H7V41H4V0Z'/>)
   )
 end
 check("and the pieces drawn apart are gone") { !tall.include?("g3-") }
 check("a delimiter at another size is drawn at that size") do
   bracket([1, 2, "g4-50"], [1, 11, "g4-54"], [1, 14, "g4-52"], scaled: 0.5).include?(
     %(<path id='delimiter1' style="stroke-width:calc(var(--tikzcd-glyph-stroke, 0px) * 5)" ) +
-    %(d='M1.5 9H2V0H3.5V-0.5H1.5V9ZM1.5 12H2V9H1.5V12ZM1.5 21H3.5V20.5H2V12H1.5V21Z'/>)
+    %(d='M2 0H3.5V-0.5H1.5V21H3.5V20.5H2V0Z'/>)
   )
+end
+check("a floor, lengths of bar on its bottom, is one polygon too") do
+  bracket([1, 2, "g3-54"], [1, 8, "g3-54"], [1, 14, "g3-52"]).include?("d='M4 0H3V30H7V29H4V0Z'/>")
+end
+check("two delimiters one above the other at one place are two polygons") do
+  bracket([1, 2, "g3-50"], [1, 20, "g3-54"], [1, 26, "g3-52"], [1, 50, "g3-50"], [1, 68, "g3-54"], [1, 74, "g3-52"])
+    .include?("d='M4 0H7V-1H3V42H7V41H4V0ZM4 48H7V47H3V90H7V89H4V48Z'/>")
+end
+check("pieces with curves, as a parenthesis's, stay parts of the path as they are") do
+  glyphs = { "g3-48" => "M3 18C3 9 5 3 8 0H9C6 3 4 9 4 18Z", "g3-66" => "M3 6C3 5 4 5 4 6V0H3Z" }
+  defs = glyphs.map { |glyph, outline| "<path id='#{glyph}' d='#{outline}'/>\n" }.join
+  places = "<use x='1' y='2' xlink:href='#g3-48'/>\n<use x='1' y='20' xlink:href='#g3-66'/>\n"
+  processor.send(:draw_characters, "<defs>\n#{defs}</defs>\n<g>\n#{places}</g>\n", DVISVGM_FONTS)
+           .include?("d='M3 18C3 9 5 3 8 0H9C6 3 4 9 4 18ZM3 24C3 23 4 23 4 24V18H3Z'/>")
 end
 check("two delimiters alike share a path, and one beside another stays apart") do
   pair = bracket([1, 2, "g3-50"], [1, 20, "g3-54"], [1, 26, "g3-52"], [9, 2, "g3-50"], [9, 20, "g3-54"], [9, 26, "g3-52"])

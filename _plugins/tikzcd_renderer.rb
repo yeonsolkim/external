@@ -8,7 +8,7 @@ require "rexml/document"
 require "tmpdir"
 
 module ExternalTikzcdRenderer
-  CACHE_VERSION = "8"
+  CACHE_VERSION = "9"
   DEFAULT_CACHE_DIR = ".jekyll-cache/tikzcd"
   # The diagrams' 10pt math size in the SVG user unit, the big point.
   TEX_EM_BP = 10 * 72 / 72.27
@@ -106,6 +106,11 @@ module ExternalTikzcdRenderer
   # brackets and braces). New Computer Modern's are of other lengths, so they stay Computer
   # Modern's, which are a little heavier and need no stroke to make up for their weight.
   DELIMITER_PIECES = [12, 13, *48..67].map(&:to_s).freeze
+  # In bp: how near two pieces of a delimiter meet, one on the other. TeX sets them with no
+  # space between, and their outlines meet within a hundredth of a bp.
+  PIECES_MEET = 0.05
+  # In bp: how near two corners of an outline lie to be one, or on one line.
+  CORNERS_MEET = 0.0001
   GLYPH_USE = %r{\A<use x=["'](?<x>[^"']*)["'] y=["'](?<y>[^"']*)["'] (?:xlink:)?href=["']#g(?<font>\d+)-(?<char>\d+)["']/>$}
   # In thousandths of an em: more than any kern, less than any space between words.
   WORD_GAP = 160
@@ -427,10 +432,12 @@ module ExternalTikzcdRenderer
 
     # TeX builds a tall delimiter, as around a matrix, from pieces set one under another: a
     # bracket from its top and its bottom, with as many lengths of bar between them as it needs.
-    # Drawn apart, a length of bar, a plain rectangle, comes out wider in Safari on an iPad than
-    # the pieces around it, its sides rounded out to whole pixels, and the middle of the bracket
-    # looks darker than its ends. The pieces of a delimiter, one under another at one place, are
-    # drawn as one path instead, filled and stroked as one shape, with the stroke of its pieces.
+    # A length of a bracket's bar is a plain rectangle, and Safari on an iPad draws a rectangle
+    # wider than it is, its sides rounded out to whole pixels, alone or as one part of a path:
+    # the middle of the bracket looked darker than its ends. The pieces of a delimiter, one under
+    # another at one place, are drawn as one path, filled and stroked as one shape, with the
+    # stroke of its pieces, and a bracket's as one polygon, with no rectangle in it
+    # (delimiter_outline).
     def join_delimiters(svg, fonts)
       outlines = glyph_outlines(svg)
       joined = {}
@@ -443,10 +450,10 @@ module ExternalTikzcdRenderer
         next lines.join if pieces.size < 2 || pieces.any? { |piece| !outlines.key?(piece[:id]) }
 
         first = pieces.first
-        outline = pieces.map do |piece|
+        outline = delimiter_outline(pieces.map do |piece|
           path, scale = outlines[piece[:id]]
           placed_outline(path, scale, piece[:y].to_f - first[:y].to_f)
-        end.join
+        end)
         id = joined[[outline, fonts[first[:font]][1]]] ||= "delimiter#{joined.size + 1}"
         "<use x='#{first[:x]}' y='#{first[:y]}' xlink:href='##{id}'/>\n"
       end.join
@@ -485,6 +492,111 @@ module ExternalTikzcdRenderer
         end
         command + numbers.join(" ")
       end
+    end
+
+    # The outlines of a delimiter's pieces, top to bottom, as one outline. A bracket's pieces are
+    # polygons cut straight across its bar where one meets the next, and each is joined to the
+    # one above it along that cut, so that the bracket is one polygon. A piece with curves keeps
+    # its outline as a part of the path: a parenthesis's, a brace's and a bar's, whose corners
+    # are rounded, no rectangle among them.
+    def delimiter_outline(outlines)
+      parts = outlines.each_with_object([]) do |outline, joined|
+        polygon = polygon_of(outline)
+        both = polygon && joined.last.is_a?(Array) && joined_polygon(joined.last, polygon)
+
+        if both
+          joined[-1] = both
+        else
+          joined << (polygon || outline)
+        end
+      end
+      parts.map { |part| part.is_a?(Array) ? polygon_outline(part) : part }.join
+    end
+
+    # The corners, in order, of an outline drawn with straight lines alone, one M, then H, V and
+    # L, closed; nil for any other outline.
+    def polygon_of(outline)
+      return unless outline.match?(/\AM[^A-Za-z]+(?:[HVL][^A-Za-z]+)+Z\z/)
+
+      corners = []
+      outline.scan(/([MHVL])([^A-Za-z]+)/) do |command, values|
+        numbers = values.scan(/-?\d*\.?\d+/).map(&:to_f)
+        x, y = corners.last
+
+        case command
+        when "H" then numbers.each { |value| corners << [value, y] }
+        when "V" then numbers.each { |value| corners << [x, value] }
+        else
+          return if numbers.empty? || numbers.size.odd?
+
+          corners.concat(numbers.each_slice(2).to_a)
+        end
+      end
+      corners.pop if same_corner?(corners.first, corners.last)
+      corners if corners.size >= 3
+    end
+
+    # Two polygons, the one on the other, as one: joined where the lower one's top is cut
+    # straight across what the upper one's bottom is, and the two meet there; nil if they do not.
+    def joined_polygon(upper, lower)
+      bottom = level_edge(upper, upper.map(&:last).max)
+      top = level_edge(lower, lower.map(&:last).min)
+      return unless bottom && top
+
+      left, right = upper[bottom], upper[(bottom + 1) % upper.size]
+      over, under = lower[top], lower[(top + 1) % lower.size]
+      return unless near?(over[0], right[0]) && near?(under[0], left[0]) && (over[1] - left[1]).abs <= PIECES_MEET
+
+      simplified((1..upper.size).map { |step| upper[(bottom + step) % upper.size] } +
+                 (1..lower.size).map { |step| lower[(top + step) % lower.size] })
+    end
+
+    # The one edge of a polygon that runs straight across at y, by the index of its first corner.
+    def level_edge(corners, y)
+      edges = corners.each_index.select do |index|
+        here, there = corners[index], corners[(index + 1) % corners.size]
+        near?(here[1], y) && near?(there[1], y) && !near?(here[0], there[0])
+      end
+      edges.first if edges.size == 1
+    end
+
+    # A polygon without the corners its pieces left where they met: one on the line through its
+    # neighbours, across or up and down, or one where the corner before it is.
+    def simplified(corners)
+      corners = corners.dup
+      loop do
+        index = corners.each_index.find do |at|
+          before, here, after = corners[at - 1], corners[at], corners[(at + 1) % corners.size]
+          same_corner?(before, here) || (near?(before[0], here[0]) && near?(here[0], after[0])) ||
+            (near?(before[1], here[1]) && near?(here[1], after[1]))
+        end
+        return corners unless index && corners.size > 3
+
+        corners.delete_at(index)
+      end
+    end
+
+    # A polygon as dvisvgm writes an outline: from its first corner around to it again.
+    def polygon_outline(corners)
+      steps = corners.rotate.each_with_index.map do |corner, index|
+        previous = corners[index]
+        if near?(corner[1], previous[1])
+          "H#{format_number(corner[0])}"
+        elsif near?(corner[0], previous[0])
+          "V#{format_number(corner[1])}"
+        else
+          "L#{format_number(corner[0])} #{format_number(corner[1])}"
+        end
+      end
+      "M#{format_number(corners[0][0])} #{format_number(corners[0][1])}#{steps.join}Z"
+    end
+
+    def same_corner?(one, other)
+      near?(one[0], other[0]) && near?(one[1], other[1])
+    end
+
+    def near?(value, other)
+      (value - other).abs <= CORNERS_MEET
     end
 
     # nicematrix leaves no room for what it draws outside a matrix, such as \OverBrace, and an SVG
@@ -647,8 +759,19 @@ module ExternalTikzcdRenderer
         attributes = normalize_svg_dimensions(Regexp.last_match(1))
 
         classes = "commutative-diagram__svg#{' commutative-diagram__svg--matrix' if matrix?(environment)}"
-        %(<svg class="#{classes}" role="img" aria-label="#{diagram_name(environment)}"#{attributes}>)
+        %(<svg class="#{classes}" role="img" aria-label="#{diagram_name(environment)}"#{attributes}>#{selection_box(attributes)})
       end.strip
+    end
+
+    # A box as big as the picture, which draws nothing: where the system draws a selection, as
+    # on an iPad, it is what is highlighted of the diagram, the diagram's glyphs and lines left
+    # out of the selection (post.css). Each of them would be highlighted as a box of its own.
+    def selection_box(attributes)
+      view = attributes[/\bviewBox=(["'])([^"']*)\1/, 2].to_s.split(/[\s,]+/)
+      return "" unless view.size == 4 && view.all? { |value| value.match?(/\A-?\d*\.?\d+\z/) }
+
+      x, y, width, height = view
+      %(\n<rect class="selection-box" x="#{x}" y="#{y}" width="#{width}" height="#{height}" fill="none"/>)
     end
 
     # dvisvgm gives the page size in pt, meaning big points.
