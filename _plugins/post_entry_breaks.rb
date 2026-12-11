@@ -80,9 +80,13 @@ module ExternalPostEntryBreaks
     environment_end_kind(source)
   end
 
+  # A blank line parts the marker from the display: right below its $$, kramdown would take the
+  # display for a formula in the line, where MathJax drops the \tag. A post may end at that $$
+  # without a newline.
   def append_environment_end_marker(output, kind)
     return unless kind
 
+    output << "\n" unless output.end_with?("\n")
     output << "\n#{ENVIRONMENT_END_MARKER.call(kind)}\n"
   end
 
