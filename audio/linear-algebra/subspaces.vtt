@@ -1,6 +1,6 @@
 WEBVTT
 
-NOTE page 6cba977fa3d8e1e43954b637fdee765c1831353135bef556eab3997e011e1921, transcript v1
+NOTE page 8be44ebd6dcf4d046c255bfacbb52051f76ecddfdc72a3ddcdcc400234aa921c, transcript v1
 
 00:00:00.000 --> 00:00:04.680
 Within a vector space, we often focus on elements that satisfy a particular condition.
@@ -77,347 +77,347 @@ Therefore W is a subspace of V.
 00:01:58.578 --> 00:02:00.659
 This completes the proof.
 
-00:02:01.859 --> 00:02:03.212
+00:02:01.859 --> 00:02:03.144
 Example 2.2.3.
 
-00:02:03.212 --> 00:02:06.102
-Let A belong to m by n matrices over F.
+00:02:03.144 --> 00:02:06.124
+Let A belong to the m by n matrices over F.
 
-00:02:06.102 --> 00:02:19.447
-The transpose of A, denoted by A transpose, is the unique matrix whose i-th row is the i-th column of A, for each i equals one through n, where a row and a column are identified with the same coordinate tuple.
+00:02:06.124 --> 00:02:17.925
+The transpose of A, denoted by A T, is the unique matrix whose i-th row is the i-th column of A, for each i from one to n, where a row and a column are identified with the same coordinate tuple.
 
-00:02:19.447 --> 00:02:24.797
-Then, A transpose i j is the j-th entry of the i-th column of A, namely, A j i.
+00:02:17.925 --> 00:02:23.300
+Then, the i j entry of A T is the j-th entry of the i-th column of A, namely, A j i.
 
-00:02:24.797 --> 00:02:32.115
-Consequently, one may think of A transpose as being obtained from A by interchanging the rows with the columns.
+00:02:23.300 --> 00:02:29.785
+Consequently, one may think of A T as being obtained from A by interchanging the rows with the columns.
 
-00:02:32.115 --> 00:02:36.358
-If A transpose equals A, then A is called a symmetric matrix.
+00:02:29.785 --> 00:02:33.349
+If A T equals A, then A is called a symmetric matrix.
 
-00:02:36.358 --> 00:02:40.479
+00:02:33.349 --> 00:02:37.263
 In this case, A is a square matrix with A i j equals A j i.
 
-00:02:40.479 --> 00:02:47.243
-The set W of all symmetric matrices in n by n matrices over F is a subspace of n by n matrices over F.
+00:02:37.263 --> 00:02:44.157
+The set W of all symmetric matrices in the n by n matrices over F is a subspace of the n by n matrices over F.
 
-00:02:47.243 --> 00:02:50.810
-Indeed, O belongs to W since O transpose equals O.
+00:02:44.157 --> 00:02:48.013
+Indeed, the zero matrix O belongs to W since O T equals O.
 
-00:02:50.810 --> 00:02:52.778
+00:02:48.013 --> 00:02:49.883
 Let A and B belong to W.
 
-00:02:52.778 --> 00:03:04.216
-We have A i j equals A j i and B i j equals B j i; thus the i j entry of A plus B, equals A i j plus B i j, which equals A j i plus B j i, which equals the j i entry of A plus B.
+00:02:49.883 --> 00:03:01.860
+We have, A i j equals A j i, and B i j equals B j i; thus, the i j entry of the sum A plus B, equals A i j plus B i j, which equals A j i plus B j i, which equals the j i entry of the sum A plus B.
 
-00:03:04.216 --> 00:03:06.676
+00:03:01.860 --> 00:03:04.197
 Therefore A plus B belongs to W.
 
-00:03:06.676 --> 00:03:09.382
+00:03:04.197 --> 00:03:06.767
 Let A belong to W and c belong to F.
 
-00:03:09.382 --> 00:03:18.422
-We have A i j equals A j i; thus the i j entry of c A, equals c times A i j, which equals c times A j i, which equals the j i entry of c A.
+00:03:06.767 --> 00:03:17.809
+We have, A i j equals A j i; thus, the i j entry of the scalar multiple c A, equals c times A i j, which equals c times A j i, which equals the j i entry of the scalar multiple c A.
 
-00:03:18.422 --> 00:03:20.574
+00:03:17.809 --> 00:03:19.854
 Therefore c A belongs to W.
 
-00:03:21.773 --> 00:03:23.174
+00:03:21.054 --> 00:03:22.455
 Example 2.2.4.
 
-00:03:23.174 --> 00:03:32.093
+00:03:22.455 --> 00:03:31.374
 Let n be a nonnegative integer, and let F n adjoin x consist of all polynomials in F adjoin x having degree less than or equal to n.
 
-00:03:32.093 --> 00:03:39.100
+00:03:31.374 --> 00:03:38.381
 Since the zero polynomial zero belongs to F adjoin x has degree minus infinity, it is in F n adjoin x.
 
-00:03:39.100 --> 00:03:41.839
+00:03:38.381 --> 00:03:41.120
 Let p and q belong to F n adjoin x.
 
-00:03:41.839 --> 00:03:52.478
+00:03:41.120 --> 00:03:51.759
 Since the degree of p plus q is less than or equal to the maximum of degree p and degree q, which is less than or equal to n, p plus q belongs to F n adjoin x.
 
-00:03:52.478 --> 00:03:55.981
+00:03:51.759 --> 00:03:55.262
 Let p belong to F n adjoin x and c belong to F.
 
-00:03:55.981 --> 00:04:02.097
+00:03:55.262 --> 00:04:01.378
 Since the degree of c p is less than or equal to n, we have c p belongs to F n adjoin x.
 
-00:04:02.097 --> 00:04:07.448
+00:04:01.378 --> 00:04:06.729
 It follows from Theorem 2.2.2 that F n adjoin x is a subspace of F adjoin x.
 
-00:04:08.648 --> 00:04:10.003
+00:04:07.929 --> 00:04:09.284
 Example 2.2.5.
 
-00:04:10.003 --> 00:04:15.302
+00:04:09.284 --> 00:04:14.583
 Let C R R denote the set of all continuous real-valued functions defined on R.
 
-00:04:15.302 --> 00:04:20.292
+00:04:14.583 --> 00:04:19.573
 Since constant functions are continuous functions, zero belongs to C R R.
 
-00:04:20.292 --> 00:04:22.510
+00:04:19.573 --> 00:04:21.791
 Let f and g belong to C R R.
 
-00:04:22.510 --> 00:04:27.008
+00:04:21.791 --> 00:04:26.289
 Since f plus g is continuous function, f plus g belongs to C R R.
 
-00:04:27.008 --> 00:04:29.965
+00:04:26.289 --> 00:04:29.246
 Let f belong to C R R and c belong to R.
 
-00:04:29.965 --> 00:04:34.709
+00:04:29.246 --> 00:04:33.990
 Since c times f is a continuous function, c times f belongs to C R R.
 
-00:04:34.709 --> 00:04:38.529
+00:04:33.990 --> 00:04:37.810
 Theorem 2.2.2 shows C R R is a subspace of R to the R.
 
-00:04:39.729 --> 00:04:41.107
+00:04:39.010 --> 00:04:40.388
 Example 2.2.6.
 
-00:04:41.107 --> 00:04:47.686
+00:04:40.388 --> 00:04:46.967
 An n by n matrix A is called a diagonal matrix if A i j equals zero whenever i is not equal to j.
 
-00:04:47.686 --> 00:04:51.257
+00:04:46.967 --> 00:04:50.538
 Let W be the set of all n by n diagonal matrices.
 
-00:04:51.257 --> 00:04:56.270
+00:04:50.538 --> 00:04:55.551
 Since O i j equals zero for all i and j, the zero matrix O belongs to W.
 
-00:04:56.270 --> 00:04:58.275
+00:04:55.551 --> 00:04:57.556
 Let A and B belong to W.
 
-00:04:58.275 --> 00:05:06.670
+00:04:57.556 --> 00:05:05.951
 If i is not equal to j then the i j entry of A plus B equals A i j plus B i j, which equals zero plus zero, which equals zero.
 
-00:05:06.670 --> 00:05:08.863
+00:05:05.951 --> 00:05:08.144
 Thus A plus B belongs to W.
 
-00:05:08.863 --> 00:05:11.620
+00:05:08.144 --> 00:05:10.901
 Let A belong to W and c belong to F.
 
-00:05:11.620 --> 00:05:21.457
+00:05:10.901 --> 00:05:20.738
 If i is not equal to j then the i j entry of c times A equals c times A i j, which equals c times zero, which equals zero times c, which equals zero.
 
-00:05:21.457 --> 00:05:23.712
+00:05:20.738 --> 00:05:22.993
 Thus c times A belongs to W.
 
-00:05:23.712 --> 00:05:27.973
+00:05:22.993 --> 00:05:27.254
 Theorem 2.2.2 shows that W is a subspace of Mat n by n of F.
 
-00:05:29.173 --> 00:05:30.862
+00:05:28.454 --> 00:05:30.143
 Example 2.2.7.
 
-00:05:30.862 --> 00:05:35.623
+00:05:30.143 --> 00:05:34.904
 Let A be an n by n matrix with the entries A i j in F.
 
-00:05:35.623 --> 00:05:42.917
+00:05:34.904 --> 00:05:42.198
 The trace of A is the sum of all the entries of the main diagonal, denoted by t r of A.
 
-00:05:42.917 --> 00:05:49.367
+00:05:42.198 --> 00:05:48.648
 That is, trace of A equals A one one plus A two two, and so on, up to A n n.
 
-00:05:49.967 --> 00:05:56.138
+00:05:49.248 --> 00:05:55.419
 The set of n by n matrices with their traces equal to zero is a subspace of Mat n by n of F.
 
-00:05:57.338 --> 00:05:58.979
+00:05:56.618 --> 00:05:58.259
 Definition 2.2.8.
 
-00:05:58.979 --> 00:06:00.489
+00:05:58.259 --> 00:05:59.769
 Let X be a set.
 
-00:06:00.489 --> 00:06:11.124
+00:05:59.769 --> 00:06:10.404
 A collection C of subsets of X is called a Moore collection if C is closed under intersection, that is, if any intersection of elements of C is also in C.
 
-00:06:12.323 --> 00:06:13.888
+00:06:11.604 --> 00:06:13.169
 Theorem 2.2.9.
 
-00:06:13.888 --> 00:06:19.721
+00:06:13.169 --> 00:06:19.002
 The collection of all subspaces of a vector space V is a Moore collection.
 
-00:06:20.921 --> 00:06:21.789
+00:06:20.202 --> 00:06:21.070
 Proof.
 
-00:06:21.789 --> 00:06:29.911
+00:06:21.070 --> 00:06:29.192
 Let W i indexed by I be any collection of subspaces of V, and let W denote the intersection of the family W i indexed by I.
 
-00:06:29.911 --> 00:06:34.560
+00:06:29.192 --> 00:06:33.841
 Since every subspace contains the zero vector, zero V belongs to W.
 
-00:06:34.560 --> 00:06:37.660
+00:06:33.841 --> 00:06:36.941
 Let a belong to F and u and v belong to W.
 
-00:06:37.660 --> 00:06:41.132
+00:06:36.941 --> 00:06:40.413
 Then u and v are elements of every subspace W i.
 
-00:06:41.132 --> 00:06:49.563
+00:06:40.413 --> 00:06:48.844
 Since each subspace W i is closed under addition and scalar multiplication, u plus v and a v are elements of every subspace W i.
 
-00:06:49.563 --> 00:06:55.515
+00:06:48.844 --> 00:06:54.796
 Hence u plus v and a v are also elements of W, so W is a subspace of V by Theorem 2.2.2.
 
-00:06:55.515 --> 00:06:57.561
+00:06:54.796 --> 00:06:56.842
 This completes the proof.
 
-00:06:58.761 --> 00:07:02.592
+00:06:58.042 --> 00:07:01.873
 We now ask whether the union of subspaces of V is a subspace of V.
 
-00:07:02.592 --> 00:07:08.182
+00:07:01.873 --> 00:07:07.463
 It is easily seen that the union contains the zero vector and is closed under scalar multiplication.
 
-00:07:08.182 --> 00:07:11.651
+00:07:07.463 --> 00:07:10.932
 But the union need not be closed under addition in general.
 
-00:07:11.651 --> 00:07:17.759
+00:07:10.932 --> 00:07:17.040
 In fact, the union of two subspaces becomes a subspace if and only if one of the subspaces contains the other.
 
-00:07:18.959 --> 00:07:21.959
+00:07:18.240 --> 00:07:21.240
 Proposition 2.2.10.
 
-00:07:21.959 --> 00:07:25.572
+00:07:21.240 --> 00:07:24.853
 Let U and W be subspaces of a vector space V.
 
-00:07:25.572 --> 00:07:32.457
+00:07:24.853 --> 00:07:31.738
 Then, U union W is a subspace of V if and only if U is contained in W or W is contained in U.
 
-00:07:33.657 --> 00:07:34.541
+00:07:32.938 --> 00:07:33.822
 Proof.
 
-00:07:34.541 --> 00:07:41.361
+00:07:33.822 --> 00:07:40.642
 Suppose U union W is a subspace of V, and suppose u belongs to U minus W and w belongs to W minus U.
 
-00:07:41.361 --> 00:07:47.549
+00:07:40.642 --> 00:07:46.830
 Then u plus w belongs to U union W and, without loss of generality, u plus w belongs to U.
 
-00:07:47.549 --> 00:07:54.685
+00:07:46.830 --> 00:07:53.966
 Since U is a subspace of V, we have, w equals the quantity u plus w, plus negative u, which belongs to U.
 
-00:07:54.685 --> 00:07:57.716
+00:07:53.966 --> 00:07:56.997
 This contradicts w belongs to W minus U.
 
-00:07:57.716 --> 00:08:03.904
+00:07:56.997 --> 00:08:03.185
 Therefore if U union W is a subspace of V then U is contained in W or W is contained in U.
 
-00:08:03.904 --> 00:08:08.640
+00:08:03.185 --> 00:08:07.921
 Since U and W are subspaces of V, the converse automatically holds.
 
-00:08:08.640 --> 00:08:10.724
+00:08:07.921 --> 00:08:10.005
 This completes the proof.
 
-00:08:11.924 --> 00:08:17.294
+00:08:11.205 --> 00:08:16.575
 We have seen that the union itself is not an operation that generates a subspace.
 
-00:08:17.294 --> 00:08:24.473
+00:08:16.575 --> 00:08:23.754
 There is, however, a natural way to combine two subspaces U and W to obtain a subspace containing both U and W.
 
-00:08:24.473 --> 00:08:30.748
+00:08:23.754 --> 00:08:30.029
 The key to finding such an operation is to ensure that the result must be closed under addition.
 
-00:08:31.948 --> 00:08:35.362
+00:08:31.228 --> 00:08:34.642
 Definition 2.2.11.
 
-00:08:35.362 --> 00:08:39.297
+00:08:34.642 --> 00:08:38.577
 Let U and W be subspaces of a vector space V.
 
-00:08:39.297 --> 00:08:48.575
+00:08:38.577 --> 00:08:47.855
 We define the sum of U and W by, U plus W equals the set of all u plus w such that u belongs to U and w belongs to W.
 
-00:08:49.775 --> 00:08:56.116
+00:08:49.056 --> 00:08:55.397
 The following theorem shows that U plus W is the minimal subspace containing both U and W.
 
-00:08:57.316 --> 00:08:59.667
+00:08:56.596 --> 00:08:58.947
 Theorem 2.2.12.
 
-00:08:59.667 --> 00:09:02.565
+00:08:58.947 --> 00:09:01.845
 Let U and W be subspaces of a vector space V.
 
-00:09:03.165 --> 00:09:09.810
+00:09:02.445 --> 00:09:09.090
 First, the sum U plus W is a subspace of V that contains both U and W.
 
-00:09:10.410 --> 00:09:15.805
+00:09:09.690 --> 00:09:15.085
 Second, every subspace of V that contains both U and W contains U plus W.
 
-00:09:17.005 --> 00:09:18.057
+00:09:16.286 --> 00:09:17.338
 Proof.
 
-00:09:18.057 --> 00:09:31.062
+00:09:17.338 --> 00:09:30.343
 First, since zero V belongs to U and zero V belongs to W, we have U is contained in U plus W and W is contained in U plus W; we also have zero V belongs to U plus W.
 
-00:09:31.062 --> 00:09:38.354
+00:09:30.343 --> 00:09:37.635
 If v belongs to U plus W, then there exist u in U and w in W such that v equals u plus w.
 
-00:09:38.354 --> 00:09:45.946
+00:09:37.635 --> 00:09:45.227
 Hence for any scalar a, a times v equals a times u plus a times w, which belongs to U plus W.
 
-00:09:46.546 --> 00:09:59.649
+00:09:45.827 --> 00:09:58.930
 If v one and v two belong to U plus W, then there exist u one and u two in U and w one and w two in W such that v one equals u one plus u one and v two equals w two plus w two.
 
-00:09:59.649 --> 00:10:09.049
+00:09:58.930 --> 00:10:08.330
 Hence, v one plus v two equals the quantity u one plus u two, plus the quantity w one plus w two, which belongs to U plus W.
 
-00:10:09.648 --> 00:10:14.327
+00:10:08.929 --> 00:10:13.608
 Second, let S be a subspace of V that contains both U and W.
 
-00:10:14.327 --> 00:10:21.002
+00:10:13.608 --> 00:10:20.283
 If v belongs to U plus W, then there exist u in U and w in W such that v equals u plus w.
 
-00:10:21.002 --> 00:10:28.433
+00:10:20.283 --> 00:10:27.714
 Since u belongs to S and w belongs to S, closedness of S under addition gives u plus w belongs to S.
 
-00:10:28.433 --> 00:10:31.529
+00:10:27.714 --> 00:10:30.810
 Therefore U plus W is contained in S.
 
-00:10:31.529 --> 00:10:33.800
+00:10:30.810 --> 00:10:33.081
 This completes the proof.
 
-00:10:35.001 --> 00:10:38.366
+00:10:34.281 --> 00:10:37.646
 Definition 1.3.13.
 
-00:10:38.366 --> 00:10:41.934
+00:10:37.646 --> 00:10:41.214
 Let U and W be subspaces of a vector space V.
 
-00:10:41.934 --> 00:10:51.491
+00:10:41.214 --> 00:10:50.771
 If U intersect W, equals the zero subspace of V, then the sum of U and W is called the direct sum, which is denoted by U direct sum W.
 
-00:10:52.691 --> 00:10:56.340
+00:10:51.971 --> 00:10:55.620
 Proposition 1.3.14.
 
-00:10:56.340 --> 00:11:00.132
+00:10:55.620 --> 00:10:59.412
 Let U and W be subspaces of a vector space V.
 
-00:11:00.132 --> 00:11:11.580
+00:10:59.412 --> 00:11:10.860
 The sum U plus W is a direct sum if and only if every v in U plus W has a unique expression, v equals u plus w, where u belongs to U and w belongs to W.
 
-00:11:12.780 --> 00:11:13.635
+00:11:12.060 --> 00:11:12.915
 Proof.
 
-00:11:13.635 --> 00:11:16.137
+00:11:12.915 --> 00:11:15.417
 Suppose U plus W is a direct sum.
 
-00:11:16.137 --> 00:11:25.415
+00:11:15.417 --> 00:11:24.695
 Given v in U plus W, let v equals u one plus w one, which equals u two plus w two, where u one and u two are in U, and w one and w two are in W.
 
-00:11:25.415 --> 00:11:30.359
+00:11:24.695 --> 00:11:29.639
 If u two equals u one plus z for z in V, then w two equals w one minus z.
 
-00:11:30.359 --> 00:11:33.900
+00:11:29.639 --> 00:11:33.180
 It follows that z belongs to U and z belongs to W.
 
-00:11:33.900 --> 00:11:39.454
+00:11:33.180 --> 00:11:38.734
 Since U intersect W equals the zero subspace of V, the vector z is the zero vector.
 
-00:11:39.454 --> 00:11:42.873
+00:11:38.734 --> 00:11:42.153
 Hence u one equals u two and w one equals w two.
 
-00:11:42.873 --> 00:11:50.869
+00:11:42.153 --> 00:11:50.149
 Conversely, suppose every v in U plus W has a unique expression v equals u plus w, where u belongs to U and w belongs to W.
 
-00:11:50.869 --> 00:11:56.423
+00:11:50.149 --> 00:11:55.703
 If u equals w then v equals u plus w, which equals two u plus the zero vector in V.
 
-00:11:56.423 --> 00:12:04.114
+00:11:55.703 --> 00:12:03.394
 Our premise yields u equals two u and w equals the zero vector in V, so u equals w, which equals the zero vector in V.
 
-00:12:04.114 --> 00:12:07.655
+00:12:03.394 --> 00:12:06.935
 Hence U intersect W equals the zero subspace of V.
 
-00:12:07.655 --> 00:12:09.669
+00:12:06.935 --> 00:12:08.949
 This completes the proof.

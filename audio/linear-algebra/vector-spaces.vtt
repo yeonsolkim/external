@@ -1,6 +1,6 @@
 WEBVTT
 
-NOTE page 234f120f64ac2493d41c240e85b83558af7a216c07397107d59ce7e46784b51d, transcript v1
+NOTE page 83cc983dbdd07c11552deaccc038085713ac2b68ff7b473e961ab10fb55dafc8, transcript v1
 
 00:00:00.000 --> 00:00:09.339
 Tuples, matrices, functions, and polynomials are different kinds of objects, yet each can be added to another of its kind and can be multiplied by a scalar.
@@ -56,137 +56,140 @@ For u equals a one through a n in F to the n, v equals b one through b n in F to
 00:02:14.616 --> 00:02:17.684
 Then, F to the n is a vector space over F.
 
-00:02:18.884 --> 00:02:20.223
+00:02:18.884 --> 00:02:20.322
 Example 2.1.3.
 
-00:02:20.223 --> 00:02:41.288
-An m by n matrix with entries from a field F is a rectangular array of the form, with first row a one one, a one two, and so on, up to a one n; second row a two one, a two two, and so on, up to a two n; and so on, down to row m, a m one, a m two, and so on, up to a m n, where each a i j is an element of F, called an entry of the matrix.
+00:02:20.322 --> 00:02:43.200
+An m by n matrix A with entries from a field F is a rectangular array of the form, the matrix with first row a one one, a one two, and so on, up to a one n; second row a two one, a two two, and so on, up to a two n; and so on, down to row m, a m one, a m two, and so on, up to a m n, where each a i j is an element of F, called an entry of A.
 
-00:02:41.288 --> 00:02:45.611
-We call the entries a i j with i equals j the diagonal entries.
+00:02:43.200 --> 00:02:48.887
+We call the entries a i j with i equals j the diagonal entries of the matrix A.
 
-00:02:45.611 --> 00:02:49.812
-The diagonal entries compose the main diagonal of the matrix.
+00:02:48.887 --> 00:02:52.809
+The diagonal entries compose the main diagonal of A.
 
-00:02:49.812 --> 00:02:55.108
+00:02:52.809 --> 00:02:58.496
 If every entry equals zero, the matrix is called the zero matrix, denoted by O.
 
-00:02:55.108 --> 00:03:04.484
-The entries a i one through a i n compose the i-th row of the matrix, and the entries a one j through a m j compose the j-th column of the matrix.
+00:02:58.496 --> 00:03:08.693
+The entries a i one, and so on, up to a i n compose the i-th row of A, and the entries a one j, and so on, up to a m j compose the j-th column of A.
 
-00:03:04.484 --> 00:03:09.963
+00:03:08.693 --> 00:03:25.949
+The corresponding row vector and column vector of A are, row i of A equals the row vector with entries a i one, a i two, and so on, up to a i n, and column j of A equals the column vector with entries a one j, a two j, and so on, up to a m j, respectively.
+
+00:03:25.949 --> 00:03:31.832
 If the number of rows and columns are equal, the matrix is called a square matrix.
 
-00:03:09.963 --> 00:03:14.590
-The set of all m by n matrices from F is denoted by Mat m by n of F.
+00:03:31.832 --> 00:03:36.800
+The set of all m by n matrices from F is denoted by mat m by n of F.
 
-00:03:14.590 --> 00:03:20.800
-We give Mat m by n of F the following operations of matrix addition and scalar multiplication.
+00:03:36.800 --> 00:03:43.467
+We give mat m by n of F the following operations of matrix addition and scalar multiplication.
 
-00:03:20.800 --> 00:03:32.063
-For A and B in Mat m by n of F and c in F, the i j entry of A plus B, equals A i j plus B i j, and the i j entry of c A, equals c A i j, for i from one to m and j from one to n.
+00:03:43.467 --> 00:03:57.782
+For A and B in mat m by n of F and c in F, the i j entry of A plus B, equals A i j plus B i j, and the i j entry of c A, equals c A i j, for i equals one, and so on, up to m and j equals one, and so on, up to n.
 
-00:03:32.063 --> 00:03:35.351
-Then Mat m by n of F is a vector space over F.
+00:03:57.782 --> 00:04:01.312
+Then mat m by n of F is a vector space over F.
 
-00:03:36.551 --> 00:03:38.009
+00:04:02.512 --> 00:04:03.970
 Example 2.1.4.
 
-00:03:38.009 --> 00:03:45.496
+00:04:03.970 --> 00:04:11.457
 Let S be a nonempty set and F be a field, and let F to the S denote the set of all functions from S to F.
 
-00:03:45.496 --> 00:04:03.385
+00:04:11.457 --> 00:04:29.346
 We give F to the S the operations of point-wise addition and scalar multiplication: For f and g in F to the S and c in F, the function f plus g evaluated at x, equals f of x plus g of x, and the function c f evaluated at x, equals c times f of x, for all x in S.
 
-00:04:03.385 --> 00:04:14.251
+00:04:29.346 --> 00:04:40.212
 Two functions f and g are equal if f of x equals g of x for all x in S, and the zero function is defined by, zero function of x equals zero, for all x in S.
 
-00:04:14.251 --> 00:04:18.226
+00:04:40.212 --> 00:04:44.187
 We can see that F to the S is a vector space over F.
 
-00:04:19.426 --> 00:04:20.967
+00:04:45.386 --> 00:04:46.927
 Example 2.1.5.
 
-00:04:20.967 --> 00:04:40.297
+00:04:46.927 --> 00:05:06.257
 A polynomial over a field F is an expression of the form, a n x to the n plus a sub n minus one x to the power n minus one, and so on, down to a one x plus a zero, where n belongs to the nonnegative integers and each a k, called the coefficient of x to the k, is in F.
 
-00:04:40.897 --> 00:04:59.968
+00:05:06.857 --> 00:05:25.928
 If a n equals a sub n minus one, and so on, down to a zero, equals zero, then the polynomial is called the zero polynomial and, its degree is defined to be minus infinity; otherwise, the degree of a polynomial is defined to be the largest exponent of x that appears in the expression with a nonzero coefficient.
 
-00:05:00.568 --> 00:05:23.545
+00:05:26.528 --> 00:05:49.505
 Two polynomials, p equals a n x to the n plus a sub n minus one x to the power n minus one, and so on, down to a one x plus a zero, and q equals b m x to the m plus b sub m minus one x to the power m minus one, and so on, down to b one x plus b zero, are equal if and only if their corresponding coefficients agree after padding with zero coefficients to the same length.
 
-00:05:24.145 --> 00:05:28.600
+00:05:50.105 --> 00:05:54.560
 The set of all polynomials over F is denoted by F bracket x.
 
-00:05:28.600 --> 00:05:46.223
+00:05:54.560 --> 00:06:12.183
 If m is less than or equal to n, then q of x can be written as, q equals b n x to the n plus b sub n minus one x to the power n minus one, and so on, down to b one x plus b zero, where b sub m plus one equals b sub m plus two, and so on, up to b n, equals zero.
 
-00:05:46.823 --> 00:06:21.252
+00:06:12.783 --> 00:06:47.212
 And we give F bracket x the following operations of addition and scalar multiplication: p plus q equals the quantity a n plus b n, times x to the n, plus the quantity a sub n minus one plus b sub n minus one, times x to the power n minus one, and so on, down to the quantity a one plus b one, times x, plus the quantity a zero plus b zero, and for c in F, c p equals the quantity c a n, times x to the n, plus the quantity c a sub n minus one, times x to the power n minus one, and so on, down to the quantity c a one, times x, plus the quantity c a zero.
 
-00:06:21.852 --> 00:06:25.804
+00:06:47.812 --> 00:06:51.764
 Then F bracket x is a vector space over F.
 
-00:06:27.003 --> 00:06:29.272
+00:06:52.964 --> 00:06:55.233
 Proposition 2.1.6.
 
-00:06:29.272 --> 00:06:33.375
+00:06:55.233 --> 00:06:59.336
 Let V be a vector space over a field F.
 
-00:06:33.975 --> 00:06:38.073
+00:06:59.936 --> 00:07:04.034
 First, for all u in V, zero u equals zero V.
 
-00:06:38.673 --> 00:06:47.366
+00:07:04.634 --> 00:07:13.327
 Second, for each a in F and each u in V, negative a times u, equals negative au, which equals a times negative u.
 
-00:06:47.966 --> 00:06:52.524
+00:07:13.927 --> 00:07:18.485
 Third, for all a in F, a zero V equals zero V.
 
-00:06:53.725 --> 00:06:54.219
+00:07:19.686 --> 00:07:20.180
 Proof.
 
-00:06:54.819 --> 00:06:57.718
+00:07:20.780 --> 00:07:23.679
 First, the zero vector is unique.
 
-00:06:57.718 --> 00:07:07.333
+00:07:23.679 --> 00:07:33.294
 Given a vector a times u, we have, a times u plus zero times u equals the quantity a plus zero, times u, which equals a times u.
 
-00:07:07.333 --> 00:07:10.514
+00:07:33.294 --> 00:07:36.475
 Thus zero times u is the zero vector.
 
-00:07:11.114 --> 00:07:22.016
+00:07:37.075 --> 00:07:47.977
 Second, the vector, the negative of the quantity a times u, is the unique element such that, a times u plus the negative of the quantity a times u equals zero V, the additive inverse of a times u.
 
-00:07:22.016 --> 00:07:31.422
+00:07:47.977 --> 00:07:57.383
 But we know that, a times u plus the quantity negative a, times u equals the quantity a plus the negative of a, times u, which equals zero times u, which equals zero V.
 
-00:07:31.422 --> 00:07:36.339
+00:07:57.383 --> 00:08:02.300
 Thus the quantity negative a, times u equals the negative of the quantity a times u.
 
-00:07:36.339 --> 00:07:47.936
+00:08:02.300 --> 00:08:13.897
 It follows that, the negative of the quantity a times u equals the quantity negative a, times u, which equals the quantity negative one times a, times u, which equals negative one times the quantity a times u.
 
-00:07:47.936 --> 00:07:51.089
+00:08:13.897 --> 00:08:17.050
 Thus we have, negative one dot u equals negative u.
 
-00:07:51.089 --> 00:08:02.258
+00:08:17.050 --> 00:08:28.219
 Finally we get, the quantity negative a, times u equals the quantity a times negative one, times u, which equals a times the quantity negative one times u, which equals a times the quantity negative u.
 
-00:08:02.858 --> 00:08:11.917
+00:08:28.819 --> 00:08:37.878
 Third, we have, a times u plus a times zero V equals a times the quantity u plus zero V, which equals a times u.
 
-00:08:11.917 --> 00:08:15.465
+00:08:37.878 --> 00:08:41.426
 Thus a times zero V is the zero vector.
 
-00:08:15.465 --> 00:08:17.956
+00:08:41.426 --> 00:08:43.917
 This completes the proof.
 
-00:08:19.156 --> 00:08:20.712
+00:08:45.116 --> 00:08:46.672
 Definition 2.1.7.
 
-00:08:20.712 --> 00:08:32.664
+00:08:46.672 --> 00:08:58.624
 A vector space V over F is called an algebra if it has multiplication from V times V to V satisfying the following axioms: First, the set V is a ring under addition and multiplication.
 
-00:08:32.664 --> 00:08:41.753
+00:08:58.624 --> 00:09:07.713
 Second, for all a in F and u and v in V, the quantity a u times v, equals u times the quantity a v, which equals a times the quantity u v.

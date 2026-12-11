@@ -1,42 +1,35 @@
 ---
 document: 2.2 Subspaces
 url: /linear-algebra/subspaces/
-source: 21c4ad487197ed412e8559eedd17756774b6a448f5a05c18884ba4cce9190de7
+source: 805f22e058122f290e4aba4e06d4100e1ca667c30f2cbe6eb2278f5f08daf2b7
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-12-10
-body: 9aa1971c064223d3cef67c9bb5dcce2ef11737805fe97371852083cb670aa239
+generated: 2026-12-11
+body: ed5cf15f264473d182666927495aa24d99afe9957b714c3881c37498202fa447
 ---
 
-0_{V} — zero in V (the zero vector of V)
-0_{W} — zero in W (the zero vector of W)
+0_{V} — zero sub V (zero vector of V; in \{0_V\}, say “the zero subspace of V”)
+0_{W} — zero sub W (zero vector of W)
 \{0_{V}\} — the zero subspace of V (the singleton containing the zero vector of V)
-\mathbf{0} — zero (the zero polynomial or zero function, depending on context)
-\mathbf{O} — O (the zero matrix)
-\operatorname{Mat}_{m \times n}(F) — m by n matrices over F
-\operatorname{Mat}_{n \times n}(F) — n by n matrices over F
-\mathbf{A} — A (a matrix)
-\mathbf{B} — B (a matrix)
-\mathbf{A}^{\!\mathsf{T}} — A transpose
-(\mathbf{A}^{\!\mathsf{T}})_{ij} — A transpose i j
-\mathbf{A}_{ij} — A i j (the i j entry of the matrix A)
-\mathbf{A}_{ji} — A j i
-{F}[x] — F adjoin x (the polynomial space over F)
+\mathbf{A} — A (a matrix; say “the matrix A” where needed)
+\mathbf{A}^{\mathsf{T}} — A T (transpose of the matrix A)
+\mathsf{T} — T (transpose superscript on a matrix)
+\mathbf{A}_{ij} — A i j (i j entry of the matrix A)
+\mathbf{B} — B (a matrix; say “the matrix B” where needed)
+\mathbf{B}_{ij} — B i j (i j entry of the matrix B)
+\mathbf{O} — O (zero matrix; say “the zero matrix O” where needed)
+\mathbf{O}_{ij} — O i j (i j entry of the zero matrix)
+\mathbf{0} — zero (zero polynomial or zero function, as context indicates)
+\operatorname{Mat}_{m \times n}(F) — the m by n matrices over F (matrix space)
+\operatorname{Mat}_{n \times n}(F) — the n by n matrices over F (square matrix space)
+{F}[x] — F adjoin x (polynomial space over F)
 {F}_{n}[x] — F n adjoin x (polynomials over F of degree at most n)
-\text{deg} — degree
+\text{deg} — degree (degree of a polynomial)
 -\infty — negative infinity (degree of the zero polynomial)
-C(\mathbb{R}, \mathbb{R}) — C from R to R (continuous real-valued functions on R; say “the function space C from R to R” if the scalar c could be meant)
+C(\mathbb{R}, \mathbb{R}) — C from R to R (continuous real-valued functions on R)
 {\mathbb{R}}^{\mathbb{R}} — R to the R (all real-valued functions on R)
-\mathbb{R} — R (the real numbers)
-\operatorname{tr}(\mathbf{A}) — trace of A
-\mathcal{C} — C (a collection of subsets; say “the collection C” where the scalar c or function space C could be meant)
-(W_{i})_{i \in I} — W i indexed by i in I (a family of subspaces)
-W_{i} — W i (one subspace in the family)
-U \setminus W — U minus W
-W \setminus U — W minus U
-U + W — U plus W (the sum of subspaces)
-\{u + w : u \in U \text{ and } w \in W\} — the set of u plus w such that u is in U and w is in W
-U \oplus W — U direct sum W
-\oplus — direct sum
-U \cap W = \{0_{V}\} — U intersect W is the zero subspace of V
-Moore collection — Moore collection (a collection closed under arbitrary intersections)
+\mathcal{C} — C (a Moore collection; say “the collection C” where ordinary C could be meant)
+(W_{i})_{i \in I} — the family W i indexed by I (a collection of subspaces)
+U + W — U plus W (sum of subspaces)
+U \oplus W — U direct sum W (direct sum of subspaces)
+\operatorname{tr}(\mathbf{A}) — trace of A (sum of the diagonal entries of A)
