@@ -961,6 +961,18 @@ overflow: hidden !important;
 overflow: clip visible !important;
 }
 
+/* Where the system draws the selection, as on an iPhone or an iPad (selection.js draws none
+   there, and the article is not .selection-drawn), WebKit draws it from the box of each thing
+   selected: in a displayed formula or a diagram, of each glyph and each line, its top and foot
+   set by the boxes before it, so that over a formula of several rows the highlight came out a
+   staircase. Of such a picture only its own box, which draws nothing (mathjax-config.js,
+   tikzcd_renderer.rb), is there to be selected: it is highlighted as one box. */
+article.post:not(.selection-drawn) .post-body mjx-container > svg > .selection-box ~ *,
+article.post:not(.selection-drawn) .post-body .commutative-diagram__svg > .selection-box ~ * {
+-webkit-user-select: none;
+user-select: none;
+}
+
 /* A numbered display is a flex row (MathJax): the box comes back over the formula's full width. */
 .post-body mjx-container[display="true"][width="full"] > mjx-assistive-mml {
 flex: none;

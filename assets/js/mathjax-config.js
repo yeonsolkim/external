@@ -690,6 +690,46 @@
     });
   }
 
+  /* On an iPhone or an iPad the system draws a selection, from the box of each thing WebKit
+     finds selected: of each glyph of a formula, as MathJax draws each as a shape of its own.
+     WebKit sets a box's top and foot by the boxes before it, so over a displayed formula of
+     several rows the highlight came out a staircase, reaching up into the line above it in one
+     place and stopping short of the formula's foot in another, where the next paragraph's
+     highlight began. Each picture of a displayed formula gets a box as big as it, which draws
+     nothing, and where the system draws the selection post.css keeps the glyphs out of it: the
+     formula is highlighted as one box. A diagram has a box of its own (tikzcd_renderer.rb). */
+  var SELECTION_BOX = 'selection-box';
+
+  function addSelectionBox(math) {
+    var root = math.typesetRoot;
+
+    if (!math.display || !root || !root.children) {
+      return;
+    }
+
+    Array.prototype.forEach.call(root.children, function (picture) {
+      var view;
+      var box;
+
+      if (picture.localName !== 'svg' || picture.querySelector(':scope > .' + SELECTION_BOX)) {
+        return;
+      }
+
+      // A numbered display, as wide as the column, has no viewBox: its units are pixels from
+      // its corner, and the box is as big as the picture.
+      view = (picture.getAttribute('viewBox') || '').trim().split(/[\s,]+/).map(Number);
+      view = view.length === 4 && !view.some(isNaN) ? view : [0, 0, '100%', '100%'];
+      box = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+      box.setAttribute('class', SELECTION_BOX);
+      box.setAttribute('x', view[0]);
+      box.setAttribute('y', view[1]);
+      box.setAttribute('width', view[2]);
+      box.setAttribute('height', view[3]);
+      box.setAttribute('fill', 'none');
+      picture.insertBefore(box, picture.firstChild);
+    });
+  }
+
   /* A formula in a line breaks where TeX breaks one (The TeXbook, chapter 18): after a
      relation or a binary operator on its outer level, not inside braces, a fraction or a
      \left…\right, at \relpenalty or \binoppenalty (line-breaking.js), but not after its last
@@ -1045,6 +1085,16 @@
             }
           },
           noteSourceTeX,
+          false
+        ],
+        selectionBox: [
+          155,
+          function (doc) {
+            for (var math of doc.math) {
+              addSelectionBox(math);
+            }
+          },
+          addSelectionBox,
           false
         ],
         // After typeset (150), which cuts an in-line formula into its pictures.

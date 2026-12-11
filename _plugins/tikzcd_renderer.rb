@@ -759,8 +759,19 @@ module ExternalTikzcdRenderer
         attributes = normalize_svg_dimensions(Regexp.last_match(1))
 
         classes = "commutative-diagram__svg#{' commutative-diagram__svg--matrix' if matrix?(environment)}"
-        %(<svg class="#{classes}" role="img" aria-label="#{diagram_name(environment)}"#{attributes}>)
+        %(<svg class="#{classes}" role="img" aria-label="#{diagram_name(environment)}"#{attributes}>#{selection_box(attributes)})
       end.strip
+    end
+
+    # A box as big as the picture, which draws nothing: where the system draws a selection, as
+    # on an iPad, it is what is highlighted of the diagram, the diagram's glyphs and lines left
+    # out of the selection (post.css). Each of them would be highlighted as a box of its own.
+    def selection_box(attributes)
+      view = attributes[/\bviewBox=(["'])([^"']*)\1/, 2].to_s.split(/[\s,]+/)
+      return "" unless view.size == 4 && view.all? { |value| value.match?(/\A-?\d*\.?\d+\z/) }
+
+      x, y, width, height = view
+      %(\n<rect class="selection-box" x="#{x}" y="#{y}" width="#{width}" height="#{height}" fill="none"/>)
     end
 
     # dvisvgm gives the page size in pt, meaning big points.

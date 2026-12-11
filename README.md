@@ -188,6 +188,11 @@ A diagram's math is matched to the MathJax math around it:
   ends; other browsers left a faint seam where two pieces met. The pieces of a
   parenthesis, a brace or a bar have rounded corners and stay parts of the path
   as they are.
+- Each diagram begins with a box as big as it, which draws nothing. On an
+  iPhone or an iPad, where the system draws a selection from the box of each
+  thing selected, the diagram's glyphs and lines are kept out of a selection
+  (`assets/css/post.css`), so that the diagram is highlighted as one box, not
+  as a box for each of them.
 
 The text of a `tikzpicture`, what its nodes hold outside `$...$`, is matched to
 the page's text instead. It is text in the SVG too, set by the browser in the
@@ -467,6 +472,15 @@ changes the `<h1>` or the post body.
   over its formula, where a screen reader outlines it. MathJax's breakpoints,
   spaces in a font that reaches 0.75em below the baseline, are raised into the
   text's height.
+- There, too, a displayed formula is highlighted as one box. WebKit draws the
+  selection from the box of each thing selected, which in a formula is each
+  glyph MathJax draws, and sets each box's top and foot by the boxes before it,
+  so over a formula of several rows the highlight came out a staircase that
+  reached into the line above and stopped short of the formula's foot. Each
+  picture of a displayed formula begins with a box as big as it, which draws
+  nothing (`addSelectionBox` in `assets/js/mathjax-config.js`), and
+  `assets/css/post.css` keeps the glyphs out of a selection wherever
+  `selection.js` does not draw it.
 - A formula in a line breaks where TeX breaks one (The TeXbook, chapter 18):
   after a relation or a binary operator on its outer level, which ends the
   line, with the space after it dropped. It does not break after its last

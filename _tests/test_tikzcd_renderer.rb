@@ -203,6 +203,9 @@ check("no diagram has a title, which a browser would show in a tooltip") do
   [DIAGRAM, FENCED_DIAGRAM, DIAGRAMS_AMONG_MATH, PICTURE, HASSE_DIAGRAM, PICTURES_AMONG_MATH, MATRIX]
     .none? { |markdown| html(markdown).match?(/<title|\btitle=/) }
 end
+check("a diagram begins with a box as big as it, which draws nothing, for an iPad's selection") do
+  html(DIAGRAM).match?(%r{<svg [^>]*viewBox="0 0 20 10">\s*<rect class="selection-box" x="0" y="0" width="20" height="10" fill="none"\s*/>\s*<path })
+end
 check("the Obsidian plugin gives a diagram nothing Obsidian or Chromium shows in a tooltip") do
   plugin = File.read(File.expand_path("../_posts/.obsidian/plugins/tikzcd-preview/main.js", __dir__), encoding: "UTF-8")
   !plugin.match?(/createElementNS\([^)]*"title"|setAttribute\(\s*"(?:aria-label|title)"/)
