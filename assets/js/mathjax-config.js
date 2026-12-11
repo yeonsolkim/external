@@ -908,6 +908,68 @@
     };
   }
 
+  /* MathJax stretches a tall delimiter as TeX does, with a length of bar between its ends, and in
+     New Computer Modern the bar of a bracket, a parenthesis, a brace or an arrow is one plain
+     rectangle. Safari on an iPad draws a lone rectangle wider than it is, its sides rounded out
+     to whole pixels, so the middle of a tall bracket looked darker than its ends. Each such bar
+     is drawn as two halves instead, the same shape filled and stroked alike, but no lone
+     rectangle. A diagram's delimiters are drawn as one path, for the same reason
+     (tikzcd_renderer.rb). */
+  function splitRectangularBars(output) {
+    var font = output && output.font;
+
+    // A MathJax without what this needs draws its bars as they are.
+    if (!font || !font.delimiters || !font.variant || typeof font.getStretchVariants !== 'function') {
+      return;
+    }
+
+    Object.keys(font.delimiters).forEach(function (code) {
+      var stretch = font.delimiters[code].stretch;
+      var bar = stretch && stretch[1];
+      var variant = bar && font.variant[font.getStretchVariants(Number(code))[1]];
+      var options = variant && variant.chars[bar] && variant.chars[bar][3];
+
+      if (options && typeof options.p === 'string') {
+        options.p = halvedRectangle(options.p) || options.p;
+      }
+    });
+  }
+
+  /* An outline that is a lone rectangle, as the font writes one (MathJax adds its M and Z), as two
+     halves, their corners in its order, that meet across its length, overlapping by a hair as the
+     pieces of TeX's delimiters do; null for any other outline. Halves that overlapped further
+     would stroke their sides twice there, which Chromium draws darker. */
+  function halvedRectangle(outline) {
+    var points = outline.split('L').map(function (point) {
+      return (point.match(/-?\d*\.?\d+/g) || []).map(Number);
+    });
+    var xs = points.map(function (point) { return point[0]; });
+    var ys = points.map(function (point) { return point[1]; });
+    var aligned = points.length === 4 && points.every(function (point) { return point.length === 2; }) &&
+      ((ys[0] === ys[1] && xs[1] === xs[2] && ys[2] === ys[3] && xs[3] === xs[0]) ||
+       (xs[0] === xs[1] && ys[1] === ys[2] && xs[2] === xs[3] && ys[3] === ys[0]));
+
+    if (/[^L\d\s.,-]/.test(outline) || !aligned) {
+      return null;
+    }
+
+    var tall = Math.max.apply(null, ys) - Math.min.apply(null, ys) >= Math.max.apply(null, xs) - Math.min.apply(null, xs);
+    var along = tall ? ys : xs;
+    var low = Math.min.apply(null, along);
+    var high = Math.max.apply(null, along);
+    var middle = Math.round((low + high) / 2);
+
+    function half(from, to) {
+      return points.map(function (point, index) {
+        var moved = along[index] === low ? from : to;
+        return tall ? point[0] + ' ' + moved : moved + ' ' + point[1];
+      }).join('L');
+    }
+
+    // The font's units are thousandths of an em.
+    return half(low, middle + 1) + 'ZM' + half(middle - 1, high);
+  }
+
   window.MathJax = {
     loader: {
       load: ['[tex]/mathtools', '[tex]/unicode', '[tex]/html']
@@ -1009,6 +1071,7 @@
           }
         });
         breakInlineMathAsTeX(MathJax.startup.output);
+        splitRectangularBars(MathJax.startup.output);
       },
       pageReady() {
         return Promise.all([normalizeInlineMathWhenReady(), loadWhiteStar()]).then(function () {

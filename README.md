@@ -179,6 +179,12 @@ A diagram's math is matched to the MathJax math around it:
   `assets/js/mathjax-config.js` publishes. A glyph of Computer Modern takes
   `--tikzcd-cm-glyph-stroke`, which makes up for its thinner outline, except a
   piece of a tall delimiter, as around a matrix, which is heavy enough.
+- The pieces TeX builds a tall delimiter from (a bracket's top, the lengths of
+  its bar, its bottom) are drawn as one path. Drawn apart, a length of bar, a
+  plain rectangle, came out wider in Safari on an iPad than the pieces around
+  it, its sides rounded out to whole pixels, so that the middle of a bracket
+  looked darker than its ends; other browsers left a faint seam where two
+  pieces met.
 
 The text of a `tikzpicture`, what its nodes hold outside `$...$`, is matched to
 the page's text instead. It is text in the SVG too, set by the browser in the
@@ -436,6 +442,13 @@ changes the `<h1>` or the post body.
   `assets/fonts/new-computer-modern`.
 - MathJax uses its `mathjax-newcm` output font so formulas match the site's
   New Computer Modern text without changing the existing SVG renderer.
+- MathJax stretches a tall delimiter with a length of bar between its ends,
+  and where the font's bar is a lone rectangle (a bracket's, a parenthesis's,
+  a brace's, an arrow's) it is drawn as two halves that meet across it
+  (`splitRectangularBars` in `assets/js/mathjax-config.js`). Safari on an iPad
+  drew a lone rectangle wider than it is, its sides rounded out to whole
+  pixels, so that the middle of a tall bracket looked darker than its ends. A
+  diagram's delimiters are drawn as one path for the same reason.
 - A tap or a click on a formula does nothing. MathJax 4's expression explorer,
   which would box the part tapped in blue and make every formula a stop for the
   Tab key, is off, with the enrichment behind it and behind MathJax's speech
