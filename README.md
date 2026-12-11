@@ -180,11 +180,14 @@ A diagram's math is matched to the MathJax math around it:
   `--tikzcd-cm-glyph-stroke`, which makes up for its thinner outline, except a
   piece of a tall delimiter, as around a matrix, which is heavy enough.
 - The pieces TeX builds a tall delimiter from (a bracket's top, the lengths of
-  its bar, its bottom) are drawn as one path. Drawn apart, a length of bar, a
-  plain rectangle, came out wider in Safari on an iPad than the pieces around
-  it, its sides rounded out to whole pixels, so that the middle of a bracket
-  looked darker than its ends; other browsers left a faint seam where two
-  pieces met.
+  its bar, its bottom) are drawn as one path, and a bracket's, polygons cut
+  straight across its bar where they meet, as one polygon. A length of a
+  bracket's bar is a plain rectangle, and Safari on an iPad drew it wider than
+  the pieces around it, its sides rounded out to whole pixels, whether apart or
+  as one part of a path, so that the middle of a bracket looked darker than its
+  ends; other browsers left a faint seam where two pieces met. The pieces of a
+  parenthesis, a brace or a bar have rounded corners and stay parts of the path
+  as they are.
 
 The text of a `tikzpicture`, what its nodes hold outside `$...$`, is matched to
 the page's text instead. It is text in the SVG too, set by the browser in the
