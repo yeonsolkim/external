@@ -442,6 +442,13 @@ changes the `<h1>` or the post body.
   `assets/fonts/new-computer-modern`.
 - MathJax uses its `mathjax-newcm` output font so formulas match the site's
   New Computer Modern text without changing the existing SVG renderer.
+- MathJax stretches a tall delimiter with a length of bar between its ends,
+  and where the font's bar is a lone rectangle (a bracket's, a parenthesis's,
+  a brace's, an arrow's) it is drawn as two halves that meet across it
+  (`splitRectangularBars` in `assets/js/mathjax-config.js`). Safari on an iPad
+  drew a lone rectangle wider than it is, its sides rounded out to whole
+  pixels, so that the middle of a tall bracket looked darker than its ends. A
+  diagram's delimiters are drawn as one path for the same reason.
 - A tap or a click on a formula does nothing. MathJax 4's expression explorer,
   which would box the part tapped in blue and make every formula a stop for the
   Tab key, is off, with the enrichment behind it and behind MathJax's speech
