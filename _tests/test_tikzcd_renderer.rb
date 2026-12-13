@@ -204,7 +204,7 @@ check("no diagram has a title, which a browser would show in a tooltip") do
     .none? { |markdown| html(markdown).match?(/<title|\btitle=/) }
 end
 check("the Obsidian plugin gives a diagram nothing Obsidian or Chromium shows in a tooltip") do
-  plugin = File.read(File.expand_path("../_posts/.obsidian/plugins/tikzcd-preview/main.js", __dir__), encoding: "UTF-8")
+  plugin = File.read(File.expand_path("../_posts/.obsidian/plugins/math-preview/main.js", __dir__), encoding: "UTF-8")
   !plugin.match?(/createElementNS\([^)]*"title"|setAttribute\(\s*"(?:aria-label|title)"/)
 end
 
@@ -224,7 +224,7 @@ check("a diagram with one in a node stays a diagram") do
   name(picture) == "Diagram" && !html(picture).include?("--matrix")
 end
 check("the Obsidian plugin looks for the same ones") do
-  File.read(File.expand_path("../_posts/.obsidian/plugins/tikzcd-preview/main.js", __dir__))
+  File.read(File.expand_path("../_posts/.obsidian/plugins/math-preview/main.js", __dir__))
       .include?("/#{ExternalTikzcdRenderer::NICEMATRIX_BEGIN_PATTERN.source}/;")
 end
 
@@ -254,7 +254,7 @@ check("the text of a tikzpicture, and of nothing else, has the size of the page'
     !renderer.send(:latex_document, renderer.environments.first).include?(text)
 end
 check("the Obsidian plugin adds to TikZ what the site's documents add") do
-  File.read(File.expand_path("../_posts/.obsidian/plugins/tikzcd-preview/main.js", __dir__))
+  File.read(File.expand_path("../_posts/.obsidian/plugins/math-preview/main.js", __dir__))
       .include?("String.raw`\n#{ExternalTikzcdRenderer::TIKZ_PREAMBLE}\n`")
 end
 
@@ -267,7 +267,7 @@ check("only a formula with a matrix of nicematrix loads the package and what goe
   own.all? { |part| document.include?(part) } && own.none? { |part| diagram.include?(part) }
 end
 check("the Obsidian plugin adds the same") do
-  File.read(File.expand_path("../_posts/.obsidian/plugins/tikzcd-preview/main.js", __dir__))
+  File.read(File.expand_path("../_posts/.obsidian/plugins/math-preview/main.js", __dir__))
       .include?("String.raw`\n#{ExternalTikzcdRenderer::NICEMATRIX_PREAMBLE}\n`")
 end
 check("it defines all of MathJax's macros (mathjax-config.js)") do

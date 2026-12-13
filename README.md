@@ -192,7 +192,7 @@ page's font, each character where TeX put it. TeX sets it 1.0255 times as large
 as the math, which is how much larger the page's text is than MathJax's math, so
 `\normalsize` in a picture is the size of the text around it.
 
-For Obsidian preview, enable the tracked `TikZ-cd Preview` plugin and install a
+For Obsidian preview, enable the tracked `Math Preview` plugin and install a
 TeX distribution that provides `latex`, `dvisvgm`, `tikz-cd`, and `nicematrix`.
 The plugin runs before the normal Markdown post-processors, diverts display math
 holding `tikzcd` or `tikzpicture` environments or a matrix of nicematrix to the
@@ -406,6 +406,34 @@ changes the `<h1>` or the post body.
   The sitemap lists only the HTML pages. A source moves with its post, and
   `_data/redirects.yml` covers the page only.
 
+### Macros
+
+`_posts/Macros.md`, a note of the vault, defines short commands for the posts'
+formulas as `\newcommand` lines in `latex` code blocks: `\hom` for
+`\operatorname{Hom}`, `\R` for `\mathbb{R}`, `\seq` for `\subseteq`. A macro
+takes no arguments, and one may use another.
+
+- Obsidian writes them out in a note as the note comes into Reading view,
+  before the view shows it: the Math Preview plugin rewrites the note's
+  formulas, `$\hom(V,W)$` becoming `$\operatorname{Hom}(V,W)$`. A note switched
+  there from Source mode is rewritten in the editor, so what was typed and not
+  yet saved is included and one undo takes it back; a note opened there is
+  rewritten as it is read, and saved.
+- Preview and Publish write out whatever is left, in the formulas step
+  (`scripts/format_math.py`, with `scripts/tex_macros.py`), before the layout.
+  So the site, the book and the narration only see standard TeX, and nothing
+  there reads the note.
+- `_tests/test_format_math.py` holds the plugin to the scripts, on
+  `_tests/tex_macros_cases.json` and every post: it finds the same formulas and
+  writes them out alike, and Publish lays a note out the same either way.
+- `\end{…}`, `\tag{…}` and `\tag*{…}` keep their LaTeX meaning, and a bare `\end`
+  or `\tag` is the macro. Any other name is written out wherever it stands in a
+  formula, so a name the posts already use in another sense changes those
+  formulas, and their sections are narrated again. For that reason `\phi`, which
+  96 formulas use for ϕ, is no macro.
+- The note is no post. `NOT_POSTS` in `scripts/sync_posts_front_matter.py` keeps
+  Preview from dating it, and keeps the scripts that read posts away from it.
+
 ### Standalone Pages
 
 - `pages/` holds the pages the footer links to (About, Contact, License); each
@@ -482,7 +510,7 @@ changes the `<h1>` or the post body.
   ordered-list marker prefixes, mobile math scrolling, and MathJax startup
   visibility. It also defines `\lowparen{...}` for a lowered, fixed-size pair
   of parentheses around large operators with lower limits.
-- `_posts/.obsidian/plugins/tikzcd-preview/main.js` registers the same
+- `_posts/.obsidian/plugins/math-preview/main.js` registers the same
   `\lowparen{...}` definition with Obsidian's MathJax instance when the vault
   plugin loads.
 - `\whitestar` is ☆ (U+2606) at 55%, raised and stroked, set in the site's own

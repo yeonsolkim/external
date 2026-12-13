@@ -276,5 +276,14 @@ class DuePermalinks(unittest.TestCase):
         self.assertIn("\npermalink: /linear-algebra/the-dimension-function/\n", text)
 
 
+class NotPosts(unittest.TestCase):
+    def test_the_macro_note_is_not_a_post(self):
+        note = sync.POSTS_ROOT / "Macros.md"
+        self.assertTrue(note.is_file())
+        paths = sync.post_paths(sync.POSTS_ROOT)
+        self.assertNotIn(note, paths)
+        self.assertTrue(paths)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,4 +1,4 @@
-const { Plugin, loadMathJax } = require("obsidian");
+const { MarkdownView, Plugin, loadMathJax } = require("obsidian");
 const { execFile } = require("node:child_process");
 const crypto = require("node:crypto");
 const fs = require("node:fs/promises");
@@ -88,12 +88,270 @@ const MATHJAX_PREAMBLE = String.raw`
 }
 `;
 
-module.exports = class TikzcdPreviewPlugin extends Plugin {
+// The posts' macros: `\newcommand` lines in the code blocks of the vault's
+// Macros.md, as scripts/tex_macros.py reads them. A note shown in Reading view
+// has them written out in its formulas, in the note itself, as Preview and
+// Publish write them out in the posts (scripts/format_math.py); so MathJax and
+// LaTeX only ever read standard TeX. _tests/test_format_math.py checks these
+// functions against the scripts'.
+const MACROS_NOTE = "Macros.md";
+const MACRO_FENCE = /^\s{0,3}(`{3,}|~{3,})/;
+const MACRO_DEFINITION =
+  /^\s*\\(?:re)?newcommand\*?\s*(?:\{\s*\\([A-Za-z]+|[^A-Za-z\s])\s*\}|\\([A-Za-z]+|[^A-Za-z\s]))\s*\{(.*)\}\s*$/;
+const MACRO_TOKEN = /\\(?:[A-Za-z]+|[\s\S])/g;
+// A LaTeX command of the same name keeps its meaning where its argument follows it.
+const MACRO_KEPT_BEFORE = new Map([
+  ["end", /^\s*\{/],
+  ["tag", /^\s*[{*]/],
+]);
+// How deep a macro is written out within another; one that uses itself stops here.
+const MACRO_DEPTH = 10;
+
+function parseMacros(text) {
+  const macros = new Map();
+  let fence = null;
+  for (const line of String(text).split("\n").map((l) => l.replace(/\r$/, ""))) {
+    const marker = MACRO_FENCE.exec(line)?.[1];
+    if (fence) {
+      if (marker && marker[0] === fence[0] && marker.length >= fence.length && line.trim() === marker) {
+        fence = null;
+        continue;
+      }
+      const match = MACRO_DEFINITION.exec(line);
+      if (match && balancedBraces(match[3])) macros.set(match[1] ?? match[2], match[3].trim());
+    } else if (marker) {
+      fence = marker;
+    }
+  }
+  return macros;
+}
+
+function balancedBraces(text) {
+  let depth = 0;
+  for (const [token] of text.matchAll(/\\[\s\S]|[{}]/g)) {
+    depth += token === "{" ? 1 : token === "}" ? -1 : 0;
+    if (depth < 0) return false;
+  }
+  return depth === 0;
+}
+
+// One formula's TeX with its macros written out.
+function expandMacros(tex, macros, depth = 0) {
+  if (!macros?.size || !tex.includes("\\")) return tex;
+  let output = "";
+  let at = 0;
+  for (const match of tex.matchAll(MACRO_TOKEN)) {
+    output += tex.slice(at, match.index);
+    const name = match[0].slice(1);
+    const rest = tex.slice(match.index + match[0].length);
+    const body = macros.get(name);
+    if (body === undefined || MACRO_KEPT_BEFORE.get(name)?.test(rest)) {
+      output += match[0];
+    } else {
+      let text = depth < MACRO_DEPTH ? expandMacros(body, macros, depth + 1) : body;
+      // A command must not run into the letters beside it: \alpha\foo, \setminus B.
+      if (/^[A-Za-z]/.test(text) && /\\[A-Za-z]+$/.test(output)) text = ` ${text}`;
+      if (/\\[A-Za-z]+$/.test(text) && /^[A-Za-z]/.test(rest)) text += " ";
+      output += text;
+    }
+    at = match.index + match[0].length;
+  }
+  return output + tex.slice(at);
+}
+
+// The formulas of a note, found as scripts/format_math.py's formulas() finds them
+// (after _plugins/inline_math_preprocessor.rb): its front matter, code and HTML
+// comments hold none, and a note whose $$ is not closed is left alone.
+const FRONT_MATTER = /^---\r?\n[\s\S]*?\r?\n---\r?\n/;
+const PROTECTED = [
+  /<!--[\s\S]*?-->/g,
+  /<(pre|code|script|style|textarea)\b[\s\S]*?<\/\1\s*>/gi,
+  /\{%-?\s*(highlight|raw|comment)\b[\s\S]*?%\}[\s\S]*?\{%-?\s*end\1\s*-?%\}/g,
+];
+const FENCE = /^ {0,3}(`{3,}|~{3,})/;
+const DISPLAY_OPENING = /^[ \t]*\$\$/;
+
+function escapedAt(text, at) {
+  let start = at;
+  while (start > 0 && text[start - 1] === "\\") start -= 1;
+  return (at - start) % 2 === 1;
+}
+
+// Where the $$ that ends a display stands in a line: the last thing on it, or -1.
+function closingDollars(line, start) {
+  for (let at = line.indexOf("$$", start); at >= 0; at = line.indexOf("$$", at + 2)) {
+    if (!escapedAt(line, at) && !line.slice(at + 2).trim()) return at;
+  }
+  return -1;
+}
+
+// Where the TeX of each formula of a post's body begins and ends, or null.
+function formulaRanges(text) {
+  for (const pattern of PROTECTED) {
+    text = text.replace(pattern, (protectedText) => protectedText.replace(/[^\n]/g, "\0"));
+  }
+  const found = [];
+  let fence = "";
+  let opened = null; // where the TeX of a display that is not closed yet begins
+  let at = 0;
+  for (const line of text.match(/[^\n]*\n|[^\n]+/g) ?? []) {
+    const start = at;
+    at += line.length;
+    if (opened !== null) {
+      const end = closingDollars(line, 0);
+      if (end >= 0) {
+        found.push([opened, start + end]);
+        opened = null;
+      }
+      continue;
+    }
+    if (fence) {
+      if (new RegExp(`^ {0,3}${fence[0]}{${fence.length},}\\s*$`).test(line)) fence = "";
+      continue;
+    }
+    const opening = FENCE.exec(line);
+    if (opening) {
+      fence = opening[1];
+      continue;
+    }
+    const display = DISPLAY_OPENING.exec(line);
+    if (display) {
+      const end = closingDollars(line, display[0].length);
+      if (end >= 0) found.push([start + display[0].length, start + end]);
+      else opened = start + display[0].length;
+      continue;
+    }
+    const inLine = formulasInLine(line);
+    if (inLine === null) return null;
+    for (const [from, to] of inLine) found.push([start + from, start + to]);
+  }
+  if (opened !== null) return null;
+  return found.filter(([from, to]) => !text.slice(from, to).includes("\0"));
+}
+
+function formulasInLine(line) {
+  const found = [];
+  let at = 0;
+  while (at < line.length) {
+    if (line[at] === "`") {
+      const ticks = /^`+/.exec(line.slice(at))[0];
+      const close = line.indexOf(ticks, at + ticks.length);
+      if (close < 0) break; // the rest of the line is code to the preprocessor too
+      at = close + ticks.length;
+    } else if (line.startsWith("$$", at) && !escapedAt(line, at)) {
+      let close = at + 2;
+      while (close < line.length && !(line.startsWith("$$", close) && !escapedAt(line, close))) close += 1;
+      if (close >= line.length) return null;
+      found.push([at + 2, close]);
+      at = close + 2;
+    } else if (opensFormula(line, at)) {
+      const code = line.indexOf("`", at); // a formula does not reach over code
+      const limit = code >= 0 ? code : line.length;
+      let close = at + 1;
+      while (close < limit && !closesFormula(line, close, limit)) close += 1;
+      if (close >= limit) {
+        at += 1;
+      } else {
+        found.push([at + 1, close]);
+        at = close + 1;
+      }
+    } else {
+      at += 1;
+    }
+  }
+  return found;
+}
+
+function opensFormula(line, at) {
+  const next = line[at + 1] ?? "";
+  return line[at] === "$" && !escapedAt(line, at) && (at === 0 || line[at - 1] !== "$") &&
+    next !== "" && next !== "$" && !/\s/.test(next);
+}
+
+function closesFormula(line, at, limit) {
+  const following = at + 1 < limit ? line[at + 1] : "";
+  return line[at] === "$" && !escapedAt(line, at) && line[at - 1] !== "$" && following !== "$" &&
+    !/\s/.test(line[at - 1]) && !/\d/.test(following);
+}
+
+// What writing out the macros changes in a note: the TeX of each formula that
+// holds one, with its offsets in the note.
+function macroChanges(note, macros) {
+  if (!macros?.size || !note.includes("\\")) return [];
+  const head = FRONT_MATTER.exec(note)?.[0].length ?? 0;
+  const body = note.slice(head);
+  if (body.includes("\r")) return [];
+  const changes = [];
+  for (const [from, to] of formulaRanges(body) ?? []) {
+    const tex = body.slice(from, to);
+    const written = expandMacros(tex, macros);
+    if (written !== tex) changes.push({ from: head + from, to: head + to, text: written });
+  }
+  return changes;
+}
+
+// A note with the macros of its formulas written out.
+function writeOutMacros(note, macros) {
+  let text = "";
+  let at = 0;
+  for (const { from, to, text: tex } of macroChanges(note, macros)) {
+    text += note.slice(at, from) + tex;
+    at = to;
+  }
+  return text + note.slice(at);
+}
+
+// Replaces a method of a prototype for as long as the plugin is on.
+function patch(plugin, prototype, name, wrap) {
+  const original = prototype[name];
+  if (typeof original !== "function") return;
+  const own = Object.prototype.hasOwnProperty.call(prototype, name);
+  prototype[name] = wrap(original);
+  plugin.register(() => {
+    if (own) prototype[name] = original;
+    else delete prototype[name];
+  });
+}
+
+module.exports = class MathPreviewPlugin extends Plugin {
   async onload() {
     this.diagramIndex = 0;
     this.renderPromises = new Map();
+    this.macros = new Map();
 
+    await this.loadMacros();
     await this.loadMathJaxPreamble();
+
+    const reload = (file) => {
+      if (file.path === MACROS_NOTE || file.oldPath === MACROS_NOTE) this.loadMacros();
+    };
+    for (const event of ["modify", "create", "delete"]) {
+      this.registerEvent(this.app.vault.on(event, reload));
+    }
+    this.registerEvent(this.app.vault.on("rename", (file, oldPath) => reload({ path: file.path, oldPath })));
+
+    // A note gets its macros written out as it comes into Reading view, before it
+    // is shown there: when it is switched there from Source mode, it is written
+    // out in the editor, so what was typed and not saved yet is there, Obsidian
+    // saves it on the way, and one undo takes it back; when it is opened there,
+    // it is written out as it is read, and saved.
+    const plugin = this;
+    patch(this, MarkdownView.prototype, "setMode", (setMode) =>
+      function (mode, ...rest) {
+        if (mode?.type === "preview" && this.getMode() === "source") plugin.writeOutInEditor(this);
+        return setMode.call(this, mode, ...rest);
+      }
+    );
+    patch(this, MarkdownView.prototype, "setViewData", (setViewData) =>
+      function (data, clear, ...rest) {
+        const written = clear && this.getMode() === "preview" ? plugin.writtenOut(this, data) : data;
+        setViewData.call(this, written, clear, ...rest);
+        if (written !== data) {
+          this.data = written;
+          this.requestSave();
+        }
+      }
+    );
 
     this.registerMarkdownPostProcessor(
       (el, ctx) => this.renderDisplayMathDiagrams(el, ctx),
@@ -116,11 +374,38 @@ module.exports = class TikzcdPreviewPlugin extends Plugin {
 
     const mathJax = globalThis.MathJax;
     if (typeof mathJax?.tex2chtml !== "function") {
-      console.warn("TikZ-cd Preview could not register MathJax macros.");
+      console.warn("Math Preview could not register MathJax macros.");
       return;
     }
 
     mathJax.tex2chtml(MATHJAX_PREAMBLE);
+  }
+
+  async loadMacros() {
+    const { adapter } = this.app.vault;
+    this.macros = (await adapter.exists(MACROS_NOTE))
+      ? parseMacros(await adapter.read(MACROS_NOTE))
+      : new Map();
+  }
+
+  writesOut(view) {
+    return view.file?.extension === "md" && view.file.path !== MACROS_NOTE;
+  }
+
+  writtenOut(view, note) {
+    return this.writesOut(view) ? writeOutMacros(note, this.macros) : note;
+  }
+
+  writeOutInEditor(view) {
+    const cm = view.editor?.cm;
+    if (!cm || !this.writesOut(view)) return;
+    const changes = macroChanges(cm.state.doc.toString(), this.macros);
+    if (!changes.length) return;
+    cm.dispatch({
+      changes: changes.map(({ from, to, text }) => ({ from, to, insert: text })),
+      // An event of its own in the history, not joined to what was typed before.
+      userEvent: "input.macros",
+    });
   }
 
   renderDisplayMathDiagrams(el, ctx) {
@@ -226,7 +511,7 @@ module.exports = class TikzcdPreviewPlugin extends Plugin {
 
     const matches = candidates.filter(
       (candidate) =>
-        !candidate.closest?.(".tikzcd-preview") &&
+        !candidate.closest?.(".math-preview") &&
         this.candidateTikzSource(candidate) !== null
     );
 
@@ -275,7 +560,7 @@ module.exports = class TikzcdPreviewPlugin extends Plugin {
     if (
       !mathEl?.isConnected ||
       mathEl.dataset.tikzcdProcessed === "true" ||
-      mathEl.closest?.(".tikzcd-preview")
+      mathEl.closest?.(".math-preview")
     ) {
       return false;
     }
@@ -288,10 +573,10 @@ module.exports = class TikzcdPreviewPlugin extends Plugin {
   }
 
   async renderTikz(environment, el) {
-    el.addClass("tikzcd-preview");
-    const viewport = el.createDiv({ cls: "tikzcd-preview__viewport" });
+    el.addClass("math-preview");
+    const viewport = el.createDiv({ cls: "math-preview__viewport" });
     const status = viewport.createDiv({
-      cls: "tikzcd-preview__status",
+      cls: "math-preview__status",
       text: "Rendering diagram…",
     });
 
@@ -310,11 +595,11 @@ module.exports = class TikzcdPreviewPlugin extends Plugin {
       status.remove();
       viewport.appendChild(diagram);
     } catch (error) {
-      console.error("TikZ-cd preview failed", error);
+      console.error("Math Preview failed", error);
 
       status.remove();
       viewport.createDiv({
-        cls: "tikzcd-preview__error",
+        cls: "math-preview__error",
         text: this.previewErrorMessage(error),
       });
     }
@@ -345,7 +630,7 @@ module.exports = class TikzcdPreviewPlugin extends Plugin {
       vaultRoot,
       this.app.vault.configDir,
       "cache",
-      "tikzcd-preview"
+      "math-preview"
     );
     const cachePath = path.join(cacheDirectory, `${digest}.svg`);
 
@@ -477,7 +762,7 @@ module.exports = class TikzcdPreviewPlugin extends Plugin {
     this.adaptSvgColors(svg);
     this.scaleSvgDimensions(svg);
 
-    svg.classList.add("tikzcd-preview__svg");
+    svg.classList.add("math-preview__svg");
     svg.setAttribute("role", "img");
     // The name is for screen readers only. Neither a <title>, which Chromium
     // shows in a tooltip, nor an aria-label, which Obsidian does, can hold it.
@@ -498,7 +783,7 @@ module.exports = class TikzcdPreviewPlugin extends Plugin {
     if (viewBox?.length !== 4) return;
 
     const holder = svg.ownerDocument.body.createDiv({
-      cls: "tikzcd-preview__measure",
+      cls: "math-preview__measure",
     });
     holder.appendChild(svg);
     const { x, y, width, height } = svg.getBBox();
@@ -570,12 +855,18 @@ module.exports = class TikzcdPreviewPlugin extends Plugin {
 
   previewErrorMessage(error) {
     if (error?.code === "ENOENT") {
-      return "TikZ-cd preview requires a TeX installation with latex and dvisvgm.";
+      return "Math Preview requires a TeX installation with latex and dvisvgm.";
     }
 
     return (
-      "TikZ-cd preview failed. " +
+      "Math Preview failed. " +
       "Check the diagram syntax or the developer console."
     );
   }
 };
+
+// For _tests/test_format_math.py.
+module.exports.parseMacros = parseMacros;
+module.exports.expandMacros = expandMacros;
+module.exports.formulaRanges = formulaRanges;
+module.exports.writeOutMacros = writeOutMacros;

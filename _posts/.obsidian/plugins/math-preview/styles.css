@@ -1,4 +1,4 @@
-.tikzcd-preview {
+.math-preview {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -12,16 +12,16 @@
   line-height: normal;
 }
 
-.tikzcd-preview__viewport {
+.math-preview__viewport {
   flex: 0 0 auto;
 }
 
-.tikzcd-preview__status {
+.math-preview__status {
   color: var(--text-muted);
   font-size: var(--font-ui-smaller);
 }
 
-.tikzcd-preview__svg {
+.math-preview__svg {
   display: block;
   width: auto;
   max-width: none;
@@ -31,20 +31,20 @@
   fill: currentColor;
 }
 
-.tikzcd-preview__svg use {
+.math-preview__svg use {
   stroke: currentColor;
   stroke-width: 0.25px;
   paint-order: stroke fill;
 }
 
 /* Where the box of a drawing is measured, out of sight (fitToDrawing in main.js). */
-.tikzcd-preview__measure {
+.math-preview__measure {
   position: absolute;
   visibility: hidden;
   pointer-events: none;
 }
 
-.tikzcd-preview__error {
+.math-preview__error {
   padding: 0.75rem 1rem;
   color: var(--text-error);
   background: var(--background-secondary);

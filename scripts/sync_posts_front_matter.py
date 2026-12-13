@@ -316,11 +316,17 @@ def sync_post(path: Path, permalink: str | None = None) -> tuple[Path, bool]:
     return path, True
 
 
+# Notes of the vault that are not posts. A file without a date in its name would otherwise be
+# taken for a new post (sync_post dates it), and the scripts that read posts would read it.
+NOT_POSTS = {POSTS_ROOT / "Macros.md"}  # the formulas' macros: scripts/tex_macros.py
+
+
 def post_paths(posts_root: Path) -> list[Path]:
     return [
         path
         for path in sorted(posts_root.rglob("*"))
         if path.is_file() and path.suffix in {".md", ".markdown"} and "templates" not in path.parts
+        and path.resolve() not in NOT_POSTS
     ]
 
 

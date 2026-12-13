@@ -1,0 +1,9 @@
+{
+  "id": "math-preview",
+  "name": "Math Preview",
+  "version": "4.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Render tikzcd and tikzpicture diagrams and nicematrix matrices with local TeX, register shared MathJax macros, and write out the macros of Macros.md in a note as it comes into Reading view.",
+  "author": "Yeonsol Kim",
+  "isDesktopOnly": true
+}

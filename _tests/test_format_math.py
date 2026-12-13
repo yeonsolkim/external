@@ -239,5 +239,114 @@ class Files(unittest.TestCase):
         self.assertEqual(self.post.read_bytes(), before)
 
 
+class Macros(unittest.TestCase):
+    """The posts' macros (_posts/Macros.md) give way to what they stand for, before the layout."""
+
+    def setUp(self):
+        saved = format_math.MACROS
+        format_math.MACROS = {"hom": r"\operatorname{Hom}", "end": r"\operatorname{End}", "seq": r"\subseteq",
+                              "-": r"\setminus", "R": r"\mathbb{R}", "and": r"\quad \text{and} \quad",
+                              "id": r"\operatorname{id}"}
+        self.addCleanup(setattr, format_math, "MACROS", saved)
+
+    def test_written_out_and_laid_out(self):
+        for typed, written in [(r"\hom(V,W)", r"\operatorname{Hom}(V, W)"), (r"A\seq B", r"A \subseteq B"),
+                               (r"\R^n\-\R", r"\mathbb{R}^{n} \setminus \mathbb{R}"), (r"x\and y", r"x \quad \text{and} \quad y")]:
+            with self.subTest(typed):
+                self.assertEqual(inline(typed), written)
+
+    def test_a_latex_name_keeps_its_meaning_where_its_argument_follows(self):
+        self.assertEqual(display("$$\n\\begin{aligned}\nf&\\in\\end(V)\n\\end{aligned}\n$$\n"),
+                         "$$\n\\begin{aligned}\n  f &\\in \\operatorname{End}(V)\n\\end{aligned}\n$$\n")
+
+    def test_also_where_the_layout_leaves_a_formula_as_typed(self):
+        diagram = '$$\n\\begin{tikzcd}\nV \\ar[r, "\\id"] & W\n\\end{tikzcd}\n$$\n'
+        self.assertEqual(display(diagram), diagram.replace(r"\id", r"\operatorname{id}"))
+        result = format_text(r"$\hom % a comment$")
+        self.assertEqual(result.text, r"$\operatorname{Hom} % a comment$")
+        self.assertTrue(result.left)
+
+    def test_counted_as_a_change(self):
+        self.assertEqual(format_text(r"Let $\hom$ be.").changed, 1)
+        self.assertEqual(format_text(r"Let $\phi$ be.").changed, 0)
+
+    def test_the_vaults_note_is_read(self):
+        import tex_macros
+        self.assertEqual(tex_macros.load().get("hom"), r"\operatorname{Hom}")
+
+
+class MacroCopies(unittest.TestCase):
+    """Obsidian writes the macros out too, in a note shown in Reading view (the Math Preview plugin),
+    and alike: on _tests/tex_macros_cases.json, which tex_macros.py is held to as well."""
+
+    ROOT = Path(__file__).resolve().parents[1]
+    STUB = """
+      const Module = require("module");
+      const load = Module._load;
+      Module._load = function (request, ...rest) {
+        if (request === "obsidian") return { MarkdownView: class {}, Plugin: class {}, loadMathJax: async () => {} };
+        return load.call(this, request, ...rest);
+      };
+      const plugin = require("./_posts/.obsidian/plugins/math-preview/main.js");
+      const input = JSON.parse(require("fs").readFileSync(0, "utf8"));
+    """
+
+    def setUp(self):
+        import json
+        import shutil
+        if not shutil.which("node"):
+            self.skipTest("no node")
+        self.cases = json.loads((self.ROOT / "_tests" / "tex_macros_cases.json").read_text(encoding="utf-8"))
+
+    def plugin(self, script, data):
+        """What the script prints, as JSON, with the plugin's functions at hand and `data` as `input`."""
+        import json
+        import subprocess
+        output = subprocess.run(["node", "-e", self.STUB + script], input=json.dumps(data), cwd=self.ROOT,
+                                capture_output=True, text=True, check=True).stdout
+        return json.loads(output)
+
+    def test_the_plugin_reads_and_writes_out_as_tex_macros_py_does(self):
+        import tex_macros
+        macros = tex_macros.parse(self.cases["note"])
+        self.assertEqual(macros, self.cases["parsed"])
+        expanded = [tex_macros.expand(typed, macros) for typed, _ in self.cases["cases"]]
+        self.assertEqual(expanded, [written for _, written in self.cases["cases"]])
+        self.assertEqual(self.plugin("""
+          const macros = plugin.parseMacros(input.note);
+          console.log(JSON.stringify({ parsed: Object.fromEntries(macros),
+                                       expanded: input.cases.map(([typed]) => plugin.expandMacros(typed, macros)) }));
+        """, self.cases), {"parsed": macros, "expanded": expanded})
+
+    def test_the_plugin_finds_the_formulas_that_publish_finds(self):
+        from sync_posts_front_matter import FRONT_MATTER_RE, POSTS_ROOT, post_paths
+        notes = [note for note, _ in self.cases["notes"]] + [path.read_text(encoding="utf-8")
+                                                             for path in post_paths(POSTS_ROOT)]
+        bodies = [note[FRONT_MATTER_RE.match(note).end():] if FRONT_MATTER_RE.match(note) else note for note in notes]
+        found = []
+        for body in bodies:
+            try:
+                found.append([body[formula.start:formula.end] for formula in format_math.formulas(body)])
+            except format_math.Unclosed:
+                found.append(None)
+        self.assertEqual(self.plugin("""
+          console.log(JSON.stringify(input.map((body) =>
+            plugin.formulaRanges(body)?.map(([from, to]) => body.slice(from, to)) ?? null)));
+        """, bodies), found)
+
+    def test_the_plugin_writes_out_a_note_and_publish_lays_out_the_same(self):
+        written = self.plugin("""
+          const macros = plugin.parseMacros(input.note);
+          console.log(JSON.stringify(input.notes.map(([note]) => plugin.writeOutMacros(note, macros))));
+        """, self.cases)
+        self.assertEqual(written, [after for _, after in self.cases["notes"]])
+        saved = format_math.MACROS
+        format_math.MACROS = self.cases["parsed"]
+        self.addCleanup(setattr, format_math, "MACROS", saved)
+        for (note, _), after in zip(self.cases["notes"], written):
+            with self.subTest(note):
+                self.assertEqual(format_text(after).text, format_text(note).text)
+
+
 if __name__ == "__main__":
     unittest.main()

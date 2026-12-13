@@ -5,8 +5,8 @@ Private/
 _posts/.obsidian/*
 !_posts/.obsidian/plugins/
 _posts/.obsidian/plugins/*
-!_posts/.obsidian/plugins/tikzcd-preview/
-!_posts/.obsidian/plugins/tikzcd-preview/**
+!_posts/.obsidian/plugins/math-preview/
+!_posts/.obsidian/plugins/math-preview/**
 _site/
 .jekyll-cache/
 .jekyll-metadata

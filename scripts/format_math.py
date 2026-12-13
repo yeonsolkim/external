@@ -33,6 +33,12 @@ recording. A formula the script cannot read (an unbalanced brace, a comment, an 
 not know) stays as it is, and so does a post in which a `$$` is not closed, where nothing tells the
 formulas from the text between them. A diagram and a matrix of nicematrix are laid out by hand.
 
+Before the layout, a macro of the posts gives way to the TeX it stands for, in every formula,
+diagrams and formulas left as typed included: `$\\hom(V,W)$` -> `$\\operatorname{Hom}(V, W)$`. The
+macros are the `\\newcommand` lines of the vault's note _posts/Macros.md (scripts/tex_macros.py);
+`\\end{...}` and `\\tag{...}` keep their LaTeX meaning. So a post reaches the site, the book and the
+narration in standard TeX, and nothing there reads the note.
+
 What counts as a formula is what the site typesets as one (_plugins/inline_math_preprocessor.rb).
 A post keeps its modification time, from which `last_modified_at` is taken: a new layout is no edit.
 """
@@ -53,6 +59,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from sync_posts_front_matter import FRONT_MATTER_RE, POSTS_ROOT, post_paths  # noqa: E402
 from _narrator.skeleton import TEX_ARGUMENTS, reading_key  # noqa: E402
+import tex_macros  # noqa: E402
 
 INDENT = "  "
 MATRIX_WIDTH = 72  # a matrix typed on one line stays on it up to this many characters
@@ -1072,7 +1079,8 @@ def closing_dollars(line: str, start: int) -> int:
 
 
 def formulas(text: str) -> List[Formula]:
-    """The formulas of a post's text, as _plugins/inline_math_preprocessor.rb finds them."""
+    """The formulas of a post's text, as _plugins/inline_math_preprocessor.rb finds them. The Math
+    Preview plugin finds them alike (formulaRanges), which _tests/test_format_math.py checks."""
     for pattern in PROTECTED:
         text = pattern.sub(lambda match: NOT_NEWLINE_RE.sub("\x00", match.group()), text)
     found: List[Formula] = []
@@ -1246,6 +1254,9 @@ class Result(NamedTuple):
     left: List[Tuple[int, str]]  # line and reason of what stays as written
 
 
+MACROS = tex_macros.load()
+
+
 def format_text(text: str) -> Result:
     """A post with its formulas laid out."""
     match = FRONT_MATTER_RE.match(text)
@@ -1267,16 +1278,17 @@ def format_text(text: str) -> Result:
     changed, at = 0, 0
     for formula in found:
         old = body[formula.start:formula.end]
-        new = old
-        if not DIAGRAM_RE.search(old) and (formula.display or not is_text(old)):  # those are laid out by hand
+        written = tex_macros.expand(old, MACROS)  # a macro is an abbreviation, not a layout: no check
+        new = written
+        if not DIAGRAM_RE.search(written) and (formula.display or not is_text(written)):  # laid out by hand
             try:
-                if is_text(old):
+                if is_text(written):
                     raise Unreadable("words outside \\text")
-                new = laid_out(old, formula)
-                if not same_result(old, new, formula.display):
+                new = laid_out(written, formula)
+                if not same_result(written, new, formula.display):
                     raise Unreadable("its tokens would change")
             except (Unreadable, RecursionError) as error:
-                new = old
+                new = written
                 left.append((line_of(formula.start), str(error)))
         pieces += [body[at:formula.start], new]
         changed += new != old
