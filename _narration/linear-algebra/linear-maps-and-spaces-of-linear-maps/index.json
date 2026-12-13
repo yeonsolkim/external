@@ -2,11 +2,11 @@
   "url": "/linear-algebra/linear-maps-and-spaces-of-linear-maps/",
   "title": "4.1 Linear Maps and Spaces of Linear Maps",
   "lang": "en",
-  "hash": "fad59ecf7c1926afb9b20a9d885340d8118f35f85aaf5e2e64508edfa6db719e",
+  "hash": "505ed965afb2598d4b164ad6813e4e99bd221f4f2dc9e4d169d86ac3b608ddfb",
   "skeleton": 5,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-09",
+  "updated": "2026-12-13",
   "sections": [
     {
       "id": "introduction",
@@ -31,7 +31,7 @@
       "file": "definition-4-1-1.md",
       "current": true,
       "edited": false,
-      "words": 218,
+      "words": 227,
       "math": 23
     },
     {
@@ -52,12 +52,12 @@
       "title": "Example 4.1.2",
       "kind": "example",
       "level": 2,
-      "source": "65c0cb8267fd70bb8f10544161940719b0b1452b899582206dfffb539d696ef8",
+      "source": "8a2bc687a19ac3af8e82433bfb8fe5a914ff0279c0a40acca57a6007abd8f7e9",
       "skip": null,
       "file": "example-4-1-2.md",
       "current": true,
       "edited": false,
-      "words": 132,
+      "words": 128,
       "math": 11
     },
     {
@@ -65,12 +65,12 @@
       "title": "Proposition 4.1.3",
       "kind": "proposition",
       "level": 2,
-      "source": "8bca9969a058e5b8575f2aaab482b391aecf62d1f0afc801d745e514f2a4a19f",
+      "source": "39f7d281b75446371664b302e31ed74bc961d9aeb36e7442b52c11414f64313f",
       "skip": null,
       "file": "proposition-4-1-3.md",
       "current": true,
       "edited": false,
-      "words": 41,
+      "words": 47,
       "math": 4
     },
     {
@@ -78,13 +78,13 @@
       "title": "Proof",
       "kind": "proof",
       "level": 2,
-      "source": "98c2aad84689cb934daa41f1de519a40b3e3e7c3e84e38f3a540365d43140e05",
+      "source": "49310f55b90602f6d264ef422cc8816e3e1bc5ce865cde8ebe5dd2dc4bdba147",
       "skip": null,
       "file": "proof-proposition-4-1-3.md",
       "current": true,
       "edited": false,
-      "words": 240,
-      "math": 25
+      "words": 293,
+      "math": 26
     },
     {
       "id": "prose-after-proof-proposition-4-1-3",
@@ -109,7 +109,7 @@
       "file": "proposition-4-1-4.md",
       "current": true,
       "edited": false,
-      "words": 111,
+      "words": 120,
       "math": 13
     },
     {
@@ -122,7 +122,7 @@
       "file": "proof-proposition-4-1-4.md",
       "current": true,
       "edited": false,
-      "words": 140,
+      "words": 159,
       "math": 17
     },
     {
@@ -135,7 +135,7 @@
       "file": "theorem-4-1-5.md",
       "current": true,
       "edited": false,
-      "words": 63,
+      "words": 70,
       "math": 7
     },
     {
@@ -148,7 +148,7 @@
       "file": "proof-theorem-4-1-5.md",
       "current": true,
       "edited": false,
-      "words": 108,
+      "words": 131,
       "math": 10
     },
     {
@@ -174,7 +174,7 @@
       "file": "theorem-4-1-6.md",
       "current": true,
       "edited": false,
-      "words": 87,
+      "words": 89,
       "math": 11
     },
     {
@@ -187,7 +187,7 @@
       "file": "proof-theorem-4-1-6.md",
       "current": true,
       "edited": false,
-      "words": 217,
+      "words": 249,
       "math": 28
     },
     {
@@ -200,7 +200,7 @@
       "file": "theorem-4-1-7.md",
       "current": true,
       "edited": false,
-      "words": 53,
+      "words": 58,
       "math": 6
     },
     {
@@ -208,13 +208,13 @@
       "title": "Proof",
       "kind": "proof",
       "level": 2,
-      "source": "575013ddff952901d6c054e73fd516e6723a4663497ac262d0f2fd3522dfc0ec",
+      "source": "58b35eec0c4317d3fdbdd7280ff38a5e70f8d7aec920e30c7d4ffc9ed0448ba8",
       "skip": null,
       "file": "proof-theorem-4-1-7.md",
       "current": true,
       "edited": false,
-      "words": 260,
-      "math": 29
+      "words": 331,
+      "math": 30
     },
     {
       "id": "par-spaces-of-linear-maps-and-endomorphism-algebras",
@@ -239,7 +239,7 @@
       "file": "theorem-4-1-8.md",
       "current": true,
       "edited": false,
-      "words": 31,
+      "words": 32,
       "math": 2
     },
     {
@@ -252,7 +252,7 @@
       "file": "proof-theorem-4-1-8.md",
       "current": true,
       "edited": false,
-      "words": 152,
+      "words": 165,
       "math": 12
     },
     {
@@ -278,7 +278,7 @@
       "file": "proposition-4-1-9.md",
       "current": true,
       "edited": false,
-      "words": 32,
+      "words": 36,
       "math": 4
     },
     {
@@ -291,7 +291,7 @@
       "file": "proof-proposition-4-1-9.md",
       "current": true,
       "edited": false,
-      "words": 40,
+      "words": 47,
       "math": 4
     },
     {
@@ -330,7 +330,7 @@
       "file": "proof-theorem-4-1-10.md",
       "current": true,
       "edited": false,
-      "words": 190,
+      "words": 198,
       "math": 16
     }
   ]

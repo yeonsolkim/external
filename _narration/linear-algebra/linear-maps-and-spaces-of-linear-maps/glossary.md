@@ -1,55 +1,57 @@
 ---
 document: 4.1 Linear Maps and Spaces of Linear Maps
 url: /linear-algebra/linear-maps-and-spaces-of-linear-maps/
-source: 581d9931c9b312599531284393bc0c3ec7c0f5fa963d81fd0fdc1205d671aece
+source: ce2b9a0d7eb36399e7b27e44b1c1803c1191717e0d7eb531408cb39259534611
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-12-09
-body: b5bf231764df0d80e4366182c62479bf52831c37cdb63b0e4c76d8f9bfd7546c
+generated: 2026-12-13
+body: 04749ba5a04b636759ea51168aa39715d6e491df323b061e8dcdf9953b4bf23c
 ---
 
-\lowparen{#1} — parentheses (size and position only; read as ordinary parentheses)
+\lowparen{#1} — parentheses (author macro; read as ordinary parentheses)
 
-0_{V,W} — zero map (from V to W)
+0_{V,W} — zero map from V to W (linear map sending every vector in V to the zero vector in W)
 
-0_V — zero V (the zero vector in V)
+0_V — zero vector in V (similarly 0_W is the zero vector in W)
 
-0_W — zero W (the zero vector in W)
+\operatorname{Hom}(V,W) — Hom of V W (set of linear maps from V to W)
 
-\operatorname{Hom}(V,W) — Hom V W (space of linear maps from V to W)
+\operatorname{End}(V) — End of V (set of linear operators on V)
 
-\operatorname{End}(V) — End V (space of linear operators on V)
+\operatorname{id}_V — identity on V (identity operator on V)
 
-\operatorname{id}_V — id V (identity operator on V)
+\operatorname{id} — identity (identity operator when the space is understood)
 
-\operatorname{id} — id (identity operator on V when V is understood)
+C^\infty — C infinity (smooth real-valued functions on R)
 
-C^{\infty} — C infinity (space of smooth real-valued functions on R)
+\mathbb{R} — R (the real numbers)
 
-C([0,1]) — C zero one (continuous real-valued functions on the interval zero one)
+D — D (differentiation operator; D f is f prime)
 
-C^1([0,1]) — C one zero one (continuously differentiable functions on the interval zero one)
+f' — f prime (derivative of f)
 
-D — D (differentiation operator)
+C([0,1]) — C of zero one (continuous real-valued functions on the interval from zero to one)
 
-I — I (integration operator)
+C^1([0,1]) — C one of zero one (continuously differentiable functions on the interval from zero to one)
 
-\mathrm{B} — B (a basis; say “basis B” where needed)
+I — I (either the integration operator or a finite index set; say “operator I” or “index set I” where needed)
 
-F^{(\mathrm{B})} — F to the B (finite-support coordinate functions on B)
+If — I f (the image of f under the integration operator I, not a product)
 
-\phi_{\mathrm{B}} — phi B (coordinate map with respect to basis B)
+\mathrm{B} — B (a basis; say “the basis B” where the letter alone could be unclear)
 
-c_x — c x (coordinate function of x with respect to B)
+F^{(\mathrm{B})} — F with finite support on B (space of finitely supported functions from B to F)
 
-c_v — c v (coordinate function of v with respect to B)
+a_v — a v (the coordinate representation of v in the basis B)
 
-\operatorname{supp}(c_v) — support of c v (support of the coordinate function)
+\operatorname{supp}(a_v) — support of a v (basis elements where the representation a v is nonzero)
+
+\beta — beta (basis element, especially in sums over B)
 
 \tau^{-1}(U) — preimage of U under tau (not an inverse map)
 
-\tau\sigma — tau sigma (composition: tau after sigma)
+\tau^{-1}(\{u\}) — fiber over u (preimage of the singleton u)
 
-(\tau+\sigma) — tau plus sigma (pointwise sum of linear maps)
+\tau(U) — image of U under tau (image of a subspace or set)
 
-a\tau — a tau (scalar multiple of the map tau)
+\tau\sigma — tau sigma (composition tau after sigma, written without a circle)

@@ -1,16 +1,16 @@
 ---
 section: prose-after-proof-theorem-3-1-7
-title: Theorem 3.1.7 guarantees the existence of a finite basis…
+title: The main purpose of the proof was to replace an element of…
 kind: prose
 document: 3.1 Bases and Dimension
 url: /linear-algebra/bases-and-dimension/
-source: 2d69b4a77257332c7e1db8bd14d79b031ebea1595f6c045bab3407c92a61d3ff
+source: 9ac68e0577343be2a3639a74ac21a142affd64487497d9099f77f93e93995691
 skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-12-06
-body: 2d69b4a77257332c7e1db8bd14d79b031ebea1595f6c045bab3407c92a61d3ff
-words: 155
+generated: 2026-12-13
+body: 8a8975071e609ddbb8ba08dbd4b7431a28592ad8bd82741c801811a47c1032b8
+words: 89
 ---
 
-Theorem 3.1.7 guarantees the existence of a finite basis for every finitely generated vector space. However, it remains to determine whether different bases must have the same cardinality. To establish this invariance, it suffices to show that a finite linearly independent set cannot have more elements than a finite generating set. From a set-theoretic perspective, one way to establish this inequality is to construct an injection from the linearly independent set into the generating set. The exchange property suggests how such an injection might be obtained: introduce the linearly independent vectors one at a time, each time removing a distinct element of the original generating set without losing the generating property. If these replacements can always be carried out, the removed elements form a subset of the generating set with the same cardinality as the linearly independent set. The Steinitz replacement theorem establishes this stronger replacement principle, without requiring the generating set to be finite.
+The main purpose of the proof was to replace an element of A with ell. By taking a minimal subset of A indispensable for generating ell, we could construct a local situation in which the replacement is justified. From the conclusion of this theorem, we have the cardinality inequality sought above: a finite linearly independent set cannot have more elements than a generating set. Since every basis is both linearly independent and generating, this inequality suggests a way to compare the cardinalities of two bases by reversing their roles.

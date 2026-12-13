@@ -5,15 +5,15 @@
   "guid": "https://yeonsolkim.com/2026/08/17/5.-Linear-Dependence-and-Linear-Independence.html",
   "description": "Linearly dependent and independent sets: equivalent characterizations, subsets and supersets, adding a vector to an independent set, and unique representations.",
   "published_at": "2026-08-17T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/313006297e8796f17358004d4d1a5ab63dcbb5f14ac8e40afc6f06fb044781a5.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/bfb7eb7a8b007fb55e10fbc864b96b94dce690bc49c86292ee752bc696d66b2c.mp3",
   "stable": "https://audio.yeonsolkim.com/linear-algebra/linear-dependence-and-linear-independence.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/linear-algebra/linear-dependence-and-linear-independence.chapters.json",
-  "duration": 810.344,
-  "bytes": 12967126,
+  "duration": 777.305,
+  "bytes": 12438826,
   "voice": "cedar",
-  "page_key": "313006297e8796f17358004d4d1a5ab63dcbb5f14ac8e40afc6f06fb044781a5",
-  "skeleton_hash": "43204e059e63a6836c98e50e666fbb53af6f9cc6b706c86a7704b62df90aa68e",
-  "generated": "2026-12-10",
+  "page_key": "bfb7eb7a8b007fb55e10fbc864b96b94dce690bc49c86292ee752bc696d66b2c",
+  "skeleton_hash": "03d1821810fdbc10e833e079d0c5d7099e645bebc251097269228c14a1937591",
+  "generated": "2026-12-13",
   "podcast": true,
   "sections": [
     {
@@ -178,9 +178,9 @@
       "kind": "prose",
       "level": 2,
       "start": 323.567,
-      "duration": 31.855,
-      "source": "7e11abe6fffeb4b73edcdda210f011f32847ad0d64e29b020a4e1bb0080a42dc",
-      "audio": "8939d77bc8660557632e7e8d127b9ce123d4d908daff4168381fc46bd1ee1fbb",
+      "duration": 30.355,
+      "source": "9557deac7ad04cd6392aece64031fe5cc8fb5f3261434dd45ca9d848ba502aba",
+      "audio": "ed347c745cfbc0cfd05e74c61e43f5cce401f800ba403f2d5bcc0187e0d27ff3",
       "parent": null,
       "proves": null
     },
@@ -189,7 +189,7 @@
       "title": "Theorem 2.5.6",
       "kind": "theorem",
       "level": 2,
-      "start": 356.623,
+      "start": 355.122,
       "duration": 13.519,
       "source": "0d02e979fa3fa57b129a37f5fff7ad7aabfa8cb77dd2f2b54c25b5ff68fc9101",
       "audio": "797a1ac68400f6faf01442ef21d072958d1ede57d22370dfa074744b0faa1507",
@@ -201,10 +201,10 @@
       "title": "Proof",
       "kind": "proof",
       "level": 2,
-      "start": 371.342,
-      "duration": 122.935,
-      "source": "5bb8491bbfe2c71ecf1435e4cd93c8fb67db1441a9d10977e1b5dbb31e004823",
-      "audio": "057d9620d0cc197476156b40672bed8722ddaf0eef9b55e0018c790343b231c8",
+      "start": 369.841,
+      "duration": 119.024,
+      "source": "120fd6ce744a144bf3f301d4135e74d4a38eaea788b1ee7636c3e44663dd9e5f",
+      "audio": "60daf446a9b68226b037926cddbaf2820d3e69b77e04b1aa1447c630dcd62360",
       "parent": null,
       "proves": "theorem-2-5-6"
     },
@@ -213,7 +213,7 @@
       "title": "The notion of linear independence also can be formulated in…",
       "kind": "prose",
       "level": 2,
-      "start": 495.477,
+      "start": 490.065,
       "duration": 8.05,
       "source": "51aaf2028354bae57ef0445ca79b148daf070302614cd92f3ea3d4cac5d6434c",
       "audio": "16adf7ee3b1ffa9dba5c67f0ac09b3827530af4eb7d975d20aa733112fc7b3de",
@@ -225,7 +225,7 @@
       "title": "Corollary 2.5.7",
       "kind": "corollary",
       "level": 2,
-      "start": 504.727,
+      "start": 499.315,
       "duration": 12.322,
       "source": "39fec06edc45d808e6bcc363a58e73e17f4b76476400056c78b5382b8b847c46",
       "audio": "5d87d44107968d1bf3cc7cbbb341af91719f0d1327b182a58f1084c45f85f22f",
@@ -237,10 +237,10 @@
       "title": "Proof",
       "kind": "proof",
       "level": 2,
-      "start": 518.249,
-      "duration": 76.636,
-      "source": "e3337660236f3aaf714677341daa281ea66d9ab5c3c23c781d3b3e2d5d40e56c",
-      "audio": "93d254c7922dc016591fd23d568da74b48bea0fb1dc8bbb0363f19ee67bf73b8",
+      "start": 512.837,
+      "duration": 66.292,
+      "source": "5df23af9ee3ec02980dc01c04d0b05f8411e1ce1e0d43e9d3f40b33204234815",
+      "audio": "bd7f68b186ce2d869f186523fb2499d2576b9da2b48b53f0f45380caa80301ae",
       "parent": null,
       "proves": "corollary-2-5-7"
     },
@@ -249,7 +249,7 @@
       "title": "Proposition 2.5.8",
       "kind": "proposition",
       "level": 2,
-      "start": 596.085,
+      "start": 580.33,
       "duration": 24.167,
       "source": "be3d650b0f5b17f869238ef9e92fbc19d9e77d5d6559c4896427c4d21b650999",
       "audio": "0036fca502475b4d28152d0b8628fc5cdb1f61ce6f1ed00fe87c5d3e42fe4c6a",
@@ -261,10 +261,10 @@
       "title": "Proof",
       "kind": "proof",
       "level": 2,
-      "start": 621.452,
-      "duration": 88.593,
-      "source": "ffe0bcf2df0be59fca495d1b111cb265d6c5f290061b55d70558b66e6a7c5c7f",
-      "audio": "11c61cb46348704e36b2d3323d54d85f5c0b68256c8b50e61764297091f0db45",
+      "start": 605.697,
+      "duration": 83.272,
+      "source": "2ce286243aac1a285fb188e390bbe70af9aef5131e471ee54e03d434fc3bc500",
+      "audio": "5145e4ad656a8ff105e70c347b137d3c8424c1f5bc7410017827e34b8c6aaa7f",
       "parent": null,
       "proves": "proposition-2-5-8"
     },
@@ -273,10 +273,10 @@
       "title": "Example 2.5.9",
       "kind": "example",
       "level": 2,
-      "start": 711.246,
-      "duration": 99.098,
-      "source": "eb0835d35864836c8b5b78a47aab322777b8efa5e98c5c12c74fd3488651cfbe",
-      "audio": "09eea4159f60856a4a0937704cd49e3ce7729cd260a46f467e80415d452a9567",
+      "start": 690.168,
+      "duration": 87.136,
+      "source": "a7917b12ec4a1fb6e151ecdaee4284d8d32169cc9863b4df685d99f6ffbe9aa0",
+      "audio": "0a0328abfc2ce972412ad08fb5341dd937d57b571bff9b4c93e058c52a791622",
       "parent": null,
       "proves": null
     }
@@ -316,31 +316,31 @@
       "id": "theorem-2-5-5",
       "title": "Theorem 2.5.5",
       "start": 224.901,
-      "end": 356.623
+      "end": 355.122
     },
     {
       "id": "theorem-2-5-6",
       "title": "Theorem 2.5.6",
-      "start": 356.623,
-      "end": 504.727
+      "start": 355.122,
+      "end": 499.315
     },
     {
       "id": "corollary-2-5-7",
       "title": "Corollary 2.5.7",
-      "start": 504.727,
-      "end": 596.085
+      "start": 499.315,
+      "end": 580.33
     },
     {
       "id": "proposition-2-5-8",
       "title": "Proposition 2.5.8",
-      "start": 596.085,
-      "end": 711.246
+      "start": 580.33,
+      "end": 690.168
     },
     {
       "id": "example-2-5-9",
       "title": "Example 2.5.9",
-      "start": 711.246,
-      "end": 810.344
+      "start": 690.168,
+      "end": 777.305
     }
   ],
   "transcript_url": "https://yeonsolkim.com/audio/linear-algebra/linear-dependence-and-linear-independence.vtt"

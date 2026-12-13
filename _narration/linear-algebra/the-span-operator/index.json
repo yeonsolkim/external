@@ -2,11 +2,11 @@
   "url": "/linear-algebra/the-span-operator/",
   "title": "2.4 The Span Operator",
   "lang": "en",
-  "hash": "22efcd805f2ca50e4d8da0f24f01808bd8caaf53129c955e9918f231174f5d6e",
+  "hash": "1bff14d7c3bff9f8f0e91b44be034de89cf7f4a2aa2c081ca89b55c3762032d3",
   "skeleton": 5,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-09",
+  "updated": "2026-12-13",
   "sections": [
     {
       "id": "par-span-as-a-closure-operator",
@@ -31,7 +31,7 @@
       "file": "definition-2-4-1.md",
       "current": true,
       "edited": false,
-      "words": 77,
+      "words": 84,
       "math": 8
     },
     {
@@ -44,7 +44,7 @@
       "file": "definition-2-4-2.md",
       "current": true,
       "edited": false,
-      "words": 62,
+      "words": 64,
       "math": 7
     },
     {
@@ -57,7 +57,7 @@
       "file": "proposition-2-4-3.md",
       "current": true,
       "edited": false,
-      "words": 48,
+      "words": 54,
       "math": 5
     },
     {
@@ -70,7 +70,7 @@
       "file": "proof-proposition-2-4-3.md",
       "current": true,
       "edited": false,
-      "words": 96,
+      "words": 113,
       "math": 9
     },
     {
@@ -96,7 +96,7 @@
       "file": "theorem-2-4-4.md",
       "current": true,
       "edited": false,
-      "words": 55,
+      "words": 58,
       "math": 5
     },
     {
@@ -109,7 +109,7 @@
       "file": "proof-theorem-2-4-4.md",
       "current": true,
       "edited": false,
-      "words": 185,
+      "words": 202,
       "math": 24
     },
     {
@@ -122,7 +122,7 @@
       "file": "prose-after-proof-theorem-2-4-4.md",
       "current": true,
       "edited": false,
-      "words": 74,
+      "words": 72,
       "math": 2
     },
     {
@@ -135,7 +135,7 @@
       "file": "theorem-2-4-5.md",
       "current": true,
       "edited": false,
-      "words": 42,
+      "words": 41,
       "math": 4
     },
     {
@@ -148,7 +148,7 @@
       "file": "proof-theorem-2-4-5.md",
       "current": true,
       "edited": false,
-      "words": 182,
+      "words": 196,
       "math": 20
     },
     {
@@ -161,7 +161,7 @@
       "file": "prose-after-proof-theorem-2-4-5.md",
       "current": true,
       "edited": false,
-      "words": 63,
+      "words": 62,
       "math": 5
     },
     {
@@ -174,7 +174,7 @@
       "file": "theorem-2-4-6.md",
       "current": true,
       "edited": false,
-      "words": 62,
+      "words": 63,
       "math": 6
     },
     {
@@ -187,7 +187,7 @@
       "file": "proof-theorem-2-4-6.md",
       "current": true,
       "edited": false,
-      "words": 73,
+      "words": 75,
       "math": 7
     },
     {
@@ -200,7 +200,7 @@
       "file": "prose-after-proof-theorem-2-4-6.md",
       "current": true,
       "edited": false,
-      "words": 75,
+      "words": 76,
       "math": 6
     },
     {
@@ -226,7 +226,7 @@
       "file": "proof-theorem-2-4-7.md",
       "current": true,
       "edited": false,
-      "words": 380,
+      "words": 430,
       "math": 42
     },
     {
@@ -239,7 +239,7 @@
       "file": "theorem-2-4-8.md",
       "current": true,
       "edited": false,
-      "words": 52,
+      "words": 53,
       "math": 6
     },
     {
@@ -252,7 +252,7 @@
       "file": "proof-theorem-2-4-8.md",
       "current": true,
       "edited": false,
-      "words": 350,
+      "words": 396,
       "math": 41
     },
     {
@@ -278,7 +278,7 @@
       "file": "corollary-2-4-9.md",
       "current": true,
       "edited": false,
-      "words": 35,
+      "words": 38,
       "math": 3
     },
     {
@@ -291,7 +291,7 @@
       "file": "prose-after-corollary-2-4-9.md",
       "current": true,
       "edited": false,
-      "words": 137,
+      "words": 142,
       "math": 9
     },
     {
@@ -304,7 +304,7 @@
       "file": "corollary-2-4-10.md",
       "current": true,
       "edited": false,
-      "words": 32,
+      "words": 35,
       "math": 4
     },
     {
@@ -317,7 +317,7 @@
       "file": "proof-corollary-2-4-10.md",
       "current": true,
       "edited": false,
-      "words": 82,
+      "words": 87,
       "math": 6
     },
     {
@@ -343,7 +343,7 @@
       "file": "proposition-2-4-11.md",
       "current": true,
       "edited": false,
-      "words": 56,
+      "words": 62,
       "math": 6
     },
     {
@@ -351,12 +351,12 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "source": "d671c3584903670e729478669f10a56866623a491c914c112104c9fe2eb5dce2",
+      "source": "cd9fb1ac9d9533e500cebd8acda2f1f939ddba3f0d433313269c16b4945aa2fe",
       "skip": null,
       "file": "proof-proposition-2-4-11.md",
       "current": true,
       "edited": false,
-      "words": 114,
+      "words": 127,
       "math": 13
     },
     {
@@ -369,7 +369,7 @@
       "file": "example-2-4-12.md",
       "current": true,
       "edited": false,
-      "words": 54,
+      "words": 65,
       "math": 5
     },
     {
@@ -395,7 +395,7 @@
       "file": "theorem-2-4-13.md",
       "current": true,
       "edited": false,
-      "words": 65,
+      "words": 82,
       "math": 6
     },
     {
@@ -408,7 +408,7 @@
       "file": "proof-theorem-2-4-13.md",
       "current": true,
       "edited": false,
-      "words": 161,
+      "words": 191,
       "math": 15
     },
     {
@@ -434,7 +434,7 @@
       "file": null,
       "current": false,
       "edited": false,
-      "words": 52,
+      "words": 54,
       "math": 5
     }
   ]

@@ -4,25 +4,25 @@ title: Proof
 kind: proof
 document: 4.1 Linear Maps and Spaces of Linear Maps
 url: /linear-algebra/linear-maps-and-spaces-of-linear-maps/
-source: 98c2aad84689cb934daa41f1de519a40b3e3e7c3e84e38f3a540365d43140e05
+source: 49310f55b90602f6d264ef422cc8816e3e1bc5ce865cde8ebe5dd2dc4bdba147
 skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-12-09
-body: feaaae5b7c248edcb54d80f7fed946f86ffdc2ac62af0e41cb33b1bf69691157
-words: 400
+generated: 2026-12-13
+body: fca1344e8a776beb20b7f87293abf649d52940b9039d9f955e367dc2c54dcd90
+words: 413
 ---
 
-Proof. For each x in V, write c x equals phi B of x. Let u and v be in V and a in F, and put, S equals the support of c sub the quantity u plus v, union the support of c u, union the support of c v.
+Proof. For each x in V, let a x be its unique representation in terms of the basis B. Let u and v be in V and lambda in F, and put S equals support of a sub the quantity u plus v, union support of a u, union support of a v.
 
-Then S is finite and linearly independent. Since the sum over beta in the support of c sub the quantity u plus v of c sub the quantity u plus v of beta, times beta, equals the sum over beta in the support of c u of c u of beta, times beta, plus the sum over beta in the support of c v of c v of beta, times beta, we have, the sum over beta in S of the quantity c sub the quantity u plus v of beta minus c u of beta minus c v of beta, times beta, equals zero V.
+Then S is finite and linearly independent. Since the sum over beta in support of a sub the quantity u plus v, of a sub the quantity u plus v of beta, times beta, equals the sum over beta in support of a u, of a u of beta, times beta, plus the sum over beta in support of a v, of a v of beta, times beta, we have, the sum over beta in S, of the quantity a sub the quantity u plus v of beta minus a u of beta minus a v of beta, times beta, equals the zero vector in V.
 
-Since S is linearly independent, Theorem 2.5.6 yields, c sub the quantity u plus v of beta equals c u of beta plus c v of beta, for all beta in S, and this equality holds for all beta in B. It follows that c sub the quantity u plus v equals c u plus c v.
+Since S is linearly independent, Theorem 2.5.6 yields, a sub the quantity u plus v of beta, equals a u of beta plus a v of beta, for all beta in S, and this equality holds for all beta in the basis B. It follows that a sub the quantity u plus v equals a u plus a v.
 
-Similarly, let T equal the support of c sub a v, union the support of c v.
+Similarly, let T equal support of a sub the quantity lambda v, union support of a v.
 
-Then T is finite and linearly independent. Since the sum over beta in the support of c sub a v of c sub a v of beta, times beta, equals a times the sum over beta in the support of c v of c v of beta, times beta, we have, the sum over beta in T of the quantity c sub a v of beta minus a times c v of beta, times beta, equals zero V.
+Then T is finite and linearly independent. Since the sum over beta in support of a sub the quantity lambda v, of a sub the quantity lambda v of beta, times beta, equals lambda times the sum over beta in support of a v, of a v of beta, times beta, we have, the sum over beta in T, of the quantity a sub the quantity lambda v of beta minus lambda times a v of beta, times beta, equals the zero vector in V.
 
-Since T is linearly independent, Theorem 2.5.6 yields, c sub a v of beta equals a times c v of beta, for all beta in T, and this equality holds for all beta in B. It follows that c sub a v equals a times c v.
+Since T is linearly independent, Theorem 2.5.6 yields, a sub the quantity lambda v of beta, equals lambda times a v of beta, for all beta in T, and this equality holds for all beta in the basis B. It follows that a sub the quantity lambda v equals lambda times a v.
 
-We have shown that phi B of the quantity u plus v equals phi B of u plus phi B of v and phi B of a v equals a times phi B of v. Therefore phi B is linear. This completes the proof.
+We have shown that tau of the quantity u plus v equals tau of u plus tau of v and tau of the quantity lambda v equals lambda times tau of v. Therefore tau is linear. This completes the proof.

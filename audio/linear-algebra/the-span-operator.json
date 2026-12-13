@@ -5,15 +5,15 @@
   "guid": "https://yeonsolkim.com/2026/10/14/4.-The-Span-Operator.html",
   "description": "The span as a closure operator: closure operators and Moore collections, subspaces as the closed sets, and the finitary and exchange properties of span.",
   "published_at": "2026-10-14T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/6e3edbda7d6bb6b0919d8a061a2ef5bfc96f84ccac9a384b86c41af57444d972.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/5c0d819e41f6051eee95bf03e1e8878ff7acf767ce204a5ac4bd0a11ae71fbb0.mp3",
   "stable": "https://audio.yeonsolkim.com/linear-algebra/the-span-operator.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/linear-algebra/the-span-operator.chapters.json",
-  "duration": 1124.331,
-  "bytes": 17990523,
+  "duration": 1124.776,
+  "bytes": 17997628,
   "voice": "cedar",
-  "page_key": "6e3edbda7d6bb6b0919d8a061a2ef5bfc96f84ccac9a384b86c41af57444d972",
-  "skeleton_hash": "22efcd805f2ca50e4d8da0f24f01808bd8caaf53129c955e9918f231174f5d6e",
-  "generated": "2026-12-10",
+  "page_key": "5c0d819e41f6051eee95bf03e1e8878ff7acf767ce204a5ac4bd0a11ae71fbb0",
+  "skeleton_hash": "1bff14d7c3bff9f8f0e91b44be034de89cf7f4a2aa2c081ca89b55c3762032d3",
+  "generated": "2026-12-13",
   "podcast": true,
   "sections": [
     {
@@ -316,7 +316,7 @@
       "audio": "f191b74553c7c12ef04c3f6d176e507a77e4811e15157f7fa2e34f75ec8a9503",
       "parent": null,
       "proves": null,
-      "span": 278.173
+      "span": 278.618
     },
     {
       "id": "proposition-2-4-11",
@@ -336,9 +336,9 @@
       "kind": "proof",
       "level": 3,
       "start": 888.291,
-      "duration": 42.348,
-      "source": "d671c3584903670e729478669f10a56866623a491c914c112104c9fe2eb5dce2",
-      "audio": "cf6e7eb49e364445ff7919e5a00ff0ed4b3e8d165ad1cc781f4b000f9672475f",
+      "duration": 42.794,
+      "source": "cd9fb1ac9d9533e500cebd8acda2f1f939ddba3f0d433313269c16b4945aa2fe",
+      "audio": "dc77f8ec21e221a58f0b48955f5a2c2719342666d1210336712ea4c0b7d91fd3",
       "parent": "par-further-properties-of-the-span-operator",
       "proves": "proposition-2-4-11"
     },
@@ -347,7 +347,7 @@
       "title": "Example 2.4.12",
       "kind": "example",
       "level": 3,
-      "start": 931.839,
+      "start": 932.285,
       "duration": 31.287,
       "source": "3ef92d0ce6f27b47164995ad220d335a472cc1cb14b7a6a92cdbfafee9242d90",
       "audio": "3a2db37cb0f8c60a421872a546e32b01caca07d41fe5ad93f303fc13d4acf6d8",
@@ -359,7 +359,7 @@
       "title": "Fix a subset … of ….",
       "kind": "prose",
       "level": 3,
-      "start": 964.327,
+      "start": 964.772,
       "duration": 46.92,
       "source": "8028adbb401cb5f896aa001b5359b19caac60eb5579249088a9b43fde9530cc9",
       "audio": "50c341223713b07e1470e776afb6fa5877684f4dc197677c783215bd070801be",
@@ -371,7 +371,7 @@
       "title": "Theorem 2.4.13",
       "kind": "theorem",
       "level": 3,
-      "start": 1012.446,
+      "start": 1012.892,
       "duration": 31.276,
       "source": "4b79929da4af0f91acb7429514434e22d1549917d7f9112fddcc7af693b3ac0a",
       "audio": "7c580847c0f44672aa4097f6af833900930ff1137dbc0f165e68fd848017e71b",
@@ -383,7 +383,7 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 1044.923,
+      "start": 1045.368,
       "duration": 79.408,
       "source": "6528d9e76fa2866ae7052fe4713459b14d9fddc4a2b1c4b100eac389ff8c17c1",
       "audio": "7fc270d1dca64d904416337cfff6028229d7f6caf67bfe60281ea200d92459ad",
@@ -402,7 +402,7 @@
       "id": "par-further-properties-of-the-span-operator",
       "title": "Further properties of the span operator",
       "start": 846.158,
-      "end": 1124.331
+      "end": 1124.776
     }
   ],
   "transcript_url": "https://yeonsolkim.com/audio/linear-algebra/the-span-operator.vtt"

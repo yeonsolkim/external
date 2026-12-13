@@ -10,7 +10,7 @@
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <itunes:category text="Science"><itunes:category text="Mathematics"/></itunes:category>
-<lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
 <itunes:image href="https://yeonsolkim.com/assets/images/podcast-cover-2.png"/>
 <image><url>https://yeonsolkim.com/assets/images/podcast-cover-2.png</url><title>External</title><link>https://yeonsolkim.com/</link></image>
 <item>
@@ -55,8 +55,8 @@
 <guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/the-dimension-function/</guid>
 <pubDate>Tue, 03 Nov 2026 15:00:00 +0000</pubDate>
 <description>We first demonstrate that the power set 𝒫(V) of a vector space V and the collection Sub(V) of all subspaces of V are lattices. Read the page at https://yeonsolkim.com/linear-algebra/the-dimension-function/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/the-dimension-function.mp3" length="16755131" type="audio/mpeg"/>
-<itunes:duration>0:17:27</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/the-dimension-function.mp3" length="16790240" type="audio/mpeg"/>
+<itunes:duration>0:17:29</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/the-dimension-function.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/the-dimension-function.vtt" type="text/vtt" language="en"/>
@@ -91,8 +91,8 @@
 <guid isPermaLink="false">https://yeonsolkim.com/2026/10/14/4.-The-Span-Operator.html</guid>
 <pubDate>Wed, 14 Oct 2026 15:00:00 +0000</pubDate>
 <description>The span as a closure operator: closure operators and Moore collections, subspaces as the closed sets, and the finitary and exchange properties of span. Read the page at https://yeonsolkim.com/linear-algebra/the-span-operator/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/the-span-operator.mp3" length="17990523" type="audio/mpeg"/>
-<itunes:duration>0:18:44</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/the-span-operator.mp3" length="17997628" type="audio/mpeg"/>
+<itunes:duration>0:18:45</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/the-span-operator.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/the-span-operator.vtt" type="text/vtt" language="en"/>
@@ -102,9 +102,9 @@
 <link>https://yeonsolkim.com/linear-algebra/bases-and-dimension/</link>
 <guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/bases-and-dimension/</guid>
 <pubDate>Thu, 08 Oct 2026 15:00:00 +0000</pubDate>
-<description>Bases as independent generating sets, coordinates, the Steinitz replacement theorem, dimension, and extending an independent set to a basis. Read the page at https://yeonsolkim.com/linear-algebra/bases-and-dimension/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/bases-and-dimension.mp3" length="17019596" type="audio/mpeg"/>
-<itunes:duration>0:17:44</itunes:duration>
+<description>Bases as independent generating sets, unique representations, the Steinitz replacement theorem, dimension, and extending an independent set to a basis. Read the page at https://yeonsolkim.com/linear-algebra/bases-and-dimension/</description>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/bases-and-dimension.mp3" length="16360474" type="audio/mpeg"/>
+<itunes:duration>0:17:02</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/bases-and-dimension.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/bases-and-dimension.vtt" type="text/vtt" language="en"/>
@@ -175,8 +175,8 @@
 <guid isPermaLink="false">https://yeonsolkim.com/2026/08/17/5.-Linear-Dependence-and-Linear-Independence.html</guid>
 <pubDate>Mon, 17 Aug 2026 15:00:00 +0000</pubDate>
 <description>Linearly dependent and independent sets: equivalent characterizations, subsets and supersets, adding a vector to an independent set, and unique representations. Read the page at https://yeonsolkim.com/linear-algebra/linear-dependence-and-linear-independence/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/linear-dependence-and-linear-independence.mp3" length="12967126" type="audio/mpeg"/>
-<itunes:duration>0:13:30</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/linear-dependence-and-linear-independence.mp3" length="12438826" type="audio/mpeg"/>
+<itunes:duration>0:12:57</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/linear-dependence-and-linear-independence.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/linear-dependence-and-linear-independence.vtt" type="text/vtt" language="en"/>
@@ -223,8 +223,8 @@
 <guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/linear-combinations-and-spans/</guid>
 <pubDate>Sun, 21 Jun 2026 15:00:00 +0000</pubDate>
 <description>Finite sums of indexed families in a commutative monoid, then linear combinations, the span of a set, generating sets, and representations of a vector. Read the page at https://yeonsolkim.com/linear-algebra/linear-combinations-and-spans/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/linear-combinations-and-spans.mp3" length="19921505" type="audio/mpeg"/>
-<itunes:duration>0:20:45</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/linear-combinations-and-spans.mp3" length="19849616" type="audio/mpeg"/>
+<itunes:duration>0:20:41</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/linear-combinations-and-spans.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/linear-combinations-and-spans.vtt" type="text/vtt" language="en"/>

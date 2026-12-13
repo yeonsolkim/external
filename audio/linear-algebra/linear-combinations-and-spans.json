@@ -5,15 +5,15 @@
   "guid": "https://yeonsolkim.com/linear-algebra/linear-combinations-and-spans/",
   "description": "Finite sums of indexed families in a commutative monoid, then linear combinations, the span of a set, generating sets, and representations of a vector.",
   "published_at": "2026-06-21T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/6c0ee4e9ca4698c967cf43d4c8a14b950776d25897b155c5dbaa7e3045b39f92.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/0f29cd8f5307bbd2b68b062d8e151428c6b9d6d01cb9ef2800b7cbb80f51f29c.mp3",
   "stable": "https://audio.yeonsolkim.com/linear-algebra/linear-combinations-and-spans.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/linear-algebra/linear-combinations-and-spans.chapters.json",
-  "duration": 1245.02,
-  "bytes": 19921505,
+  "duration": 1240.513,
+  "bytes": 19849616,
   "voice": "cedar",
-  "page_key": "6c0ee4e9ca4698c967cf43d4c8a14b950776d25897b155c5dbaa7e3045b39f92",
-  "skeleton_hash": "ebefa874c068c4ddba33d0762b2d39484921155dee5dd99bec959bd90fdea0a3",
-  "generated": "2026-12-10",
+  "page_key": "0f29cd8f5307bbd2b68b062d8e151428c6b9d6d01cb9ef2800b7cbb80f51f29c",
+  "skeleton_hash": "c581905c72bdad8aaf2dc5906e360b181de015b7297e0dde07baa65525a713df",
+  "generated": "2026-12-13",
   "podcast": true,
   "sections": [
     {
@@ -244,7 +244,7 @@
       "audio": "4ebb1b804ccf1b01037d115759ea0fa91a08d9e040874795c64e3d4926fa8fc6",
       "parent": null,
       "proves": null,
-      "span": 397.905
+      "span": 393.398
     },
     {
       "id": "definition-2-3-8",
@@ -324,9 +324,9 @@
       "kind": "definition",
       "level": 3,
       "start": 1119.155,
-      "duration": 35.564,
-      "source": "5bec6692e2fc76232b0eb3edaac890b40ebda8733a415db9ace44fd4cfa4f948",
-      "audio": "f5b0d5f7f8c13532f32e894ba0d433df52f3ce6b43a54b6b26b8a4958c1c43e9",
+      "duration": 35.695,
+      "source": "5e75c75905cf5e13de749c517dc93f30df92122a9714d0713c7f453619c20284",
+      "audio": "a2a673592d89a51693c65b3d180dcc464c4860da032bd9b11f1e9982d1da7fcb",
       "parent": "par-linear-combinations-and-spans",
       "proves": null
     },
@@ -335,7 +335,7 @@
       "title": "Proposition 2.3.14",
       "kind": "proposition",
       "level": 3,
-      "start": 1155.919,
+      "start": 1156.05,
       "duration": 14.471,
       "source": "e4ed50ae09bcb092b7cfdc675db424533c3b0be2467927ff7ff1a68d0c9af302",
       "audio": "7d6b309b6b0cfb80934d7f447fa3abc978dd80d776da761c9d89374edca3d2fb",
@@ -347,10 +347,10 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 1171.59,
-      "duration": 73.429,
-      "source": "116981fbf73aa10e297268ebcdcb55fee5133e08e725794ed0d9d18766217b31",
-      "audio": "f9cda3038f9142b6cfa99628e054383933f8954f87b903ff9c68ae9ae0ee3bb3",
+      "start": 1171.721,
+      "duration": 68.791,
+      "source": "9fa00b3189220d93d84b92ec5593fd9617f2c86578e0a7de740a83729a2441f4",
+      "audio": "6290d00efe81ead5148bddfbdf58c5a193419216989c0ea61c75fe67492e15c1",
       "parent": "par-linear-combinations-and-spans",
       "proves": "proposition-2-3-14"
     }
@@ -366,7 +366,7 @@
       "id": "par-linear-combinations-and-spans",
       "title": "Linear combinations and spans",
       "start": 847.114,
-      "end": 1245.02
+      "end": 1240.513
     }
   ],
   "transcript_url": "https://yeonsolkim.com/audio/linear-algebra/linear-combinations-and-spans.vtt"

@@ -1,6 +1,6 @@
 WEBVTT
 
-NOTE page 6c0ee4e9ca4698c967cf43d4c8a14b950776d25897b155c5dbaa7e3045b39f92, transcript v1
+NOTE page 0f29cd8f5307bbd2b68b062d8e151428c6b9d6d01cb9ef2800b7cbb80f51f29c, transcript v1
 
 00:00:00.000 --> 00:00:02.475
 The finite sum of an indexed family.
@@ -422,53 +422,53 @@ This suggests an essentially concise characterization of span membership: the ex
 00:18:34.216 --> 00:18:37.955
 We formalize this idea through finitely supported functions.
 
-00:18:39.155 --> 00:18:42.506
+00:18:39.155 --> 00:18:42.544
 Definition 2.3.13.
 
-00:18:42.506 --> 00:18:48.136
+00:18:42.544 --> 00:18:48.238
 Let S be a subset of a vector space V over a field F, and let v belong to V.
 
-00:18:48.136 --> 00:18:59.194
-A representation of v in terms of S is a function c from S to F with finite support such that, v equals the sum over s in the support of c of c of s times s.
+00:18:48.238 --> 00:18:59.422
+A representation of v in terms of S is a function a from S to F with finite support such that, v equals the sum over s in the support of a of a of s times s.
 
-00:18:59.794 --> 00:19:08.442
-We may write c sub v superscript S to indicate the vector v and the set S, omitting either index when it is clear from context.
+00:19:00.022 --> 00:19:08.613
+We may write a sub v superscript S to indicate the vector v and the set S, omitting either index when it is clear from context.
 
-00:19:08.442 --> 00:19:14.719
-Two representations of the same vector in terms of the same set may be denoted by c and d.
+00:19:08.613 --> 00:19:14.850
+Two representations of the same vector in terms of the same set may be denoted by a and b.
 
-00:19:15.919 --> 00:19:19.214
+00:19:16.050 --> 00:19:19.345
 Proposition 2.3.14.
 
-00:19:19.214 --> 00:19:24.640
+00:19:19.345 --> 00:19:24.771
 Let S be a subset of a vector space V over a field F, and let v belong to V.
 
-00:19:24.640 --> 00:19:30.390
+00:19:24.771 --> 00:19:30.521
 Then, v belongs to span of S if and only if v has a representation in terms of S.
 
-00:19:31.590 --> 00:19:32.748
+00:19:31.721 --> 00:19:32.717
 Proof.
 
-00:19:32.748 --> 00:19:48.788
-If v belongs to span of S, Definition 2.3.8 gives a finite set I and indexed families s i, for i in I, in S, and a i, for i in I, in F, such that v equals the sum over i in I of a i s i.
+00:19:32.717 --> 00:19:47.448
+If v belongs to span of S, Definition 2.3.8 gives a finite set I and indexed families s i, for i in I, in S and a i, for i in I, in F such that we have, v equals the sum over i in I of a i times s i.
 
-00:19:49.388 --> 00:20:02.423
-Put J equal to the set of s i such that i belongs to I, and define c from S to F by c of s equals the sum over i in I such that s i equals s of a i.
+00:19:48.048 --> 00:19:58.699
+Put J equal to the set of s i such that i belongs to I, and define a from S to F by a of s equals the sum over i in I such that s i equals s, of a i.
 
-00:20:03.023 --> 00:20:08.571
-If s does not belong to J, the defining sum is empty, so c of s equals zero.
+00:19:58.699 --> 00:20:04.398
+If s does not belong to J, the defining sum is empty, so a of s equals zero.
 
-00:20:08.571 --> 00:20:12.798
-Hence the support of c is contained in J, and is finite.
+00:20:04.398 --> 00:20:08.129
+Hence support of a is contained in J is finite.
 
-00:20:12.798 --> 00:20:36.047
-By Theorem 2.3.4 applied to i maps to s i, Proposition 2.3.7 part three, and Proposition 2.3.3, v equals the sum over i in I of a i s i, which equals the sum over s in J of the sum over i in I such that s i equals s of a i s, which equals the sum over s in J of c of s times s, which equals the sum over s in the support of c of c of s times s.
+00:20:08.129 --> 00:20:32.416
+By Theorem 2.3.4 applied to i maps to s i, Proposition 2.3.7, part 3, and Proposition 2.3.3, v equals the sum over i in I of a i times s i, which equals the sum over s in J of the sum over i in I such that s i equals s, of a i times s, which equals the sum over s in J of a of s times s, which equals the sum over s in support of a of a of s times s.
 
-00:20:36.647 --> 00:20:40.446
-Thus c is a representation of v in terms of S.
+00:20:33.016 --> 00:20:36.418
+Thus a is a representation of v in terms of S.
 
-00:20:40.446 --> 00:20:42.697
+00:20:36.418 --> 00:20:38.433
 The converse is trivial.
 
-00:20:42.697 --> 00:20:45.019
+00:20:38.433 --> 00:20:40.512
 This completes the proof.

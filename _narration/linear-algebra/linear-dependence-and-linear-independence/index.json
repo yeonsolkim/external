@@ -2,11 +2,11 @@
   "url": "/linear-algebra/linear-dependence-and-linear-independence/",
   "title": "2.5 Linear Dependence and Linear Independence",
   "lang": "en",
-  "hash": "43204e059e63a6836c98e50e666fbb53af6f9cc6b706c86a7704b62df90aa68e",
+  "hash": "03d1821810fdbc10e833e079d0c5d7099e645bebc251097269228c14a1937591",
   "skeleton": 5,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-09",
+  "updated": "2026-12-13",
   "sections": [
     {
       "id": "introduction",
@@ -31,7 +31,7 @@
       "file": "example-2-5-1.md",
       "current": true,
       "edited": false,
-      "words": 85,
+      "words": 92,
       "math": 9
     },
     {
@@ -57,7 +57,7 @@
       "file": "definition-2-5-2.md",
       "current": true,
       "edited": false,
-      "words": 70,
+      "words": 75,
       "math": 7
     },
     {
@@ -83,7 +83,7 @@
       "file": "proposition-2-5-3.md",
       "current": true,
       "edited": false,
-      "words": 48,
+      "words": 54,
       "math": 5
     },
     {
@@ -96,7 +96,7 @@
       "file": "proof-proposition-2-5-3.md",
       "current": true,
       "edited": false,
-      "words": 54,
+      "words": 71,
       "math": 5
     },
     {
@@ -122,7 +122,7 @@
       "file": "proposition-2-5-4.md",
       "current": true,
       "edited": false,
-      "words": 59,
+      "words": 61,
       "math": 6
     },
     {
@@ -135,7 +135,7 @@
       "file": "proof-proposition-2-5-4.md",
       "current": true,
       "edited": false,
-      "words": 64,
+      "words": 81,
       "math": 6
     },
     {
@@ -161,7 +161,7 @@
       "file": "theorem-2-5-5.md",
       "current": true,
       "edited": false,
-      "words": 51,
+      "words": 55,
       "math": 5
     },
     {
@@ -174,7 +174,7 @@
       "file": "proof-theorem-2-5-5.md",
       "current": true,
       "edited": false,
-      "words": 147,
+      "words": 194,
       "math": 16
     },
     {
@@ -182,12 +182,12 @@
       "title": "In the language of linear algebra, the redundancy of a…",
       "kind": "prose",
       "level": 2,
-      "source": "7e11abe6fffeb4b73edcdda210f011f32847ad0d64e29b020a4e1bb0080a42dc",
+      "source": "9557deac7ad04cd6392aece64031fe5cc8fb5f3261434dd45ca9d848ba502aba",
       "skip": null,
       "file": "prose-after-proof-theorem-2-5-5.md",
       "current": true,
       "edited": false,
-      "words": 103,
+      "words": 108,
       "math": 8
     },
     {
@@ -208,12 +208,12 @@
       "title": "Proof",
       "kind": "proof",
       "level": 2,
-      "source": "5bb8491bbfe2c71ecf1435e4cd93c8fb67db1441a9d10977e1b5dbb31e004823",
+      "source": "120fd6ce744a144bf3f301d4135e74d4a38eaea788b1ee7636c3e44663dd9e5f",
       "skip": null,
       "file": "proof-theorem-2-5-6.md",
       "current": true,
       "edited": false,
-      "words": 253,
+      "words": 301,
       "math": 27
     },
     {
@@ -239,7 +239,7 @@
       "file": "corollary-2-5-7.md",
       "current": true,
       "edited": false,
-      "words": 53,
+      "words": 54,
       "math": 5
     },
     {
@@ -247,12 +247,12 @@
       "title": "Proof",
       "kind": "proof",
       "level": 2,
-      "source": "e3337660236f3aaf714677341daa281ea66d9ab5c3c23c781d3b3e2d5d40e56c",
+      "source": "5df23af9ee3ec02980dc01c04d0b05f8411e1ce1e0d43e9d3f40b33204234815",
       "skip": null,
       "file": "proof-corollary-2-5-7.md",
       "current": true,
       "edited": false,
-      "words": 173,
+      "words": 203,
       "math": 17
     },
     {
@@ -265,7 +265,7 @@
       "file": "proposition-2-5-8.md",
       "current": true,
       "edited": false,
-      "words": 80,
+      "words": 81,
       "math": 7
     },
     {
@@ -273,12 +273,12 @@
       "title": "Proof",
       "kind": "proof",
       "level": 2,
-      "source": "ffe0bcf2df0be59fca495d1b111cb265d6c5f290061b55d70558b66e6a7c5c7f",
+      "source": "2ce286243aac1a285fb188e390bbe70af9aef5131e471ee54e03d434fc3bc500",
       "skip": null,
       "file": "proof-proposition-2-5-8.md",
       "current": true,
       "edited": false,
-      "words": 223,
+      "words": 249,
       "math": 24
     },
     {
@@ -286,12 +286,12 @@
       "title": "Example 2.5.9",
       "kind": "example",
       "level": 2,
-      "source": "eb0835d35864836c8b5b78a47aab322777b8efa5e98c5c12c74fd3488651cfbe",
+      "source": "a7917b12ec4a1fb6e151ecdaee4284d8d32169cc9863b4df685d99f6ffbe9aa0",
       "skip": null,
       "file": "example-2-5-9.md",
       "current": true,
       "edited": false,
-      "words": 161,
+      "words": 190,
       "math": 16
     },
     {
@@ -317,7 +317,7 @@
       "file": null,
       "current": false,
       "edited": false,
-      "words": 52,
+      "words": 55,
       "math": 6
     },
     {
@@ -330,7 +330,7 @@
       "file": null,
       "current": false,
       "edited": false,
-      "words": 45,
+      "words": 49,
       "math": 4
     },
     {
@@ -343,7 +343,7 @@
       "file": null,
       "current": false,
       "edited": false,
-      "words": 151,
+      "words": 172,
       "math": 15
     },
     {
@@ -369,7 +369,7 @@
       "file": null,
       "current": false,
       "edited": false,
-      "words": 81,
+      "words": 89,
       "math": 8
     },
     {
@@ -382,7 +382,7 @@
       "file": null,
       "current": false,
       "edited": false,
-      "words": 23,
+      "words": 29,
       "math": 2
     },
     {
@@ -395,7 +395,7 @@
       "file": null,
       "current": false,
       "edited": false,
-      "words": 55,
+      "words": 65,
       "math": 6
     },
     {
@@ -408,7 +408,7 @@
       "file": null,
       "current": false,
       "edited": false,
-      "words": 49,
+      "words": 51,
       "math": 5
     }
   ]

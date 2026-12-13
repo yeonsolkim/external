@@ -2,11 +2,11 @@
   "url": "/linear-algebra/linear-combinations-and-spans/",
   "title": "2.3 Linear Combinations and Spans",
   "lang": "en",
-  "hash": "ebefa874c068c4ddba33d0762b2d39484921155dee5dd99bec959bd90fdea0a3",
+  "hash": "c581905c72bdad8aaf2dc5906e360b181de015b7297e0dde07baa65525a713df",
   "skeleton": 5,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-09",
+  "updated": "2026-12-13",
   "sections": [
     {
       "id": "par-the-finite-sum-of-an-indexed-family",
@@ -31,7 +31,7 @@
       "file": "definition-2-3-1.md",
       "current": true,
       "edited": false,
-      "words": 100,
+      "words": 116,
       "math": 7
     },
     {
@@ -44,7 +44,7 @@
       "file": "proposition-2-3-2.md",
       "current": true,
       "edited": false,
-      "words": 72,
+      "words": 74,
       "math": 5
     },
     {
@@ -57,7 +57,7 @@
       "file": "proof-proposition-2-3-2.md",
       "current": true,
       "edited": false,
-      "words": 223,
+      "words": 263,
       "math": 20
     },
     {
@@ -70,7 +70,7 @@
       "file": "proposition-2-3-3.md",
       "current": true,
       "edited": false,
-      "words": 58,
+      "words": 68,
       "math": 6
     },
     {
@@ -83,7 +83,7 @@
       "file": "proof-proposition-2-3-3.md",
       "current": true,
       "edited": false,
-      "words": 156,
+      "words": 219,
       "math": 15
     },
     {
@@ -109,7 +109,7 @@
       "file": "theorem-2-3-4.md",
       "current": true,
       "edited": false,
-      "words": 66,
+      "words": 74,
       "math": 7
     },
     {
@@ -122,7 +122,7 @@
       "file": "proof-theorem-2-3-4.md",
       "current": true,
       "edited": false,
-      "words": 141,
+      "words": 173,
       "math": 15
     },
     {
@@ -148,7 +148,7 @@
       "file": "corollary-2-3-5.md",
       "current": true,
       "edited": false,
-      "words": 64,
+      "words": 71,
       "math": 7
     },
     {
@@ -161,7 +161,7 @@
       "file": "proof-corollary-2-3-5.md",
       "current": true,
       "edited": false,
-      "words": 73,
+      "words": 83,
       "math": 7
     },
     {
@@ -187,7 +187,7 @@
       "file": "corollary-2-3-6.md",
       "current": true,
       "edited": false,
-      "words": 55,
+      "words": 68,
       "math": 6
     },
     {
@@ -200,7 +200,7 @@
       "file": "proof-corollary-2-3-6.md",
       "current": true,
       "edited": true,
-      "words": 93,
+      "words": 118,
       "math": 9
     },
     {
@@ -226,7 +226,7 @@
       "file": "proposition-2-3-7.md",
       "current": true,
       "edited": false,
-      "words": 133,
+      "words": 155,
       "math": 15
     },
     {
@@ -239,7 +239,7 @@
       "file": "proof-proposition-2-3-7.md",
       "current": true,
       "edited": false,
-      "words": 275,
+      "words": 355,
       "math": 24
     },
     {
@@ -265,7 +265,7 @@
       "file": "definition-2-3-8.md",
       "current": true,
       "edited": false,
-      "words": 169,
+      "words": 181,
       "math": 19
     },
     {
@@ -278,7 +278,7 @@
       "file": "definition-2-3-9.md",
       "current": true,
       "edited": false,
-      "words": 98,
+      "words": 100,
       "math": 10
     },
     {
@@ -291,7 +291,7 @@
       "file": "example-2-3-10.md",
       "current": true,
       "edited": false,
-      "words": 58,
+      "words": 62,
       "math": 4
     },
     {
@@ -304,7 +304,7 @@
       "file": "example-2-3-11.md",
       "current": true,
       "edited": false,
-      "words": 203,
+      "words": 254,
       "math": 8
     },
     {
@@ -317,7 +317,7 @@
       "file": "example-2-3-12.md",
       "current": true,
       "edited": false,
-      "words": 39,
+      "words": 46,
       "math": 4
     },
     {
@@ -338,12 +338,12 @@
       "title": "Definition 2.3.13",
       "kind": "definition",
       "level": 3,
-      "source": "5bec6692e2fc76232b0eb3edaac890b40ebda8733a415db9ace44fd4cfa4f948",
+      "source": "5e75c75905cf5e13de749c517dc93f30df92122a9714d0713c7f453619c20284",
       "skip": null,
       "file": "definition-2-3-13.md",
       "current": true,
       "edited": false,
-      "words": 134,
+      "words": 140,
       "math": 13
     },
     {
@@ -356,7 +356,7 @@
       "file": "proposition-2-3-14.md",
       "current": true,
       "edited": false,
-      "words": 63,
+      "words": 65,
       "math": 7
     },
     {
@@ -364,12 +364,12 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "source": "116981fbf73aa10e297268ebcdcb55fee5133e08e725794ed0d9d18766217b31",
+      "source": "9fa00b3189220d93d84b92ec5593fd9617f2c86578e0a7de740a83729a2441f4",
       "skip": null,
       "file": "proof-proposition-2-3-14.md",
       "current": true,
       "edited": false,
-      "words": 165,
+      "words": 198,
       "math": 18
     }
   ]

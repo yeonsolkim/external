@@ -2,11 +2,11 @@
   "url": "/linear-algebra/the-dimension-function/",
   "title": "3.2 The Dimension Function",
   "lang": "en",
-  "hash": "40f7c5fdb54dd97e4dd82457f36e1dd97ddbe7b6c2816af3edb95042315511c5",
+  "hash": "19301a477e90620816e75b0b2613dd929bd17b6b594a03af58efc7cca7d4ff16",
   "skeleton": 5,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-09",
+  "updated": "2026-12-13",
   "sections": [
     {
       "id": "par-the-subset-lattice-and-subspace-lattice",
@@ -31,7 +31,7 @@
       "file": "proposition-3-2-1.md",
       "current": true,
       "edited": false,
-      "words": 72,
+      "words": 79,
       "math": 6
     },
     {
@@ -44,7 +44,7 @@
       "file": "proof-proposition-3-2-1.md",
       "current": true,
       "edited": false,
-      "words": 206,
+      "words": 232,
       "math": 24
     },
     {
@@ -57,7 +57,7 @@
       "file": "proposition-3-2-2.md",
       "current": true,
       "edited": false,
-      "words": 75,
+      "words": 84,
       "math": 7
     },
     {
@@ -70,7 +70,7 @@
       "file": "proof-proposition-3-2-2.md",
       "current": true,
       "edited": false,
-      "words": 147,
+      "words": 158,
       "math": 16
     },
     {
@@ -109,7 +109,7 @@
       "file": "proof-theorem-3-2-3.md",
       "current": true,
       "edited": false,
-      "words": 271,
+      "words": 280,
       "math": 26
     },
     {
@@ -122,7 +122,7 @@
       "file": "par-galois-connections-between-the-two-lattices.md",
       "current": true,
       "edited": false,
-      "words": 76,
+      "words": 75,
       "math": 2
     },
     {
@@ -135,7 +135,7 @@
       "file": "definition-3-2-4.md",
       "current": true,
       "edited": false,
-      "words": 121,
+      "words": 130,
       "math": 13
     },
     {
@@ -161,7 +161,7 @@
       "file": "proof-theorem-3-2-5.md",
       "current": true,
       "edited": false,
-      "words": 344,
+      "words": 345,
       "math": 32
     },
     {
@@ -187,7 +187,7 @@
       "file": "definition-3-2-6.md",
       "current": true,
       "edited": false,
-      "words": 32,
+      "words": 31,
       "math": 2
     },
     {
@@ -200,7 +200,7 @@
       "file": "theorem-3-2-7.md",
       "current": true,
       "edited": false,
-      "words": 77,
+      "words": 75,
       "math": 7
     },
     {
@@ -213,7 +213,7 @@
       "file": "proof-theorem-3-2-7.md",
       "current": true,
       "edited": false,
-      "words": 195,
+      "words": 205,
       "math": 22
     },
     {
@@ -265,7 +265,7 @@
       "file": "theorem-3-2-9.md",
       "current": true,
       "edited": false,
-      "words": 31,
+      "words": 33,
       "math": 2
     },
     {
@@ -273,12 +273,12 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "source": "f88dbec0decdf40ce80ddc0fa3dd3b1ebf55df05d5157e103ee086724be3c36a",
+      "source": "0ca8fd0de0fd74b0c62e7a98be2742bdac4dba3bb9d04b931ce6eb1c6792df55",
       "skip": null,
       "file": "proof-theorem-3-2-9.md",
       "current": true,
       "edited": false,
-      "words": 234,
+      "words": 239,
       "math": 25
     },
     {
@@ -304,7 +304,7 @@
       "file": "proof-corollary-3-2-10.md",
       "current": true,
       "edited": false,
-      "words": 86,
+      "words": 88,
       "math": 7
     },
     {
@@ -317,7 +317,7 @@
       "file": "definition-3-2-11.md",
       "current": true,
       "edited": false,
-      "words": 35,
+      "words": 37,
       "math": 2
     },
     {
