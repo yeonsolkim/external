@@ -7,6 +7,7 @@ import contextlib
 import io
 import os
 import random
+import re
 import sys
 import tempfile
 import unittest
@@ -271,8 +272,13 @@ class Macros(unittest.TestCase):
         self.assertEqual(format_text(r"Let $\phi$ be.").changed, 0)
 
     def test_the_vaults_note_is_read(self):
+        # Checked against the note's own first definition, whichever it is: the user adds and
+        # removes macros there.
         import tex_macros
-        self.assertEqual(tex_macros.load().get("hom"), r"\operatorname{Hom}")
+        first = re.search(r"^\\newcommand\{\\([A-Za-z]+)\}\{(.*)\}$",
+                          tex_macros.NOTE.read_text(encoding="utf-8"), re.M)
+        self.assertIsNotNone(first, "the note defines no macro")
+        self.assertEqual(tex_macros.load().get(first.group(1)), first.group(2))
 
 
 class MacroCopies(unittest.TestCase):

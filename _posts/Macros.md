@@ -16,20 +16,12 @@ Obsidian writes each macro out in a post when the post comes into Reading view (
 \newcommand{\interior}{\operatorname{int}}
 \newcommand{\Re}{\operatorname{Re}}
 \newcommand{\Im}{\operatorname{Im}}
-\newcommand{\span}{\operatorname{span}}
 \newcommand{\cl}{\operatorname{cl}}
-\newcommand{\supp}{\operatorname{supp}}
-\newcommand{\hom}{\operatorname{Hom}}
 \newcommand{\ker}{\operatorname{ker}}
 \newcommand{\im}{\operatorname{im}}
-\newcommand{\id}{\operatorname{id}}
-\newcommand{\null}{\operatorname{null}}
-\newcommand{\rank}{\operatorname{rank}}
 \newcommand{\dom}{\operatorname{dom}}
 \newcommand{\end}{\operatorname{End}}
 \newcommand{\sub}{\operatorname{Sub}}
-\newcommand{\ob}{\operatorname{Ob}}
-\newcommand{\Mat}{\operatorname{Mat}}
 \newcommand{\tr}{\operatorname{tr}}
 \newcommand{\sgn}{\operatorname{sgn}}
 \newcommand{\adj}{\operatorname{adj}}
@@ -69,9 +61,9 @@ Obsidian writes each macro out in a post when the post comes into Reading view (
 \newcommand{\C}{\mathbb{C}}
 \newcommand{\F}{\mathbb{F}}
 \newcommand{\pint}{\mathbb Z^{+}}
-\newcommand{\inv}{^{-1}}
-\newcommand{\op}{^{\mathrm{op}}}
-\newcommand{\tp}{^{\mathsf{T}}}
+\newcommand{\inv}{{-1}}
+\newcommand{\op}{{\mathrm{op}}}
+\newcommand{\tp}{{\mathsf{T}}}
 ```
 
 ## Symbols
