@@ -1,6 +1,6 @@
 WEBVTT
 
-NOTE page 0f29cd8f5307bbd2b68b062d8e151428c6b9d6d01cb9ef2800b7cbb80f51f29c, transcript v1
+NOTE page fe107d676f0c73b7f878f1b94a6306f14ee125133a88e8656064a7a1d1558e0f, transcript v1
 
 00:00:00.000 --> 00:00:02.475
 The finite sum of an indexed family.
@@ -11,464 +11,455 @@ Linear combinations are formed by adding finitely many scalar multiples of vecto
 00:00:07.593 --> 00:00:14.792
 To make this precise, we first define the sum of a finite indexed family in the general setting of a commutative monoid.
 
-00:00:15.992 --> 00:00:17.519
-Definition 2.3.1.
+00:00:15.992 --> 00:00:17.883
+Definition 2.2.1.
 
-00:00:17.519 --> 00:00:25.887
+00:00:17.883 --> 00:00:28.245
 Let M, plus, zero in M, be a commutative monoid, and let x i, for i in I, be a family of elements of M indexed by a finite set I.
 
-00:00:25.887 --> 00:00:40.240
-The sum of this family is defined recursively by: the sum over i in the empty set of x i equals zero in M, and the sum over i in I of x i equals x j plus the sum over i in I minus the set containing j of x i, if j belongs to I.
+00:00:28.245 --> 00:00:45.111
+The sum of this family is defined recursively by, the sum over i in the empty set of x i equals zero in M, and the sum over i in I of x i equals x j plus the sum over i in I with j removed of x i, if j belongs to I.
 
-00:00:40.240 --> 00:00:44.943
+00:00:45.712 --> 00:00:51.135
 The sum of a family indexed by the empty set is called the empty sum.
 
-00:00:44.943 --> 00:00:51.540
+00:00:51.135 --> 00:00:58.742
 When I equals the set one through n, we also write the sum as the sum from i equals one to n of x i.
 
-00:00:52.741 --> 00:00:54.405
-Proposition 2.3.2.
+00:00:59.942 --> 00:01:01.729
+Proposition 2.2.2.
 
-00:00:54.405 --> 00:01:02.402
+00:01:01.729 --> 00:01:10.318
 Let M, plus, zero in M, be a commutative monoid, and let x i, for i in I, be a family in M indexed by a finite set I.
 
-00:01:02.402 --> 00:01:07.841
-Then the recursive rules in Definition 2.3.1 determine a unique element of M.
+00:01:10.318 --> 00:01:16.159
+Then the recursive rules in Definition 2.2.1 determine a unique element of M.
 
-00:01:07.841 --> 00:01:14.751
+00:01:16.159 --> 00:01:23.581
 In particular, the resulting sum is independent of the choices of indices made during the recursion.
 
-00:01:15.951 --> 00:01:16.766
+00:01:24.781 --> 00:01:25.632
 Proof.
 
-00:01:16.766 --> 00:01:20.959
+00:01:25.632 --> 00:01:30.010
 We proceed by strong induction on n equals the cardinality of I.
 
-00:01:20.959 --> 00:01:28.064
+00:01:30.010 --> 00:01:37.429
 If n equals zero, then I equals the empty set, and the recursive rules uniquely determine the sum to be zero in M.
 
-00:01:28.064 --> 00:01:38.604
+00:01:37.429 --> 00:01:48.435
 Now let n be greater than or equal to one, and suppose that the recursive rules determine a unique element of M for every family indexed by a set of cardinality less than n.
 
-00:01:38.604 --> 00:01:40.992
+00:01:48.435 --> 00:01:50.928
 Let the cardinality of I equal n.
 
-00:01:40.992 --> 00:01:52.114
-For any j in I, the induction hypothesis and closedness under addition guarantees that, x j plus the sum over i in I minus the set containing j of x i, is a well-defined element of M.
+00:01:50.928 --> 00:02:02.117
+For any j in I, the induction hypothesis and closedness under addition guarantees that x j plus the sum over i in I minus the singleton j of x i is a well-defined element of M.
 
-00:01:52.114 --> 00:01:56.715
+00:02:02.117 --> 00:02:06.920
 It remains to show that this element is independent of the choice of j.
 
-00:01:56.715 --> 00:01:58.345
-Let j and k be in I.
+00:02:06.920 --> 00:02:08.866
+Let j and k belong to I.
 
-00:01:58.345 --> 00:02:01.199
+00:02:08.866 --> 00:02:11.846
 If j equals k, there is nothing to prove.
 
-00:02:01.199 --> 00:02:05.275
+00:02:11.846 --> 00:02:16.102
 Otherwise, define R equals I minus the set containing j and k.
 
-00:02:05.275 --> 00:02:15.641
-Since R, I minus the set containing j, and I minus the set containing k, all have cardinality less than n, their sums are uniquely determined by the induction hypothesis.
+00:02:16.102 --> 00:02:26.257
+Since R, I minus the singleton j, and I minus the singleton k all have cardinality less than n, their sums are uniquely determined by the induction hypothesis.
 
-00:02:15.641 --> 00:02:36.721
-Hence, by Definition 2.3.1 and associativity and commutativity of addition, x j plus the sum over i in I minus the set containing j of x i, equals x j plus the quantity x k plus the sum over i in R of x i, which equals x k plus the quantity x j plus the sum over i in R of x i, which equals x k plus the sum over i in I minus the set containing k of x i.
+00:02:26.257 --> 00:02:47.661
+Hence, by Definition 2.2.1 and associativity and commutativity of addition, x j plus the sum over i in I minus the singleton j of x i, equals x j plus the quantity x k plus the sum over i in R of x i, which equals x k plus the quantity x j plus the sum over i in R of x i, which equals x k plus the sum over i in I minus the singleton k of x i.
 
-00:02:36.721 --> 00:02:38.643
+00:02:47.661 --> 00:02:49.668
 This completes the proof.
 
-00:02:39.843 --> 00:02:41.796
-Proposition 2.3.3.
+00:02:50.868 --> 00:02:52.852
+Proposition 2.2.3.
 
-00:02:41.796 --> 00:02:48.031
-Let M, plus, zero in M, be a commutative monoid, and let I be a finite set.
+00:02:52.852 --> 00:02:59.108
+Let M, plus, zero in M be a commutative monoid, and let I be a finite set.
 
-00:02:48.031 --> 00:03:02.829
-If I equals A disjoint union B, then for every indexed family x i, for i in I, in M, we have, the sum over i in I of x i, equals the sum over i in A of x i, plus the sum over i in B of x i.
+00:02:59.108 --> 00:03:13.451
+If I equals A disjoint union B, then for every indexed family x i, for i in I, in M, the sum over i in I of x i, equals the sum over i in A of x i, plus the sum over i in B of x i.
 
-00:03:04.029 --> 00:03:05.016
+00:03:14.650 --> 00:03:15.597
 Proof.
 
-00:03:05.016 --> 00:03:09.596
+00:03:15.597 --> 00:03:19.996
 We proceed by induction on n equals the cardinality of B.
 
-00:03:09.596 --> 00:03:14.458
+00:03:19.996 --> 00:03:24.664
 If n equals zero, then B equals the empty set and I equals A.
 
-00:03:14.458 --> 00:03:30.525
-By Definition 2.3.1, we have, the sum over i in I of x i equals the sum over i in A of x i, which equals the sum over i in A of x i plus zero in M, which equals the sum over i in A of x i plus the sum over i in B of x i.
+00:03:24.664 --> 00:03:40.904
+By Definition 2.2.1, we have, the sum, over i in I, of x i equals the sum, over i in A, of x i, which equals the sum, over i in A, of x i, plus zero in M, which equals the sum, over i in A, of x i, plus the sum, over i in B, of x i.
 
-00:03:31.125 --> 00:03:35.020
+00:03:41.504 --> 00:03:45.170
 Now suppose that the statement holds for n equals k.
 
-00:03:35.020 --> 00:03:39.824
-Let I equal the disjoint union of A and B, and n equal k plus one.
+00:03:45.170 --> 00:03:49.142
+Let I equals A disjoint union B, and n equals k plus one.
 
-00:03:39.824 --> 00:03:44.693
-Choose b in B, and define B prime equal to B minus the singleton b.
+00:03:49.142 --> 00:03:53.603
+Choose b in B, and define B prime equals B minus the singleton b.
 
-00:03:44.693 --> 00:04:02.675
-Since I minus the singleton b equals the disjoint union of A and B prime, and the cardinality of B prime equals k, the induction hypothesis gives, the sum over i in I minus the singleton b of x i, equals the sum over i in A of x i plus the sum over i in B prime of x i.
+00:03:53.603 --> 00:04:10.163
+Since I minus the singleton b equals A disjoint union B prime and the cardinality of B prime equals k, the induction hypothesis gives, the sum, over i in I minus the singleton b, of x i equals the sum, over i in A, of x i, plus the sum, over i in B prime, of x i.
 
-00:04:03.275 --> 00:04:35.881
-Therefore, by Definition 2.3.1, the induction hypothesis, and the associativity and commutativity of addition in M, the sum over i in I of x i equals x b plus the sum over i in I minus the singleton b of x i, which equals x b plus the quantity, the sum over i in A of x i plus the sum over i in B prime of x i, which equals the sum over i in A of x i plus the quantity, x b plus the sum over i in B prime of x i, which equals the sum over i in A of x i plus the sum over i in B of x i.
+00:04:10.763 --> 00:04:45.123
+Therefore, by Definition 2.2.1, the induction hypothesis, and the associativity and commutativity of addition in M, the sum, over i in I, of x i equals x b plus the sum, over i in I minus the singleton b, of x i, which equals x b plus the quantity, the sum, over i in A, of x i, plus the sum, over i in B prime, of x i, which equals the sum, over i in A, of x i, plus the quantity, x b plus the sum, over i in B prime, of x i, which equals the sum, over i in A, of x i, plus the sum, over i in B, of x i.
 
-00:04:35.881 --> 00:04:38.064
+00:04:45.123 --> 00:04:47.338
 This completes the proof.
 
-00:04:39.263 --> 00:04:45.998
-Proposition 2.3.3 shows that a finite sum can be decomposed into two sums over disjoint subsets of its index set.
+00:04:48.538 --> 00:04:55.663
+Proposition 2.2.3 shows that a finite sum can be decomposed into two sums over disjoint subsets of its index set.
 
-00:04:45.998 --> 00:04:56.240
+00:04:55.663 --> 00:05:06.499
 To generalize this to any finite number of groups, we may use a function to assign each index to a group: The fibers of the function determine a decomposition of the index set.
 
-00:04:56.240 --> 00:05:05.982
+00:05:06.499 --> 00:05:16.804
 The next theorem shows that summing within each group and then summing the resulting partial sums gives the original sum, independently of how the indices are grouped.
 
-00:05:05.982 --> 00:05:11.047
+00:05:16.804 --> 00:05:22.163
 It is a general principle underlying several fundamental properties of finite sums.
 
-00:05:12.248 --> 00:05:13.965
-Theorem 2.3.4.
+00:05:23.363 --> 00:05:24.846
+Theorem 2.2.4.
 
-00:05:13.965 --> 00:05:23.408
-Let M, plus, zero in M, be a commutative monoid, let I and J be finite sets, and let f from I to J be a function.
+00:05:24.846 --> 00:05:33.407
+Let M with plus and zero in M be a commutative monoid, let I and J be finite sets, and let f from I to J be a function.
 
-00:05:23.408 --> 00:05:35.973
+00:05:33.407 --> 00:05:44.260
 Then, for every family x i, for i in I, in M, we have, the sum over i in I of x i, equals the sum over j in J of the sum over i in f inverse of j of x i.
 
-00:05:37.173 --> 00:05:38.022
+00:05:45.460 --> 00:05:46.337
 Proof.
 
-00:05:38.022 --> 00:05:41.964
+00:05:46.337 --> 00:05:50.408
 We proceed by induction on n equals the cardinality of J.
 
-00:05:41.964 --> 00:05:47.665
+00:05:50.408 --> 00:05:56.295
 If n equals zero, then I equals J equals the empty set, so both sides equal zero in M.
 
-00:05:47.665 --> 00:05:51.303
+00:05:56.295 --> 00:06:00.053
 Now suppose that the statement holds for n equals k.
 
-00:05:51.303 --> 00:05:55.791
+00:06:00.053 --> 00:06:04.688
 Let the cardinality of J equal k plus one and choose j prime in J.
 
-00:05:55.791 --> 00:06:07.920
+00:06:04.688 --> 00:06:17.214
 Define I prime equals I set minus f inverse of the singleton j prime and J prime equals J set minus the singleton j prime, and let g from I prime to J prime be the restriction of f to I prime.
 
-00:06:07.920 --> 00:06:17.927
-Then, by Proposition 2.3.3, we have, the sum over i in I of x i, equals the sum over i in f inverse of j prime of x i, plus the sum over i in I prime of x i.
+00:06:17.214 --> 00:06:27.360
+Then, by Proposition 2.2.3, the sum, over i in I, of x i, equals the sum, over i in f inverse of j prime, of x i, plus the sum, over i in I prime, of x i.
 
-00:06:18.527 --> 00:06:44.438
-Since the cardinality of J prime equals k, by the induction hypothesis and Definition 2.3.1, we have, the sum over i in I of x i, equals the sum over i in f inverse of j prime of x i, plus the sum over j in J prime of the quantity the sum over i in g inverse of the singleton j of x i, which equals the sum over j in J of the quantity the sum over i in f inverse of j of x i.
+00:06:27.960 --> 00:06:53.431
+Since the cardinality of J prime equals k, by the induction hypothesis and Definition 2.2.1, the sum, over i in I, of x i, equals the sum, over i in f inverse of j prime, of x i, plus the sum, over j in J prime, of the quantity, the sum, over i in g inverse of the singleton j, of x i, which equals the sum, over j in J, of the quantity, the sum, over i in f inverse of j, of x i.
 
-00:06:44.438 --> 00:06:46.670
+00:06:53.431 --> 00:06:55.597
 This completes the proof.
 
-00:06:47.870 --> 00:06:54.883
+00:06:56.797 --> 00:07:03.782
 Reindexing replaces the indices of a family through a bijection without changing the terms being summed.
 
-00:06:54.883 --> 00:07:01.583
+00:07:03.782 --> 00:07:10.456
 Since a bijective grouping function has singleton fibers, reindexing is a special case of grouping.
 
-00:07:01.583 --> 00:07:07.657
-Thus, the invariance of finite sums under reindexing follows directly from Theorem 2.3.4.
+00:07:10.456 --> 00:07:16.506
+Thus, the invariance of finite sums under reindexing follows directly from Theorem 2.2.4.
 
-00:07:08.857 --> 00:07:10.727
-Corollary 2.3.5.
+00:07:17.706 --> 00:07:19.605
+Corollary 2.2.5.
 
-00:07:10.727 --> 00:07:20.390
+00:07:19.605 --> 00:07:29.416
 Let M, plus, zero in M, be a commutative monoid, let I and J be finite sets, and let phi from J to I be a bijection.
 
-00:07:20.390 --> 00:07:30.286
+00:07:29.416 --> 00:07:39.465
 Then, for every family x i, for i in I, in M, the sum over i in I of x i, equals the sum over j in J of x sub phi of j.
 
-00:07:31.486 --> 00:07:32.503
+00:07:40.665 --> 00:07:41.739
 Proof.
 
-00:07:32.503 --> 00:07:35.774
+00:07:41.739 --> 00:07:45.191
 Let f equal phi inverse, from I to J.
 
-00:07:35.774 --> 00:07:45.440
-By Theorem 2.3.4, we have, the sum over i in I of x i, equals the sum over j in J of the sum over i in f inverse of j of x i.
+00:07:45.191 --> 00:07:55.469
+By Theorem 2.2.4, we have, the sum over i in I of x i, equals the sum over j in J of, the sum over i in f inverse of j of x i.
 
-00:07:46.040 --> 00:07:52.302
+00:07:56.069 --> 00:08:02.163
 Since phi is bijective, the fiber of f over j is the singleton containing phi of j.
 
-00:07:52.302 --> 00:08:04.412
+00:08:02.163 --> 00:08:13.948
 Hence, the sum over i in the singleton containing phi of j of x i, equals x sub phi of j plus zero in M, which equals x sub phi of j, so we obtain the desired equality.
 
-00:08:04.412 --> 00:08:06.683
+00:08:13.948 --> 00:08:16.158
 This completes the proof.
 
-00:08:07.883 --> 00:08:15.780
+00:08:17.357 --> 00:08:25.254
 The following corollary is a concrete example showing that the results obtained by using distinct grouping functions are always the same.
 
-00:08:16.980 --> 00:08:18.586
-Corollary 2.3.6.
+00:08:26.455 --> 00:08:28.029
+Corollary 2.2.6.
 
-00:08:18.586 --> 00:08:24.742
-Let M, plus, zero in M, be a commutative monoid, and let n be a nonnegative integer.
+00:08:28.029 --> 00:08:33.999
+Let M, plus, zero in M be a commutative monoid, and let n be a nonnegative integer.
 
-00:08:24.742 --> 00:08:35.113
-Define K equals the set of pairs i j such that zero is less than or equal to i, which is less than or equal to j, which is less than or equal to n.
+00:08:33.999 --> 00:08:44.693
+Define K equals the set of ordered pairs i j such that zero is less than or equal to i, which is less than or equal to j, which is less than or equal to n.
 
-00:08:35.113 --> 00:08:51.774
-Then, for every family x sub i j, indexed by pairs i j in K, in M, we have, the sum from i equals zero to n of the sum from j equals i to n of x sub i j, equals the sum from j equals zero to n of the sum from i equals zero to j of x sub i j.
+00:08:44.693 --> 00:09:00.175
+Then, for every family x sub i j, for i j in K, in M, we have, the sum from i equals zero to n of the sum from j equals i to n of x sub i j, equals the sum from j equals zero to n of the sum from i equals zero to j of x sub i j.
 
-00:08:52.975 --> 00:08:53.797
+00:09:01.375 --> 00:09:02.336
 Proof.
 
-00:08:53.797 --> 00:08:57.142
-Let I be the set of integers from zero through n.
+00:09:02.336 --> 00:09:10.917
+Let I equal the set of integers from zero through n and define, f from K to I, sending the ordered pair i and j to i.
 
-00:08:57.142 --> 00:09:01.955
-Define f from K to I by sending each ordered pair to its first coordinate.
+00:09:11.517 --> 00:09:25.061
+By Theorem 2.2.4, the sum over k in K of x k, equals the sum from i equals zero to n of, the sum over k in f inverse of i of x k.
 
-00:09:02.555 --> 00:09:15.124
-By Theorem 2.3.4, the sum, over k in K, of x k, equals the sum, from i equals zero to n, of the sum, over k in f inverse of i, of x k.
+00:09:25.661 --> 00:09:37.336
+Let J i equal the set of integers from i through n and define, varphi i from J i to f inverse of i, sending j to the ordered pair i and j.
 
-00:09:15.725 --> 00:09:18.889
-Let J i be the set of integers from i through n.
+00:09:37.936 --> 00:09:51.732
+Since varphi i is bijective, by Corollary 2.2.5, the sum over k in K of x k, equals the sum from i equals zero to n of the sum from j equals i to n of x sub i j.
 
-00:09:18.889 --> 00:09:21.770
-Define varphi i from J i to f inverse of i.
+00:09:52.332 --> 00:10:03.593
+Similarly, we have, the sum over k in K of x k, equals the sum from j equals zero to n of the sum from i equals zero to j of x sub i j.
 
-00:09:21.770 --> 00:09:27.419
-It sends j to the ordered pair whose first coordinate is i and whose second coordinate is j.
+00:10:04.193 --> 00:10:16.977
+Therefore, the sum from i equals zero to n of the sum from j equals i to n of x sub i j, equals the sum from j equals zero to n of the sum from i equals zero to j of x sub i j.
 
-00:09:28.018 --> 00:09:41.963
-Since varphi i is bijective, by Corollary 2.3.5, the sum, over k in K, of x k, equals the sum, from i equals zero to n, of the sum, from j equals i to n, of x sub i j.
-
-00:09:42.563 --> 00:09:56.254
-Similarly, we have, the sum, over k in K, of x k, equals the sum, from j equals zero to n, of the sum, from i equals zero to j, of x sub i j.
-
-00:09:56.854 --> 00:10:09.157
-Therefore, the sum, from i equals zero to n, of the sum, from j equals i to n, of x sub i j, equals the sum, from j equals zero to n, of the sum, from i equals zero to j, of x sub i j.
-
-00:10:09.157 --> 00:10:11.271
+00:10:16.977 --> 00:10:19.270
 This completes the proof.
 
-00:10:12.471 --> 00:10:19.580
+00:10:20.470 --> 00:10:27.579
 We now return to vector spaces and examine how finite summation interacts with vector addition and scalar multiplication.
 
-00:10:19.580 --> 00:10:23.548
+00:10:27.579 --> 00:10:31.547
 These properties will be useful in studying linear combinations.
 
-00:10:24.748 --> 00:10:26.816
-Proposition 2.3.7.
+00:10:32.746 --> 00:10:34.723
+Proposition 2.2.7.
 
-00:10:26.816 --> 00:10:32.702
+00:10:34.723 --> 00:10:40.351
 Let V be a vector space over a field F, and let I be a finite set.
 
-00:10:33.302 --> 00:10:48.378
-First, for any families u i, for i in I, and v i, for i in I, in V, the sum over i in I of the quantity u i plus v i, equals the sum over i in I of u i, plus the sum over i in I of v i.
+00:10:40.951 --> 00:10:56.781
+First, for any families u i, for i in I, and v i, for i in I, in V, we have, the sum over i in I of the quantity u i plus v i, equals the sum over i in I of u i, plus the sum over i in I of v i.
 
-00:10:48.978 --> 00:11:04.357
-Second, for any family v i, for i in I, in V and any scalar a in F, the sum over i in I of a times v i, equals a times the sum over i in I of v i.
+00:10:57.381 --> 00:11:09.669
+Second, for any family v i, for i in I, in V, and any scalar a in F, we have, the sum over i in I of a times v i, equals a times the sum over i in I of v i.
 
-00:11:04.957 --> 00:11:20.503
-Third, for any family a i, for i in I, in F and any vector v in V, the sum over i in I of a i times v, equals the sum over i in I of a i, all multiplied by v.
+00:11:10.269 --> 00:11:23.190
+Third, for any family a i, for i in I, in F, and any vector v in V, we have, the sum over i in I of a i times v, equals the quantity the sum over i in I of a i, times v.
 
-00:11:21.702 --> 00:11:22.231
+00:11:24.391 --> 00:11:25.194
 Proof.
 
-00:11:22.831 --> 00:11:23.545
-One.
+00:11:25.194 --> 00:11:25.997
+First.
 
-00:11:23.545 --> 00:11:27.415
+00:11:25.997 --> 00:11:29.726
 We proceed by induction on n equals the cardinality of I.
 
-00:11:27.415 --> 00:11:30.869
+00:11:29.726 --> 00:11:33.054
 If n equals zero, then both sides equal zero in V.
 
-00:11:30.869 --> 00:11:34.441
+00:11:33.054 --> 00:11:36.496
 Now suppose that the statement holds for n equals k.
 
-00:11:34.441 --> 00:11:38.906
+00:11:36.496 --> 00:11:40.798
 Let the cardinality of I equal k plus one, and choose i prime in I.
 
-00:11:38.906 --> 00:11:42.538
-Put I prime equals I set minus the singleton i prime.
+00:11:40.798 --> 00:11:44.355
+Put I prime equals I minus the set containing i prime.
 
-00:11:42.538 --> 00:12:22.131
-By Definition 2.3.1, the induction hypothesis, and associativity and commutativity of addition, the sum, over i in I, of the quantity u i plus v i, equals the quantity u i prime plus v i prime, plus the sum, over i in I prime, of the quantity u i plus v i, which equals the quantity u i prime plus v i prime, plus the quantity formed by the sum, over i in I prime, of u i, plus the sum, over i in I prime, of v i, which equals the quantity formed by u i prime plus the sum, over i in I prime, of u i, plus the quantity formed by v i prime plus the sum, over i in I prime, of v i, which equals the sum, over i in I, of u i, plus the sum, over i in I, of v i.
+00:11:44.355 --> 00:12:19.923
+By Definition 2.2.1, the induction hypothesis, and associativity and commutativity of addition, the sum over i in I of the quantity u i plus v i, equals the quantity u i prime plus v i prime, plus the sum over i in I prime of the quantity u i plus v i, which equals the quantity u i prime plus v i prime, plus the quantity, the sum over i in I prime of u i plus the sum over i in I prime of v i, which equals the quantity, u i prime plus the sum over i in I prime of u i, plus the quantity, v i prime plus the sum over i in I prime of v i, which equals the sum over i in I of u i plus the sum over i in I of v i.
 
-00:12:22.731 --> 00:12:23.438
-Two.
+00:12:20.523 --> 00:12:21.417
+Second.
 
-00:12:23.438 --> 00:12:27.267
+00:12:21.417 --> 00:12:25.291
 We proceed by induction on n equals the cardinality of I.
 
-00:12:27.267 --> 00:12:32.863
+00:12:25.291 --> 00:12:30.953
 If n equals zero, both sides equal zero in V, since a times zero in V equals zero in V.
 
-00:12:32.863 --> 00:12:36.397
+00:12:30.953 --> 00:12:34.529
 Now suppose that the statement holds for n equals k.
 
-00:12:36.397 --> 00:12:40.815
+00:12:34.529 --> 00:12:38.999
 Let the cardinality of I equal k plus one, and choose i prime in I.
 
-00:12:40.815 --> 00:13:11.975
-By Definition 2.3.1, distributivity of scalar multiplication over addition, and the induction hypothesis, a times the sum, over i in I, of v i, equals a times the quantity formed by v i prime plus the sum, over i in I set minus the singleton i prime, of v i, which equals a times v i prime plus a times the sum, over i in I set minus the singleton i prime, of v i, which equals a times v i prime plus the sum, over i in I set minus the singleton i prime, of a times v i, which equals the sum, over i in I, of a times v i.
+00:12:38.999 --> 00:13:09.693
+By Definition 2.2.1, distributivity of scalar multiplication over addition, and the induction hypothesis, a times the sum over i in I of v i, equals a times the quantity, v i prime plus the sum over i in I minus the set containing i prime of v i, which equals a times v i prime, plus a times the sum over i in I minus the set containing i prime of v i, which equals a times v i prime, plus the sum over i in I minus the set containing i prime of a times v i, which equals the sum over i in I of a times v i.
 
-00:13:12.574 --> 00:13:13.406
-Three.
+00:13:10.292 --> 00:13:11.142
+Third.
 
-00:13:13.406 --> 00:13:17.266
+00:13:11.142 --> 00:13:15.088
 We proceed by induction on n equals the cardinality of I.
 
-00:13:17.266 --> 00:13:22.612
+00:13:15.088 --> 00:13:20.552
 If n equals zero, both sides equal zero in V, since zero times v equals zero in V.
 
-00:13:22.612 --> 00:13:26.176
+00:13:20.552 --> 00:13:24.194
 Now suppose that the statement holds for n equals k.
 
-00:13:26.176 --> 00:13:30.631
+00:13:24.194 --> 00:13:28.748
 Let the cardinality of I equal k plus one, and choose i prime in I.
 
-00:13:30.631 --> 00:14:03.954
-By Definition 2.3.1, distributivity with respect to scalar addition, and the induction hypothesis, the sum, over i in I, of a i, all multiplied by v, equals the quantity formed by a i prime plus the sum, over i in I set minus the singleton i prime, of a i, all multiplied by v, which equals a i prime times v plus the sum, over i in I set minus the singleton i prime, of a i, all multiplied by v, which equals a i prime times v plus the sum, over i in I set minus the singleton i prime, of a i times v, which equals the sum, over i in I, of a i times v.
+00:13:28.748 --> 00:14:01.956
+By Definition 2.2.1, distributivity with respect to scalar addition, and the induction hypothesis, the sum over i in I of a i, all multiplied by v, equals the quantity, a i prime plus the sum over i in I minus the set containing i prime of a i, all multiplied by v, which equals a i prime times v, plus the sum over i in I minus the set containing i prime of a i, all multiplied by v, which equals a i prime times v, plus the sum over i in I minus the set containing i prime of a i times v, which equals the sum over i in I of a i times v.
 
-00:14:03.954 --> 00:14:05.914
+00:14:01.956 --> 00:14:03.959
 This completes the proof.
 
-00:14:07.114 --> 00:14:09.302
+00:14:05.159 --> 00:14:07.347
 Linear combinations and spans.
 
-00:14:09.302 --> 00:14:15.004
+00:14:07.347 --> 00:14:13.049
 Moving on to our main topic, we now define linear combinations and spans using finite sums.
 
-00:14:16.204 --> 00:14:17.869
-Definition 2.3.8.
+00:14:14.249 --> 00:14:16.053
+Definition 2.2.8.
 
-00:14:17.869 --> 00:14:20.466
+00:14:16.053 --> 00:14:18.868
 Let V be a vector space over F.
 
-00:14:20.466 --> 00:14:33.587
-Given a finite set I and indexed families u i, for i in I, in V, and a i, for i in I, in F, the sum, the sum over i in I of a i times u i, is called a linear combination of u i, for i in I.
+00:14:18.868 --> 00:14:32.507
+Given a finite set I and indexed families u i, for i in I, in V and a i, for i in I, in F, the sum, over i in I, of a i times u i, is called a linear combination of u i, for i in I.
 
-00:14:33.587 --> 00:14:38.782
+00:14:32.507 --> 00:14:38.135
 The scalars a i are called the coefficients of the linear combination.
 
-00:14:38.782 --> 00:14:56.098
-For a subset S contained in V, a vector v in V is called a linear combination of vectors in S if there exist a finite set I and indexed families s i, for i in I, in S, and a i, for i in I, in F, such that, v equals the sum over i in I of a i times s i.
+00:14:38.135 --> 00:14:56.826
+For a subset S contained in V, a vector v in V is called a linear combination of vectors in S if there exist a finite set I and indexed families s i, for i in I, in S and a i, for i in I, in F such that v equals the sum, over i in I, of a i times s i.
 
-00:14:57.298 --> 00:14:59.040
-Definition 2.3.9.
+00:14:58.026 --> 00:14:59.663
+Definition 2.2.9.
 
-00:14:59.040 --> 00:15:03.777
+00:14:59.663 --> 00:15:04.115
 Let V be a vector space over F, and let S be contained in V.
 
-00:15:03.777 --> 00:15:12.207
-The span of S is the set, span of S equals the set of v in V such that v is a linear combination of vectors in S.
+00:15:04.115 --> 00:15:12.037
+The span of S is the set span of S, equals the set of v in V such that v is a linear combination of vectors in S.
 
-00:15:12.807 --> 00:15:21.104
+00:15:12.637 --> 00:15:20.733
 If W is a subspace of V and span of S equals W, then the set S is called a generating set for W.
 
-00:15:22.303 --> 00:15:25.385
-Example 2.3.10.
+00:15:21.933 --> 00:15:24.401
+Example 2.2.10.
 
-00:15:25.385 --> 00:15:34.778
-For a single vector v in V, we have, span of the set containing v equals the set of a times v, such that a belongs to F.
+00:15:24.401 --> 00:15:32.239
+For a single vector v in V, we have, span of the set containing v equals the set of a times v such that a belongs to F.
 
-00:15:35.378 --> 00:15:38.585
+00:15:32.239 --> 00:15:35.756
 If v equals zero in V, this is the zero subspace.
 
-00:15:38.585 --> 00:15:45.675
+00:15:35.756 --> 00:15:43.532
 In real vector space R k, the span of a nonzero vector is the line through the origin in the direction of that vector.
 
-00:15:46.874 --> 00:15:49.481
-Example 2.3.11.
+00:15:44.731 --> 00:15:47.399
+Example 2.2.11.
 
-00:15:49.481 --> 00:16:44.119
-The matrices, the two by two matrix with first row one and zero, and second row zero and zero, the two by two matrix with first row zero and one, and second row zero and zero, the two by two matrix with first row zero and zero, and second row one and zero, and the two by two matrix with first row zero and zero, and second row zero and one, generate Mat two by two of R since for any two by two matrix the following holds: the two by two matrix with first row a one one and a one two, and second row a two one and a two two, equals a one one times the two by two matrix with first row one and zero, and second row zero and zero, plus a one two times the two by two matrix with first row zero and one, and second row zero and zero, plus a two one times the two by two matrix with first row zero and zero, and second row one and zero, plus a two two times the two by two matrix with first row zero and zero, and second row zero and one.
+00:15:47.399 --> 00:16:36.481
+The matrices, the matrix with first row one, zero, and second row zero, zero, the matrix with first row zero, one, and second row zero, zero, the matrix with first row zero, zero, and second row one, zero, and the matrix with first row zero, zero, and second row zero, one, generate Mat two by two of R, since for any two by two matrix the following holds: the matrix with first row a one one, a one two, and second row a two one, a two two, equals a one one times the matrix with first row one, zero, and second row zero, zero, plus a one two times the matrix with first row zero, one, and second row zero, zero, plus a two one times the matrix with first row zero, zero, and second row one, zero, plus a two two times the matrix with first row zero, zero, and second row zero, one.
 
-00:16:44.719 --> 00:17:01.916
-On the other hand, consider the matrices, A equals the two by two matrix with first row one and zero, and second row zero and one, B equals the two by two matrix with first row one and one, and second row zero and one, and C equals the two by two matrix with first row one and zero, and second row one and one.
+00:16:37.081 --> 00:16:52.300
+On the other hand, consider the matrices A equals the matrix with first row one, zero, and second row zero, one, B equals the matrix with first row one, one, and second row zero, one, and C equals the matrix with first row one, zero, and second row one, one.
 
-00:17:02.516 --> 00:17:15.265
-Their linear combinations have the form, alpha A plus beta B plus gamma C, equals the two by two matrix with first row alpha plus beta plus gamma and beta, and second row gamma and alpha plus beta plus gamma.
+00:16:52.900 --> 00:17:05.307
+Their linear combinations have the form, alpha A plus beta B plus gamma C, equals the matrix with first row alpha plus beta plus gamma, beta, and second row gamma, alpha plus beta plus gamma.
 
-00:17:15.864 --> 00:17:22.742
+00:17:05.906 --> 00:17:12.559
 The two diagonal entries are always equal, so these matrices do not generate Mat two by two of R.
 
-00:17:22.742 --> 00:17:34.075
-It follows that span of the set A, B, C, equals the set of all two by two matrices with first row t and u, and second row v and t, such that t, u, and v belong to R.
+00:17:12.559 --> 00:17:23.648
+It follows that, span of the set consisting of A, B, and C, equals the set of all matrices with first row t, u, and second row v, t, such that t, u, and v belong to R.
 
-00:17:34.676 --> 00:17:40.733
+00:17:24.249 --> 00:17:30.554
 Thus the same subspace can be described by a condition on its elements or by a set of vectors that generates it.
 
-00:17:40.733 --> 00:17:49.111
+00:17:30.554 --> 00:17:39.277
 The condition identifies which vectors belong to the subspace; the generating set identifies the vectors from which the elements of the subspace can be built.
 
-00:17:50.312 --> 00:17:53.406
-Example 2.3.12.
+00:17:40.477 --> 00:17:43.602
+Example 2.2.12.
 
-00:17:53.406 --> 00:17:56.088
+00:17:43.602 --> 00:17:46.437
 Let n be a nonnegative integer.
 
-00:17:56.088 --> 00:18:10.529
-The polynomial subspace F n of x from Example 2.2.4 has the set one, x, and so on, up to x to the n as a generating set: that is, F n of x equals the span of the set one, x, and so on, up to x to the n.
+00:17:46.437 --> 00:18:03.225
+The polynomial subspace F n of x from Example 2.1.7, part one, has the set containing one, x, and so on, up to x to the n, as a generating set: F n of x equals span of the set containing one, x, and so on, up to x to the n.
 
-00:18:11.728 --> 00:18:18.876
+00:18:04.425 --> 00:18:11.573
 By definition, a vector v belongs to span of S if and only if it can be expressed as a linear combination of vectors in S.
 
-00:18:18.876 --> 00:18:26.793
+00:18:11.573 --> 00:18:19.490
 However, the same vector in S may occur at several indices, and the corresponding coefficients can be combined without changing the sum.
 
-00:18:26.793 --> 00:18:34.216
+00:18:19.490 --> 00:18:26.913
 This suggests an essentially concise characterization of span membership: the existence of a representation of v in terms of S.
 
-00:18:34.216 --> 00:18:37.955
+00:18:26.913 --> 00:18:30.652
 We formalize this idea through finitely supported functions.
 
-00:18:39.155 --> 00:18:42.544
-Definition 2.3.13.
+00:18:31.852 --> 00:18:35.215
+Definition 2.2.13.
 
-00:18:42.544 --> 00:18:48.238
+00:18:35.215 --> 00:18:41.100
 Let S be a subset of a vector space V over a field F, and let v belong to V.
 
-00:18:48.238 --> 00:18:59.422
-A representation of v in terms of S is a function a from S to F with finite support such that, v equals the sum over s in the support of a of a of s times s.
+00:18:41.100 --> 00:18:52.729
+A representation of v in terms of S is a function a from S to F with finite support such that, v equals the sum over s in the support of a of a of s, times s.
 
-00:19:00.022 --> 00:19:08.613
+00:18:53.329 --> 00:19:01.631
 We may write a sub v superscript S to indicate the vector v and the set S, omitting either index when it is clear from context.
 
-00:19:08.613 --> 00:19:14.850
+00:19:01.631 --> 00:19:07.657
 Two representations of the same vector in terms of the same set may be denoted by a and b.
 
-00:19:16.050 --> 00:19:19.345
-Proposition 2.3.14.
+00:19:08.858 --> 00:19:12.143
+Proposition 2.2.14.
 
-00:19:19.345 --> 00:19:24.771
+00:19:12.143 --> 00:19:17.776
 Let S be a subset of a vector space V over a field F, and let v belong to V.
 
-00:19:24.771 --> 00:19:30.521
+00:19:17.776 --> 00:19:23.743
 Then, v belongs to span of S if and only if v has a representation in terms of S.
 
-00:19:31.721 --> 00:19:32.717
+00:19:24.942 --> 00:19:26.039
 Proof.
 
-00:19:32.717 --> 00:19:47.448
-If v belongs to span of S, Definition 2.3.8 gives a finite set I and indexed families s i, for i in I, in S and a i, for i in I, in F such that we have, v equals the sum over i in I of a i times s i.
+00:19:26.039 --> 00:19:41.324
+If v belongs to span of S, Definition 2.2.8 gives a finite set I and indexed families s i, for i in I, in S and a i, for i in I, in F such that, v equals the sum, over i in I, of a i s i.
 
-00:19:48.048 --> 00:19:58.699
-Put J equal to the set of s i such that i belongs to I, and define a from S to F by a of s equals the sum over i in I such that s i equals s, of a i.
+00:19:41.924 --> 00:19:55.212
+Put J equals the set of s i such that i belongs to I, and define a from S to F by, a of s equals the sum, over i in I such that s i equals s, of a i.
 
-00:19:58.699 --> 00:20:04.398
+00:19:55.812 --> 00:20:02.252
 If s does not belong to J, the defining sum is empty, so a of s equals zero.
 
-00:20:04.398 --> 00:20:08.129
+00:20:02.252 --> 00:20:06.469
 Hence support of a is contained in J is finite.
 
-00:20:08.129 --> 00:20:32.416
-By Theorem 2.3.4 applied to i maps to s i, Proposition 2.3.7, part 3, and Proposition 2.3.3, v equals the sum over i in I of a i times s i, which equals the sum over s in J of the sum over i in I such that s i equals s, of a i times s, which equals the sum over s in J of a of s times s, which equals the sum over s in support of a of a of s times s.
+00:20:06.469 --> 00:20:33.918
+By Theorem 2.2.4 applied to i maps to s i, Proposition 2.2.7 part three, and Proposition 2.2.3, v equals the sum, over i in I, of a i s i, which equals the sum, over s in J, of the sum, over i in I such that s i equals s, of a i s, which equals the sum, over s in J, of a of s times s, which equals the sum, over s in support of a, of a of s times s.
 
-00:20:33.016 --> 00:20:36.418
+00:20:34.518 --> 00:20:37.793
 Thus a is a representation of v in terms of S.
 
-00:20:36.418 --> 00:20:38.433
+00:20:37.793 --> 00:20:39.734
 The converse is trivial.
 
-00:20:38.433 --> 00:20:40.512
+00:20:39.734 --> 00:20:41.736
 This completes the proof.
