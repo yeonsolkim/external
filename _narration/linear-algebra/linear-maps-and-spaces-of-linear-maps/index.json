@@ -2,11 +2,11 @@
   "url": "/linear-algebra/linear-maps-and-spaces-of-linear-maps/",
   "title": "4.1 Linear Maps and Spaces of Linear Maps",
   "lang": "en",
-  "hash": "18e5a9b299fd5ba3cb5930a81f4b81f49602d0b837facc39dbae1df222919fac",
+  "hash": "8229ece93abf05eb8b608e1d7326b0f69fbeab3c73912e18ecc47b1249b5db77",
   "skeleton": 5,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "sections": [
     {
       "id": "introduction",
@@ -269,69 +269,95 @@
       "math": 0
     },
     {
-      "id": "proposition-4-1-9",
-      "title": "Proposition 4.1.9",
-      "kind": "proposition",
+      "id": "theorem-4-1-9",
+      "title": "Theorem 4.1.9",
+      "kind": "theorem",
       "level": 3,
-      "source": "53728318f9c9fbeb3c7832c98fcd12f12f653097bba3b442c00c6ee186f5afed",
+      "source": "a2d1d63586abaa8d0b5b144aad39dc4f4b456e2622cb19b7a942a9b844b48000",
       "skip": null,
-      "file": "proposition-4-1-9.md",
+      "file": "theorem-4-1-9.md",
       "current": true,
       "edited": false,
-      "words": 36,
-      "math": 4
+      "words": 30,
+      "math": 3
     },
     {
-      "id": "proof-proposition-4-1-9",
+      "id": "proof-theorem-4-1-9",
       "title": "Proof",
       "kind": "proof",
       "level": 3,
       "source": "061ef41bac123f3564e43f37b3b652ab17e97eeaffb5bfac7e5ad51ae1fa2c3c",
       "skip": null,
-      "file": "proof-proposition-4-1-9.md",
+      "file": "proof-theorem-4-1-9.md",
       "current": true,
       "edited": false,
       "words": 47,
       "math": 4
     },
     {
-      "id": "prose-after-proof-proposition-4-1-9",
-      "title": "When both the domain and codomain are …, composition…",
-      "kind": "prose",
-      "level": 3,
-      "source": "031169863790f358254c1ee58a2f0020b25cbf067f55de20724e215ef55005fa",
-      "skip": null,
-      "file": "prose-after-proof-proposition-4-1-9.md",
-      "current": true,
-      "edited": false,
-      "words": 23,
-      "math": 2
-    },
-    {
       "id": "theorem-4-1-10",
       "title": "Theorem 4.1.10",
       "kind": "theorem",
       "level": 3,
-      "source": "10358ce40fcef2a69a4274a8e129e21a021b9653b5f49dbc0b051d3f79631e79",
+      "source": "3c17d864876267cc50bfa6496d4bea67278d724a393ef195f3422f6e3ef3ad17",
       "skip": null,
       "file": "theorem-4-1-10.md",
       "current": true,
       "edited": false,
-      "words": 31,
-      "math": 2
+      "words": 59,
+      "math": 6
     },
     {
       "id": "proof-theorem-4-1-10",
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "source": "68ecae8310ca68e096939075a29bc486aa428997de8d75da8b72e4f005c0d692",
+      "source": "43334b8595291583a2cfc39729c912b0059d5a06f5a7d313d7c26f304369d83d",
       "skip": null,
       "file": "proof-theorem-4-1-10.md",
       "current": true,
       "edited": false,
-      "words": 198,
-      "math": 16
+      "words": 98,
+      "math": 9
+    },
+    {
+      "id": "prose-after-proof-theorem-4-1-10",
+      "title": "When both the domain and codomain are …, composition…",
+      "kind": "prose",
+      "level": 3,
+      "source": "031169863790f358254c1ee58a2f0020b25cbf067f55de20724e215ef55005fa",
+      "skip": null,
+      "file": "prose-after-proof-theorem-4-1-10.md",
+      "current": true,
+      "edited": false,
+      "words": 23,
+      "math": 2
+    },
+    {
+      "id": "corollary-4-1-11",
+      "title": "Corollary 4.1.11",
+      "kind": "corollary",
+      "level": 3,
+      "source": "71d4bbf0f5812075ed62210f9fce8bdd90053f3d93d39098630dab288e24d61e",
+      "skip": null,
+      "file": "corollary-4-1-11.md",
+      "current": true,
+      "edited": false,
+      "words": 31,
+      "math": 2
+    },
+    {
+      "id": "proof-corollary-4-1-11",
+      "title": "Proof",
+      "kind": "proof",
+      "level": 3,
+      "source": "fb5ccf4ec0e00d3f1f895cd9da3b0ba009638b6bc27ebc0f24e7fdf4cd0a459a",
+      "skip": null,
+      "file": "proof-corollary-4-1-11.md",
+      "current": true,
+      "edited": false,
+      "words": 123,
+      "math": 9
     }
   ]
 }
