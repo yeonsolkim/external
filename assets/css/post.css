@@ -281,35 +281,44 @@ paint-order: stroke fill;
 fill: currentColor;
 }
 
-/* The groups at the default width of TikZ and of tikz-cd; a line with a width of its own sits in a group of that width. */
+/*
+ * The groups at the default width of TikZ and of tikz-cd; a line with a width of its own sits in
+ * a group of that width. tikz-cd draws its arrows at the math font's rule thickness, which is
+ * that of the font's own arrows: 0.040em in Computer Modern, 0.048em in New Computer Modern Book,
+ * the page's math. MathJax strokes those arrows, as all its glyphs, by var(--math-blacker)
+ * thousandths of an em; the lines take the same, and so weigh what a formula's arrows do. In
+ * PGF's groups 1px is a TeX point, a tenth of the em. An arrowhead or a dash keeps the length TeX
+ * gave it for 0.4pt.
+ */
 .post-body .commutative-diagram__svg [stroke-width="0.4"],
 .post-body .commutative-diagram__svg [stroke-width="0.39998"] {
+stroke-width: calc((48 + var(--math-blacker, 9)) * 0.01px);
+}
+
+/*
+ * A matrix of nicematrix (tikzcd_renderer.rb) is math, as MathJax's is, and no diagram: its rules
+ * and dotted lines answer to MathJax's array lines, not to its arrows, and keep the width they
+ * had until those are measured.
+ */
+.post-body .commutative-diagram__svg--matrix [stroke-width="0.4"],
+.post-body .commutative-diagram__svg--matrix [stroke-width="0.39998"] {
 stroke-width: 0.33px;
 }
 
 /*
- * A matrix of nicematrix (tikzcd_renderer.rb) is math, as MathJax's is, and no diagram: its
- * rules and dotted lines take the colour of the text.
+ * dvisvgm hard-codes black for what TeX leaves black. Lines and dots take the colour of the text
+ * instead, as the glyphs and a formula's arrows do; a colour the picture gives them stays.
  */
-.post-body .commutative-diagram__svg--matrix [fill="#000"] {
+.post-body .commutative-diagram__svg [fill="#000"] {
 fill: currentColor;
 }
 
-.post-body .commutative-diagram__svg--matrix [stroke="#000"] {
+.post-body .commutative-diagram__svg [stroke="#000"] {
 stroke: currentColor;
 }
 
-/* dvisvgm hard-codes black for arrows; follow the text colour so they turn light in dark mode. */
+/* tikz-cd hides the lines behind description labels and crossing-over arrows with white; use the dark page's black. */
 @media (prefers-color-scheme: dark) {
-  .post-body .commutative-diagram__svg [fill="#000"] {
-  fill: currentColor;
-  }
-
-  .post-body .commutative-diagram__svg [stroke="#000"] {
-  stroke: currentColor;
-  }
-
-  /* tikz-cd hides the lines behind description labels and crossing-over arrows with white; use the dark page's black. */
   .post-body .commutative-diagram__svg [fill="#fff"] {
   fill: #000;
   }
@@ -1283,10 +1292,10 @@ figcaption {
   .post-body .commutative-diagram__svg rect:not([fill]) {
     fill: currentColor;
   }
-  .post-body .commutative-diagram__svg--matrix [fill="#000"] {
+  .post-body .commutative-diagram__svg [fill="#000"] {
     fill: currentColor;
   }
-  .post-body .commutative-diagram__svg--matrix [stroke="#000"] {
+  .post-body .commutative-diagram__svg [stroke="#000"] {
     stroke: currentColor;
   }
   .hr,

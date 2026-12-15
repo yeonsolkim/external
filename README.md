@@ -147,9 +147,14 @@ against them. A change to either has to raise `CACHE_VERSION` in both files,
 since the caches are keyed by the diagram's source alone.
 
 Lines take the weight of `tikz-cd`'s arrows unless the picture gives them a
-width of its own, as `\draw[thick]` does. On the site, a colour reaches lines
-and dots, while node text keeps the colour of the page: its characters are drawn
-in `currentColor`, as described below.
+width of its own, as `\draw[thick]` does. `tikz-cd` draws its arrows at the
+math font's rule thickness, which is that of the font's own arrows, so on the
+site such a line is as heavy as the shaft of a formula's `\to`: New Computer
+Modern Book's 0.048em with the stroke MathJax adds to its glyphs
+(`assets/css/post.css`); the rules of a matrix of nicematrix stay thinner. Lines
+and dots that TeX leaves black take the colour of the text, and a colour the
+picture gives them stays, while node text keeps the colour of the page: its
+characters are drawn in `currentColor`, as described below.
 
 `_plugins/tikzcd_renderer.rb` wraps each block in a standalone LaTeX document,
 compiles it with `latex`, converts the DVI output to inline SVG with `dvisvgm`,
