@@ -1,6 +1,6 @@
 # Macros
 
-Short commands for the posts' formulas, written as in a LaTeX preamble. In a post, `$\hom(V, W)$` shows as $\operatorname{Hom}(V, W)$.
+Short commands for the posts' formulas, written as in a LaTeX preamble. In a post, `$\aut(G)$` shows as $\operatorname{Aut}(G)$.
 
 Obsidian writes each macro out in a post when the post comes into Reading view (the Math Preview plugin), and Preview and Publish write out whatever is left, with the formulas' layout (`scripts/format_math.py`). So a post holds the long form, in Obsidian as on the site.
 

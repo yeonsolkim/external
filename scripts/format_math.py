@@ -34,10 +34,11 @@ not know) stays as it is, and so does a post in which a `$$` is not closed, wher
 formulas from the text between them. A diagram and a matrix of nicematrix are laid out by hand.
 
 Before the layout, a macro of the posts gives way to the TeX it stands for, in every formula,
-diagrams and formulas left as typed included: `$\\hom(V,W)$` -> `$\\operatorname{Hom}(V, W)$`. The
-macros are the `\\newcommand` lines of the vault's note _posts/Macros.md (scripts/tex_macros.py);
-`\\end{...}` and `\\tag{...}` keep their LaTeX meaning. So a post reaches the site, the book and the
-narration in standard TeX, and nothing there reads the note.
+diagrams and formulas left as typed included: `$\\dom f\\seq\\R$` ->
+`$\\operatorname{dom} f \\subseteq \\mathbb{R}$`. The macros are the `\\newcommand` lines of the
+vault's note _posts/Macros.md (scripts/tex_macros.py); `\\end{...}` and `\\tag{...}` keep their
+LaTeX meaning. So a post reaches the site, the book and the narration in standard TeX, and nothing
+there reads the note.
 
 What counts as a formula is what the site typesets as one (_plugins/inline_math_preprocessor.rb).
 A post keeps its modification time, from which `last_modified_at` is taken: a new layout is no edit.

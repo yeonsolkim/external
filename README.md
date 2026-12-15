@@ -414,13 +414,13 @@ changes the `<h1>` or the post body.
 ### Macros
 
 `_posts/Macros.md`, a note of the vault, defines short commands for the posts'
-formulas as `\newcommand` lines in `latex` code blocks: `\hom` for
-`\operatorname{Hom}`, `\R` for `\mathbb{R}`, `\seq` for `\subseteq`. A macro
+formulas as `\newcommand` lines in `latex` code blocks: `\aut` for
+`\operatorname{Aut}`, `\R` for `\mathbb{R}`, `\seq` for `\subseteq`. A macro
 takes no arguments, and one may use another.
 
 - Obsidian writes them out in a note as the note comes into Reading view,
   before the view shows it: the Math Preview plugin rewrites the note's
-  formulas, `$\hom(V,W)$` becoming `$\operatorname{Hom}(V,W)$`. A note switched
+  formulas, `$\aut(G)$` becoming `$\operatorname{Aut}(G)$`. A note switched
   there from Source mode is rewritten in the editor, so what was typed and not
   yet saved is included and one undo takes it back; a note opened there is
   rewritten as it is read, and saved.
