@@ -2,11 +2,11 @@
   "url": "/topology/duality-and-local-properties-of-sets/",
   "title": "1.2 Duality and Local Properties of Sets",
   "lang": "en",
-  "hash": "a36778d5e154e1ec9a81c64f6dcbed5535aef02bbabd89ec9fff758efd79b4fd",
+  "hash": "bded03a0c2cc5a222a15817298354ab9af3d8ea244d6125d338f16b2daa2dd1f",
   "skeleton": 5,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-10",
+  "updated": "2026-12-16",
   "sections": [
     {
       "id": "par-closed-sets-and-the-duality-principle",
@@ -78,7 +78,7 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "source": "b9b61ce93c0fd6ac18c57e6a1edff3a412fb5d8988b267fcc47306624d5bf7c6",
+      "source": "b11d7e4484f43415f0ef903bc8b1f40dd9ff12585fb9fe5af107fe7cfa991405",
       "skip": null,
       "file": "proof-proposition-1-2-3.md",
       "current": true,

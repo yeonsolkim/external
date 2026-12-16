@@ -2,11 +2,11 @@
   "url": "/linear-algebra/the-dimension-function/",
   "title": "3.2 The Dimension Function",
   "lang": "en",
-  "hash": "6ef88e41ffcd2e958fcc4ae67b766c9884ec12038c32c22cd4130ee53f2dc261",
+  "hash": "3e48c7839e08781bc3bdeb7703db27fe8e506bb83f3abe5a5380e14146608e94",
   "skeleton": 5,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "sections": [
     {
       "id": "par-the-subset-lattice-and-subspace-lattice",
@@ -221,7 +221,7 @@
       "title": "The adjunction … gives a structural interpretation of the…",
       "kind": "prose",
       "level": 3,
-      "source": "0015ea84735650eaf7b330080d9ef9f42398f0b2afe34e1e23d23e9add33f3b4",
+      "source": "2dcb001133076fe919af08724a806246c39bbffef51dbb0625dc965c2fc8f16a",
       "skip": null,
       "file": "prose-after-proof-theorem-3-2-7.md",
       "current": true,
