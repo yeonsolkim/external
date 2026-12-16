@@ -55,8 +55,8 @@
 <guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/the-dimension-function/</guid>
 <pubDate>Tue, 03 Nov 2026 15:00:00 +0000</pubDate>
 <description>We first demonstrate that the power set 𝒫(V) of a vector space V and the collection Sub(V) of all subspaces of V are lattices. Read the page at https://yeonsolkim.com/linear-algebra/the-dimension-function/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/the-dimension-function.mp3" length="16664016" type="audio/mpeg"/>
-<itunes:duration>0:17:21</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/the-dimension-function.mp3" length="16700797" type="audio/mpeg"/>
+<itunes:duration>0:17:24</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/the-dimension-function.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/the-dimension-function.vtt" type="text/vtt" language="en"/>
@@ -79,8 +79,8 @@
 <guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps/</guid>
 <pubDate>Tue, 20 Oct 2026 15:00:00 +0000</pubDate>
 <description>We suppose that V and W are vector spaces over the same field F, and that τ is a map from V to W. Read the page at https://yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps.mp3" length="17493171" type="audio/mpeg"/>
-<itunes:duration>0:18:13</itunes:duration>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps.mp3" length="17657429" type="audio/mpeg"/>
+<itunes:duration>0:18:23</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/linear-maps-and-spaces-of-linear-maps.vtt" type="text/vtt" language="en"/>

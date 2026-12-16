@@ -1,6 +1,6 @@
 WEBVTT
 
-NOTE page 9be921970b65b529267f1d4e69f749ac262a95e0009633dac1c597dad9ed0135, transcript v1
+NOTE page d2ddc6a4d571937c731850e3df503580c955ed18fa34ff09cda2fcb5f927a8a7, transcript v1
 
 00:00:00.000 --> 00:00:06.346
 We suppose that V and W are vector spaces over the same field F, and that tau is a map from V to W.
@@ -362,104 +362,116 @@ Since scalar multiplication axioms follows from the corresponding axioms in W, H
 00:14:13.693 --> 00:14:15.625
 This completes the proof.
 
-00:14:16.825 --> 00:14:24.934
-Composition provides another way to combine linear maps, provided that the codomain of one map agrees with the domain of the next.
+00:14:16.825 --> 00:14:23.054
+We can compose two linear maps whenever the codomain of the first is the domain of the second.
 
-00:14:26.134 --> 00:14:27.771
+00:14:23.054 --> 00:14:29.222
+To emphasize the analogy with multiplication, we write tau sigma for tau composed with sigma.
+
+00:14:29.222 --> 00:14:36.734
+Thus, for sigma from U to V and tau from V to W, we have tau sigma of u equals tau of sigma of u, for every u in U.
+
+00:14:37.934 --> 00:14:39.571
 Theorem 4.1.9.
 
-00:14:27.771 --> 00:14:35.584
+00:14:39.571 --> 00:14:47.384
 If sigma belongs to Hom U V and tau belongs to Hom V W, then the composition tau sigma is linear.
 
-00:14:36.784 --> 00:14:37.616
+00:14:48.584 --> 00:14:49.416
 Proof.
 
-00:14:37.616 --> 00:14:40.646
+00:14:49.416 --> 00:14:52.446
 Let u and v belong to U, and a belong to F.
 
-00:14:40.646 --> 00:14:57.285
+00:14:52.446 --> 00:15:09.085
 Then we have, tau sigma of the quantity a u plus v, equals tau of sigma of the quantity a u plus v, which equals tau of the quantity a sigma of u plus sigma of v, which equals a tau of sigma of u, plus tau of sigma of v, which equals a tau sigma of u, plus tau sigma of v.
 
-00:14:57.285 --> 00:15:00.137
+00:15:09.085 --> 00:15:11.937
 Therefore, tau sigma belongs to Hom U W.
 
-00:15:00.137 --> 00:15:02.098
+00:15:11.937 --> 00:15:13.898
 This completes the proof.
 
-00:15:03.298 --> 00:15:06.324
+00:15:15.098 --> 00:15:18.090
 Theorem 4.1.10.
 
-00:15:06.324 --> 00:15:13.927
-Let tau, tau one, tau two belong to Hom U V, and sigma, sigma one, sigma two belong to Hom V W.
+00:15:18.090 --> 00:15:26.043
+Let sigma, sigma one, sigma two belong to Hom of U V, and tau, tau one, tau two belong to Hom of V W.
 
-00:15:14.527 --> 00:15:29.525
-First, sigma composed with the quantity tau one plus tau two, equals sigma tau one plus sigma tau two; and the quantity sigma one plus sigma two, composed with tau, equals sigma one tau plus sigma two tau.
+00:15:26.643 --> 00:15:40.241
+First, tau of the quantity sigma one plus sigma two, equals tau sigma one plus tau sigma two, and the quantity tau one plus tau two, composed with sigma, equals tau one sigma plus tau two sigma.
 
-00:15:30.125 --> 00:15:40.076
-Second, the quantity a sigma, composed with tau, equals a times the quantity sigma tau, which equals sigma composed with the quantity a tau, for any a in F.
+00:15:40.841 --> 00:15:51.915
+Second, the quantity a tau, composed with sigma, equals a times the quantity tau sigma, which equals tau composed with the quantity a sigma, for any a in F.
 
-00:15:41.276 --> 00:15:42.158
+00:15:53.115 --> 00:15:53.935
 Proof.
 
-00:15:42.158 --> 00:15:44.237
-First, let u belong to U.
+00:15:53.935 --> 00:15:54.639
+One.
 
-00:15:44.237 --> 00:16:11.071
-Since sigma is linear, the quantity sigma composed with the quantity tau one plus tau two, evaluated at u, equals sigma of the quantity tau one of v plus tau two of u, which equals sigma of tau one of u plus sigma of tau two of u, which equals the composition sigma tau one, evaluated at u, plus the composition sigma tau two, evaluated at u, which equals the quantity sigma tau one plus sigma tau two, evaluated at u.
+00:15:54.639 --> 00:15:56.162
+Let u belong to U.
 
-00:16:11.671 --> 00:16:18.281
-Therefore sigma composed with the quantity tau one plus tau two, equals sigma tau one plus sigma tau two.
+00:15:56.162 --> 00:16:20.774
+Since tau is linear, we have, the quantity tau composed with the quantity sigma one plus sigma two, applied to u, equals tau of the quantity sigma one of u plus sigma two of u, which equals tau of sigma one of u plus tau of sigma two of u, which equals the quantity tau sigma one applied to u plus the quantity tau sigma two applied to u, which equals the quantity tau sigma one plus tau sigma two, applied to u.
 
-00:16:18.281 --> 00:16:26.295
-Similarly, we obtain, the composition of the quantity sigma one plus sigma two with tau, equals sigma one tau plus sigma two tau.
+00:16:20.774 --> 00:16:27.513
+Therefore tau composed with the quantity sigma one plus sigma two, equals tau sigma one plus tau sigma two.
 
-00:16:26.295 --> 00:16:44.019
-Second, for any u in U, we have, the composition of a sigma with tau, evaluated at u, equals a sigma evaluated at tau of u, which equals a times sigma of tau of u, which equals a times the composition sigma tau, evaluated at u, which equals the scalar multiple a times sigma tau, evaluated at u.
+00:16:27.513 --> 00:16:34.896
+Similarly, we obtain, the quantity tau one plus tau two, composed with sigma, equals tau one sigma plus tau two sigma.
 
-00:16:44.619 --> 00:16:50.589
-Therefore the composition of a sigma with tau, equals a times the composition sigma tau.
+00:16:35.496 --> 00:16:36.205
+Two.
 
-00:16:50.589 --> 00:16:57.057
-In the same way, we obtain, sigma composed with a tau, equals a times the composition sigma tau.
+00:16:36.205 --> 00:16:54.237
+For any u in U, we have, the quantity a times tau, composed with sigma, applied to u, equals the quantity a times tau applied to sigma of u, which equals a times tau of sigma of u, which equals a times the quantity tau sigma applied to u, which equals the quantity a times tau sigma, applied to u.
 
-00:16:57.057 --> 00:16:59.109
+00:16:54.237 --> 00:17:00.326
+Therefore the quantity a times tau, composed with sigma, equals a times the quantity tau sigma.
+
+00:17:00.326 --> 00:17:07.420
+In the same way, we obtain, tau composed with the quantity a times sigma, equals a times the quantity tau sigma.
+
+00:17:07.420 --> 00:17:09.371
 This completes the proof.
 
-00:17:00.309 --> 00:17:06.203
+00:17:10.571 --> 00:17:16.465
 When both the domain and codomain are V, composition becomes an internal operation on End V.
 
-00:17:07.403 --> 00:17:10.128
+00:17:17.665 --> 00:17:20.390
 Corollary 4.1.11.
 
-00:17:10.128 --> 00:17:15.935
+00:17:20.390 --> 00:17:26.197
 The vector space End of V is an algebra, where multiplication is composition of functions.
 
-00:17:15.935 --> 00:17:20.378
+00:17:26.197 --> 00:17:30.640
 The identity operator identity on V is the multiplicative identity.
 
-00:17:21.578 --> 00:17:22.392
+00:17:31.840 --> 00:17:32.654
 Proof.
 
-00:17:22.392 --> 00:17:27.218
+00:17:32.654 --> 00:17:37.480
 The closedness of End of V under multiplication follows from Theorem 4.1.9.
 
-00:17:27.218 --> 00:17:32.160
+00:17:37.480 --> 00:17:42.422
 Since composition of functions is associative, multiplication is associative.
 
-00:17:32.160 --> 00:17:38.091
+00:17:42.422 --> 00:17:48.353
 It follows from Theorem 4.1.10 part one that multiplication is distributive.
 
-00:17:38.091 --> 00:17:43.207
+00:17:48.353 --> 00:17:53.469
 Since End of V is a vector space and hence an abelian group, End of V is a ring.
 
-00:17:43.207 --> 00:17:50.301
+00:17:53.469 --> 00:18:00.563
 Furthermore, multiplication is compatible with scalar multiplication by Theorem 4.1.10 part two.
 
-00:17:50.301 --> 00:17:53.557
+00:18:00.563 --> 00:18:03.819
 Thus End of V is an algebra by Definition 2.1.4.
 
-00:17:53.557 --> 00:18:11.290
+00:18:03.819 --> 00:18:21.552
 Since identity on V after tau, applied to v, equals identity on V of tau of v, which equals tau of v, and tau after identity on V, applied to v, equals tau of identity on V of v, which equals tau of v, for all v in V, the identity operator identity on V is the multiplicative identity of End of V.
 
-00:18:11.290 --> 00:18:13.209
+00:18:21.552 --> 00:18:23.471
 This completes the proof.

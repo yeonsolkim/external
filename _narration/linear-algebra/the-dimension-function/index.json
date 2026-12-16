@@ -2,7 +2,7 @@
   "url": "/linear-algebra/the-dimension-function/",
   "title": "3.2 The Dimension Function",
   "lang": "en",
-  "hash": "3e48c7839e08781bc3bdeb7703db27fe8e506bb83f3abe5a5380e14146608e94",
+  "hash": "f5083c44c322bf65ba822f2c54ace869bed3ef78d99a225c416f40a9224be474",
   "skeleton": 5,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
@@ -312,13 +312,13 @@
       "title": "Definition 3.2.11",
       "kind": "definition",
       "level": 3,
-      "source": "aa7b638c416b09c927054cbebf04ec022f4ae98fb465ef9231e829a09e5642c8",
+      "source": "67e35a0a01f4f6f2cd7fd89d102a900473cf7ef6a157f8e6fd829e39a7acb905",
       "skip": null,
       "file": "definition-3-2-11.md",
       "current": true,
       "edited": false,
-      "words": 37,
-      "math": 2
+      "words": 58,
+      "math": 4
     },
     {
       "id": "proposition-3-2-12",

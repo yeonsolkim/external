@@ -4,17 +4,15 @@ title: Proof
 kind: proof
 document: 4.1 Linear Maps and Spaces of Linear Maps
 url: /linear-algebra/linear-maps-and-spaces-of-linear-maps/
-source: 43334b8595291583a2cfc39729c912b0059d5a06f5a7d313d7c26f304369d83d
+source: 22849e41c686df08b96969862b83bf9cc8961ef9b58f96710aa635b1974cc7f4
 skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-12-15
-body: 53aca25770da2a828bdb2787a0d51be9bd10deecdf8987d0ff01e82c0c60bc79
-words: 225
+generated: 2026-12-16
+body: 863ffeabbecc7be003725cd01aeeb1dacd11b3ba3128da3a42929d9803ec1587
+words: 232
 ---
 
-Proof. First, let u belong to U. Since sigma is linear, the quantity sigma composed with the quantity tau one plus tau two, evaluated at u, equals sigma of the quantity tau one of v plus tau two of u, which equals sigma of tau one of u plus sigma of tau two of u, which equals the composition sigma tau one, evaluated at u, plus the composition sigma tau two, evaluated at u, which equals the quantity sigma tau one plus sigma tau two, evaluated at u.
+Proof. One. Let u belong to U. Since tau is linear, we have, the quantity tau composed with the quantity sigma one plus sigma two, applied to u, equals tau of the quantity sigma one of u plus sigma two of u, which equals tau of sigma one of u plus tau of sigma two of u, which equals the quantity tau sigma one applied to u plus the quantity tau sigma two applied to u, which equals the quantity tau sigma one plus tau sigma two, applied to u. Therefore tau composed with the quantity sigma one plus sigma two, equals tau sigma one plus tau sigma two. Similarly, we obtain, the quantity tau one plus tau two, composed with sigma, equals tau one sigma plus tau two sigma.
 
-Therefore sigma composed with the quantity tau one plus tau two, equals sigma tau one plus sigma tau two. Similarly, we obtain, the composition of the quantity sigma one plus sigma two with tau, equals sigma one tau plus sigma two tau. Second, for any u in U, we have, the composition of a sigma with tau, evaluated at u, equals a sigma evaluated at tau of u, which equals a times sigma of tau of u, which equals a times the composition sigma tau, evaluated at u, which equals the scalar multiple a times sigma tau, evaluated at u.
-
-Therefore the composition of a sigma with tau, equals a times the composition sigma tau. In the same way, we obtain, sigma composed with a tau, equals a times the composition sigma tau. This completes the proof.
+Two. For any u in U, we have, the quantity a times tau, composed with sigma, applied to u, equals the quantity a times tau applied to sigma of u, which equals a times tau of sigma of u, which equals a times the quantity tau sigma applied to u, which equals the quantity a times tau sigma, applied to u. Therefore the quantity a times tau, composed with sigma, equals a times the quantity tau sigma. In the same way, we obtain, tau composed with the quantity a times sigma, equals a times the quantity tau sigma. This completes the proof.

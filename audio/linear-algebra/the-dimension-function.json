@@ -5,14 +5,14 @@
   "guid": "https://yeonsolkim.com/linear-algebra/the-dimension-function/",
   "description": "We first demonstrate that the power set 𝒫(V) of a vector space V and the collection Sub(V) of all subspaces of V are lattices.",
   "published_at": "2026-11-03T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/a3c2f4413050170ea290c6f498cee24407ffd6404656c3ff4a96dc46acbec07b.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/63d611b27fb7a787d87b745f8e172afb49529153a1283e965de38a226d1ec027.mp3",
   "stable": "https://audio.yeonsolkim.com/linear-algebra/the-dimension-function.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/linear-algebra/the-dimension-function.chapters.json",
-  "duration": 1041.406,
-  "bytes": 16664016,
+  "duration": 1043.706,
+  "bytes": 16700797,
   "voice": "cedar",
-  "page_key": "a3c2f4413050170ea290c6f498cee24407ffd6404656c3ff4a96dc46acbec07b",
-  "skeleton_hash": "3e48c7839e08781bc3bdeb7703db27fe8e506bb83f3abe5a5380e14146608e94",
+  "page_key": "63d611b27fb7a787d87b745f8e172afb49529153a1283e965de38a226d1ec027",
+  "skeleton_hash": "f5083c44c322bf65ba822f2c54ace869bed3ef78d99a225c416f40a9224be474",
   "generated": "2026-12-16",
   "podcast": true,
   "sections": [
@@ -245,7 +245,7 @@
       "audio": "c5b9b6cfaea8292cfe415a091712955551add7376efe71c96f355ef3b9ded911",
       "parent": null,
       "proves": null,
-      "span": 330.537
+      "span": 332.837
     },
     {
       "id": "theorem-3-2-9",
@@ -301,9 +301,9 @@
       "kind": "definition",
       "level": 3,
       "start": 891.684,
-      "duration": 15.869,
-      "source": "aa7b638c416b09c927054cbebf04ec022f4ae98fb465ef9231e829a09e5642c8",
-      "audio": "c86ea085b8528b1f1a2a8dc3adb41e13f2be86455faff92df65b928a18cf9158",
+      "duration": 18.169,
+      "source": "67e35a0a01f4f6f2cd7fd89d102a900473cf7ef6a157f8e6fd829e39a7acb905",
+      "audio": "8190d6722fa496f4a234e7cc141a39fcd7832849620dfc0d73b2f9fc2b93a3b6",
       "parent": "par-dimension-as-a-rank-function",
       "proves": null
     },
@@ -312,7 +312,7 @@
       "title": "Proposition 3.2.12",
       "kind": "proposition",
       "level": 3,
-      "start": 908.753,
+      "start": 911.053,
       "duration": 14.458,
       "source": "b610379dc969b8a6e7e1328fcb4bd0de4f83e18aec9e59258d74859b81223c3e",
       "audio": "9d83ee3b58f9a31ad21e0b19776a9916853234707a802ba808713f2c34be8606",
@@ -324,7 +324,7 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 924.41,
+      "start": 926.71,
       "duration": 80.502,
       "source": "6c3eb04e9c8bb62dca9593fd6fc13da46586294e32c07ef6bf81bc78092e06de",
       "audio": "0f6a6f5812ba69750c20dcc04d519d711ed398cd0da092d1260119c499a4bb67",
@@ -336,7 +336,7 @@
       "title": "Remark 3.2.13",
       "kind": "remark",
       "level": 3,
-      "start": 1006.113,
+      "start": 1008.413,
       "duration": 35.293,
       "source": "2eaa92414c0586369b94291794d70788eb24397c880c6649105280ee33e6690c",
       "audio": "7a5ba12026ca7baaf03fbcd00d4c05649b1e1e369b09fb837c3d8fa0bf3079e9",
@@ -361,7 +361,7 @@
       "id": "par-dimension-as-a-rank-function",
       "title": "Dimension as a rank function",
       "start": 710.869,
-      "end": 1041.406
+      "end": 1043.706
     }
   ],
   "transcript_url": "https://yeonsolkim.com/audio/linear-algebra/the-dimension-function.vtt"
