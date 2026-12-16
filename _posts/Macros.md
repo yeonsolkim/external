@@ -80,6 +80,7 @@ Obsidian writes each macro out in a post when the post comes into Reading view (
 \newcommand{\star}{\,\unicode{x2606}\,}
 \newcommand{\Alpha}{\mathrm{A}}
 \newcommand{\Beta}{\mathrm{B}}
+\newcommand{\Epsilon}{\mathrm{E}}
 ```
 
 ## Words
