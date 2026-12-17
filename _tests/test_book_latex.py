@@ -244,6 +244,18 @@ class ReferenceTests(unittest.TestCase):
             "See Figure~\\hyperref[post:figure-1-1-1]{1.1.1} and \\hyperref[post:definition-1-1-1]{1.1.1}.")
         self.assertEqual(warnings, [])
 
+    def test_a_section_is_referred_to_by_its_kind_only(self):
+        targets = reference_targets([("post", body_of(statement("Definition", "4.4", "A.</p>")))],
+                                    [("4.3", "isomorphisms"), ("4.4", "a"), ("4.4", "b")])
+        self.assertIsNone(targets["Section 4.4"])
+        latex, warnings = convert(
+            "<p>See Section 4.3, not 4.3; Section 4.4 is two sections, 4.4 a definition.</p>", targets)
+        self.assertEqual(
+            latex,
+            "See Section~\\hyperref[isomorphisms]{4.3}, not 4.3; Section 4.4 is two sections, "
+            "\\hyperref[post:definition-4-4]{4.4} a definition.")
+        self.assertEqual(warnings, [])  # a section's number is no statement's kind gone wrong
+
 
 class FigureTests(unittest.TestCase):
     def test_a_captioned_diagram_is_a_float_numbered_as_its_label_reads(self):
@@ -390,6 +402,19 @@ class BookStyleTests(unittest.TestCase):
                 contextlib.redirect_stdout(io.StringIO()):
             result = build_book.main()
         return result, site_build
+
+    def test_a_section_reference_links_to_the_section_numbered_so(self):
+        lattices, rank = self.posts()
+        rank.body = body_of("<p>As in Section 1.3, not Section 3.1.</p>")
+        with tempfile.TemporaryDirectory() as temporary:
+            warnings = build_book.write_book([lattices, rank], Path(temporary), "Linear Algebra",
+                                             self.config, index=True)
+            sections = Path(temporary) / "sections"
+            head = (sections / "01-03-lattices.tex").read_text()
+            text = (sections / "03-02-the-rank-function.tex").read_text()
+        self.assertEqual(warnings, {})
+        self.assertIn("\\setcounter{section}{2}\n\\section{Lattices}\\unitlabel{lattices}", head)
+        self.assertIn("As in Section~\\hyperref[lattices]{1.3}, not Section 3.1.", text)
 
     def test_styles_change_the_class_without_changing_numbered_content(self):
         with tempfile.TemporaryDirectory() as temporary:

@@ -41,24 +41,33 @@ module Jekyll
 
     def hierarchical_post_title(title, category_path)
       clean_title = title.to_s.strip
-      title_match = clean_title.match(NUMBERED_LABEL)
-      return clean_title unless title_match
+      visible_number = hierarchical_post_number(clean_title, category_path)
+      return clean_title unless visible_number
 
-      title_number = title_match[1]
       visible_title = clean_title.sub(NUMBERED_LABEL, "")
       title_gap = "\u00A0\u00A0"
-      return "#{title_number}#{title_gap}#{visible_title}" if title_number.include?(".")
+
+      "#{visible_number}#{title_gap}#{visible_title}"
+    end
+
+    # The number a post's title shows, `4.3` for `3. Isomorphisms` in `4. Linear Maps`,
+    # or nil for an unnumbered post. `Section 4.3` in prose links to the post by it
+    # (_plugins/reference_label_targets.rb).
+    def hierarchical_post_number(title, category_path)
+      title_match = title.to_s.strip.match(NUMBERED_LABEL)
+      return nil unless title_match
+
+      title_number = title_match[1]
+      return title_number if title_number.include?(".")
 
       path = category_path.is_a?(Array) ? category_path : [category_path]
       # The penultimate folder names the textbook and does not contribute to a
-      # post number. Only the final, within-textbook section precedes it.
+      # post number. Only the final folder, the textbook's chapter, precedes it.
       ancestor_numbers = path.last(1).filter_map do |category|
         category.to_s.strip.match(NUMBERED_LABEL)&.[](1)
       end
 
-      visible_number = ancestor_numbers.empty? ? title_number : (ancestor_numbers + [title_number]).join(".")
-
-      "#{visible_number}#{title_gap}#{visible_title}"
+      ancestor_numbers.empty? ? title_number : (ancestor_numbers + [title_number]).join(".")
     end
   end
 

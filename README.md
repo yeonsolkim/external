@@ -463,6 +463,12 @@ takes no arguments, and one may use another.
   `Exercise 1.3.9`, and the browser links fully qualified references to the
   matching label in the same `data-reference-scope`. A bare number such as
   `1.3.9` is linked only when it identifies exactly one target in that scope.
+- Each numbered post is also a target, as the section its title shows:
+  `Section 4.3` links to the post `3. …` in the chapter folder `4. …` of the
+  same textbook (`hierarchical_post_number` in `_plugins/category_labels.rb`,
+  which numbers the title too). Like a figure, a section is linked only after
+  its kind, never as a bare `4.3`, which may be a decimal, so `Sections 4.2
+  and 4.3` stays text. The book links it the same way (`scripts/book`).
 - If theorem/definition links disappear, check the `textbook_category` filter,
   `_plugins/reference_label_targets.rb`, `_layouts/post.html`, and the embedded
   `referenceTargetsByScope` in `assets/js/main.js` still agree.

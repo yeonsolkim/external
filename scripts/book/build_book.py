@@ -309,7 +309,10 @@ def write_book(posts: List[Post], tex_dir: Path, textbook_title: str, config: Di
         shutil.rmtree(sections_dir)
     sections_dir.mkdir(parents=True)
 
-    targets = reference_targets([(post.key, post.body) for post in posts])
+    # A section is numbered as \section numbers it below, and as the site's title shows it.
+    targets = reference_targets([(post.key, post.body) for post in posts],
+                                [("%d.%d" % (post.chapter_number, post.number), post.key)
+                                 for post in posts if post.chapter_number and post.number is not None])
     resolve = make_resolver(posts, config["url"])
     warnings: Dict[str, List[str]] = {}
     inputs = []

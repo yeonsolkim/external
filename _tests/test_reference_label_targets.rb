@@ -30,10 +30,12 @@ Post = Struct.new(:content, :url, :data)
 Posts = Struct.new(:docs)
 Site = Struct.new(:posts, :baseurl)
 
-def targets(*contents)
+CHAPTER = ["1. Mathematics", "5. Topology", "1. Topological Spaces"].freeze
+
+def targets(*contents, titles: [])
   posts = contents.each_with_index.map do |content, index|
     Post.new(content, "/topology/post-#{index + 1}/",
-             { "category_path" => ["1. Mathematics", "5. Topology", "1. Topological Spaces"] })
+             { "title" => titles[index], "category_path" => CHAPTER })
   end
   ExternalReferenceLabelTargets.build(Site.new(Posts.new(posts), ""))["topology"]
 end
@@ -56,6 +58,22 @@ check("a figure is a target by its kind only: a bare number is always a statemen
     "Definition 1.1.1" => "/topology/post-1/#definition-1-1-1",
     "Figure 1.1.1" => "/topology/post-1/#figure-1-1-1"
   }
+end
+
+puts "sections"
+check("a post is a target as the section its title shows, by its kind only: a bare 1.2 may be a decimal") do
+  targets("**Theorem 1.2.1.** T.", titles: ["2. Bases"]) == {
+    "1.2.1" => "/topology/post-1/#theorem-1-2-1",
+    "Section 1.2" => "/topology/post-1/",
+    "Theorem 1.2.1" => "/topology/post-1/#theorem-1-2-1"
+  } && Jekyll::CategoryLabels.hierarchical_post_title("2. Bases", CHAPTER) == "1.2  Bases"
+end
+check("an unnumbered post is no section") do
+  targets("Text.", titles: ["Exercises"]) == {}
+end
+check("a section number two posts share links nowhere") do
+  found = targets("A.", "B.", titles: ["2. Bases", "2. Subbases"])
+  found.key?("Section 1.2") && found["Section 1.2"].nil?
 end
 
 puts(($failures.zero? ? "\nall checks passed" : "\n#{$failures} failed"))

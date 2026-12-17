@@ -15,7 +15,8 @@ mirrored here, since it is part of how a post reads:
   (the `post-structural-continuation` marker);
 - ordered lists are labelled (1), (a), (i), (A) by depth, with their `marker-prefix`;
 - `Theorem 2.1.6` in prose links to that statement when the book has it, and a bare
-  `2.1.6` when exactly one statement has that number (main.js's referencePattern).
+  `2.1.6` when exactly one statement has that number (main.js's referencePattern);
+  `Section 4.3` links to that section, and a bare `4.3` never does.
 
 MathJax sets `align` and its kin without numbers (the site gives it no `tags`), so they
 come out starred. Diagrams stay TikZ: the book's site build turns the renderer off
@@ -28,14 +29,15 @@ Stdlib only, Python 3.9+ (scripts/ run on macOS's /usr/bin/python3).
 from __future__ import annotations
 
 import re
-from typing import Callable, Dict, List, Optional, Tuple
+from typing import Callable, Dict, Iterable, List, Optional, Tuple
 
 from _narrator.htmltree import Node
 
-# main.js's referencePattern: a statement number, with or without its kind before it.
+# main.js's referencePattern: a statement number, with or without its kind before it, or a
+# section's number after `Section`. Only statements and figures have labels.
 REFERENCE_KINDS = ("Definition", "Theorem", "Lemma", "Corollary", "Proposition", "Remark",
                    "Example", "Principle", "Exercise", "Figure")
-REFERENCE_RE = re.compile(r"\b(?:(%s)\s+)?(\d+(?:\.\d+)+)\b" % "|".join(REFERENCE_KINDS))
+REFERENCE_RE = re.compile(r"\b(?:(%s)\s+)?(\d+(?:\.\d+)+)\b" % "|".join(REFERENCE_KINDS + ("Section",)))
 LABEL_RE = re.compile(r"^(%s)\s+(\d+(?:\.\d+)+)$" % "|".join(REFERENCE_KINDS))
 
 BLOCK_TAGS = {"p", "ol", "ul", "section", "div", "figure", "pre", "blockquote", "table",
@@ -161,13 +163,19 @@ def is_figure_label(node: Node) -> bool:
     return node.tag in ("strong", "b") and node.has_class("figure-label")
 
 
-def reference_targets(posts: List[Tuple[str, Node]]) -> Dict[str, Optional[str]]:
+def reference_targets(posts: List[Tuple[str, Node]],
+                      sections: Iterable[Tuple[str, str]] = ()) -> Dict[str, Optional[str]]:
     """{`Theorem 2.1.6` or `2.1.6`: LaTeX label}, over the whole book as
     reference_label_targets.rb builds it over a textbook. A bare number counts only when a
     single statement has it; one that several share maps to None. Figures are numbered on
-    their own, so a bare number is never a figure's."""
+    their own, so a bare number is never a figure's. `sections` pairs a section's number
+    with its label, `("4.3", "isomorphisms")`: `Section 4.3` links there, a bare `4.3`
+    never does."""
     labelled: Dict[str, Optional[str]] = {}
     numbers: Dict[str, Optional[str]] = {}
+    for number, target in sections:
+        name = "Section %s" % number
+        labelled[name] = None if name in labelled and labelled[name] != target else target
     for key, body in posts:
         for label in body.find_all(lambda n: is_statement_label(n) or is_figure_label(n)):
             match = LABEL_RE.match(label_text(label))
@@ -572,7 +580,7 @@ class PostWriter:
             kind, number = match.groups()
             target = self.targets.get("%s %s" % (kind, number) if kind else number)
             if not target:
-                if kind and self.targets.get(number):
+                if kind and kind != "Section" and self.targets.get(number):
                     self.warn("“%s %s” points at %s" % (
                         kind, number, self.targets[number].split(":")[-1]))
                 continue
