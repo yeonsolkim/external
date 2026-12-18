@@ -919,6 +919,19 @@ top: -0.007em;
 white-space: nowrap;
 }
 
+/* The rule above is for the formula MathJax sets. Until MathJax sets it, the span holds the
+   formula's TeX source, which can be wider than a tablet's column (the source of
+   `\operatorname{row}_{i}(\mathbf{AB}) = \operatorname{row}_{i}(\mathbf{A})\mathbf{B}` with
+   its semicolon is 740px wide), so the source wraps as its paragraph does. Kept on one line,
+   it made the page wider than the screen while a post loaded, and Safari on an iPad, which
+   checks a page's width as its document is parsed and again as it finishes loading, then lays
+   the page out wider and zooms it out to fit, until it is reloaded (_layouts/default.html).
+   The post is hidden until MathJax is done, so the wrapped source shows only if MathJax fails
+   to load. */
+.post-body .math-inline-punctuated:not(:has(> mjx-container)) {
+white-space: inherit;
+}
+
 .post-body mjx-assistive-mml {
 -webkit-user-select: none;
 user-select: none;

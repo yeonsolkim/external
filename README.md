@@ -227,6 +227,9 @@ rewriting each post.
 When punctuation immediately follows inline math, the preprocessor moves that
 punctuation into the same wrapper and adds `math-inline-punctuated`. The paired
 CSS rule prevents a line break from leaving the punctuation on a line by itself.
+It applies once MathJax has set the formula; until then the span contains the
+TeX source, which wraps as its paragraph does (see the iPad note under Math and
+Post Styling).
 
 ## Repository Structure Notes
 
@@ -503,6 +506,18 @@ takes no arguments, and one may use another.
   over its formula, where a screen reader outlines it. MathJax's breakpoints,
   spaces in a font that reaches 0.75em below the baseline, are raised into the
   text's height.
+- Safari on an iPad shows a site as on a desktop, and when a page is more than
+  20px wider than the screen as its document is parsed, or as it finishes
+  loading, it lays the page out wider, up to 1280px, and zooms out to fit, until
+  the page is reloaded (`shrinkToFitContent` in WebKit's `WebPageIOS.mm`).
+  Before MathJax sets a post's formulas, the page has their TeX source in their
+  place, and where an inline formula is kept on one line with its punctuation,
+  that source can be wider than a tablet's column (740px for one in *Matrix
+  Multiplication*). So on a first visit, when MathJax finished after the page
+  had loaded, a post opened zoomed out. The source now wraps until MathJax has
+  set it (`assets/css/post.css`), and the viewport `<meta>` in
+  `_layouts/default.html` carries `shrink-to-fit=no`, WebKit's opt-out: no page
+  is scaled to fit, and what is wider than the column scrolls sideways.
 - A formula in a line breaks where TeX breaks one (The TeXbook, chapter 18):
   after a relation or a binary operator on its outer level, which ends the
   line, with the space after it dropped. It does not break after its last

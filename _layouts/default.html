@@ -2,7 +2,16 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- comment -%}
+    shrink-to-fit=no: Safari on an iPad shows a site as on a desktop, and when a page is more
+    than 20px wider than the screen as its document is parsed, or as it finishes loading, it
+    lays the page out wider (up to 1280px) and zooms out to fit, until the page is reloaded
+    (shrinkToFitContent in WebKit's WebPageIOS.mm, which this setting turns off). A post was
+    wider for a moment while it loaded, before MathJax set its formulas (post.css,
+    .math-inline-punctuated), and opened zoomed out on a first visit. Nothing here is scaled to
+    fit: what is wider than the column scrolls sideways.
+  {%- endcomment %}
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
   <link
     rel="preload"
