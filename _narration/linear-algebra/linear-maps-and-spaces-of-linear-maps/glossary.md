@@ -1,34 +1,52 @@
 ---
 document: 4.1 Linear Maps and Spaces of Linear Maps
 url: /linear-algebra/linear-maps-and-spaces-of-linear-maps/
-source: 56273d78f07b2faf1898cd892ae96070b2794646f501059ea92593a013e7a7bf
+source: 1be21a12532089d6047e9a3c4c8b08c22c874df9ae45cce68567178ff1cecd8f
 prompt: lecture-v5
 model: gpt-5.5
-generated: 2026-12-16
-body: ee2e193111babfa8c825a51b37c90495f79304c7a77ca6ec3385b49d6d98c63c
+generated: 2026-12-18
+body: 8268b48f308a5fb8636c191776d9173b3d050b004bb5918c62a8e7157c70e366
 ---
 
-\lowparen{\,\cdot\,} — parentheses (author macro only changes the parenthesis shape; read normally)
-0_{V,W} — the zero map from V to W (maps every vector in V to zero in W)
-0_V — zero in V (zero vector of V)
-0_W — zero in W (zero vector of W)
-\operatorname{Hom}(V,W) — Hom of V W (the set of linear maps from V to W)
-\operatorname{End}(V) — End of V (the set of linear operators on V)
-\mathrm{id}_{V} — identity on V (the identity operator)
+f_{X} — f X (structure map on X)
+f_{Y} — f Y (structure map on Y)
+\varphi — phi (homomorphism between structured sets)
+0_{V,W} — zero map from V to W
+0_{V} — zero vector in V
+0_{W} — zero vector in W
+\operatorname{Hom}(V,W) — Hom V W (set, later vector space, of linear maps from V to W)
+\mathrm{id}_{V} — identity on V
+\operatorname{End}(V) — End V (set, later algebra, of linear operators on V)
 C^{\infty} — C infinity (smooth real-valued functions on R)
-C([0,1]) — C of zero one (continuous real-valued functions on the interval from zero to one)
-C^{1}([0,1]) — C one of zero one (continuously differentiable functions on the interval from zero to one)
-D — D (the differentiation operator)
-I — I (the integration operator in Example 4.1.2; later also a finite index set, say “the index set I” where needed)
-\mathrm{B} — B (the basis)
-F^{(\mathrm{B})} — F to the B in parentheses (the finitely supported coordinate space indexed by the basis B)
-a_v — a v (the representation of v in terms of the basis B)
-a_x — a x (the representation of x in terms of the basis B)
-a_\beta — a beta (the representation of the basis vector beta)
-\operatorname{supp}(a_v) — the support of a v (where the representation a v is nonzero)
-\operatorname{supp}(a_{u+v}) — the support of a u plus v
-\operatorname{supp}(a_{\lambda v}) — the support of a lambda v
-\tau^{-1}(U) — the preimage of U under tau (not an inverse map)
-\tau(U) — the image of U under tau
-\tau\sigma — tau sigma (composition, meaning tau after sigma)
-\tau\circ\sigma — tau composed with sigma (same composition that the text writes as tau sigma)
+C([0,1]) — C of zero one (continuous real-valued functions on the interval zero one)
+C^{1}([0,1]) — C one of zero one (continuously differentiable functions on the interval zero one)
+D — D (differentiation operator)
+Df — D f (the derivative f prime)
+I — I (integration operator; say “the operator I” where the index set I could be meant)
+If — I f (the function defined by integration)
+\mathrm{B} — B (a basis)
+F^{(\mathrm{B})} — F to the B in parentheses (space of finitely supported functions on B)
+a_{v} — a v (the coordinate representation of v in the basis B)
+a_{x} — a x (the coordinate representation of x in the basis B)
+a_{\beta} — a beta (the coordinate representation of the basis vector beta)
+\operatorname{supp}(a_{v}) — support of a v
+\operatorname{supp}(a_{u}) — support of a u
+\operatorname{supp}(a_{u+v}) — support of a u plus v
+\operatorname{supp}(a_{\lambda v}) — support of a lambda v
+\operatorname{supp}(a_{\lambda u+v}) — support of a lambda u plus v
+S — S (finite subset of the basis used as a common support)
+T — T (finite subset of the basis used as a common support)
+(v_{i})_{i\in I} — the family v i indexed by i in I
+(a_{i})_{i\in I} — the family a i indexed by i in I
+\lowparen{\,\cdot\,} — parentheses (author macro only changes the displayed parentheses)
+I' — I prime
+i' — i prime
+\tau^{-1}(U) — preimage of U under tau (not an inverse map)
+\tau(U) — image of U under tau
+\tau^{-1}(\{u\}) — preimage of the singleton u under tau
+\tau\sigma — tau sigma (composition tau after sigma)
+\tau\circ\sigma — tau composed with sigma
+\sigma_{1} — sigma one
+\sigma_{2} — sigma two
+\tau_{1} — tau one
+\tau_{2} — tau two

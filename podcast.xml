@@ -10,7 +10,7 @@
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <itunes:category text="Science"><itunes:category text="Mathematics"/></itunes:category>
-<lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
 <itunes:image href="https://yeonsolkim.com/assets/images/podcast-cover-2.png"/>
 <image><url>https://yeonsolkim.com/assets/images/podcast-cover-2.png</url><title>External</title><link>https://yeonsolkim.com/</link></image>
 <item>
@@ -78,9 +78,9 @@
 <link>https://yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps/</link>
 <guid isPermaLink="true">https://yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps/</guid>
 <pubDate>Tue, 20 Oct 2026 15:00:00 +0000</pubDate>
-<description>We suppose that V and W are vector spaces over the same field F, and that τ is a map from V to W. Read the page at https://yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps/</description>
-<enclosure url="https://audio.yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps.mp3" length="17657429" type="audio/mpeg"/>
-<itunes:duration>0:18:23</itunes:duration>
+<description>What does it mean for a map to preserve structure? For x ∈ X, consider the following square. Read the page at https://yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps/</description>
+<enclosure url="https://audio.yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps.mp3" length="18757073" type="audio/mpeg"/>
+<itunes:duration>0:19:32</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://audio.yeonsolkim.com/linear-algebra/linear-maps-and-spaces-of-linear-maps.chapters.json" type="application/json+chapters"/>
 <podcast:transcript url="https://yeonsolkim.com/audio/linear-algebra/linear-maps-and-spaces-of-linear-maps.vtt" type="text/vtt" language="en"/>
