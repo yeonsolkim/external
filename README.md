@@ -150,7 +150,7 @@ Lines take the weight of `tikz-cd`'s arrows unless the picture gives them a
 width of its own, as `\draw[thick]` does. `tikz-cd` draws its arrows at the
 math font's rule thickness, which is that of the font's own arrows, so on the
 site such a line is as heavy as the shaft of a formula's `\to`: New Computer
-Modern Book's 0.048em with the stroke MathJax adds to its glyphs
+Modern Book's 0.048em, as in LaTeX, since neither takes a stroke of its own
 (`assets/css/post.css`); the rules of a matrix of nicematrix stay thinner. Lines
 and dots that TeX leaves black take the colour of the text, and a colour the
 picture gives them stays, while node text keeps the colour of the page: its
@@ -181,7 +181,8 @@ A diagram's math is matched to the MathJax math around it:
   needs none of them. A glyph that is not in it stays Computer Modern's.
 - Each glyph path carries a stroke proportional to its font size, MathJax's own:
   `--tikzcd-glyph-stroke` in `assets/css/post.css` is the `--math-blacker` that
-  `assets/js/mathjax-config.js` publishes. A glyph of Computer Modern takes
+  `assets/js/mathjax-config.js` publishes, which is none (see "Math and Post
+  Styling"). A glyph of Computer Modern takes
   `--tikzcd-cm-glyph-stroke`, which makes up for its thinner outline, except a
   piece of a tall delimiter, as around a matrix, which is heavy enough.
 - The pieces TeX builds a tall delimiter from (a bracket's top, the lengths of
@@ -484,6 +485,14 @@ takes no arguments, and one may use another.
   `assets/fonts/new-computer-modern`.
 - MathJax uses its `mathjax-newcm` output font so formulas match the site's
   New Computer Modern text without changing the existing SVG renderer.
+- Text and math are drawn from their outlines alone, as LaTeX's are, and so
+  weigh the same. macOS font smoothing would thicken the text and never
+  MathJax's SVG paths, so `style.scss` turns it off, and MathJax adds no stroke
+  to its glyphs (`blacker` and `--math-blacker` in
+  `assets/js/mathjax-config.js` are 0). The running text is black
+  (`--body-text-color` in `assets/css/post.css`): the text of a LaTeX PDF in
+  the same font (`scripts/book/external-book.cls`) has the same stems, while a
+  PDF viewer on a Mac thickens it as font smoothing would.
 - MathJax stretches a tall delimiter with a length of bar between its ends,
   and where the font's bar is a lone rectangle (a bracket's, a parenthesis's,
   a brace's, an arrow's) it is drawn as two halves that meet across it
@@ -597,8 +606,9 @@ takes no arguments, and one may use another.
   a display that ends a proof, and `assets/js/mathjax-config.js` swaps them as
   MathJax reads them. It draws the box's rules after MathJax typesets it, and
   keeps the original symbol, hidden, so that a screen reader still names it.
-  The rules take the stroke the site gives math glyphs (`--math-blacker`), so
-  that they weigh against the math and the text as `\openbox`'s do in LaTeX.
+  The rules take the stroke the site gives math glyphs (`--math-blacker`,
+  none), so that they weigh against the math and the text as `\openbox`'s do
+  in LaTeX.
 - Justified text is broken into lines as TeX breaks a paragraph
   (`assets/js/line-breaking.js`), not a line at a time as the browser does,
   which leaves wide spaces on a line that a formula or a long word just fails

@@ -138,6 +138,10 @@ table {
 html {
   font-size: 18px;
   background-color: #ffffff !important;
+  /* macOS font smoothing dilates text, and never MathJax's SVG paths: without it, text and math
+     are drawn from the same outlines alike and weigh the same (mathjax-config.js). */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {

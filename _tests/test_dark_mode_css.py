@@ -55,10 +55,14 @@ class Check(unittest.TestCase):
 
 
 class Adjusted(unittest.TestCase):
-    def test_the_running_text_is_lifted_and_other_colours_just_invert(self):
-        # Its inverse, #b5b5b5, reads too faint on the black page.
-        block = dark.dark_block(".a { color: #4a4a4a; }\n.b { color: #000000; }\n.c { color: #00000091; }\n")
-        self.assertIn("color: #e0e0e0;", block)
+    def test_blue_and_the_rule_grey_are_adjusted_and_other_colours_just_invert(self):
+        # The running text is black and turns white as it is.
+        block = dark.dark_block(
+            ".a { color: #0000ff; }\n.b { border-color: #d3d3d3; }\n"
+            ".c { color: #000000; }\n.d { color: #00000091; }\n"
+        )
+        self.assertIn("color: #7070ff;", block)
+        self.assertIn("border-color: #202020;", block)
         self.assertIn("color: #ffffff;", block)
         self.assertIn("color: #ffffff91;", block)
 

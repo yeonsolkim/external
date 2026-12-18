@@ -32,10 +32,9 @@ NAMED = {"black": (0, 0, 0), "white": (255, 255, 255), "red": (255, 0, 0), "blue
 # Inverted colours adjusted for the black page, hue unchanged: pure blue is too dark to read
 # there and is lifted, and the rule grey (--hr-color in style.scss, #d3d3d3 -> #2c2c2c) keeps
 # the fainter #202020 dark mode has always drawn the page dividers in (#2c2c2c at 74% opacity).
-# The posts' running text (--body-text-color in post.css), #4a4a4a, inverts to #b5b5b5, which
-# reads far fainter on black (APCA Lc 62 against 90), as light text on black needs more
-# lightness for the same contrast. It takes the phones' #e0e0e0 (Lc 88).
-ADJUSTED = {"#0000ff": "#7070ff", "#2c2c2c": "#202020", "#b5b5b5": "#e0e0e0"}
+# The posts' running text (--body-text-color in post.css) is black and inverts to white as it
+# is: white on the black page reads as black on the white one does (APCA Lc 108 against 106).
+ADJUSTED = {"#0000ff": "#7070ff", "#2c2c2c": "#202020"}
 
 COLOR_LITERAL = re.compile(r"#[0-9a-fA-F]{3,8}\b|rgba?\([^)]*\)|\b(?:" + "|".join(NAMED) + r")\b")
 COLOR_PROPERTY = re.compile(r"color|background|border|outline|shadow|^fill$|^stroke$")

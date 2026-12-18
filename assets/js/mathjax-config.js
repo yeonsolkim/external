@@ -438,10 +438,6 @@
       (platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   }
 
-  function isIPhoneDevice() {
-    return /iPhone|iPod/.test(navigator.userAgent || '');
-  }
-
   function shouldScrollDisplayMath() {
     if (typeof window.matchMedia !== 'function') {
       return isIOSTouchDevice();
@@ -450,21 +446,6 @@
     return isIOSTouchDevice() ||
       window.matchMedia('(max-width: 768px)').matches ||
       window.matchMedia('(pointer: coarse)').matches;
-  }
-
-  function shouldUseTouchMathWeight() {
-    if (typeof window.matchMedia !== 'function') {
-      return isIOSTouchDevice();
-    }
-
-    return isIOSTouchDevice() ||
-      window.matchMedia('(max-width: 768px)').matches ||
-      window.matchMedia('(pointer: coarse)').matches;
-  }
-
-  function prefersDarkColors() {
-    return typeof window.matchMedia === 'function' &&
-      window.matchMedia('(prefers-color-scheme: dark)').matches;
   }
 
   var displayMathOverflowFrame = 0;
@@ -527,13 +508,12 @@
   window.addEventListener('orientationchange', scheduleDisplayMathOverflowCheck);
 
   var iOSTouchDevice = isIOSTouchDevice();
-  var iPhoneDevice = isIPhoneDevice();
   var scrollDisplayMath = shouldScrollDisplayMath();
-  var touchMathWeight = shouldUseTouchMathWeight();
-  // On a desktop, math on white takes the heavier stroke: 11 is the weight 9 gave it while the
-  // body text was translucent, a weight dark mode, always opaque, never had.
-  var desktopMathBlacker = prefersDarkColors() ? 9 : 11;
-  var mathBlacker = iPhoneDevice ? 0 : (touchMathWeight ? 2 : desktopMathBlacker);
+  // MathJax draws a formula's glyphs as SVG paths from the outlines the text's font has, and the
+  // text is drawn from its outlines alone, without the dilation of macOS font smoothing
+  // (style.scss). The paths take no stroke of their own, so math weighs what the text does on
+  // every device and in both colour schemes.
+  var mathBlacker = 0;
 
   // post.css strokes commutative-diagram glyphs to the same weight.
   document.documentElement.style.setProperty('--math-blacker', String(mathBlacker));
