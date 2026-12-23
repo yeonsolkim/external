@@ -2,11 +2,11 @@
   "url": "/linear-algebra/lattices/",
   "title": "1.3 Lattices",
   "lang": "en",
-  "hash": "e58a09fcf9152a7bdf5a1e26252239602e7226ecad0cfd92b57890c350ef6ecd",
+  "hash": "82540834a6473e2ae2c7c11b29a4c508a02934d16a5c1cb62bfbaae4d68eb4ad",
   "skeleton": 5,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-11-17",
+  "updated": "2026-12-23",
   "sections": [
     {
       "id": "par-the-length-of-a-poset",
@@ -31,7 +31,7 @@
       "file": "definition-1-3-1.md",
       "current": true,
       "edited": false,
-      "words": 111,
+      "words": 122,
       "math": 13
     },
     {
@@ -57,7 +57,7 @@
       "file": "proposition-1-3-3.md",
       "current": true,
       "edited": false,
-      "words": 30,
+      "words": 31,
       "math": 3
     },
     {
@@ -70,7 +70,7 @@
       "file": "proof-proposition-1-3-3.md",
       "current": true,
       "edited": false,
-      "words": 145,
+      "words": 155,
       "math": 15
     },
     {
@@ -83,7 +83,7 @@
       "file": "definition-1-3-4.md",
       "current": true,
       "edited": false,
-      "words": 38,
+      "words": 41,
       "math": 3
     },
     {
@@ -122,7 +122,7 @@
       "file": "definition-1-3-6.md",
       "current": true,
       "edited": false,
-      "words": 41,
+      "words": 42,
       "math": 4
     },
     {
@@ -135,7 +135,7 @@
       "file": "proposition-1-3-7.md",
       "current": true,
       "edited": false,
-      "words": 120,
+      "words": 128,
       "math": 13
     },
     {
@@ -148,7 +148,7 @@
       "file": "proof-proposition-1-3-7.md",
       "current": true,
       "edited": false,
-      "words": 304,
+      "words": 338,
       "math": 37
     },
     {
@@ -161,7 +161,7 @@
       "file": "definition-1-3-8.md",
       "current": true,
       "edited": false,
-      "words": 92,
+      "words": 98,
       "math": 7
     },
     {
@@ -174,7 +174,7 @@
       "file": "definition-1-3-9.md",
       "current": true,
       "edited": false,
-      "words": 88,
+      "words": 101,
       "math": 9
     },
     {
@@ -182,26 +182,26 @@
       "title": "In a lattice …, the join and meet operations each determine…",
       "kind": "prose",
       "level": 3,
-      "source": "ec67fe3e2662502647521bf1941bf4ddcbe2e4eeae6649fef9272a31b6077015",
+      "source": "6952dd919e99922da5ba87b2023eb62c1c13ac88fb096102fdcfd514afa27677",
       "skip": null,
       "file": "prose-after-definition-1-3-9.md",
       "current": true,
       "edited": false,
-      "words": 95,
-      "math": 8
+      "words": 126,
+      "math": 11
     },
     {
       "id": "example-1-3-10",
       "title": "Example 1.3.10",
       "kind": "example",
       "level": 3,
-      "source": "88204a5301dbf0f5c5ac9c55e684e1bb1aa655ecfafa9e743781a41ce9b95ad0",
+      "source": "dab31181bb241fe719a8b93b2cea0c0da035f80ba074631e0d8af794a536235a",
       "skip": null,
       "file": "example-1-3-10.md",
       "current": true,
       "edited": false,
-      "words": 71,
-      "math": 5
+      "words": 88,
+      "math": 7
     },
     {
       "id": "prose-after-example-1-3-10",
@@ -226,7 +226,7 @@
       "file": "theorem-1-3-11.md",
       "current": true,
       "edited": false,
-      "words": 54,
+      "words": 63,
       "math": 5
     },
     {
@@ -239,7 +239,7 @@
       "file": "proof-theorem-1-3-11.md",
       "current": true,
       "edited": false,
-      "words": 80,
+      "words": 91,
       "math": 8
     },
     {
@@ -265,7 +265,7 @@
       "file": "corollary-1-3-12.md",
       "current": true,
       "edited": false,
-      "words": 38,
+      "words": 56,
       "math": 3
     },
     {
@@ -278,7 +278,7 @@
       "file": "proof-corollary-1-3-12.md",
       "current": true,
       "edited": false,
-      "words": 117,
+      "words": 133,
       "math": 12
     },
     {
@@ -291,7 +291,7 @@
       "file": "par-modular-lattices.md",
       "current": true,
       "edited": false,
-      "words": 148,
+      "words": 154,
       "math": 2
     },
     {
@@ -304,7 +304,7 @@
       "file": "definition-1-3-13.md",
       "current": true,
       "edited": false,
-      "words": 32,
+      "words": 43,
       "math": 3
     },
     {
@@ -317,7 +317,7 @@
       "file": "theorem-1-3-14.md",
       "current": true,
       "edited": false,
-      "words": 33,
+      "words": 39,
       "math": 3
     },
     {
@@ -330,7 +330,7 @@
       "file": "proof-theorem-1-3-14.md",
       "current": true,
       "edited": false,
-      "words": 192,
+      "words": 237,
       "math": 17
     },
     {
@@ -343,7 +343,7 @@
       "file": "prose-after-proof-theorem-1-3-14.md",
       "current": true,
       "edited": false,
-      "words": 58,
+      "words": 60,
       "math": 4
     },
     {
@@ -356,7 +356,7 @@
       "file": "definition-1-3-15.md",
       "current": true,
       "edited": false,
-      "words": 66,
+      "words": 77,
       "math": 6
     },
     {
@@ -377,12 +377,12 @@
       "title": "Definition 1.3.16",
       "kind": "definition",
       "level": 3,
-      "source": "5e2a834348b27fa9a08d020f8051315348a357202941bdb1bceef303cf4e319c",
+      "source": "8482101f9411d136457d40039b3b836b87697e0f4368da9bd562506dfe2d2504",
       "skip": null,
       "file": "definition-1-3-16.md",
       "current": true,
       "edited": false,
-      "words": 78,
+      "words": 82,
       "math": 7
     },
     {
@@ -390,12 +390,12 @@
       "title": "Proposition 1.3.17",
       "kind": "proposition",
       "level": 3,
-      "source": "6ce7c2dd570eb518ca4cbdc8d1a68a039ccd2bb3a5ff87b1a2ab99aab0a655f0",
+      "source": "0d43d844f1c7b90075114f462f0f44e5bb2abd261a89ffa883dd6de9aa16c8b3",
       "skip": null,
       "file": "proposition-1-3-17.md",
       "current": true,
       "edited": false,
-      "words": 66,
+      "words": 74,
       "math": 5
     },
     {
@@ -403,12 +403,12 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "source": "0303d1e50e9bbf8f66eb3589e7148a4b309bfd73464267c656663b6156fd80f1",
+      "source": "4c5d9c2aea66962db71ba97f5c7478c287e99aea75965091568115a03faa6cfa",
       "skip": null,
       "file": "proof-proposition-1-3-17.md",
       "current": true,
       "edited": false,
-      "words": 313,
+      "words": 339,
       "math": 32
     },
     {
@@ -434,7 +434,7 @@
       "file": "definition-1-3-18.md",
       "current": true,
       "edited": false,
-      "words": 101,
+      "words": 110,
       "math": 9
     },
     {
@@ -460,7 +460,7 @@
       "file": "proof-theorem-1-3-19.md",
       "current": true,
       "edited": false,
-      "words": 710,
+      "words": 838,
       "math": 75
     },
     {
@@ -486,7 +486,7 @@
       "file": "proof-theorem-1-3-20.md",
       "current": true,
       "edited": false,
-      "words": 280,
+      "words": 326,
       "math": 25
     }
   ]
