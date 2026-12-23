@@ -64,6 +64,7 @@ Obsidian writes each macro out in a post when the post comes into Reading view (
 \newcommand{\inv}{{-1}}
 \newcommand{\op}{{\mathrm{op}}}
 \newcommand{\tp}{{\mathsf{T}}}
+\newcommand{\pt}{\mathrm{pt}}
 ```
 
 ## Symbols
