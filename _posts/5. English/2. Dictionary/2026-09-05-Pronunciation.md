@@ -7,7 +7,7 @@ title: "Pronunciation"
 permalink: /dictionary/pronunciation/
 date: 2026-09-05 00:00:00 +0900
 created_at: 2026-09-05 11:24:15 +0900
-last_modified_at: 2026-11-23 20:57:34 +0900
+last_modified_at: 2026-12-24 14:44:05 +0900
 narration: false
 published: true
 line_indent: false
@@ -35,7 +35,8 @@ line_indent: false
 <b>idiom</b> /ˈit̬iəm/.
 <b>monetary</b> /ˈmɑnəteri/.
 
-**arbitrarily** /ɑrbeˈtrerəli/.
+**arbitrary** /ˈɑːr.bə.trer.i/.
+**arbitrarily** /ˌɑːr.bəˈtrer.əl.i/
 **infinite** /ˈinfənət/.
 **infinitely** /ˈinfənətli/.
 **finitely** /ˈfainaitli/.
@@ -56,3 +57,24 @@ line_indent: false
 **matrix** /meɪtrɪks/.
 
 **vocabulary** /voˈkæbjəleri/.
+
+**pedagogical** /ped.əˈɡɑ.dʒɪk<sup>ə</sup>l/
+**suffice** /səˈfaɪs/
+**appropriate** /əˈproʊ.pri.ət/
+**derive** /dɪˈraɪv/
+**bases** (plural of basis) /ˈbeɪ.siːz/
+**bases** (plural of base) /ˈbeɪ.sɪz/
+**hypotheses** /haɪˈpɑː.θə.siːz/
+**assert** /əˈsɝːt/
+**deduce** /dɪˈduːs/
+**induce** /ɪnˈduːs/
+**reduce** /rɪˈduːs/
+**universal** /ˌjuː.nəˈvɝː.s<sup>ə</sup>l/
+**natural** /ˈnætʃ.ɚ.əl/
+**category** /ˈkæt̬.ə.ɡɔːr.i/
+**extension** /ɪkˈsten.ʃən/
+**desired** /dɪˈzaɪrd/
+**desirable** /dɪˈzaɪr.ə.b<sup>ə</sup>l/
+**parallel** /ˈper.ə.lel/
+**plagiarism** /ˈpleɪ.dʒɚ.ɪ.z<sup>ə</sup>m/
+**define** /dɪˈfaɪn/

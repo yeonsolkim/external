@@ -7,7 +7,7 @@ title: "Vocabularies II"
 permalink: /dictionary/vocabularies-ii/
 date: 2026-09-07 00:00:00 +0900
 created_at: 2026-09-07 12:58:48 +0900
-last_modified_at: 2026-11-23 20:57:34 +0900
+last_modified_at: 2026-12-24 14:44:28 +0900
 narration: false
 published: true
 line_indent: false
@@ -15,7 +15,7 @@ line_indent: false
 **charm**: the quality of giving delight: *his charm has captivated the media.*
 **friendliness**: the quality of being kind.
 
-**antagonistic**/ænˌtæɡənˈɪstɪk/: showing active opposition to someone or something: *he was **antagonistic to** the government's reforms.*
+**antagonistic** /ænˌtæɡənˈɪstɪk/: showing active opposition to someone or something: *he was **antagonistic to** the government's reforms.*
 **hostility**: antagonistic behavior and unfriendliness: *their **hostility to** all outsiders.*
 
 <b>ease</b>: make something less severe.

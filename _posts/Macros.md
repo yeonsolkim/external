@@ -82,6 +82,12 @@ Obsidian writes each macro out in a post when the post comes into Reading view (
 \newcommand{\Alpha}{\mathrm{A}}
 \newcommand{\Beta}{\mathrm{B}}
 \newcommand{\Epsilon}{\mathrm{E}}
+\newcommand{\rrarrows}{\rightrightarrows}
+\newcommand{\llarrows}{\leftleftarrows}
+\newcommand{\hrarrow}{\hookrightarrow}
+\newcommand{\hlarrow}{\hookleftarrow}
+\newcommand{\xrarrow}{\xrightarrow}
+\newcommand{\xlarrow}{\xleftarrow}
 ```
 
 ## Words
