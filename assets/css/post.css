@@ -1,10 +1,11 @@
 .main-content a:hover { text-decoration: none !important; }
-/* --body-text-color is the running text's colour: black, as LaTeX prints it. The text is drawn
+/* --body-text-color is the running text's colour: black, as LaTeX prints it, and a dark grey on
+   an iPhone or an iPad (below, under "pointer: coarse"). The text is drawn
    from its font's outlines alone (style.scss), so it is the text of a LaTeX PDF in the same font
    (scripts/book/external-book.cls), stem for stem, as the PDF's outlines are; a PDF viewer on a
    Mac thickens them as font smoothing would. Anything that must match the body text takes the
    variable rather than a copy of its value, so the two cannot drift apart on one device or in
-   dark mode, where scripts/dark_mode_css.py inverts it to white. It has to stay opaque: a
+   dark mode, where scripts/dark_mode_css.py inverts it. It has to stay opaque: a
    translucent colour shows darker wherever a glyph's stroke and fill overlap, and at the joints
    of the delimiters MathJax builds from pieces. */
 .main-content {
@@ -1194,6 +1195,15 @@ margin-bottom: 0.5rem;
 border-top: var(--hr-style);
 }
 
+/* On a touch screen the running text is a softer black. The query leaves out the width that the
+   one below goes by, so that a narrow window on a Mac keeps the Mac's black. */
+@media (pointer: coarse) {
+  .main-content .post-body {
+    --body-text-color: #1f1f1f;
+    color: var(--body-text-color);
+  }
+}
+
 @media (max-width: 768px), (pointer: coarse) {
   .main-content .post-body {
     font-size: 1.02em;
@@ -1329,5 +1339,11 @@ figcaption {
   }
   .post-body blockquote {
     color: inherit !important;
+  }
+  @media (pointer: coarse) {
+    .main-content .post-body {
+      --body-text-color: #e0e0e0;
+      color: var(--body-text-color);
+    }
   }
 }
