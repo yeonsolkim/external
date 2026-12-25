@@ -5,40 +5,40 @@
   "guid": "https://yeonsolkim.com/linear-algebra/linear-combinations-and-spans/",
   "description": "Finite sums of indexed families in a commutative monoid, then linear combinations, the span of a set, generating sets, and representations of a vector.",
   "published_at": "2026-06-21T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/fe107d676f0c73b7f878f1b94a6306f14ee125133a88e8656064a7a1d1558e0f.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/d2f7ebe67784735539e2d9e5dd63eb0b8efb1620b58a689ee91b0f5dff19965c.mp3",
   "stable": "https://audio.yeonsolkim.com/linear-algebra/linear-combinations-and-spans.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/linear-algebra/linear-combinations-and-spans.chapters.json",
-  "duration": 1241.736,
-  "bytes": 19869260,
+  "duration": 1246.22,
+  "bytes": 19940745,
   "voice": "cedar",
-  "page_key": "fe107d676f0c73b7f878f1b94a6306f14ee125133a88e8656064a7a1d1558e0f",
-  "skeleton_hash": "ae9d0c179e8b2fdebfbf3bb67044243638b665fb57d5765d8c74383af411eb4a",
-  "generated": "2026-12-14",
+  "page_key": "d2f7ebe67784735539e2d9e5dd63eb0b8efb1620b58a689ee91b0f5dff19965c",
+  "skeleton_hash": "bcbedcd00f8da93569876e5a69d98000cc5717cc58a62e51a4872080719b3688",
+  "generated": "2026-12-25",
   "podcast": true,
   "sections": [
     {
-      "id": "par-the-finite-sum-of-an-indexed-family",
-      "title": "The finite sum of an indexed family",
-      "kind": "paragraph",
+      "id": "sec-2-2-1",
+      "title": "2.2.1. The finite sum of an indexed family",
+      "kind": "subsection",
       "level": 2,
       "start": 0.0,
-      "duration": 14.792,
-      "source": "4acfd1e047134bea85e7ab57e696ec2397008fbabfef1a7ebba16a8520be18c3",
-      "audio": "7992624b470f64a704077030add4ee590f569978b502a91f3e4f1bf5c3f533df",
+      "duration": 16.913,
+      "source": "076281807a72c39cc82bc4a5a093f0d7b86365b1b8d7db1e41cf53c871f95efb",
+      "audio": "0c92d604558274a406cced7918a248e797ec8dd6ed71aae4d937c707bcfb488d",
       "parent": null,
       "proves": null,
-      "span": 843.959
+      "span": 846.079
     },
     {
       "id": "definition-2-2-1",
       "title": "Definition 2.2.1",
       "kind": "definition",
       "level": 3,
-      "start": 15.992,
+      "start": 18.113,
       "duration": 42.749,
       "source": "75277bb4b069e15582a31bf88ff3bbc854563a68970e45a8e43f675fcbc7b17e",
       "audio": "b884018dafdf215c825f0ed3f8e5b40cf2625ab7c1901857dcc1995f2ba3e3e3",
-      "parent": "par-the-finite-sum-of-an-indexed-family",
+      "parent": "sec-2-2-1",
       "proves": null
     },
     {
@@ -46,11 +46,11 @@
       "title": "Proposition 2.2.2",
       "kind": "proposition",
       "level": 3,
-      "start": 59.942,
+      "start": 62.062,
       "duration": 23.639,
       "source": "612ab35999e84d67e7bc15c530281e58b49790ca390a9224b97438a6d47b1b44",
       "audio": "2fbbf05507c8682a73e45ebf178244d99ce42e550381b61602f3fee066a4d975",
-      "parent": "par-the-finite-sum-of-an-indexed-family",
+      "parent": "sec-2-2-1",
       "proves": null
     },
     {
@@ -58,11 +58,11 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 84.781,
+      "start": 86.901,
       "duration": 84.887,
       "source": "f0f4d4850f6933004de490698250f4867b939dcf5b00937526f98537e1676c3c",
       "audio": "050653af8ae46fb169eb907e8e05c1d812237315f2103919a3dd773cb73e19c6",
-      "parent": "par-the-finite-sum-of-an-indexed-family",
+      "parent": "sec-2-2-1",
       "proves": "proposition-2-2-2"
     },
     {
@@ -70,11 +70,11 @@
       "title": "Proposition 2.2.3",
       "kind": "proposition",
       "level": 3,
-      "start": 170.868,
+      "start": 172.988,
       "duration": 22.583,
       "source": "aac4c3d6a389272718056f1da7e98f62d5bc33072e67cafadd91bb59211f96df",
       "audio": "51d81b018ffb7e3162680a13f04e14d44685f108a8347184b769491374273ad6",
-      "parent": "par-the-finite-sum-of-an-indexed-family",
+      "parent": "sec-2-2-1",
       "proves": null
     },
     {
@@ -82,11 +82,11 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 194.65,
+      "start": 196.771,
       "duration": 92.688,
       "source": "abdd07a3ecfa60e59de4e52a3ad54278de4797a533c758260aafadc8a2ebb69e",
       "audio": "22c5df98804bf4607b856058d26daa241e6591044656e480ffecf43702ce8a5d",
-      "parent": "par-the-finite-sum-of-an-indexed-family",
+      "parent": "sec-2-2-1",
       "proves": "proposition-2-2-3"
     },
     {
@@ -94,11 +94,11 @@
       "title": "Proposition 2.2.3 shows that a finite sum can be decomposed…",
       "kind": "prose",
       "level": 3,
-      "start": 288.538,
+      "start": 290.659,
       "duration": 33.625,
       "source": "558cfbfc8ee99cf14f21cbf3c03b43db4b0607d7102c604e0e7f12bad99a3eb5",
       "audio": "d233437a00fd6a85e3c0a354b3f0603b3eaa877397a253ab4d4c67f358ff8404",
-      "parent": "par-the-finite-sum-of-an-indexed-family",
+      "parent": "sec-2-2-1",
       "proves": null
     },
     {
@@ -106,11 +106,11 @@
       "title": "Theorem 2.2.4",
       "kind": "theorem",
       "level": 3,
-      "start": 323.363,
+      "start": 325.484,
       "duration": 20.897,
       "source": "45b89baa9cdae9853e62fade4be2291ffe27dcaac2fb9d12842d2668df282337",
       "audio": "1addd0fa2a4f71dd30fa24f4998fba96e86f9059c00c13d29b774660b1e1eb53",
-      "parent": "par-the-finite-sum-of-an-indexed-family",
+      "parent": "sec-2-2-1",
       "proves": null
     },
     {
@@ -118,11 +118,11 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 345.46,
+      "start": 347.58,
       "duration": 70.137,
       "source": "85619b1db47d500b2675421f164eb1873a484ddccef253fd293bc172071dd30d",
       "audio": "0d3b39c8f0369faffb48bbe70f662e9b7cfd8862624a4ef4a290a54a2e0610cd",
-      "parent": "par-the-finite-sum-of-an-indexed-family",
+      "parent": "sec-2-2-1",
       "proves": "theorem-2-2-4"
     },
     {
@@ -130,11 +130,11 @@
       "title": "Reindexing replaces the indices of a family through a…",
       "kind": "prose",
       "level": 3,
-      "start": 416.797,
+      "start": 418.917,
       "duration": 19.709,
       "source": "37e86966235352f8232885d60f9fbe3c55ebca59c05553b205d12363e59bde15",
       "audio": "d4f8385b268983250895f9be4a8964689832a5dca666ce7f27dd5178c18d699b",
-      "parent": "par-the-finite-sum-of-an-indexed-family",
+      "parent": "sec-2-2-1",
       "proves": null
     },
     {
@@ -142,11 +142,11 @@
       "title": "Corollary 2.2.5",
       "kind": "corollary",
       "level": 3,
-      "start": 437.706,
+      "start": 439.826,
       "duration": 21.759,
       "source": "830c915ed53832e0bcd4f48e9ed2a68e0d5818e3d070019486ab21e2ca30863f",
       "audio": "838ba65783e5f32dad3f32f51480e47a959b75a08dff4d2286b1831ce8386549",
-      "parent": "par-the-finite-sum-of-an-indexed-family",
+      "parent": "sec-2-2-1",
       "proves": null
     },
     {
@@ -154,11 +154,11 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 460.665,
+      "start": 462.785,
       "duration": 35.493,
       "source": "46ed91311be5dae2153dc82af89cf15de0f37830c715f23edbe11211b4ecd474",
       "audio": "ea1a1eb7371c82abd6eef29192bf13ea838184a352a9191a1102729845620af3",
-      "parent": "par-the-finite-sum-of-an-indexed-family",
+      "parent": "sec-2-2-1",
       "proves": "corollary-2-2-5"
     },
     {
@@ -166,11 +166,11 @@
       "title": "The following corollary is a concrete example showing that…",
       "kind": "prose",
       "level": 3,
-      "start": 497.357,
+      "start": 499.478,
       "duration": 7.897,
       "source": "8fb27b302d0f09213ff125168df7d6bbbef2161c77c2c341c24750b71a6d2f62",
       "audio": "9e603a4229a753bc8db2d5309cfbcab5fad04ee37ab5f1b54c2a4937dd04bb36",
-      "parent": "par-the-finite-sum-of-an-indexed-family",
+      "parent": "sec-2-2-1",
       "proves": null
     },
     {
@@ -178,11 +178,11 @@
       "title": "Corollary 2.2.6",
       "kind": "corollary",
       "level": 3,
-      "start": 506.455,
+      "start": 508.575,
       "duration": 33.72,
       "source": "e9a9ecb411f1c8d4f97f21110187d5fd742374286a9cf5ba62f75564d9c417e5",
       "audio": "1671dd2e9973af8950f1f20b67962912d9256ed32f220419cdd162be39ba1b07",
-      "parent": "par-the-finite-sum-of-an-indexed-family",
+      "parent": "sec-2-2-1",
       "proves": null
     },
     {
@@ -190,11 +190,11 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 541.375,
+      "start": 543.495,
       "duration": 77.895,
       "source": "2314428476d2766ff1eb013bf37c3b91776cffdbb3d6e9a1154826414c84b3ad",
       "audio": "14441a30570839c4ea24fcb91a35c92a967ac39484027566229e7442808e0225",
-      "parent": "par-the-finite-sum-of-an-indexed-family",
+      "parent": "sec-2-2-1",
       "proves": "corollary-2-2-6"
     },
     {
@@ -202,11 +202,11 @@
       "title": "We now return to vector spaces and examine how finite…",
       "kind": "prose",
       "level": 3,
-      "start": 620.47,
+      "start": 622.59,
       "duration": 11.077,
       "source": "e087a280e8537b3e3be5b63a0dc5efaa90139e85814d994b7f7e56c9d8db3e90",
       "audio": "5a050d1d446bbee76196f8f9a296a9560a0b432490557b7f56586f2652bbe05a",
-      "parent": "par-the-finite-sum-of-an-indexed-family",
+      "parent": "sec-2-2-1",
       "proves": null
     },
     {
@@ -214,11 +214,11 @@
       "title": "Proposition 2.2.7",
       "kind": "proposition",
       "level": 3,
-      "start": 632.746,
+      "start": 634.867,
       "duration": 50.444,
       "source": "493389f0130041994b6187ba6cafd33b21f823d0d734fec1ca7dd105732e478a",
       "audio": "ca7f0908bc84ecfbacabeeee197e1d1630a7a295e41b081aae8215922b73722f",
-      "parent": "par-the-finite-sum-of-an-indexed-family",
+      "parent": "sec-2-2-1",
       "proves": null
     },
     {
@@ -226,36 +226,36 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 684.391,
+      "start": 686.511,
       "duration": 159.568,
       "source": "ea19a49b0d4f892c0e7066e3f3c7b7cae51a9d87aa1d23b217300703fb351c40",
       "audio": "f9b11284a97ee147b7e3c0cabbb70f2b7bfce28bf59b83dd7973ad43dce7f146",
-      "parent": "par-the-finite-sum-of-an-indexed-family",
+      "parent": "sec-2-2-1",
       "proves": "proposition-2-2-7"
     },
     {
-      "id": "par-linear-combinations-and-spans",
-      "title": "Linear combinations and spans",
-      "kind": "paragraph",
+      "id": "sec-2-2-2",
+      "title": "2.2.2. Linear combinations and spans",
+      "kind": "subsection",
       "level": 2,
-      "start": 845.159,
-      "duration": 7.89,
-      "source": "5426f452b91bb08b003a10581a069d53c141c669a721fc4a4f16531d578e5745",
-      "audio": "4ebb1b804ccf1b01037d115759ea0fa91a08d9e040874795c64e3d4926fa8fc6",
+      "start": 847.279,
+      "duration": 10.253,
+      "source": "669513b254ad272ad712e8811073b4e3e1c53c64c208ddb608455faeb8ac40ed",
+      "audio": "d562d6c0b52c410e88e0d7415b84010e7478a93320d9c1cef21667d92ffc4bd3",
       "parent": null,
       "proves": null,
-      "span": 396.577
+      "span": 398.941
     },
     {
       "id": "definition-2-2-8",
       "title": "Definition 2.2.8",
       "kind": "definition",
       "level": 3,
-      "start": 854.249,
+      "start": 858.732,
       "duration": 42.577,
       "source": "3a582f000b996fc90b3bcbdb10632a23e1623d89ad8939ae84c79201194688dd",
       "audio": "751eb6819415ea605c6ea12ec75e0af2f7955aabb2197bcd03d1e4df516379e5",
-      "parent": "par-linear-combinations-and-spans",
+      "parent": "sec-2-2-2",
       "proves": null
     },
     {
@@ -263,11 +263,11 @@
       "title": "Definition 2.2.9",
       "kind": "definition",
       "level": 3,
-      "start": 898.026,
+      "start": 902.51,
       "duration": 22.706,
       "source": "1fd76ce98bd569278be7cc25588565c5003bf072e9914b471d425634041699d0",
       "audio": "2d924eebd7aebd82e94c4ed5f937c2d51a8938c882d8c3049427097e7b0e40d6",
-      "parent": "par-linear-combinations-and-spans",
+      "parent": "sec-2-2-2",
       "proves": null
     },
     {
@@ -275,11 +275,11 @@
       "title": "Example 2.2.10",
       "kind": "example",
       "level": 3,
-      "start": 921.933,
+      "start": 926.416,
       "duration": 21.599,
       "source": "054c8b65c212fd70d13c1c095175543f22b764bb24acd6d56ebfcbd7ec8d32c6",
       "audio": "96efe1d2195b9c22a05530f6468bf8b52d7326a56944f4ea74a00b35f736def5",
-      "parent": "par-linear-combinations-and-spans",
+      "parent": "sec-2-2-2",
       "proves": null
     },
     {
@@ -287,11 +287,11 @@
       "title": "Example 2.2.11",
       "kind": "example",
       "level": 3,
-      "start": 944.731,
+      "start": 949.215,
       "duration": 114.546,
       "source": "813a140d63217f19393071881568c1bab856ac429ffd752260edb0dcb673e596",
       "audio": "0628182ef5078bd6fd1ca17a7856201a92488040dddae5e911df0521453acfef",
-      "parent": "par-linear-combinations-and-spans",
+      "parent": "sec-2-2-2",
       "proves": null
     },
     {
@@ -299,11 +299,11 @@
       "title": "Example 2.2.12",
       "kind": "example",
       "level": 3,
-      "start": 1060.477,
+      "start": 1064.961,
       "duration": 22.748,
       "source": "bc41d44d7d84a9abc7f6e4dc0dd2b7ee6f1e998b72cd7edff2ef09f04b723e52",
       "audio": "1be66f18b1eda604cba281e2cb58f4ae66a2a690a26e8ceb15e09146ed7e44cc",
-      "parent": "par-linear-combinations-and-spans",
+      "parent": "sec-2-2-2",
       "proves": null
     },
     {
@@ -311,11 +311,11 @@
       "title": "By definition, a vector … belongs to … if and only if it…",
       "kind": "prose",
       "level": 3,
-      "start": 1084.425,
+      "start": 1088.909,
       "duration": 26.227,
       "source": "5eee8c9b967f52a7dd480f8d027249b5895f1d14269c45287a352c62942f2c84",
       "audio": "c67134c763ae44f902086a28ca437b1317816e961017e976b836360fc09494f1",
-      "parent": "par-linear-combinations-and-spans",
+      "parent": "sec-2-2-2",
       "proves": null
     },
     {
@@ -323,11 +323,11 @@
       "title": "Definition 2.2.13",
       "kind": "definition",
       "level": 3,
-      "start": 1111.852,
+      "start": 1116.335,
       "duration": 35.806,
       "source": "eed3a71523169fb9ff536056f7f92b85271a6ae997eadde3db0135755939a80c",
       "audio": "ab22ed921635d52082b4659329944e677002903364a4660d41e9849cd9915e9d",
-      "parent": "par-linear-combinations-and-spans",
+      "parent": "sec-2-2-2",
       "proves": null
     },
     {
@@ -335,11 +335,11 @@
       "title": "Proposition 2.2.14",
       "kind": "proposition",
       "level": 3,
-      "start": 1148.858,
+      "start": 1153.341,
       "duration": 14.885,
       "source": "3f279a7783e07c711b57cbe45944f80577627d433c02c80b184e826dca65fc67",
       "audio": "8e77e70b647d97f3c494919a2cb5437dc33c5221f826e0598e5cc5c45ad7d2e1",
-      "parent": "par-linear-combinations-and-spans",
+      "parent": "sec-2-2-2",
       "proves": null
     },
     {
@@ -347,26 +347,26 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 1164.942,
+      "start": 1169.426,
       "duration": 76.794,
       "source": "f8017f8af702dedd3dedd0e91de8e6732a607b83420674a985016427cf3ba28c",
       "audio": "bf7f307dbfac74a30a61ee149acf4470dc99d37593cc96cb19b482e78682f94b",
-      "parent": "par-linear-combinations-and-spans",
+      "parent": "sec-2-2-2",
       "proves": "proposition-2-2-14"
     }
   ],
   "chapters": [
     {
-      "id": "par-the-finite-sum-of-an-indexed-family",
-      "title": "The finite sum of an indexed family",
+      "id": "sec-2-2-1",
+      "title": "2.2.1. The finite sum of an indexed family",
       "start": 0.0,
-      "end": 845.159
+      "end": 847.279
     },
     {
-      "id": "par-linear-combinations-and-spans",
-      "title": "Linear combinations and spans",
-      "start": 845.159,
-      "end": 1241.736
+      "id": "sec-2-2-2",
+      "title": "2.2.2. Linear combinations and spans",
+      "start": 847.279,
+      "end": 1246.22
     }
   ],
   "transcript_url": "https://yeonsolkim.com/audio/linear-algebra/linear-combinations-and-spans.vtt"

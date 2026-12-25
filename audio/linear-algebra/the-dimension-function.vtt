@@ -1,492 +1,501 @@
 WEBVTT
 
-NOTE page 63d611b27fb7a787d87b745f8e172afb49529153a1283e965de38a226d1ec027, transcript v1
+NOTE page 94360d218811c2d52f0dd84ff7b2c3e141a8981e7c6d0d894fdc1881e85a879d, transcript v1
 
-00:00:00.000 --> 00:00:02.546
+00:00:00.000 --> 00:00:00.842
+3.2.1.
+
+00:00:00.842 --> 00:00:03.729
 The subset lattice and subspace lattice.
 
-00:00:02.546 --> 00:00:10.290
-We first demonstrate that the power set of V of a vector space V and the collection the subspaces of V of all subspaces of V are lattices.
+00:00:03.729 --> 00:00:11.847
+We first demonstrate that the power set P of V of a vector space V and the collection Sub V of all subspaces of V are lattices.
 
-00:00:10.290 --> 00:00:16.018
-In particular, the power set of V is a distributive lattice and the subspaces of V is a modular one.
+00:00:11.847 --> 00:00:16.839
+In particular, P of V is a distributive lattice and Sub V is a modular one.
 
-00:00:16.018 --> 00:00:20.792
+00:00:16.839 --> 00:00:22.251
 This order-theoretic perspective will help us appreciate the concept of dimension.
 
-00:00:21.992 --> 00:00:23.784
+00:00:23.451 --> 00:00:25.243
 Proposition 3.2.1.
 
-00:00:23.784 --> 00:00:25.989
+00:00:25.243 --> 00:00:27.448
 Let V be a vector space.
 
-00:00:25.989 --> 00:00:39.911
+00:00:27.448 --> 00:00:41.370
 Then, the partially ordered set the power set of V is a lattice, with join and meet given by, S join T equals S union T, and S meet T equals S intersect T, for all S and T in the power set of V.
 
-00:00:39.911 --> 00:00:45.287
+00:00:41.370 --> 00:00:46.746
 Its least and greatest elements are the empty set and V, respectively.
 
-00:00:46.488 --> 00:00:47.260
+00:00:47.946 --> 00:00:48.718
 Proof.
 
-00:00:47.260 --> 00:00:53.549
+00:00:48.718 --> 00:00:55.007
 Since S and T are contained in V, we have S union T is contained in V and S intersect T is contained in V.
 
-00:00:53.549 --> 00:00:55.921
+00:00:55.007 --> 00:00:57.379
 Let A belong to the power set of V.
 
-00:00:55.921 --> 00:00:59.672
+00:00:57.379 --> 00:01:01.130
 If A contains S and A contains T, then A contains S union T.
 
-00:00:59.672 --> 00:01:02.540
+00:01:01.130 --> 00:01:03.998
 Hence S union T is the supremum for S and T.
 
-00:01:02.540 --> 00:01:08.719
+00:01:03.998 --> 00:01:10.177
 On the other hand, if A is contained in S and A is contained in T, then A is contained in S intersect T.
 
-00:01:08.719 --> 00:01:11.753
+00:01:10.177 --> 00:01:13.211
 Hence S intersect T is the infimum for S and T.
 
-00:01:11.753 --> 00:01:20.689
+00:01:13.211 --> 00:01:22.147
 By Proposition 1.3.7, the power set of V with union and the power set of V with intersection are an upper semilattice and lower semilattice, respectively.
 
-00:01:20.689 --> 00:01:34.976
+00:01:22.147 --> 00:01:36.434
 Furthermore, since S intersect T is contained in S and S is contained in S union T, we have, the intersection of S and the union of S and T, equals S, and the union of S and the intersection of S and T, equals S, for all S and T in the power set of V.
 
-00:01:34.976 --> 00:01:39.886
+00:01:36.434 --> 00:01:41.344
 By Definition 1.3.9, the power set of V with union and intersection is a lattice.
 
-00:01:39.886 --> 00:01:41.706
+00:01:41.344 --> 00:01:43.164
 This completes the proof.
 
-00:01:42.905 --> 00:01:44.710
+00:01:44.364 --> 00:01:46.169
 Proposition 3.2.2.
 
-00:01:44.710 --> 00:01:46.931
+00:01:46.169 --> 00:01:48.390
 Let V be a vector space.
 
-00:01:46.931 --> 00:02:00.812
+00:01:48.390 --> 00:02:02.271
 Then, the partially ordered set the subspaces of V is a lattice, with join and meet given by U join W equals U plus W, and U meet W equals U intersect W, for all U and W in the subspaces of V.
 
-00:02:00.812 --> 00:02:08.030
+00:02:02.271 --> 00:02:09.489
 The least and greatest elements of the subspaces of V are the zero subspace and V, respectively.
 
-00:02:09.230 --> 00:02:10.221
+00:02:10.689 --> 00:02:11.680
 Proof.
 
-00:02:10.221 --> 00:02:21.262
+00:02:11.680 --> 00:02:22.721
 Since U plus W is a subspace of V and is the supremum for U and W by Theorem 2.1.12, Sub of V with plus is an upper semilattice.
 
-00:02:21.262 --> 00:02:28.977
+00:02:22.721 --> 00:02:30.436
 On the other hand, by Theorem 2.1.9, U intersect W is a subspace of W and is the infimum for U and W.
 
-00:02:28.977 --> 00:02:33.507
+00:02:30.436 --> 00:02:34.966
 Hence Sub of V with intersection is a lower semilattice.
 
-00:02:33.507 --> 00:02:49.149
+00:02:34.966 --> 00:02:50.608
 Furthermore, since U is contained in U plus W and U intersect W is contained in U, we have U intersect the quantity U plus W, equals U, and U plus the quantity U intersect W, equals U, for all U and W in Sub of V.
 
-00:02:49.149 --> 00:02:54.669
+00:02:50.608 --> 00:02:56.128
 By Definition 1.3.9, Sub of V with plus and intersection is a lattice.
 
-00:02:54.669 --> 00:02:57.005
+00:02:56.128 --> 00:02:58.464
 This completes the proof.
 
-00:02:58.205 --> 00:03:00.348
+00:02:59.663 --> 00:03:01.806
 We now compare the two structures.
 
-00:03:00.348 --> 00:03:06.929
+00:03:01.806 --> 00:03:08.387
 Although both lattices are ordered by inclusion, their different join operations lead to different structural properties.
 
-00:03:06.929 --> 00:03:12.694
+00:03:08.387 --> 00:03:14.152
 The subset lattice is distributive, whereas the subspace lattice is modular but need not be distributive.
 
-00:03:13.893 --> 00:03:15.233
+00:03:15.352 --> 00:03:16.692
 Theorem 3.2.3.
 
-00:03:15.233 --> 00:03:17.182
+00:03:16.692 --> 00:03:18.641
 Let V be a vector space.
 
-00:03:17.182 --> 00:03:23.029
+00:03:18.641 --> 00:03:24.488
 Then the following hold: First, the subset lattice, the power set of V, is distributive.
 
-00:03:23.029 --> 00:03:27.231
+00:03:24.488 --> 00:03:28.690
 Second, the subspace lattice, the subspaces of V, is modular.
 
-00:03:28.431 --> 00:03:29.259
+00:03:29.890 --> 00:03:30.718
 Proof.
 
-00:03:29.259 --> 00:03:36.121
+00:03:30.718 --> 00:03:37.580
 First, by the definitions of union and intersection, union is distributive over intersection and vice versa.
 
-00:03:36.121 --> 00:03:39.020
+00:03:37.580 --> 00:03:40.479
 Hence the power set of V is distributive.
 
-00:03:39.620 --> 00:03:47.086
+00:03:41.079 --> 00:03:48.545
 Second, let W one, W two, and W three belong to the subspaces of V and W one be contained in W three.
 
-00:03:47.086 --> 00:03:52.429
+00:03:48.545 --> 00:03:53.888
 Suppose w belongs to W one plus the intersection of W two and W three.
 
-00:03:52.429 --> 00:04:01.128
+00:03:53.888 --> 00:04:02.587
 Then there exist w one in W one and w two in the intersection of W two and W three such that w equals w one plus w two.
 
-00:04:01.128 --> 00:04:06.265
+00:04:02.587 --> 00:04:07.724
 Hence w equals w one plus w two, which belongs to W one plus W two.
 
-00:04:06.265 --> 00:04:13.389
+00:04:07.724 --> 00:04:14.848
 Furthermore, since W one is contained in W three, we have w one in W three and w two in W three.
 
-00:04:13.389 --> 00:04:20.581
+00:04:14.848 --> 00:04:22.040
 Since W three belongs to the subspaces of V, w equals w one plus w two, which belongs to W three.
 
-00:04:20.581 --> 00:04:29.349
+00:04:22.040 --> 00:04:30.808
 Thus W one plus the intersection of W two and W three, is contained in the intersection of W one plus W two and W three.
 
-00:04:29.949 --> 00:04:35.211
+00:04:31.408 --> 00:04:36.670
 We now suppose w belongs to the intersection of W one plus W two and W three.
 
-00:04:35.211 --> 00:04:41.093
+00:04:36.670 --> 00:04:42.552
 Then there exist w one in W one and w two in W two such that w equals w one plus w two.
 
-00:04:41.093 --> 00:04:51.803
+00:04:42.552 --> 00:04:53.262
 Since W one is contained in W three and W three belongs to the subspaces of V, w one belongs to W three so that w two equals w minus w one, which belongs to W three.
 
-00:04:51.803 --> 00:05:05.300
+00:04:53.262 --> 00:05:06.759
 Thus w equals w one plus w two, which belongs to W one plus the intersection of W two and W three, so W one plus the intersection of W two and W three, contains the intersection of W one plus W two and W three.
 
-00:05:05.300 --> 00:05:18.734
+00:05:06.759 --> 00:05:20.193
 It is concluded that W one plus the intersection of W two and W three, equals the intersection of W one plus W two and W three, and, by Definition 1.3.13, the subspaces of V is modular.
 
-00:05:18.734 --> 00:05:20.777
+00:05:20.193 --> 00:05:22.236
 This completes the proof.
 
-00:05:21.978 --> 00:05:25.029
+00:05:23.436 --> 00:05:24.343
+3.2.2.
+
+00:05:24.343 --> 00:05:27.713
 Galois connections between the two lattices.
 
-00:05:25.029 --> 00:05:34.007
-The subset lattice, the power set of V, and the subspace lattice, the subspaces of V, exhibit fundamentally different order-theoretic structures.
+00:05:28.313 --> 00:05:35.505
+The subset lattice P of V and the subspace lattice Sub V exhibit fundamentally different order-theoretic structures.
 
-00:05:34.007 --> 00:05:39.112
-Nevertheless, there is a natural relationship between them, Galois connections.
+00:05:35.505 --> 00:05:40.493
+Nevertheless, there is a natural relationship between them—Galois connections.
 
-00:05:39.112 --> 00:05:45.567
+00:05:40.493 --> 00:05:46.874
 We first introduce this concept for arbitrary posets and then apply it to the span and inclusion maps.
 
-00:05:45.567 --> 00:05:53.312
+00:05:46.874 --> 00:05:54.530
 Along the way, the span operator is reinterpreted as a map naturally arising from the relationship between the two lattices.
 
-00:05:54.511 --> 00:05:56.517
+00:05:55.730 --> 00:05:57.736
 Definition 3.2.4.
 
-00:05:56.517 --> 00:06:07.191
+00:05:57.736 --> 00:06:08.410
 Let P, less than or equal in P, and Q, less than or equal in Q, be posets, and let F from P to Q, and G from Q to P, be maps.
 
-00:06:07.191 --> 00:06:23.563
+00:06:08.410 --> 00:06:24.782
 The pair F and G is called a Galois connection between these posets if, for every p in P and q in Q, F of p, is less than or equal in Q to q, if and only if p is less than or equal in P to G of q.
 
-00:06:24.163 --> 00:06:29.868
+00:06:25.382 --> 00:06:31.087
 In this case, F is called the left adjoint of G, and G is called the right adjoint of F.
 
-00:06:29.868 --> 00:06:32.305
+00:06:31.087 --> 00:06:33.524
 We write, F is left adjoint to G.
 
-00:06:33.505 --> 00:06:34.932
+00:06:34.723 --> 00:06:36.150
 Theorem 3.2.5.
 
-00:06:34.932 --> 00:06:43.820
+00:06:36.150 --> 00:06:45.038
 Suppose that two lattices L and M have a Galois connection, and F and G are the left adjoint and the right adjoint, respectively.
 
-00:06:43.820 --> 00:06:47.777
+00:06:45.038 --> 00:06:48.995
 Then the following hold: First, F and G are monotone.
 
-00:06:47.777 --> 00:06:51.734
+00:06:48.995 --> 00:06:52.952
 Second, F and G preserve join and meet, respectively.
 
-00:06:51.734 --> 00:06:55.302
+00:06:52.952 --> 00:06:56.520
 Third, G composed with F is a closure operator.
 
-00:06:56.502 --> 00:06:57.283
+00:06:57.720 --> 00:06:58.501
 Proof.
 
-00:06:57.283 --> 00:07:02.191
+00:06:58.501 --> 00:07:03.409
 First, suppose l and l prime belong to L and l is less than or equal to l prime.
 
-00:07:02.191 --> 00:07:08.716
+00:07:03.409 --> 00:07:09.934
 Since F of l prime is less than or equal to F of l prime, l prime is less than or equal to G of F of l prime.
 
-00:07:08.716 --> 00:07:18.643
+00:07:09.934 --> 00:07:19.861
 It follows that l is less than or equal to l prime, which is less than or equal to G of F of l prime, which is equivalent to F of l is less than or equal to F of l prime.
 
-00:07:18.643 --> 00:07:21.153
+00:07:19.861 --> 00:07:22.371
 Hence the left adjoint F is monotone.
 
-00:07:21.153 --> 00:07:25.168
+00:07:22.371 --> 00:07:26.386
 It follows from duality that the right adjoint is also monotone.
 
-00:07:25.768 --> 00:07:28.303
+00:07:26.986 --> 00:07:29.521
 Second, let l and l prime belong to L.
 
-00:07:28.303 --> 00:07:36.956
+00:07:29.521 --> 00:07:38.174
 Since F is monotone, by Theorem 1.3.11, F of the quantity l join l prime, is greater than or equal to F of l join F of l prime.
 
-00:07:36.956 --> 00:07:39.326
+00:07:38.174 --> 00:07:40.544
 We now show the reverse inequality.
 
-00:07:39.326 --> 00:07:47.594
+00:07:40.544 --> 00:07:48.812
 Firstly, we have F of l is less than or equal to F of l join F of l prime, and F of l prime is less than or equal to F of l join F of l prime.
 
-00:07:47.594 --> 00:07:58.727
+00:07:48.812 --> 00:07:59.945
 Since G is monotone, G of F of l, is less than or equal to G of the quantity F of l join F of l prime, and G of F of l prime, is less than or equal to G of the quantity F of l join F of l prime.
 
-00:07:58.727 --> 00:08:16.915
+00:07:59.945 --> 00:08:18.133
 Since x is less than or equal to G of F of x for all x in L, it follows that l is less than or equal to G of F of l, which is less than or equal to G of the quantity F of l join F of l prime, and l prime is less than or equal to G of F of l prime, which is less than or equal to G of the quantity F of l join F of l prime.
 
-00:08:16.915 --> 00:08:28.489
+00:08:18.133 --> 00:08:29.707
 Therefore l join l prime, is less than or equal to G of the quantity F of l join F of l prime, which is equivalent to F of the quantity l join l prime, is less than or equal to F of l join F of l prime.
 
-00:08:28.489 --> 00:08:34.497
+00:08:29.707 --> 00:08:35.715
 Consequently, F of the quantity l join l prime, equals F of l join F of l prime, so F preserves join.
 
-00:08:34.497 --> 00:08:37.473
+00:08:35.715 --> 00:08:38.691
 It follows from duality that G preserves meet.
 
-00:08:38.073 --> 00:08:40.672
+00:08:39.291 --> 00:08:41.890
 Third, put c l equal to G after F.
 
-00:08:40.672 --> 00:08:47.849
+00:08:41.890 --> 00:08:49.067
 Since F of l is less than or equal to F of l, l is less than or equal to G of F of l, which equals c l of l.
 
-00:08:47.849 --> 00:08:56.265
+00:08:49.067 --> 00:08:57.483
 On the other hand, we have F of c l of l, is less than or equal to F of l from G of F of l is less than or equal to G of F of l.
 
-00:08:56.265 --> 00:09:04.866
+00:08:57.483 --> 00:09:06.084
 Hence, if l is less than or equal to G of m, then F of c l of l, is less than or equal to F of l, which is less than or equal to m.
 
-00:09:04.866 --> 00:09:08.083
+00:09:06.084 --> 00:09:09.301
 By Theorem 2.3.4, c l is a closure operator.
 
-00:09:08.083 --> 00:09:10.125
+00:09:09.301 --> 00:09:11.343
 This completes the proof.
 
-00:09:11.324 --> 00:09:17.252
+00:09:12.543 --> 00:09:18.471
 We now apply these general results to the subset and subspace lattices of a vector space.
 
-00:09:18.453 --> 00:09:20.275
+00:09:19.671 --> 00:09:21.493
 Definition 3.2.6.
 
-00:09:20.275 --> 00:09:22.607
+00:09:21.493 --> 00:09:23.825
 Let V be a vector space.
 
-00:09:22.607 --> 00:09:31.062
+00:09:23.825 --> 00:09:32.280
 The span map is the function, sigma from the power set of V to the subspaces of V, sends S to the span of S.
 
-00:09:32.261 --> 00:09:33.568
+00:09:33.480 --> 00:09:34.787
 Theorem 3.2.7.
 
-00:09:33.568 --> 00:09:40.520
+00:09:34.787 --> 00:09:41.739
 Let sigma be the span map, and let iota from the subspaces of V into the power set of V be the inclusion map.
 
-00:09:40.520 --> 00:09:47.056
+00:09:41.739 --> 00:09:48.275
 Then the pair sigma and iota is a Galois connection between the power set of V and the subspaces of V.
 
-00:09:47.056 --> 00:09:55.731
+00:09:48.275 --> 00:09:56.950
 Hence the composite, iota composed with sigma, from the power set of V to the power set of V, is a closure operator on the power set of V.
 
-00:09:56.931 --> 00:09:57.819
+00:09:58.150 --> 00:09:59.038
 Proof.
 
-00:09:57.819 --> 00:10:01.369
+00:09:59.038 --> 00:10:02.588
 Let S belong to P of V and W belong to Sub of V.
 
-00:10:01.369 --> 00:10:05.617
+00:10:02.588 --> 00:10:06.836
 Suppose sigma of S is contained in W and let s belong to S.
 
-00:10:05.617 --> 00:10:11.386
+00:10:06.836 --> 00:10:12.605
 Since s belongs to the span of S, s belongs to sigma of S, which is contained in W.
 
-00:10:11.386 --> 00:10:14.049
+00:10:12.605 --> 00:10:15.268
 Hence S is contained in iota of W.
 
-00:10:14.049 --> 00:10:19.565
+00:10:15.268 --> 00:10:20.784
 Conversely, suppose S is contained in iota of W and let v belong to sigma of S.
 
-00:10:19.565 --> 00:10:30.406
+00:10:20.784 --> 00:10:31.625
 Then there exist a finite set I and indexed families s i, for i in I, in S, and a i, for i in I, in the field F, such that v equals the sum over i in I of a i s i.
 
-00:10:30.406 --> 00:10:42.896
+00:10:31.625 --> 00:10:44.115
 Since the set of s i such that i belongs to I is contained in S, which is contained in iota of W, which equals W, and W is a subspace, v equals the sum over i in I of a i s i, belongs to W.
 
-00:10:42.896 --> 00:10:45.622
+00:10:44.115 --> 00:10:46.841
 Hence sigma of S is contained in W.
 
-00:10:45.622 --> 00:10:50.441
+00:10:46.841 --> 00:10:51.660
 By Definition 3.2.4, the pair sigma and iota is a Galois connection.
 
-00:10:50.441 --> 00:10:56.020
+00:10:51.660 --> 00:10:57.239
 Furthermore, by Theorem 3.2.5, iota after sigma is a closure operator on P of V.
 
-00:10:56.020 --> 00:10:58.112
+00:10:57.239 --> 00:10:59.331
 This completes the proof.
 
-00:10:59.312 --> 00:11:05.890
+00:11:00.531 --> 00:11:07.109
 The adjunction sigma is left adjoint to iota gives a structural interpretation of the span operator.
 
-00:11:05.890 --> 00:11:16.609
+00:11:07.109 --> 00:11:17.828
 Since sigma after iota equals the identity on Sub V, the composite iota after sigma is precisely the span operator on P of V, whose fixed points are the subspaces of V.
 
-00:11:17.809 --> 00:11:19.062
+00:11:19.028 --> 00:11:20.281
 Remark 3.2.8.
 
-00:11:19.062 --> 00:11:31.292
+00:11:20.281 --> 00:11:32.511
 In category theory, every poset P is a category whose objects are the elements of P, with a unique morphism from p to p prime whenever p is less than or equal to p prime, and no morphism otherwise.
 
-00:11:31.292 --> 00:11:40.421
+00:11:32.511 --> 00:11:41.640
 Moreover, monotone maps between two posets are functors, and a Galois connection is precisely an adjunction between the corresponding categories.
 
-00:11:40.421 --> 00:11:49.668
+00:11:41.640 --> 00:11:50.887
 Consequently, the power set of V and the subspaces of V, regarded as categories, are related by the adjoint functors sigma is left adjoint to iota.
 
-00:11:50.869 --> 00:11:52.902
+00:11:52.087 --> 00:11:53.144
+3.2.3.
+
+00:11:53.144 --> 00:11:55.936
 Dimension as a rank function.
 
-00:11:52.902 --> 00:11:56.253
+00:11:56.536 --> 00:12:00.135
 Now we are ready to consider dimension as a function.
 
-00:11:56.253 --> 00:12:02.461
+00:12:00.135 --> 00:12:06.801
 For a finite-dimensional vector space, the dimension function is a rank function on the subspace lattice.
 
-00:12:02.461 --> 00:12:09.274
+00:12:06.801 --> 00:12:14.116
 This allows us to establish fundamental properties of dimension easily, including the Grassmann’s dimension formula.
 
-00:12:09.274 --> 00:12:16.855
+00:12:14.116 --> 00:12:22.258
 Furthermore, by composing the dimension function with the span map, we obtain a function that assigns a rank to every subset of V.
 
-00:12:16.855 --> 00:12:24.931
+00:12:22.258 --> 00:12:30.930
 This induced rank function is generally only submodular, reflecting the fact that the span map preserves joins but need not preserve meets.
 
-00:12:24.931 --> 00:12:31.469
-Throughout the remainder of this section, we assume that V is finite-dimensional, with dimension of V equals n.
+00:12:30.930 --> 00:12:38.186
+Throughout the remainder of this section, we assume that V is finite-dimensional, with the dimension of V equals n.
 
-00:12:32.668 --> 00:12:34.215
+00:12:39.385 --> 00:12:40.932
 Theorem 3.2.9.
 
-00:12:34.215 --> 00:12:46.314
+00:12:40.932 --> 00:12:53.031
 The dimension function, rho from Sub V to the set zero, one, and so on, up to n, rho of W equals dimension of W, is the rank function on the subspace lattice Sub V.
 
-00:12:47.515 --> 00:12:48.298
+00:12:54.231 --> 00:12:55.014
 Proof.
 
-00:12:48.298 --> 00:12:58.862
+00:12:55.014 --> 00:13:05.578
 The empty set is a basis for the zero subspace, the set containing zero V, so rho of the set containing zero V, equals the dimension of the set containing zero V, which equals zero.
 
-00:12:58.862 --> 00:13:02.719
+00:13:05.578 --> 00:13:09.435
 Now suppose U and W belong to Sub of V and U is covered by W.
 
-00:13:02.719 --> 00:13:04.452
+00:13:09.435 --> 00:13:11.168
 Let B be a basis for U.
 
-00:13:04.452 --> 00:13:13.507
+00:13:11.168 --> 00:13:20.223
 Since B is a linearly independent subset of W, there exists a basis Gamma for W such that B is contained in Gamma by Theorem 3.1.12.
 
-00:13:13.507 --> 00:13:19.489
+00:13:20.223 --> 00:13:26.205
 Moreover, we have B is a proper subset of Gamma, since otherwise B equals Gamma so that U equals W.
 
-00:13:19.489 --> 00:13:26.420
+00:13:26.205 --> 00:13:33.136
 Suppose, for the sake of contradiction, that the cardinality of Gamma is greater than the cardinality of B plus one.
 
-00:13:26.420 --> 00:13:38.829
+00:13:33.136 --> 00:13:45.545
 Then, there exist gamma belonging to Gamma minus B, so that W prime equals the span of B union the set containing gamma, becomes a subspace satisfying U is a proper subset of W prime, which is a proper subset of W.
 
-00:13:38.829 --> 00:13:43.413
+00:13:45.545 --> 00:13:50.129
 This contradicts to our assumption that W is the immediate successor of U.
 
-00:13:43.413 --> 00:13:51.183
+00:13:50.129 --> 00:13:57.899
 It therefore follows that the cardinality of Gamma equals the cardinality of B plus one, proving rho of W equals rho of U plus one.
 
-00:13:51.183 --> 00:13:56.213
+00:13:57.899 --> 00:14:02.929
 By Definition 1.3.16, rho is the rank function on Sub of V.
 
-00:13:56.213 --> 00:13:58.058
+00:14:02.929 --> 00:14:04.774
 This completes the proof.
 
-00:13:59.257 --> 00:14:03.356
+00:14:05.974 --> 00:14:10.073
 Corollary 3.2.10, Grassmann’s formula.
 
-00:14:03.356 --> 00:14:05.374
+00:14:10.073 --> 00:14:12.091
 Let V be a vector space.
 
-00:14:05.374 --> 00:14:14.139
+00:14:12.091 --> 00:14:20.856
 Then, for all U and W in Sub V, dimension of U plus W, plus dimension of U intersect W, equals dimension of U, plus dimension of W.
 
-00:14:15.340 --> 00:14:16.260
+00:14:22.056 --> 00:14:22.976
 Proof.
 
-00:14:16.260 --> 00:14:24.602
+00:14:22.976 --> 00:14:31.318
 Since Sub V is a modular lattice and rho is the rank function, by Theorem 1.3.20, rho is modular.
 
-00:14:24.602 --> 00:14:32.551
+00:14:31.318 --> 00:14:39.267
 Hence we have, rho of U join W, minus rho of U, equals rho of W, minus rho of U meet W, for all U and W in Sub V.
 
-00:14:32.551 --> 00:14:45.229
+00:14:39.267 --> 00:14:51.945
 By Proposition 3.2.2 and the definition of rho, this is equivalent to, dimension of the subspace U plus W, minus dimension of U, equals dimension of W, minus dimension of U intersect W.
 
-00:14:45.229 --> 00:14:48.316
+00:14:51.945 --> 00:14:55.032
 Rearranging gives the desired identity.
 
-00:14:48.316 --> 00:14:50.484
+00:14:55.032 --> 00:14:57.200
 This completes the proof.
 
-00:14:51.684 --> 00:14:54.543
+00:14:58.400 --> 00:15:01.259
 Definition 3.2.11.
 
-00:14:54.543 --> 00:15:09.853
+00:15:01.259 --> 00:15:16.569
 The linear rank function on the power set of a vector space V is the composite of the span map sigma and the dimension function rho, r equals rho after sigma, from P of V to the set zero, one, and so on, up to n, and r of S equals rho of sigma of S.
 
-00:15:11.053 --> 00:15:14.288
+00:15:17.769 --> 00:15:21.004
 Proposition 3.2.12.
 
-00:15:14.288 --> 00:15:21.484
+00:15:21.004 --> 00:15:28.200
 The linear rank function r satisfies the following properties: First, r of the empty set equals zero.
 
-00:15:21.484 --> 00:15:23.464
+00:15:28.200 --> 00:15:30.180
 Second, r is monotone.
 
-00:15:23.464 --> 00:15:25.511
+00:15:30.180 --> 00:15:32.227
 Third, r is submodular.
 
-00:15:26.710 --> 00:15:27.188
+00:15:33.427 --> 00:15:33.905
 Proof.
 
-00:15:27.788 --> 00:15:36.677
+00:15:34.505 --> 00:15:43.394
 First, since sigma of the empty set equals the zero subspace and rho of the zero subspace equals zero, r of the empty set equals zero.
 
-00:15:37.277 --> 00:15:41.311
+00:15:43.994 --> 00:15:48.028
 Second, by Theorem 3.2.5, sigma is monotone.
 
-00:15:41.311 --> 00:15:46.277
+00:15:48.028 --> 00:15:52.994
 Since rho is also monotone, the composite r is monotone.
 
-00:15:46.877 --> 00:16:07.231
+00:15:53.594 --> 00:16:13.948
 Third, since sigma preserves joins and rho is monotone, r of the join of S and T, minus r of S, equals rho of sigma of the join of S and T, minus rho of sigma of S, which equals rho of the join of sigma of S and sigma of T, minus rho of sigma of S, which equals rho of sigma of T, minus rho of the meet of sigma of S and sigma of T.
 
-00:16:07.831 --> 00:16:20.863
+00:16:14.548 --> 00:16:27.580
 Moreover, since sigma is monotone, we have, sigma of the meet of S and T, is less than or equal to the meet of sigma of S and sigma of T, by Theorem 1.3.11.
 
-00:16:20.863 --> 00:16:43.423
+00:16:27.580 --> 00:16:50.140
 It therefore follows from monotonicity of rho that r of the join of S and T, minus r of S, equals rho of sigma of T, minus rho of the meet of sigma of S and sigma of T, which is less than or equal to rho of sigma of T, minus rho of sigma of the meet of S and T, which equals r of T, minus r of the meet of S and T.
 
-00:16:44.023 --> 00:16:45.542
+00:16:50.740 --> 00:16:52.259
 Hence r is submodular.
 
-00:16:45.542 --> 00:16:47.213
+00:16:52.259 --> 00:16:53.930
 This completes the proof.
 
-00:16:48.413 --> 00:16:51.119
+00:16:55.130 --> 00:16:57.836
 Remark 3.2.13.
 
-00:16:51.119 --> 00:17:08.118
+00:16:57.836 --> 00:17:14.835
 The difference between the two sides of the submodular inequality can be expressed more precisely as, r of S plus r of T, minus r of the join of S and T, minus r of the meet of S and T, equals rho of the meet of sigma of S and sigma of T, minus rho of sigma of the meet of S and T.
 
-00:17:08.118 --> 00:17:23.706
+00:17:14.835 --> 00:17:30.423
 Since sigma of the join of S and T is less than or equal to the join of sigma of S and sigma of T, the submodular inequality becomes equality if and only if the span of the intersection of S and T, equals the intersection of the span of S and the span of T.

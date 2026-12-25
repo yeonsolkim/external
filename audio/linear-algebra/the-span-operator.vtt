@@ -1,552 +1,558 @@
 WEBVTT
 
-NOTE page 1eb7095271c55d85ea2b2c06b5945b34349b94b46d074337c84bca24bd27d8d5, transcript v1
+NOTE page 2d6fdf58a0956c88187e2b023d8f7281b686e8d26d57820aba618e641d23f18c, transcript v1
 
-00:00:00.000 --> 00:00:01.870
+00:00:00.000 --> 00:00:01.030
+2.3.1.
+
+00:00:01.030 --> 00:00:03.604
 Span as a closure operator.
 
-00:00:01.870 --> 00:00:04.487
+00:00:04.204 --> 00:00:06.836
 A function maps each input to the output.
 
-00:00:04.487 --> 00:00:08.974
+00:00:06.836 --> 00:00:11.348
 Viewing it as an operator emphasizes how it transforms mathematical objects.
 
-00:00:08.974 --> 00:00:15.330
+00:00:11.348 --> 00:00:17.740
 When an operator maps a collection of objects to itself, we can compose it with itself and apply it repeatedly.
 
-00:00:15.330 --> 00:00:23.610
+00:00:17.740 --> 00:00:26.065
 This leads us to study how an object changes under one application, what happens under successive applications, and which objects remain unchanged.
 
-00:00:23.610 --> 00:00:30.714
+00:00:26.065 --> 00:00:33.209
 Taking the span of a set can be viewed as an operator, specifically as a closure operator on the power set of a vector space.
 
-00:00:30.714 --> 00:00:41.664
+00:00:33.209 --> 00:00:44.220
 We begin by studying a closure operator through its relation to inclusion and its behavior under iteration, and then use the general properties of this transformation to describe the span operator.
 
-00:00:42.864 --> 00:00:44.436
+00:00:45.420 --> 00:00:46.992
 Definition 2.3.1.
 
-00:00:44.436 --> 00:00:57.830
+00:00:46.992 --> 00:01:00.386
 An operator c l on the collection of subsets of a set X is called a closure operator on X if it satisfies the following axioms: for all S and T contained in X, First, extensive: S is contained in c l of S.
 
-00:00:57.830 --> 00:01:03.426
+00:01:00.386 --> 00:01:05.982
 Second, monotone: if S is contained in T, then c l of S is contained in c l of T.
 
-00:01:03.426 --> 00:01:07.136
+00:01:05.982 --> 00:01:09.692
 Third, idempotent: c l of c l of S equals c l of S.
 
-00:01:08.336 --> 00:01:10.025
+00:01:10.892 --> 00:01:12.581
 Definition 2.3.2.
 
-00:01:10.025 --> 00:01:15.294
+00:01:12.581 --> 00:01:17.850
 Let c l be a closure operator on a set X, and let S be contained in X.
 
-00:01:15.294 --> 00:01:18.807
+00:01:17.850 --> 00:01:21.363
 The set c l of S is called the closure of S.
 
-00:01:18.807 --> 00:01:22.860
+00:01:21.363 --> 00:01:25.416
 If S equals c l of S, then S is called a closed set.
 
-00:01:24.060 --> 00:01:26.075
+00:01:26.616 --> 00:01:28.631
 Proposition 2.3.3.
 
-00:01:26.075 --> 00:01:32.429
+00:01:28.631 --> 00:01:34.985
 Let c l be a closure operator on a set X, and let S and T be subsets of X.
 
-00:01:32.429 --> 00:01:40.256
+00:01:34.985 --> 00:01:42.812
 Then, first, the union of c l of S and c l of T, is contained in c l of the union of S and T.
 
-00:01:40.856 --> 00:01:47.453
+00:01:43.412 --> 00:01:50.009
 Second, c l of the union of S and T, equals c l of the union of c l of S and c l of T.
 
-00:01:48.653 --> 00:01:49.491
+00:01:51.210 --> 00:01:52.048
 Proof.
 
-00:01:49.491 --> 00:01:59.364
+00:01:52.048 --> 00:02:01.921
 First, since S and T are contained in S union T, monotonicity gives c l of S is contained in c l of S union T, and c l of T is contained in c l of S union T.
 
-00:01:59.364 --> 00:02:03.613
+00:02:01.921 --> 00:02:06.170
 Hence c l of S union c l of T is contained in c l of S union T.
 
-00:02:03.613 --> 00:02:11.930
+00:02:06.170 --> 00:02:14.487
 Second, since S is contained in c l of S and T is contained in c l of T, we have S union T is contained in c l of S union c l of T.
 
-00:02:11.930 --> 00:02:18.692
+00:02:14.487 --> 00:02:21.249
 The inclusion c l of S union T is contained in c l of c l of S union c l of T, follows from monotonicity.
 
-00:02:18.692 --> 00:02:26.770
+00:02:21.249 --> 00:02:29.327
 Since c l of S union c l of T is contained in c l of S union T by one, monotonicity and idempotence give the reverse inclusion.
 
-00:02:26.770 --> 00:02:28.745
+00:02:29.327 --> 00:02:31.302
 This completes the proof.
 
-00:02:29.946 --> 00:02:38.744
+00:02:32.502 --> 00:02:41.300
 The closure axioms can be expressed as a single inclusion criterion: the closure of S is the least closed set containing S.
 
-00:02:39.944 --> 00:02:41.472
+00:02:42.500 --> 00:02:44.028
 Theorem 2.3.4.
 
-00:02:41.472 --> 00:02:43.070
+00:02:44.028 --> 00:02:45.626
 Let X be a set.
 
-00:02:43.070 --> 00:02:58.561
+00:02:45.626 --> 00:03:01.117
 An operator c l, from the power set of X to the power set of X, is a closure operator on X if and only if, S is contained in c l of T if and only if c l of S is contained in c l of T, for any S and T contained in X.
 
-00:02:58.561 --> 00:03:01.687
+00:03:01.117 --> 00:03:04.243
 We refer to this equivalence as star.
 
-00:03:02.887 --> 00:03:03.645
+00:03:05.443 --> 00:03:06.201
 Proof.
 
-00:03:03.645 --> 00:03:06.191
+00:03:06.201 --> 00:03:08.747
 Suppose c l is a closure operator on X.
 
-00:03:06.191 --> 00:03:14.098
+00:03:08.747 --> 00:03:16.654
 Since c l is monotone and idempotent, if S is contained in c l of T, then c l of S is contained in c l of c l of T, which equals c l of T.
 
-00:03:14.098 --> 00:03:21.355
+00:03:16.654 --> 00:03:23.911
 Since c l is extensive, if c l of S is contained in c l of T, then S is contained in c l of S, which is contained in c l of T.
 
-00:03:21.355 --> 00:03:25.147
+00:03:23.911 --> 00:03:27.703
 Conversely, suppose star holds for any S and T contained in X.
 
-00:03:25.147 --> 00:03:31.050
+00:03:27.703 --> 00:03:33.606
 Since c l of S is contained in c l of S, we have, S is contained in c l of S; hence c l is extensive.
 
-00:03:31.050 --> 00:03:35.816
+00:03:33.606 --> 00:03:38.372
 Since c l is extensive, if S is contained in T, then S is contained in c l of T.
 
-00:03:35.816 --> 00:03:40.257
+00:03:38.372 --> 00:03:42.813
 Then c l of S is contained in c l of T follows from star; c l is monotone.
 
-00:03:40.257 --> 00:03:46.648
+00:03:42.813 --> 00:03:49.204
 The inclusion c l of c l of S is contained in c l of S follows from c l of S is contained in c l of S by star.
 
-00:03:46.648 --> 00:03:52.389
+00:03:49.204 --> 00:03:54.945
 Since extensivity gives the reverse inclusion, c l of c l of S equals c l of S; c l is idempotent.
 
-00:03:52.389 --> 00:03:54.176
+00:03:54.945 --> 00:03:56.732
 This completes the proof.
 
-00:03:55.376 --> 00:04:01.931
+00:03:57.932 --> 00:04:04.487
 We now turn from the behavior of the operator to the property of the collection C of all its closed sets.
 
-00:04:01.931 --> 00:04:11.211
+00:04:04.487 --> 00:04:13.767
 A union of closed sets need not be closed; applying the closure operator produces a closed set containing that union, as in Proposition 2.3.3, part two.
 
-00:04:11.211 --> 00:04:15.678
+00:04:13.767 --> 00:04:18.234
 An arbitrary intersection of closed sets, however, is already closed.
 
-00:04:15.678 --> 00:04:20.840
+00:04:18.234 --> 00:04:23.396
 The following theorem establishes this intersection property of the collection C.
 
-00:04:22.040 --> 00:04:23.367
+00:04:24.596 --> 00:04:25.923
 Theorem 2.3.5.
 
-00:04:23.367 --> 00:04:26.323
+00:04:25.923 --> 00:04:28.879
 Let c l be a closure operator on a set X.
 
-00:04:26.323 --> 00:04:30.787
+00:04:28.879 --> 00:04:33.343
 The collection C of all closed subsets of X is a Moore collection.
 
-00:04:31.987 --> 00:04:32.759
+00:04:34.543 --> 00:04:35.315
 Proof.
 
-00:04:32.759 --> 00:04:37.113
+00:04:35.315 --> 00:04:39.669
 Let S i, for i in I, be any collection of elements of the collection C.
 
-00:04:37.113 --> 00:04:40.255
+00:04:39.669 --> 00:04:42.811
 If I equals the empty set, its intersection is X.
 
-00:04:40.255 --> 00:04:45.987
+00:04:42.811 --> 00:04:48.543
 Since c l of X is contained in X and extensivity gives the reverse inclusion, c l of X equals X.
 
-00:04:45.987 --> 00:04:49.515
+00:04:48.543 --> 00:04:52.071
 Thus the empty intersection belongs to the collection C.
 
-00:04:49.515 --> 00:04:55.523
+00:04:52.071 --> 00:04:58.079
 Now assume I is not equal to the empty set, and put S equal to the intersection, over i in I, of S i.
 
-00:04:55.523 --> 00:04:58.610
+00:04:58.079 --> 00:05:01.166
 For every i in I, we have S is contained in S i.
 
-00:04:58.610 --> 00:05:04.728
+00:05:01.166 --> 00:05:07.284
 By monotonicity and the fact that S i is closed, c l of S is contained in c l of S i, which equals S i.
 
-00:05:04.728 --> 00:05:07.539
+00:05:07.284 --> 00:05:10.095
 It follows that c l of S is contained in S.
 
-00:05:07.539 --> 00:05:12.004
+00:05:10.095 --> 00:05:14.560
 Since c l is extensive, S is contained in c l of S, so c l of S equals S.
 
-00:05:12.004 --> 00:05:15.200
+00:05:14.560 --> 00:05:17.756
 Hence S is closed and belongs to the collection C.
 
-00:05:15.200 --> 00:05:23.799
+00:05:17.756 --> 00:05:26.355
 Therefore the collection C is closed under arbitrary intersections, including the empty intersection, and is a Moore collection by Definition 2.1.8.
 
-00:05:23.799 --> 00:05:25.618
+00:05:26.355 --> 00:05:28.174
 This completes the proof.
 
-00:05:26.818 --> 00:05:37.903
+00:05:29.375 --> 00:05:40.460
 We now reverse the point of view: once C is known, the value c l of S can be recovered for every S contained in X by intersecting all members of C that contain S.
 
-00:05:37.903 --> 00:05:43.510
+00:05:40.460 --> 00:05:46.067
 Thus the collection of closed sets completely determines the closure operator.
 
-00:05:44.711 --> 00:05:46.228
+00:05:47.267 --> 00:05:48.784
 Theorem 2.3.6.
 
-00:05:46.228 --> 00:05:53.470
+00:05:48.784 --> 00:05:56.026
 Let c l be a closure operator on a set X, and let C be the collection of all closed subsets of X.
 
-00:05:53.470 --> 00:06:03.539
+00:05:56.026 --> 00:06:06.095
 Then, for all S contained in X, the closure of S, equals the intersection of all closed sets C in the collection C such that C contains S.
 
-00:06:04.739 --> 00:06:05.628
+00:06:07.295 --> 00:06:08.184
 Proof.
 
-00:06:05.628 --> 00:06:11.086
+00:06:08.184 --> 00:06:13.642
 Let C sub S equal the set of all C in the collection C such that C contains S.
 
-00:06:11.086 --> 00:06:19.020
+00:06:13.642 --> 00:06:21.576
 Since c l of S belongs to C sub S, we have the first inclusion, the intersection of C sub S is contained in c l of S.
 
-00:06:19.020 --> 00:06:25.558
+00:06:21.576 --> 00:06:28.114
 By Theorem 2.3.4, for all C in C sub S, S is contained in C implies c l of S is contained in C.
 
-00:06:25.558 --> 00:06:31.968
+00:06:28.114 --> 00:06:34.524
 Therefore we have the second inclusion, c l of S is contained in the intersection of C sub S.
 
-00:06:31.968 --> 00:06:34.063
+00:06:34.524 --> 00:06:36.619
 This completes the proof.
 
-00:06:35.263 --> 00:06:40.451
+00:06:37.819 --> 00:06:43.007
 For a fixed S contained in X, Theorem 2.3.6 also has a pointwise interpretation.
 
-00:06:40.451 --> 00:06:46.640
+00:06:43.007 --> 00:06:49.196
 The closure of S is itself closed, contains S, and is contained in every closed set containing S.
 
-00:06:46.640 --> 00:06:50.767
+00:06:49.196 --> 00:06:53.323
 Hence the closure of S is the minimal closed set containing S.
 
-00:06:50.767 --> 00:06:54.893
+00:06:53.323 --> 00:06:57.449
 We now show that span is a closure operator on a vector space.
 
-00:06:56.093 --> 00:06:57.575
+00:06:58.649 --> 00:07:00.131
 Theorem 2.3.7.
 
-00:06:57.575 --> 00:06:59.731
+00:07:00.131 --> 00:07:02.287
 Let V be a vector space.
 
-00:06:59.731 --> 00:07:08.086
+00:07:02.287 --> 00:07:10.642
 The self-map span, from the power set of V to the power set of V, sending S to the span of S, is a closure operator.
 
-00:07:09.286 --> 00:07:10.070
+00:07:11.842 --> 00:07:12.626
 Proof.
 
-00:07:10.070 --> 00:07:19.253
+00:07:12.626 --> 00:07:21.809
 Since Definition 2.2.9 guarantees that the span of S belongs to the power set of V for all S belonging to the power set of V, the operation is well-defined.
 
-00:07:19.253 --> 00:07:26.532
+00:07:21.809 --> 00:07:29.088
 Firstly, if v belongs to S, then v equals the sum from i equals one to one of one times v, which belongs to the span of S.
 
-00:07:26.532 --> 00:07:30.340
+00:07:29.088 --> 00:07:32.896
 Hence S is contained in the span of S and span is extensive.
 
-00:07:30.340 --> 00:07:35.211
+00:07:32.896 --> 00:07:37.767
 Secondly, suppose S and T belong to the power set of V and S is contained in T.
 
-00:07:35.211 --> 00:07:47.474
+00:07:37.767 --> 00:07:50.030
 If v belongs to the span of S, then there exist a finite index set I, an indexed family u i, for i in I, in S, and an indexed family a i, for i in I, in F such that v equals the sum over i in I of a i times u i.
 
-00:07:47.474 --> 00:07:51.449
+00:07:50.030 --> 00:07:54.005
 Since S is contained in T, the family u i, for i in I, is in T.
 
-00:07:51.449 --> 00:07:55.033
+00:07:54.005 --> 00:07:57.589
 By existential introduction, v belongs to the span of T.
 
-00:07:55.033 --> 00:07:56.825
+00:07:57.589 --> 00:07:59.381
 Hence, span is monotone.
 
-00:07:56.825 --> 00:07:58.896
+00:07:59.381 --> 00:08:01.452
 Lastly, we check idempotence.
 
-00:07:58.896 --> 00:08:12.503
+00:08:01.452 --> 00:08:15.059
 If v belongs to the span of the span of S, then there exist a finite index set I, an indexed family u i, for i in I, in the span of S, and an indexed family a i, for i in I, in F such that v equals the sum over i in I of a i times u i.
 
-00:08:12.503 --> 00:08:27.565
+00:08:15.059 --> 00:08:30.121
 Since u i belongs to the span of S, there exist a finite index set J i, an indexed family w sub i j, for j in J i, in S, and an indexed family b sub i j, for j in J i, in F such that u i equals the sum over j in J i of b sub i j times w sub i j for each i in I.
 
-00:08:27.565 --> 00:08:32.717
+00:08:30.121 --> 00:08:35.273
 Put K equals the set of pairs i and j such that i belongs to I and j belongs to J i.
 
-00:08:32.717 --> 00:08:53.546
+00:08:35.273 --> 00:08:56.102
 By Proposition 2.2.7 part 2 and Theorem 2.2.4, v equals the sum over i in I of a i times the quantity, the sum over j in J i of b sub i j times w sub i j, which equals the sum over i in I of the sum over j in J i of a i times the quantity b sub i j times w sub i j, which equals the sum over pairs i and j in K of the quantity a i times b sub i j, times w sub i j.
 
-00:08:53.546 --> 00:09:00.321
+00:08:56.102 --> 00:09:02.877
 Therefore, by existential introduction, v is a linear combination of vectors in S, so v belongs to the span of S.
 
-00:09:00.321 --> 00:09:04.241
+00:09:02.877 --> 00:09:06.797
 Hence the span of the span of S is contained in the span of S.
 
-00:09:04.241 --> 00:09:11.632
+00:09:06.797 --> 00:09:14.188
 Extensivity gives the reverse inclusion, so the span of the span of S equals the span of S; the span operator is idempotent.
 
-00:09:11.632 --> 00:09:13.480
+00:09:14.188 --> 00:09:16.036
 This completes the proof.
 
-00:09:14.680 --> 00:09:16.161
+00:09:17.236 --> 00:09:18.717
 Theorem 2.3.8.
 
-00:09:16.161 --> 00:09:20.671
+00:09:18.717 --> 00:09:23.227
 Let V be a vector space over F, and let S be a subset of V.
 
-00:09:20.671 --> 00:09:24.778
+00:09:23.227 --> 00:09:27.334
 Then S is closed if and only if S is a subspace of V.
 
-00:09:25.978 --> 00:09:26.757
+00:09:28.534 --> 00:09:29.313
 Proof.
 
-00:09:26.757 --> 00:09:28.926
+00:09:29.313 --> 00:09:31.482
 Suppose first that S is closed.
 
-00:09:28.926 --> 00:09:34.711
+00:09:31.482 --> 00:09:37.267
 First, choosing I equals the empty set, we have zero V belongs to the span of S, which equals S.
 
-00:09:34.711 --> 00:09:38.104
+00:09:37.267 --> 00:09:40.660
 Next, let u and v belong to S, and let a belong to F.
 
-00:09:38.104 --> 00:09:48.450
+00:09:40.660 --> 00:09:51.006
 Since both u plus v and a u are linear combinations of vectors in S, we have, u plus v belongs to the span of S, which equals S, and a u belongs to the span of S, which equals S.
 
-00:09:49.050 --> 00:09:52.612
+00:09:51.606 --> 00:09:55.168
 By Theorem 2.1.6, S is a subspace of V.
 
-00:09:52.612 --> 00:09:56.706
+00:09:55.168 --> 00:09:59.262
 Conversely, suppose that S is a subspace of V.
 
-00:09:56.706 --> 00:10:02.239
+00:09:59.262 --> 00:10:04.795
 Since span is extensive, we have S is contained in the span of S.
 
-00:10:02.239 --> 00:10:07.090
+00:10:04.795 --> 00:10:09.646
 It remains to show that the span of S is contained in S.
 
-00:10:07.090 --> 00:10:09.970
+00:10:09.646 --> 00:10:12.526
 Let v belong to the span of S.
 
-00:10:09.970 --> 00:10:23.159
+00:10:12.526 --> 00:10:25.715
 By Definitions 2.2.8 and 2.2.9, there exist a finite index set I, u i, for i in I, in S, and a i, for i in I, in F such that, v equals the sum over i in I of a i u i.
 
-00:10:23.759 --> 00:10:29.011
+00:10:26.315 --> 00:10:31.567
 We show by mathematical induction on the cardinality of I that v belongs to S.
 
-00:10:29.011 --> 00:10:37.012
+00:10:31.567 --> 00:10:39.568
 For the base case the cardinality of I equals zero, we have I equals the empty set, so v equals zero V, which belongs to S.
 
-00:10:37.012 --> 00:10:42.937
+00:10:39.568 --> 00:10:45.493
 Now suppose that every linear combination indexed by a set of cardinality n belongs to S.
 
-00:10:42.937 --> 00:10:47.151
+00:10:45.493 --> 00:10:49.707
 Let the cardinality of I equal n plus one, and choose j in I.
 
-00:10:47.151 --> 00:10:53.136
+00:10:49.707 --> 00:10:55.692
 Then, v equals a j u j, plus the sum over i in the set I minus the singleton j of a i u i.
 
-00:10:53.736 --> 00:10:57.496
+00:10:56.292 --> 00:11:00.052
 Since S is a subspace, the first summand belongs to S.
 
-00:10:57.496 --> 00:11:05.682
+00:11:00.052 --> 00:11:08.238
 Since the cardinality of the set I minus the singleton j equals n, the second summand belongs to S by the induction hypothesis.
 
-00:11:05.682 --> 00:11:07.440
+00:11:08.238 --> 00:11:09.996
 Hence v belongs to S.
 
-00:11:07.440 --> 00:11:10.836
+00:11:09.996 --> 00:11:13.392
 It follows that the span of S is contained in S.
 
-00:11:10.836 --> 00:11:14.474
+00:11:13.392 --> 00:11:17.030
 Consequently S equals the span of S and S is closed.
 
-00:11:14.474 --> 00:11:16.475
+00:11:17.030 --> 00:11:19.031
 This completes the proof.
 
-00:11:17.675 --> 00:11:26.877
+00:11:20.231 --> 00:11:29.433
 Since span is a closure operator whose closed sets are precisely the subspaces, Theorem 2.3.6 specializes immediately to the following description.
 
-00:11:28.076 --> 00:11:30.102
+00:11:30.632 --> 00:11:32.658
 Corollary 2.3.9.
 
-00:11:30.102 --> 00:11:33.986
+00:11:32.658 --> 00:11:36.542
 Let S be a subset of a vector space V.
 
-00:11:33.986 --> 00:11:43.695
+00:11:36.542 --> 00:11:46.251
 Then, the span of S equals the intersection of all W contained in V such that W is a subspace containing S.
 
-00:11:44.895 --> 00:11:52.794
+00:11:47.451 --> 00:11:55.350
 In general closure-operator theory, to combine two closed sets is to take the closure of the union of the two sets.
 
-00:11:52.794 --> 00:12:00.179
+00:11:55.350 --> 00:12:02.735
 In the setting of vector spaces, this construction corresponds to taking the span of two subspaces U and W.
 
-00:12:00.179 --> 00:12:12.765
+00:12:02.735 --> 00:12:15.321
 Theorem 2.1.12 and Corollary 2.3.9 characterize the span of U union W and U plus W by the same universal property: each is the minimal subspace containing both U and W.
 
-00:12:12.765 --> 00:12:16.490
+00:12:15.321 --> 00:12:19.046
 Therefore, the span of U union W, equals U plus W.
 
-00:12:17.090 --> 00:12:24.430
+00:12:19.646 --> 00:12:26.986
 Thus, the sum of subspaces is the specific realization of the general construction of combining two closed sets.
 
-00:12:24.430 --> 00:12:30.240
+00:12:26.986 --> 00:12:32.796
 The next corollary extends this connection from subspaces to arbitrary subsets S and T.
 
-00:12:31.440 --> 00:12:34.301
+00:12:33.996 --> 00:12:36.857
 Corollary 2.3.10.
 
-00:12:34.301 --> 00:12:41.845
+00:12:36.857 --> 00:12:44.401
 For any subsets S and T of a vector space V, the span of S union T, equals the span of S plus the span of T.
 
-00:12:43.045 --> 00:12:43.943
+00:12:45.601 --> 00:12:46.499
 Proof.
 
-00:12:43.943 --> 00:12:48.625
+00:12:46.499 --> 00:12:51.181
 By Theorems 2.3.7 and 2.3.8, the span of S union T is a subspace.
 
-00:12:48.625 --> 00:12:54.269
+00:12:51.181 --> 00:12:56.825
 It contains both the span of S and the span of T by Proposition 2.3.3, part one.
 
-00:12:54.269 --> 00:13:03.954
+00:12:56.825 --> 00:13:06.510
 Theorem 2.1.12, part two, then gives the inclusion, the span of S plus the span of T is contained in the span of S union T.
 
-00:13:03.954 --> 00:13:11.779
+00:13:06.510 --> 00:13:14.335
 On the other hand, the span of S plus the span of T is a subspace by Theorem 2.1.12, part one.
 
-00:13:11.779 --> 00:13:16.012
+00:13:14.335 --> 00:13:18.568
 It contains S union T by the same theorem and extensivity.
 
-00:13:16.012 --> 00:13:19.988
+00:13:18.568 --> 00:13:22.544
 Corollary 2.3.9 therefore gives the reverse inclusion.
 
-00:13:19.988 --> 00:13:22.105
+00:13:22.544 --> 00:13:24.661
 This completes the proof.
 
-00:13:23.306 --> 00:13:25.830
+00:13:25.862 --> 00:13:26.719
+2.3.2.
+
+00:13:26.719 --> 00:13:29.658
 Further properties of the span operator.
 
-00:13:25.830 --> 00:13:31.299
+00:13:30.258 --> 00:13:35.764
 The span operator has further properties that distinguish it from an arbitrary closure operator.
 
-00:13:31.299 --> 00:13:38.345
+00:13:35.764 --> 00:13:42.859
 They will be especially important in the study of linear dependence, bases, and dimension developed in the following sections.
 
-00:13:38.345 --> 00:13:46.495
+00:13:42.859 --> 00:13:51.065
 One of them is finite character: although a generating set may be infinite, membership in its span is always witnessed by finitely many generators.
 
-00:13:47.695 --> 00:13:50.939
+00:13:52.265 --> 00:13:55.509
 Proposition 2.3.11.
 
-00:13:50.939 --> 00:13:55.507
+00:13:55.509 --> 00:14:00.077
 Let S be a subset of a vector space V, and let v belong to V.
 
-00:13:55.507 --> 00:14:05.304
+00:14:00.077 --> 00:14:09.874
 Then v belongs to the span of S if and only if there exists a finite subset S zero contained in S such that v belongs to the span of S zero.
 
-00:14:06.504 --> 00:14:07.549
+00:14:11.074 --> 00:14:12.119
 Proof.
 
-00:14:07.549 --> 00:14:22.771
+00:14:12.119 --> 00:14:27.341
 If v belongs to the span of S, Proposition 2.2.14 gives a representation a from S to F of v in terms of S, so v equals the sum, over s in the support of a, of a of s times s.
 
-00:14:23.371 --> 00:14:25.740
+00:14:27.941 --> 00:14:30.310
 Put S zero equals the support of a.
 
-00:14:25.740 --> 00:14:33.345
+00:14:30.310 --> 00:14:37.915
 This is a finite subset of S, and the displayed sum shows that a restricted to S zero is a representation of v in terms of S zero.
 
-00:14:33.345 --> 00:14:38.304
+00:14:37.915 --> 00:14:42.874
 Hence v belongs to the span of S zero by Proposition 2.2.14.
 
-00:14:38.304 --> 00:14:46.680
+00:14:42.874 --> 00:14:51.250
 The converse is trivial: since S zero is contained in S, extensivity gives v belongs to the span of S zero, which is contained in the span of S.
 
-00:14:46.680 --> 00:14:48.498
+00:14:51.250 --> 00:14:53.068
 This completes the proof.
 
-00:14:49.698 --> 00:14:52.354
+00:14:54.269 --> 00:14:56.925
 Example 2.3.12.
 
-00:14:52.354 --> 00:15:03.509
+00:14:56.925 --> 00:15:08.080
 The vector space F bracket x of all polynomials has an infinite generating set: F bracket x equals the span of the set of x to the k such that k belongs to the nonnegative integers.
 
-00:15:04.109 --> 00:15:23.809
+00:15:08.680 --> 00:15:28.380
 Any polynomial p of x equals a zero plus a one times x, and so on, up to a n times x to the n, in F bracket x, however, uses only finitely many of these generators: p of x belongs to the span of the set consisting of one, x, and so on, up to x to the n.
 
-00:15:25.010 --> 00:15:26.535
+00:15:29.580 --> 00:15:31.105
 Fix a subset S of V.
 
-00:15:26.535 --> 00:15:32.253
+00:15:31.105 --> 00:15:36.823
 We say that the u adding effect with respect to v occurs if adjoining u makes S newly generate v.
 
-00:15:32.253 --> 00:15:39.822
+00:15:36.823 --> 00:15:44.392
 Then, saying that no such effect occurs means that either v was already generated by S or it remains ungenerated after adjoining u.
 
-00:15:39.822 --> 00:15:44.832
+00:15:44.392 --> 00:15:49.402
 The span operator has two notable properties in connection with this adding effects.
 
-00:15:44.832 --> 00:15:53.110
+00:15:49.402 --> 00:15:57.680
 First, it exhibits a certain symmetry: The u adding effect with respect to v occurs if and only if the v adding effect with respect to u occurs.
 
-00:15:53.110 --> 00:15:56.976
+00:15:57.680 --> 00:16:01.546
 Equivalently, the absence of such an effect is also reciprocal.
 
-00:15:56.976 --> 00:16:04.818
+00:16:01.546 --> 00:16:09.388
 Second, whenever an adding effect occurs, the two vectors can be exchanged as additional generators without changing the resulting span.
 
-00:16:04.818 --> 00:16:09.719
+00:16:09.388 --> 00:16:14.289
 In particular, this property is called the exchange property of the span operator.
 
-00:16:10.919 --> 00:16:13.679
+00:16:15.489 --> 00:16:18.249
 Theorem 2.3.13.
 
-00:16:13.679 --> 00:16:18.082
+00:16:18.249 --> 00:16:22.652
 Let S be a subset of a vector space V, and let u and v belong to V.
 
-00:16:18.082 --> 00:16:27.946
+00:16:22.652 --> 00:16:32.516
 Then the following hold: First, u belongs to the span of S union v, minus the span of S, if and only if v belongs to the span of S union u, minus the span of S.
 
-00:16:27.946 --> 00:16:35.344
+00:16:32.516 --> 00:16:39.914
 Second, if either of the equivalent conditions in one holds, then the span of S union u, equals the span of S union v.
 
-00:16:36.544 --> 00:16:37.349
+00:16:41.114 --> 00:16:41.919
 Proof.
 
-00:16:37.349 --> 00:16:42.983
+00:16:41.919 --> 00:16:47.553
 First, suppose u belongs to the span of S union the set containing v, minus the span of S.
 
-00:16:43.583 --> 00:16:52.191
+00:16:48.153 --> 00:16:56.761
 By Corollary 2.3.10, there exist s in the span of S and a in F such that u equals s plus a times v.
 
-00:16:52.791 --> 00:17:01.397
+00:16:57.361 --> 00:17:05.967
 Since the span of S is a subspace and u does not belong to the span of S, we must have a is not equal to zero and v does not belong to the span of S.
 
-00:17:01.397 --> 00:17:11.868
+00:17:05.967 --> 00:17:16.438
 It follows that v equals a to the minus one times u, minus a to the minus one times s, which belongs to the span of S union the set containing u, which proves the forward implication.
 
-00:17:11.868 --> 00:17:18.336
+00:17:16.438 --> 00:17:22.906
 Since u and v were arbitrary, the same argument with their roles interchanged proves the backward implication.
 
-00:17:18.937 --> 00:17:28.180
+00:17:23.507 --> 00:17:32.750
 Second, since u belongs to the span of S union the set containing v, S union the set containing u, is contained in the span of S union the set containing v.
 
-00:17:28.780 --> 00:17:41.450
+00:17:33.350 --> 00:17:46.020
 Since the right hand side is closed, Theorem 2.3.4 gives the inclusion, the span of S union the set containing u, is contained in the span of S union the set containing v.
 
-00:17:42.050 --> 00:17:48.021
+00:17:46.620 --> 00:17:52.591
 The reverse inclusion follows similarly from v belongs to the span of S union the set containing u.
 
-00:17:48.021 --> 00:17:50.086
+00:17:52.591 --> 00:17:54.656
 Therefore the equality holds.
 
-00:17:50.086 --> 00:17:51.928
+00:17:54.656 --> 00:17:56.498
 This completes the proof.

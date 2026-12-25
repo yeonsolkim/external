@@ -2,23 +2,23 @@
   "url": "/topology/duality-and-local-properties-of-sets/",
   "title": "1.2 Duality and Local Properties of Sets",
   "lang": "en",
-  "hash": "bded03a0c2cc5a222a15817298354ab9af3d8ea244d6125d338f16b2daa2dd1f",
+  "hash": "9ed5f24e898c21dc3400b339f053ab80d6b074a9d41429c44e9ef098b4dbfbcb",
   "skeleton": 5,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-16",
+  "updated": "2026-12-25",
   "sections": [
     {
-      "id": "par-closed-sets-and-the-duality-principle",
-      "title": "Closed sets and the duality principle",
-      "kind": "paragraph",
+      "id": "sec-1-2-1",
+      "title": "1.2.1. Closed sets and the duality principle",
+      "kind": "subsection",
       "level": 2,
-      "source": "f2e965eaba8f25c7a4145da11db5693ed8ea6393f548929871864154bab3fb9c",
+      "source": "5fe3cf7c2f509e5779809b1b0368d47f2a2038a0b5246f1a1a3726b742b5940c",
       "skip": null,
-      "file": "par-closed-sets-and-the-duality-principle.md",
+      "file": "sec-1-2-1.md",
       "current": true,
       "edited": false,
-      "words": 88,
+      "words": 89,
       "math": 1
     },
     {
@@ -139,16 +139,16 @@
       "math": 0
     },
     {
-      "id": "par-local-equivalence-of-sets",
-      "title": "Local equivalence of sets",
-      "kind": "paragraph",
+      "id": "sec-1-2-2",
+      "title": "1.2.2. Local equivalence of sets",
+      "kind": "subsection",
       "level": 2,
-      "source": "3d9b7a2567294cb013c6ee2589a88563356077418d80c86baed8ab6037b5c641",
+      "source": "ac8013226f821ba473763f647ab1bad239ef50717c64b376fe23461908a760d7",
       "skip": null,
-      "file": "par-local-equivalence-of-sets.md",
+      "file": "sec-1-2-2.md",
       "current": true,
       "edited": false,
-      "words": 96,
+      "words": 97,
       "math": 3
     },
     {
@@ -204,16 +204,16 @@
       "math": 10
     },
     {
-      "id": "par-interior-and-closure",
-      "title": "Interior and closure",
-      "kind": "paragraph",
+      "id": "sec-1-2-3",
+      "title": "1.2.3. Interior and closure",
+      "kind": "subsection",
       "level": 2,
-      "source": "5665a4607222b322d152dc3a2887c95c388173570dcb116184bb6da9bf658256",
+      "source": "fe50763413186114ad9c3e0c642983473691f24fc8090c8289c11601ca49f917",
       "skip": null,
-      "file": "par-interior-and-closure.md",
+      "file": "sec-1-2-3.md",
       "current": true,
       "edited": false,
-      "words": 70,
+      "words": 71,
       "math": 4
     },
     {
@@ -321,16 +321,16 @@
       "math": 8
     },
     {
-      "id": "par-limit-points-and-isolated-points",
-      "title": "Limit points and isolated points",
-      "kind": "paragraph",
+      "id": "sec-1-2-4",
+      "title": "1.2.4. Limit points and isolated points",
+      "kind": "subsection",
       "level": 2,
-      "source": "098afe6740ac7432bd1561a148026b54f84d32585cfda94e87044a42167a3bda",
+      "source": "00c8e000edd282d4d6c0ab0d94986318c1d43884d3fe2e83e014660090410301",
       "skip": null,
-      "file": "par-limit-points-and-isolated-points.md",
+      "file": "sec-1-2-4.md",
       "current": true,
       "edited": false,
-      "words": 97,
+      "words": 98,
       "math": 4
     },
     {

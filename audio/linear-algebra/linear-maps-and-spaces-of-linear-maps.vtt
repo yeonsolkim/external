@@ -1,513 +1,516 @@
 WEBVTT
 
-NOTE page fbb0c772dc4e5880e5eabe36ac0670e043cc0c2fb5b63bddbbb3b03fdda06b8e, transcript v1
+NOTE page 55ee32353ec4de02c300be4a80ee27a976aad3d31e23d0994e2d7df1d4fd9524, transcript v1
 
-00:00:00.000 --> 00:00:01.174
+00:00:00.000 --> 00:00:00.976
+4.1.1.
+
+00:00:00.976 --> 00:00:02.370
 Linear maps.
 
-00:00:01.174 --> 00:00:04.577
+00:00:02.370 --> 00:00:06.412
 What does it mean for a map to preserve structure?
 
-00:00:04.577 --> 00:00:15.141
+00:00:06.412 --> 00:00:18.957
 To see the idea in a simple setting, let X and Y be sets equipped with unary operations f X from X to X and f Y from Y to Y, respectively, and let phi from X to Y be a map.
 
-00:00:15.141 --> 00:00:18.075
-For x in X, consider the following square.
+00:00:18.957 --> 00:00:25.160
+For x in X, consider the following diagram: The page shows a commutative diagram.
 
-00:00:18.075 --> 00:00:20.716
-The page shows a commutative diagram.
-
-00:00:20.716 --> 00:00:25.469
+00:00:25.760 --> 00:00:30.110
 The upper horizontal arrow and the two vertical arrows are already given.
 
-00:00:25.469 --> 00:00:33.274
+00:00:30.110 --> 00:00:37.253
 Structure preservation requires that f Y indeed send phi of x to phi of f X of x, as indicated by the lower horizontal arrow.
 
-00:00:33.274 --> 00:00:42.370
+00:00:37.253 --> 00:00:45.578
 Along the first path, we use the internal structure of X to determine which element corresponds to x and then carry that element over to Y via phi.
 
-00:00:42.370 --> 00:00:49.412
+00:00:45.578 --> 00:00:52.023
 This path therefore tells us which element must correspond to phi of x if the structure of X is to be preserved.
 
-00:00:49.412 --> 00:00:59.623
+00:00:52.023 --> 00:01:01.368
 Along the second path, we first carry x over to Y via phi and then use the internal structure of Y itself to determine which element actually corresponds to phi of x.
 
-00:00:59.623 --> 00:01:09.776
+00:01:01.368 --> 00:01:10.659
 Thus phi preserves the given structure precisely when the two paths yield the same result, that is, when we have, phi composed with f X equals f Y composed with phi.
 
-00:01:09.776 --> 00:01:13.766
+00:01:11.260 --> 00:01:15.352
 In this case, we say that phi is a homomorphism from X to Y.
 
-00:01:13.766 --> 00:01:18.285
+00:01:15.352 --> 00:01:19.985
 In particular, homomorphisms of vector spaces are called linear maps.
 
-00:01:19.485 --> 00:01:21.044
+00:01:21.185 --> 00:01:22.744
 Definition 4.1.1.
 
-00:01:21.044 --> 00:01:24.722
+00:01:22.744 --> 00:01:26.422
 Let V and W be vector spaces over the same field F.
 
-00:01:24.722 --> 00:01:37.130
+00:01:26.422 --> 00:01:38.830
 A map tau from V to W is called a linear map from V to W if, for all u and v in V and a in F, the following conditions hold: First, tau of the quantity u plus v equals tau of u plus tau of v.
 
-00:01:37.130 --> 00:01:40.310
+00:01:38.830 --> 00:01:42.010
 Second, tau of a v equals a times tau of v.
 
-00:01:40.910 --> 00:01:50.156
+00:01:42.610 --> 00:01:51.856
 The zero map is the linear map zero sub V W from V to W defined by zero sub V W of v equals zero vector in W for all v in V.
 
-00:01:50.156 --> 00:01:54.989
+00:01:51.856 --> 00:01:56.689
 The set of all linear maps from V to W is denoted by Hom V W.
 
-00:01:54.989 --> 00:01:59.612
+00:01:56.689 --> 00:02:01.312
 A linear map from V to V is called a linear operator on V.
 
-00:01:59.612 --> 00:02:07.878
+00:02:01.312 --> 00:02:09.578
 The identity operator id sub V on V is a linear operator on V such that id sub V of v equals v for all v in V.
 
-00:02:07.878 --> 00:02:12.431
+00:02:09.578 --> 00:02:14.131
 The set of all linear operators on V is denoted by End V.
 
-00:02:12.431 --> 00:02:17.684
+00:02:14.131 --> 00:02:19.384
 A linear operator on a real vector space is called a real operator.
 
-00:02:18.884 --> 00:02:25.203
+00:02:20.584 --> 00:02:26.903
 In real analysis, differentiation and integration provide us with two of the most important examples of linear maps.
 
-00:02:26.403 --> 00:02:28.350
+00:02:28.103 --> 00:02:30.050
 Example 4.1.2.
 
-00:02:28.950 --> 00:02:36.430
+00:02:30.650 --> 00:02:38.130
 First, let C infinity denote the set of all real-valued functions defined on R that have derivatives of every order.
 
-00:02:36.430 --> 00:02:38.964
+00:02:38.130 --> 00:02:40.664
 Then C infinity is a vector space.
 
-00:02:38.964 --> 00:02:43.126
+00:02:40.664 --> 00:02:44.826
 Define D from C infinity to C infinity by D f equals f prime.
 
-00:02:43.126 --> 00:02:45.479
+00:02:44.826 --> 00:02:47.179
 Then, the operator D is linear.
 
-00:02:46.079 --> 00:02:54.479
+00:02:47.779 --> 00:02:56.179
 Second, let C of zero one be a vector space of continuous real-valued functions defined on the closed interval from zero to one.
 
-00:02:54.479 --> 00:03:05.287
+00:02:56.179 --> 00:03:06.987
 Define operator I from C of zero one to C one of zero one by, f maps to I f, where the quantity I f, evaluated at x, equals the integral from zero to x of f of t, d t.
 
-00:03:05.287 --> 00:03:09.857
+00:03:06.987 --> 00:03:11.557
 Then the linearity of operator I follows from that of integration.
 
-00:03:11.057 --> 00:03:12.941
+00:03:12.757 --> 00:03:14.641
 Proposition 4.1.3.
 
-00:03:12.941 --> 00:03:17.361
+00:03:14.641 --> 00:03:19.061
 Let B be a basis for a vector space V over a field F.
 
-00:03:17.361 --> 00:03:25.041
+00:03:19.061 --> 00:03:26.741
 Then the representation map tau from V to F with finite support on B, sending v to a v, is linear.
 
-00:03:26.241 --> 00:03:27.208
+00:03:27.941 --> 00:03:28.908
 Proof.
 
-00:03:27.208 --> 00:03:33.148
+00:03:28.908 --> 00:03:34.848
 For each x in V, let a x be its unique representation in terms of the basis B.
 
-00:03:33.148 --> 00:03:43.647
+00:03:34.848 --> 00:03:45.347
 Let u, v in V and lambda in F, and put, S equals the support of a sub the quantity u plus v, union the support of a u, union the support of a v.
 
-00:03:44.247 --> 00:03:47.380
+00:03:45.947 --> 00:03:49.080
 Then S is finite and linearly independent.
 
-00:03:47.380 --> 00:04:15.393
+00:03:49.080 --> 00:04:17.093
 Since the sum over beta in the support of a sub the quantity u plus v, of a sub the quantity u plus v, of beta, times beta, equals the sum over beta in the support of a u, of a u of beta, times beta, plus the sum over beta in the support of a v, of a v of beta, times beta, we have, the sum over beta in S, of the quantity a sub the quantity u plus v, of beta, minus a u of beta, minus a v of beta, times beta, equals the zero vector in V.
 
-00:04:15.993 --> 00:04:28.866
+00:04:17.693 --> 00:04:30.566
 Since S is linearly independent, Theorem 2.4.6 yields, a sub the quantity u plus v, of beta, equals a u of beta plus a v of beta, for all beta in S, and this equality holds for all beta in B.
 
-00:04:28.866 --> 00:04:33.588
+00:04:30.566 --> 00:04:35.288
 It follows that, a sub the quantity u plus v equals a u plus a v.
 
-00:04:34.189 --> 00:04:40.605
+00:04:35.889 --> 00:04:42.305
 Similarly, let T equal the support of a sub the quantity lambda v, union the support of a v.
 
-00:04:41.205 --> 00:04:44.275
+00:04:42.905 --> 00:04:45.975
 Then T is finite and linearly independent.
 
-00:04:44.275 --> 00:05:07.237
+00:04:45.975 --> 00:05:08.937
 Since the sum over beta in the support of a sub the quantity lambda v, of a sub the quantity lambda v, of beta, times beta, equals lambda times the sum over beta in the support of a v, of a v of beta, times beta, we have, the sum over beta in T, of the quantity a sub the quantity lambda v, of beta, minus lambda a v of beta, times beta, equals the zero vector in V.
 
-00:05:07.837 --> 00:05:22.484
+00:05:09.537 --> 00:05:24.184
 Since T is linearly independent, Theorem 2.4.6 yields, a sub the quantity lambda v, of beta, equals lambda a v of beta, for all beta in T, and this equality holds for all beta in B.
 
-00:05:22.484 --> 00:05:27.986
+00:05:24.184 --> 00:05:29.686
 It follows that, a sub the quantity lambda v equals lambda a v.
 
-00:05:28.586 --> 00:05:36.865
+00:05:30.286 --> 00:05:38.565
 We have shown that tau of the quantity u plus v equals tau of u plus tau of v and tau of lambda v equals lambda tau of v.
 
-00:05:36.865 --> 00:05:38.918
+00:05:38.565 --> 00:05:40.618
 Therefore tau is linear.
 
-00:05:38.918 --> 00:05:41.036
+00:05:40.618 --> 00:05:42.736
 This completes the proof.
 
-00:05:42.236 --> 00:05:53.091
+00:05:43.936 --> 00:05:54.791
 We examine basic properties of linear maps, and then investigate how linear maps act on subspaces and how a linear map can be uniquely determined by its values on a basis.
 
-00:05:54.290 --> 00:05:56.412
+00:05:55.990 --> 00:05:58.112
 Proposition 4.1.4.
 
-00:05:56.412 --> 00:06:02.776
+00:05:58.112 --> 00:06:04.476
 Let V and W be vector spaces over F, and let tau from V to W be a map.
 
-00:06:03.376 --> 00:06:08.566
+00:06:05.076 --> 00:06:10.266
 First, if tau is linear, then tau of zero V equals zero W.
 
-00:06:09.166 --> 00:06:16.464
+00:06:10.866 --> 00:06:18.164
 Second, if tau is linear, then tau of minus v equals minus tau of v for all v in V.
 
-00:06:17.064 --> 00:06:29.908
+00:06:18.764 --> 00:06:31.608
 Third, the map tau is linear if and only if, for all u and v in V and a in F, we have, tau of the quantity a u plus v, equals a tau of u, plus tau of v.
 
-00:06:31.109 --> 00:06:31.982
+00:06:32.809 --> 00:06:33.682
 Proof.
 
-00:06:31.982 --> 00:06:32.731
+00:06:33.682 --> 00:06:34.431
 One.
 
-00:06:32.731 --> 00:06:36.162
+00:06:34.431 --> 00:06:37.862
 We have v plus zero V equals v, for all v in V.
 
-00:06:36.162 --> 00:06:40.778
+00:06:37.862 --> 00:06:42.478
 Since tau is linear, tau of v plus tau of zero V, equals tau of v.
 
-00:06:40.778 --> 00:06:45.394
+00:06:42.478 --> 00:06:47.094
 Since the zero vector in W is unique, tau of zero V equals zero W.
 
-00:06:45.394 --> 00:06:46.143
+00:06:47.094 --> 00:06:47.843
 Two.
 
-00:06:46.143 --> 00:06:53.316
+00:06:47.843 --> 00:06:55.016
 Since v plus negative v equals zero V, we have tau of v plus tau of negative v, equals zero W, by part one.
 
-00:06:53.316 --> 00:06:59.055
+00:06:55.016 --> 00:07:00.755
 Since the inverse of a vector is unique, tau of negative v equals negative tau of v.
 
-00:06:59.055 --> 00:06:59.929
+00:07:00.755 --> 00:07:01.629
 Three.
 
-00:06:59.929 --> 00:07:08.287
+00:07:01.629 --> 00:07:09.987
 If tau is linear, then tau of the quantity a u plus v, equals tau of a u plus tau of v, which equals a tau of u plus tau of v.
 
-00:07:08.287 --> 00:07:10.408
+00:07:09.987 --> 00:07:12.108
 We now prove the converse.
 
-00:07:10.408 --> 00:07:15.773
+00:07:12.108 --> 00:07:17.473
 Setting a equals one, we obtain tau of u plus v equals tau of u plus tau of v.
 
-00:07:15.773 --> 00:07:18.393
+00:07:17.473 --> 00:07:20.093
 Hence tau of zero V equals zero W.
 
-00:07:18.393 --> 00:07:24.381
+00:07:20.093 --> 00:07:26.081
 Therefore, setting v equals zero V gives tau of a u equals a tau of u, so tau is linear.
 
-00:07:24.381 --> 00:07:26.440
+00:07:26.081 --> 00:07:28.140
 This completes the proof.
 
-00:07:27.640 --> 00:07:29.517
+00:07:29.340 --> 00:07:31.217
 Theorem 4.1.5.
 
-00:07:29.517 --> 00:07:50.594
+00:07:31.217 --> 00:07:52.294
 A map tau from V to W is linear if and only if, for any finite set I and indexed families v i, for i in I, in V and a i, for i in I, in F, tau of the sum, over i in I, of a i times v i, equals the sum, over i in I, of a i times tau of v i.
 
-00:07:51.794 --> 00:07:52.798
+00:07:53.494 --> 00:07:54.498
 Proof.
 
-00:07:52.798 --> 00:07:55.310
+00:07:54.498 --> 00:07:57.010
 Suppose that tau is linear.
 
-00:07:55.310 --> 00:07:59.973
+00:07:57.010 --> 00:08:01.673
 We proceed by induction on n equals the cardinality of I.
 
-00:07:59.973 --> 00:08:11.740
+00:08:01.673 --> 00:08:13.440
 If n equals zero, then tau of the sum over i in I of a i v i, equals tau of zero V, which equals zero W, which equals the sum over i in I of a i tau of v i.
 
-00:08:12.340 --> 00:08:16.678
+00:08:14.040 --> 00:08:18.378
 We now suppose that the statements holds for n equals k.
 
-00:08:16.678 --> 00:08:21.693
+00:08:18.378 --> 00:08:23.393
 Let the cardinality of I equal k plus one and choose i prime in I.
 
-00:08:21.693 --> 00:08:25.760
+00:08:23.393 --> 00:08:27.460
 Define I prime equals I minus the singleton i prime.
 
-00:08:25.760 --> 00:08:56.394
+00:08:27.460 --> 00:08:58.094
 Since the cardinality of I prime equals k, by induction hypothesis and linearity, tau of the sum over i in I of a i v i, equals tau of the quantity a i prime v i prime plus the sum over i in I prime of a i v i, which equals tau of a i prime v i prime, plus tau of the sum over i in I prime of a i v i, which equals a i prime tau of v i prime, plus the sum over i in I prime of a i tau of v i, which equals the sum over i in I of a i tau of v i.
 
-00:08:56.994 --> 00:08:59.073
+00:08:58.694 --> 00:09:00.773
 The backward implication is trivial.
 
-00:08:59.073 --> 00:09:00.632
+00:09:00.773 --> 00:09:02.332
 This completes the proof.
 
-00:09:01.832 --> 00:09:10.422
+00:09:03.532 --> 00:09:12.123
 Since subspaces are closed under addition and scalar multiplication, linear maps interact with them in a particularly natural way.
 
-00:09:10.422 --> 00:09:16.772
+00:09:12.123 --> 00:09:18.472
 In fact, both the image and the preimage of a subspace under a linear map are again subspaces.
 
-00:09:17.972 --> 00:09:19.780
+00:09:19.672 --> 00:09:21.480
 Theorem 4.1.6.
 
-00:09:19.780 --> 00:09:25.367
+00:09:21.480 --> 00:09:27.067
 Let V and W be vector spaces, and let tau belong to Hom V W.
 
-00:09:25.967 --> 00:09:31.618
+00:09:27.667 --> 00:09:33.318
 First, if U is a subspace of W, then tau inverse of U is a subspace of V.
 
-00:09:32.218 --> 00:09:37.882
+00:09:33.918 --> 00:09:39.582
 Second, if U is a subspace of V, then tau of U is a subspace of W.
 
-00:09:39.082 --> 00:09:39.943
+00:09:40.782 --> 00:09:41.643
 Proof.
 
-00:09:39.943 --> 00:09:50.090
+00:09:41.643 --> 00:09:51.790
 First, since tau of the zero vector in V equals the zero vector in W and the zero vector in W belongs to U, the zero vector in V belongs to tau inverse of U.
 
-00:09:50.090 --> 00:09:52.980
+00:09:51.790 --> 00:09:54.680
 Let u and v belong to tau inverse of U.
 
-00:09:52.980 --> 00:09:57.223
+00:09:54.680 --> 00:09:58.923
 Then we have tau of u belongs to U and tau of v belongs to U.
 
-00:09:57.223 --> 00:10:01.343
+00:09:58.923 --> 00:10:03.043
 Since U is a subspace, tau of u plus tau of v belongs to U.
 
-00:10:01.343 --> 00:10:09.153
+00:10:03.043 --> 00:10:10.853
 Since linearity gives tau of the quantity u plus v equals tau of u plus tau of v, u plus v belongs to tau inverse of U.
 
-00:10:09.153 --> 00:10:18.378
+00:10:10.853 --> 00:10:20.078
 Similarly, closedness of U under scalar multiplication and linearity of tau gives a times v belongs to tau inverse of U, where a belongs to F.
 
-00:10:18.378 --> 00:10:22.191
+00:10:20.078 --> 00:10:23.891
 By Theorem 2.1.6, tau inverse of U is a subspace of V.
 
-00:10:22.191 --> 00:10:30.124
+00:10:23.891 --> 00:10:31.824
 Second, since the zero vector in V belongs to U, the zero vector in W belongs to tau of U by Proposition 4.1.4, part one.
 
-00:10:30.124 --> 00:10:38.548
+00:10:31.824 --> 00:10:40.248
 Let u and v belong to tau of U and let s belong to tau inverse of the singleton u and t belong to tau inverse of the singleton v.
 
-00:10:38.548 --> 00:10:46.235
+00:10:40.248 --> 00:10:47.935
 Since s plus t belongs to U, linearity gives u plus v equals tau of the quantity s plus t, which belongs to tau of U.
 
-00:10:46.235 --> 00:10:54.845
+00:10:47.935 --> 00:10:56.545
 Similarly, since a times s belongs to U, we have a times u equals tau of a times s, which belongs to tau of U, where a belongs to F.
 
-00:10:54.845 --> 00:10:58.166
+00:10:56.545 --> 00:10:59.866
 By Theorem 2.1.6, tau of U is a subspace of W.
 
-00:10:58.166 --> 00:11:00.195
+00:10:59.866 --> 00:11:01.895
 This completes the proof.
 
-00:11:01.395 --> 00:11:02.960
+00:11:03.095 --> 00:11:04.660
 Theorem 4.1.7.
 
-00:11:02.960 --> 00:11:05.591
+00:11:04.660 --> 00:11:07.291
 Let basis B be a basis for V.
 
-00:11:05.591 --> 00:11:15.122
+00:11:07.291 --> 00:11:16.822
 For any function f from B to W, there is a unique map tau in Hom V W such that tau of beta equals f of beta for all beta in B.
 
-00:11:16.323 --> 00:11:17.215
+00:11:18.023 --> 00:11:18.915
 Proof.
 
-00:11:17.215 --> 00:11:22.693
+00:11:18.915 --> 00:11:24.393
 For each v in V, let a v be its unique representation in terms of the basis B.
 
-00:11:22.693 --> 00:11:29.763
+00:11:24.393 --> 00:11:31.463
 Define tau from V to W by v maps to the sum over beta in support of a v of a v of beta times f of beta.
 
-00:11:30.363 --> 00:11:41.984
+00:11:32.063 --> 00:11:43.684
 For beta in the basis B, the unique representation of beta in terms of the basis B satisfies a beta of beta equals one and support of a beta equals the singleton beta.
 
-00:11:41.984 --> 00:11:46.699
+00:11:43.684 --> 00:11:48.399
 Hence tau of beta equals f of beta for all beta in the basis B.
 
-00:11:46.699 --> 00:11:49.422
+00:11:48.399 --> 00:11:51.122
 We now show the linearity of tau.
 
-00:11:49.422 --> 00:11:56.195
+00:11:51.122 --> 00:11:57.895
 Let u and v be in V and lambda be in F, and put S equals support of a u, union support of a v.
 
-00:11:56.795 --> 00:12:08.015
+00:11:58.495 --> 00:12:09.715
 Since a sub lambda u plus v equals lambda a u plus a v by uniqueness of representation in terms of the basis B, we have support of a sub lambda u plus v is contained in S.
 
-00:12:08.015 --> 00:12:52.456
+00:12:09.715 --> 00:12:54.156
 Therefore tau of the quantity lambda u plus v, equals the sum over beta in support of a sub lambda u plus v of a sub lambda u plus v of beta times f of beta, which equals the sum over beta in S of a sub lambda u plus v of beta times f of beta, which equals the sum over beta in S of the quantity lambda a u of beta plus a v of beta, times f of beta, which equals lambda times the sum over beta in S of a u of beta times f of beta, plus the sum over beta in S of a v of beta times f of beta, which equals lambda times the sum over beta in support of a u of a u of beta times f of beta, plus the sum over beta in support of a v of a v of beta times f of beta, which equals lambda tau of u plus tau of v.
 
-00:12:53.056 --> 00:12:54.852
+00:12:54.756 --> 00:12:56.552
 Hence tau is linear.
 
-00:12:54.852 --> 00:13:02.550
+00:12:56.552 --> 00:13:04.250
 Suppose that tau is a linear map from V to W such that tau of beta equals f of beta for all beta in the basis B.
 
-00:13:02.550 --> 00:13:22.692
+00:13:04.250 --> 00:13:24.392
 For v in V, it follows from Theorem 4.1.5 that tau of v equals tau evaluated at the sum over beta in support of a v of a v of beta times beta, which equals the sum over beta in support of a v of a v of beta times tau of beta, which equals the sum over beta in support of a v of a v of beta times f of beta.
 
-00:13:23.292 --> 00:13:32.690
+00:13:24.992 --> 00:13:34.390
 Therefore, the condition tau of beta equals f of beta for all beta in the basis B determines the unique map tau in Hom of V W.
 
-00:13:32.690 --> 00:13:35.004
+00:13:34.390 --> 00:13:36.704
 This completes the proof.
 
-00:13:36.203 --> 00:13:39.277
+00:13:37.903 --> 00:13:38.909
+4.1.2.
+
+00:13:38.909 --> 00:13:42.933
 Spaces of linear maps and endomorphism algebras.
 
-00:13:39.277 --> 00:13:48.827
+00:13:43.533 --> 00:13:54.168
 We now study the algebraic structure of the collection of all linear maps from V to W, and the additional structure that arises when the domain and codomain coincide.
 
-00:13:50.027 --> 00:13:51.526
+00:13:55.368 --> 00:13:56.867
 Theorem 4.1.8.
 
-00:13:51.526 --> 00:14:00.727
+00:13:56.867 --> 00:14:06.068
 The set Hom V W is a vector space under ordinary addition of functions and scalar multiplication of functions by elements of F.
 
-00:14:01.928 --> 00:14:02.747
+00:14:07.268 --> 00:14:08.087
 Proof.
 
-00:14:02.747 --> 00:14:06.025
+00:14:08.087 --> 00:14:11.365
 Let u and v belong to V and a and b belong to F.
 
-00:14:06.025 --> 00:14:54.432
+00:14:11.365 --> 00:14:59.772
 Since the map tau plus sigma, applied to the quantity a u plus v, equals tau of the quantity a u plus v, plus sigma of the quantity a u plus v, which equals the quantity a times tau of u plus tau of v, plus the quantity a times sigma of u plus sigma of v, which equals a times the quantity tau of u plus sigma of u, plus the quantity tau of v plus sigma of v, which equals a times the map tau plus sigma, applied to u, plus the map tau plus sigma, applied to v, and the map a tau, applied to the quantity b u plus v, equals a times tau of the quantity b u plus v, which equals a times the quantity b times tau of u plus tau of v, which equals b times the quantity a times tau of u, plus a times tau of v, which equals b times the map a tau, applied to u, plus the map a tau, applied to v, the two operations are closed.
 
-00:14:54.432 --> 00:14:58.822
+00:14:59.772 --> 00:15:04.162
 Associativity and commutativity of addition follow from those in W.
 
-00:14:58.822 --> 00:15:11.466
+00:15:04.162 --> 00:15:16.806
 The zero map is the additive identity and minus tau belongs to Hom V W, defined by, the map minus tau, applied to v, equals the negative of tau of v, for all v in V, is the additive inverse of tau in Hom V W.
 
-00:15:11.466 --> 00:15:13.924
+00:15:16.806 --> 00:15:19.264
 Hence Hom V W is an abelian group.
 
-00:15:13.924 --> 00:15:20.538
+00:15:19.264 --> 00:15:25.878
 Since scalar multiplication axioms follows from the corresponding axioms in W, Hom V W is a vector space.
 
-00:15:20.538 --> 00:15:22.470
+00:15:25.878 --> 00:15:27.810
 This completes the proof.
 
-00:15:23.670 --> 00:15:29.899
+00:15:29.010 --> 00:15:35.239
 We can compose two linear maps whenever the codomain of the first is the domain of the second.
 
-00:15:29.899 --> 00:15:36.067
+00:15:35.239 --> 00:15:41.407
 To emphasize the analogy with multiplication, we write tau sigma for tau composed with sigma.
 
-00:15:36.067 --> 00:15:43.579
+00:15:41.407 --> 00:15:48.919
 Thus, for sigma from U to V and tau from V to W, we have tau sigma of u equals tau of sigma of u, for every u in U.
 
-00:15:44.779 --> 00:15:46.416
+00:15:50.119 --> 00:15:51.756
 Theorem 4.1.9.
 
-00:15:46.416 --> 00:15:54.229
+00:15:51.756 --> 00:15:59.569
 If sigma belongs to Hom U V and tau belongs to Hom V W, then the composition tau sigma is linear.
 
-00:15:55.429 --> 00:15:56.261
+00:16:00.769 --> 00:16:01.601
 Proof.
 
-00:15:56.261 --> 00:15:59.291
+00:16:01.601 --> 00:16:04.631
 Let u and v belong to U, and a belong to F.
 
-00:15:59.291 --> 00:16:15.930
+00:16:04.631 --> 00:16:21.270
 Then we have, tau sigma of the quantity a u plus v, equals tau of sigma of the quantity a u plus v, which equals tau of the quantity a sigma of u plus sigma of v, which equals a tau of sigma of u, plus tau of sigma of v, which equals a tau sigma of u, plus tau sigma of v.
 
-00:16:15.930 --> 00:16:18.782
+00:16:21.270 --> 00:16:24.122
 Therefore, tau sigma belongs to Hom U W.
 
-00:16:18.782 --> 00:16:20.743
+00:16:24.122 --> 00:16:26.083
 This completes the proof.
 
-00:16:21.943 --> 00:16:24.935
+00:16:27.283 --> 00:16:30.275
 Theorem 4.1.10.
 
-00:16:24.935 --> 00:16:32.888
+00:16:30.275 --> 00:16:38.228
 Let sigma, sigma one, sigma two belong to Hom of U V, and tau, tau one, tau two belong to Hom of V W.
 
-00:16:33.488 --> 00:16:47.086
+00:16:38.828 --> 00:16:52.426
 First, tau of the quantity sigma one plus sigma two, equals tau sigma one plus tau sigma two, and the quantity tau one plus tau two, composed with sigma, equals tau one sigma plus tau two sigma.
 
-00:16:47.686 --> 00:16:58.760
+00:16:53.026 --> 00:17:04.100
 Second, the quantity a tau, composed with sigma, equals a times the quantity tau sigma, which equals tau composed with the quantity a sigma, for any a in F.
 
-00:16:59.960 --> 00:17:00.780
+00:17:05.300 --> 00:17:06.120
 Proof.
 
-00:17:00.780 --> 00:17:01.484
+00:17:06.120 --> 00:17:06.824
 One.
 
-00:17:01.484 --> 00:17:03.007
+00:17:06.824 --> 00:17:08.347
 Let u belong to U.
 
-00:17:03.007 --> 00:17:27.619
+00:17:08.347 --> 00:17:32.959
 Since tau is linear, we have, the quantity tau composed with the quantity sigma one plus sigma two, applied to u, equals tau of the quantity sigma one of u plus sigma two of u, which equals tau of sigma one of u plus tau of sigma two of u, which equals the quantity tau sigma one applied to u plus the quantity tau sigma two applied to u, which equals the quantity tau sigma one plus tau sigma two, applied to u.
 
-00:17:27.619 --> 00:17:34.358
+00:17:32.959 --> 00:17:39.698
 Therefore tau composed with the quantity sigma one plus sigma two, equals tau sigma one plus tau sigma two.
 
-00:17:34.358 --> 00:17:41.741
+00:17:39.698 --> 00:17:47.081
 Similarly, we obtain, the quantity tau one plus tau two, composed with sigma, equals tau one sigma plus tau two sigma.
 
-00:17:42.341 --> 00:17:43.050
+00:17:47.681 --> 00:17:48.390
 Two.
 
-00:17:43.050 --> 00:18:01.082
+00:17:48.390 --> 00:18:06.422
 For any u in U, we have, the quantity a times tau, composed with sigma, applied to u, equals the quantity a times tau applied to sigma of u, which equals a times tau of sigma of u, which equals a times the quantity tau sigma applied to u, which equals the quantity a times tau sigma, applied to u.
 
-00:18:01.082 --> 00:18:07.171
+00:18:06.422 --> 00:18:12.511
 Therefore the quantity a times tau, composed with sigma, equals a times the quantity tau sigma.
 
-00:18:07.171 --> 00:18:14.265
+00:18:12.511 --> 00:18:19.605
 In the same way, we obtain, tau composed with the quantity a times sigma, equals a times the quantity tau sigma.
 
-00:18:14.265 --> 00:18:16.216
+00:18:19.605 --> 00:18:21.556
 This completes the proof.
 
-00:18:17.415 --> 00:18:23.309
+00:18:22.755 --> 00:18:28.649
 When both the domain and codomain are V, composition becomes an internal operation on End V.
 
-00:18:24.509 --> 00:18:27.234
+00:18:29.849 --> 00:18:32.574
 Corollary 4.1.11.
 
-00:18:27.234 --> 00:18:33.041
+00:18:32.574 --> 00:18:38.381
 The vector space End of V is an algebra, where multiplication is composition of functions.
 
-00:18:33.041 --> 00:18:37.484
+00:18:38.381 --> 00:18:42.824
 The identity operator identity on V is the multiplicative identity.
 
-00:18:38.684 --> 00:18:39.498
+00:18:44.024 --> 00:18:44.838
 Proof.
 
-00:18:39.498 --> 00:18:44.324
+00:18:44.838 --> 00:18:49.664
 The closedness of End of V under multiplication follows from Theorem 4.1.9.
 
-00:18:44.324 --> 00:18:49.266
+00:18:49.664 --> 00:18:54.606
 Since composition of functions is associative, multiplication is associative.
 
-00:18:49.266 --> 00:18:55.197
+00:18:54.606 --> 00:19:00.537
 It follows from Theorem 4.1.10 part one that multiplication is distributive.
 
-00:18:55.197 --> 00:19:00.313
+00:19:00.537 --> 00:19:05.653
 Since End of V is a vector space and hence an abelian group, End of V is a ring.
 
-00:19:00.313 --> 00:19:07.407
+00:19:05.653 --> 00:19:12.747
 Furthermore, multiplication is compatible with scalar multiplication by Theorem 4.1.10 part two.
 
-00:19:07.407 --> 00:19:10.663
+00:19:12.747 --> 00:19:16.003
 Thus End of V is an algebra by Definition 2.1.4.
 
-00:19:10.663 --> 00:19:28.396
+00:19:16.003 --> 00:19:33.736
 Since identity on V after tau, applied to v, equals identity on V of tau of v, which equals tau of v, and tau after identity on V, applied to v, equals tau of identity on V of v, which equals tau of v, for all v in V, the identity operator identity on V is the multiplicative identity of End of V.
 
-00:19:28.396 --> 00:19:30.315
+00:19:33.736 --> 00:19:35.655
 This completes the proof.

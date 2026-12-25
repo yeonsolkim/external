@@ -5,40 +5,40 @@
   "guid": "https://yeonsolkim.com/linear-algebra/the-dimension-function/",
   "description": "We first demonstrate that the power set 𝒫(V) of a vector space V and the collection Sub(V) of all subspaces of V are lattices.",
   "published_at": "2026-11-03T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/63d611b27fb7a787d87b745f8e172afb49529153a1283e965de38a226d1ec027.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/94360d218811c2d52f0dd84ff7b2c3e141a8981e7c6d0d894fdc1881e85a879d.mp3",
   "stable": "https://audio.yeonsolkim.com/linear-algebra/the-dimension-function.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/linear-algebra/the-dimension-function.chapters.json",
-  "duration": 1043.706,
-  "bytes": 16700797,
+  "duration": 1050.423,
+  "bytes": 16808233,
   "voice": "cedar",
-  "page_key": "63d611b27fb7a787d87b745f8e172afb49529153a1283e965de38a226d1ec027",
-  "skeleton_hash": "f5083c44c322bf65ba822f2c54ace869bed3ef78d99a225c416f40a9224be474",
-  "generated": "2026-12-16",
+  "page_key": "94360d218811c2d52f0dd84ff7b2c3e141a8981e7c6d0d894fdc1881e85a879d",
+  "skeleton_hash": "6ec2fee33ebf097221696b497312fe418a5f6e440cf5566c39643a44f459519a",
+  "generated": "2026-12-25",
   "podcast": true,
   "sections": [
     {
-      "id": "par-the-subset-lattice-and-subspace-lattice",
-      "title": "The subset lattice and subspace lattice",
-      "kind": "paragraph",
+      "id": "sec-3-2-1",
+      "title": "3.2.1. The subset lattice and subspace lattice",
+      "kind": "subsection",
       "level": 2,
       "start": 0.0,
-      "duration": 20.792,
-      "source": "f290cf7855737b8913075083666f130b3ce1df5fbe13f8f690e9c22e847dfd49",
-      "audio": "877ff6718c1f14d7abb8b9e8d78163e989d70cc45c397b19ccbe98ed0c6b5409",
+      "duration": 22.251,
+      "source": "788c01f230e0a3b0dba87b9ce60a02a88a07714483ecfe6fee07c86141f8a7ab",
+      "audio": "997d10454cde6de776af77a13d893151ee0769033cb48b5ac25029433e7f8387",
       "parent": null,
       "proves": null,
-      "span": 320.777
+      "span": 322.236
     },
     {
       "id": "proposition-3-2-1",
       "title": "Proposition 3.2.1",
       "kind": "proposition",
       "level": 3,
-      "start": 21.992,
+      "start": 23.451,
       "duration": 23.295,
       "source": "e4397f3a5cd105b3ea355f6751779bc4d5977610d0b852c6344673e48dee5770",
       "audio": "87b415234b6001c0639636d3c96abc34799e08d075a219393a7199655bc28a63",
-      "parent": "par-the-subset-lattice-and-subspace-lattice",
+      "parent": "sec-3-2-1",
       "proves": null
     },
     {
@@ -46,11 +46,11 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 46.488,
+      "start": 47.946,
       "duration": 55.218,
       "source": "6f416c8055a262ec17377f1c632175700f07246d9cd52548637cc342b9f9d6fa",
       "audio": "a6dab53daba91b621fa04a94e4b735311c3384fb880d4f371b6813ab52ee04f6",
-      "parent": "par-the-subset-lattice-and-subspace-lattice",
+      "parent": "sec-3-2-1",
       "proves": "proposition-3-2-1"
     },
     {
@@ -58,11 +58,11 @@
       "title": "Proposition 3.2.2",
       "kind": "proposition",
       "level": 3,
-      "start": 102.905,
+      "start": 104.364,
       "duration": 25.125,
       "source": "1395963b3c4938a08c8bc6cd3cbbad6bc17d9547a1a8f82a0493c9cdc8ad283a",
       "audio": "8d9516fbba1a405eb6b53c7a5c30bcaec0ed05ed2a0d301216db32f77ad9f42a",
-      "parent": "par-the-subset-lattice-and-subspace-lattice",
+      "parent": "sec-3-2-1",
       "proves": null
     },
     {
@@ -70,11 +70,11 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 129.23,
+      "start": 130.689,
       "duration": 47.775,
       "source": "c0e3b9794db3e5b7a8a5ca9c547fce69e378515e322bbf5d84d39c939bb8b154",
       "audio": "b63eb7bff66500d1043c974d73f5c2d1b0dc0c84cd5303f1903466134e0ab49f",
-      "parent": "par-the-subset-lattice-and-subspace-lattice",
+      "parent": "sec-3-2-1",
       "proves": "proposition-3-2-2"
     },
     {
@@ -82,11 +82,11 @@
       "title": "We now compare the two structures.",
       "kind": "prose",
       "level": 3,
-      "start": 178.205,
+      "start": 179.663,
       "duration": 14.489,
       "source": "51ffadce6aad76c96a471a658141b77d772fd006e571fe5a9d85e4a8ca4a5170",
       "audio": "8d886862f3d4c0ec7bb1dbc828a65b67e2a211d2f7b3371fac75262aac7131bb",
-      "parent": "par-the-subset-lattice-and-subspace-lattice",
+      "parent": "sec-3-2-1",
       "proves": null
     },
     {
@@ -94,11 +94,11 @@
       "title": "Theorem 3.2.3",
       "kind": "theorem",
       "level": 3,
-      "start": 193.893,
+      "start": 195.352,
       "duration": 13.338,
       "source": "76e6c79928989484df48fdb659ad7e0c21ff64e3e4686b2886d1332c83b4a4af",
       "audio": "797d7e0131e1d6e6fa3dea80c67bbb617ad86e89ed9eed134a543e9733419d5c",
-      "parent": "par-the-subset-lattice-and-subspace-lattice",
+      "parent": "sec-3-2-1",
       "proves": null
     },
     {
@@ -106,36 +106,36 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 208.431,
+      "start": 209.89,
       "duration": 112.346,
       "source": "a2fc42d6305feb2c4375d6677d38770403f4ea9da35017400fe59660ec4a1d8b",
       "audio": "75711b5eb8e61330f74bd47eda0c2ad37b7c71876ed97665a1f82f1cf9120db0",
-      "parent": "par-the-subset-lattice-and-subspace-lattice",
+      "parent": "sec-3-2-1",
       "proves": "theorem-3-2-3"
     },
     {
-      "id": "par-galois-connections-between-the-two-lattices",
-      "title": "Galois connections between the two lattices",
-      "kind": "paragraph",
+      "id": "sec-3-2-2",
+      "title": "3.2.2. Galois connections between the two lattices",
+      "kind": "subsection",
       "level": 2,
-      "start": 321.978,
-      "duration": 31.334,
-      "source": "517add5bb21a9994e93c1042ab308046c76d0a56ae32b3f5b3671624328f83ed",
-      "audio": "63c93bc755da8ff7a3eb847ffad72d02a6928a6b15a866c56590aef99ce1f9d5",
+      "start": 323.436,
+      "duration": 31.094,
+      "source": "319c1f93827ac9a1f1c32b978a0d542dc1fe06c3db855a87003d82af1cbd37c9",
+      "audio": "56833ba37f70a7aa07893e2893bf3645c41cabadd2dffd71d69109496760caab",
       "parent": null,
       "proves": null,
-      "span": 387.69
+      "span": 387.451
     },
     {
       "id": "definition-3-2-4",
       "title": "Definition 3.2.4",
       "kind": "definition",
       "level": 3,
-      "start": 354.511,
+      "start": 355.73,
       "duration": 37.793,
       "source": "700333819e97d6086664c269fed3e1a059d2bf7d294d3c3a5ab995fc8022491e",
       "audio": "15c67c280bb0413d8701167eb5a207eed1e916e1d111463faeb33d91ec39a28e",
-      "parent": "par-galois-connections-between-the-two-lattices",
+      "parent": "sec-3-2-2",
       "proves": null
     },
     {
@@ -143,11 +143,11 @@
       "title": "Theorem 3.2.5",
       "kind": "theorem",
       "level": 3,
-      "start": 393.505,
+      "start": 394.723,
       "duration": 21.797,
       "source": "e0d1324da2b8f3192e62de5c2c86efe69763b946270a671cef5db0b288766501",
       "audio": "4332390cb16a927fd656289b4b67ae9a84528442e0b10fcc7e41981080ac7294",
-      "parent": "par-galois-connections-between-the-two-lattices",
+      "parent": "sec-3-2-2",
       "proves": null
     },
     {
@@ -155,11 +155,11 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 416.502,
+      "start": 417.72,
       "duration": 133.623,
       "source": "1f6e7261c55119266307e0f91b9d7a8e8db81ceaaaebb4e9ef743bc1213dadaf",
       "audio": "f6fcf99c93ddad6282b3968daee29539b9afe225abe7c4cbf72a64b4e07c8f15",
-      "parent": "par-galois-connections-between-the-two-lattices",
+      "parent": "sec-3-2-2",
       "proves": "theorem-3-2-5"
     },
     {
@@ -167,11 +167,11 @@
       "title": "We now apply these general results to the subset and…",
       "kind": "prose",
       "level": 3,
-      "start": 551.324,
+      "start": 552.543,
       "duration": 5.928,
       "source": "544b64898812e1e77ca57e735097c3a47f5342218e098f06b4adb2f9b4417e86",
       "audio": "ab11f034e074b88f5ce7f66b0c05b1359f7a50b3508a769e2a7fa051c31d2675",
-      "parent": "par-galois-connections-between-the-two-lattices",
+      "parent": "sec-3-2-2",
       "proves": null
     },
     {
@@ -179,11 +179,11 @@
       "title": "Definition 3.2.6",
       "kind": "definition",
       "level": 3,
-      "start": 558.453,
+      "start": 559.671,
       "duration": 12.609,
       "source": "e4f3a3c655cd7a1905f1ad0cd5be04d6cad939978b93dc52123639d26329dc9b",
       "audio": "8a713d032df19c18bcbb2af3882e3566b8c074352e6c21e4f3715846229ec8e2",
-      "parent": "par-galois-connections-between-the-two-lattices",
+      "parent": "sec-3-2-2",
       "proves": null
     },
     {
@@ -191,11 +191,11 @@
       "title": "Theorem 3.2.7",
       "kind": "theorem",
       "level": 3,
-      "start": 572.261,
+      "start": 573.48,
       "duration": 23.47,
       "source": "5f9f94ac1f97b28f9f3e0ac57ecb28bd804175267d9deb055ac53b01d957e603",
       "audio": "ab2a1ed743efc4859264c2d89ac37d0e659e192fc28e1e97d6e65de05b7e6d67",
-      "parent": "par-galois-connections-between-the-two-lattices",
+      "parent": "sec-3-2-2",
       "proves": null
     },
     {
@@ -203,11 +203,11 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 596.931,
+      "start": 598.15,
       "duration": 61.181,
       "source": "233f3adaa4e2941cbd5dbe8dc5efc3dd5fa3683434e9415f745381472fb4b07f",
       "audio": "de35cfb93846f0e8b0de69ce97eb0631a3f4e66349958a4def17c00ef3317e46",
-      "parent": "par-galois-connections-between-the-two-lattices",
+      "parent": "sec-3-2-2",
       "proves": "theorem-3-2-7"
     },
     {
@@ -215,11 +215,11 @@
       "title": "The adjunction … gives a structural interpretation of the…",
       "kind": "prose",
       "level": 3,
-      "start": 659.312,
+      "start": 660.531,
       "duration": 17.297,
       "source": "2dcb001133076fe919af08724a806246c39bbffef51dbb0625dc965c2fc8f16a",
       "audio": "13b06de58ce4bf0737ade97e281ba7a6a9f27ac6d2fe39cbbe03067f49c850d6",
-      "parent": "par-galois-connections-between-the-two-lattices",
+      "parent": "sec-3-2-2",
       "proves": null
     },
     {
@@ -227,36 +227,36 @@
       "title": "Remark 3.2.8",
       "kind": "remark",
       "level": 3,
-      "start": 677.809,
+      "start": 679.028,
       "duration": 31.859,
       "source": "3f00b79ca48a02fec31a7b544d1b073513bf606dae039ae49ae7f18078ded290",
       "audio": "e941edff030a72f01c597c8a0de2c8c4c2e250ccae75c4fd0375655ea1600e1b",
-      "parent": "par-galois-connections-between-the-two-lattices",
+      "parent": "sec-3-2-2",
       "proves": null
     },
     {
-      "id": "par-dimension-as-a-rank-function",
-      "title": "Dimension as a rank function",
-      "kind": "paragraph",
+      "id": "sec-3-2-3",
+      "title": "3.2.3. Dimension as a rank function",
+      "kind": "subsection",
       "level": 2,
-      "start": 710.869,
-      "duration": 40.6,
-      "source": "67ae92cfe8e01b4ecb06e94050f8dc7e171eb1ce2cba46b8ad2096d19a53fae1",
-      "audio": "c5b9b6cfaea8292cfe415a091712955551add7376efe71c96f355ef3b9ded911",
+      "start": 712.087,
+      "duration": 46.098,
+      "source": "026ec6e46dd36b76d90eee215c3744d6694f5a0a9b3f2d4a1286fe9d6b3d8215",
+      "audio": "9b9643766b7016141bd3ff8c7244435ac77b6a69c85a8eeb10d9b660cccf5a2e",
       "parent": null,
       "proves": null,
-      "span": 332.837
+      "span": 338.336
     },
     {
       "id": "theorem-3-2-9",
       "title": "Theorem 3.2.9",
       "kind": "theorem",
       "level": 3,
-      "start": 752.668,
+      "start": 759.385,
       "duration": 13.646,
       "source": "7fd73a3932d13c0c58fcaf4ab955eca24523bcf305a4405f5ffecbef440c893a",
       "audio": "31343e2ecffd1a239e2e526bc8678c8a22943d55b4e18213edf2eeac0655e8e4",
-      "parent": "par-dimension-as-a-rank-function",
+      "parent": "sec-3-2-3",
       "proves": null
     },
     {
@@ -264,11 +264,11 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 767.515,
+      "start": 774.231,
       "duration": 70.543,
       "source": "0ca8fd0de0fd74b0c62e7a98be2742bdac4dba3bb9d04b931ce6eb1c6792df55",
       "audio": "708d07617a9e988c3f23a89ffc6a38447442e4039124bbd829310a43a9ec4896",
-      "parent": "par-dimension-as-a-rank-function",
+      "parent": "sec-3-2-3",
       "proves": "theorem-3-2-9"
     },
     {
@@ -276,11 +276,11 @@
       "title": "Corollary 3.2.10 (Grassmann’s formula)",
       "kind": "corollary",
       "level": 3,
-      "start": 839.257,
+      "start": 845.974,
       "duration": 14.882,
       "source": "df67cd9abd22a352816b4dcbb22de06919ea86b428f54dde4657b97182ecdd15",
       "audio": "0be640b72ec1076fb810f569aeea778b969e92cf7aa3d1fe7b47a15200fb7f19",
-      "parent": "par-dimension-as-a-rank-function",
+      "parent": "sec-3-2-3",
       "proves": null
     },
     {
@@ -288,11 +288,11 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 855.34,
+      "start": 862.056,
       "duration": 35.144,
       "source": "10a7e4368fde4cc7b6c0c387cf68d9dcdf07b951f818d634bc015f36c78e34a1",
       "audio": "e28e0b69e683fc551715b1244b529478d51a4e266d7a1bb5e3f785037abed826",
-      "parent": "par-dimension-as-a-rank-function",
+      "parent": "sec-3-2-3",
       "proves": "corollary-3-2-10"
     },
     {
@@ -300,11 +300,11 @@
       "title": "Definition 3.2.11",
       "kind": "definition",
       "level": 3,
-      "start": 891.684,
+      "start": 898.4,
       "duration": 18.169,
       "source": "67e35a0a01f4f6f2cd7fd89d102a900473cf7ef6a157f8e6fd829e39a7acb905",
       "audio": "8190d6722fa496f4a234e7cc141a39fcd7832849620dfc0d73b2f9fc2b93a3b6",
-      "parent": "par-dimension-as-a-rank-function",
+      "parent": "sec-3-2-3",
       "proves": null
     },
     {
@@ -312,11 +312,11 @@
       "title": "Proposition 3.2.12",
       "kind": "proposition",
       "level": 3,
-      "start": 911.053,
+      "start": 917.769,
       "duration": 14.458,
       "source": "b610379dc969b8a6e7e1328fcb4bd0de4f83e18aec9e59258d74859b81223c3e",
       "audio": "9d83ee3b58f9a31ad21e0b19776a9916853234707a802ba808713f2c34be8606",
-      "parent": "par-dimension-as-a-rank-function",
+      "parent": "sec-3-2-3",
       "proves": null
     },
     {
@@ -324,11 +324,11 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 926.71,
+      "start": 933.427,
       "duration": 80.502,
       "source": "6c3eb04e9c8bb62dca9593fd6fc13da46586294e32c07ef6bf81bc78092e06de",
       "audio": "0f6a6f5812ba69750c20dcc04d519d711ed398cd0da092d1260119c499a4bb67",
-      "parent": "par-dimension-as-a-rank-function",
+      "parent": "sec-3-2-3",
       "proves": "proposition-3-2-12"
     },
     {
@@ -336,32 +336,32 @@
       "title": "Remark 3.2.13",
       "kind": "remark",
       "level": 3,
-      "start": 1008.413,
+      "start": 1015.13,
       "duration": 35.293,
       "source": "2eaa92414c0586369b94291794d70788eb24397c880c6649105280ee33e6690c",
       "audio": "7a5ba12026ca7baaf03fbcd00d4c05649b1e1e369b09fb837c3d8fa0bf3079e9",
-      "parent": "par-dimension-as-a-rank-function",
+      "parent": "sec-3-2-3",
       "proves": null
     }
   ],
   "chapters": [
     {
-      "id": "par-the-subset-lattice-and-subspace-lattice",
-      "title": "The subset lattice and subspace lattice",
+      "id": "sec-3-2-1",
+      "title": "3.2.1. The subset lattice and subspace lattice",
       "start": 0.0,
-      "end": 321.978
+      "end": 323.436
     },
     {
-      "id": "par-galois-connections-between-the-two-lattices",
-      "title": "Galois connections between the two lattices",
-      "start": 321.978,
-      "end": 710.869
+      "id": "sec-3-2-2",
+      "title": "3.2.2. Galois connections between the two lattices",
+      "start": 323.436,
+      "end": 712.087
     },
     {
-      "id": "par-dimension-as-a-rank-function",
-      "title": "Dimension as a rank function",
-      "start": 710.869,
-      "end": 1043.706
+      "id": "sec-3-2-3",
+      "title": "3.2.3. Dimension as a rank function",
+      "start": 712.087,
+      "end": 1050.423
     }
   ],
   "transcript_url": "https://yeonsolkim.com/audio/linear-algebra/the-dimension-function.vtt"

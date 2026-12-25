@@ -2,23 +2,23 @@
   "url": "/linear-algebra/the-dimension-function/",
   "title": "3.2 The Dimension Function",
   "lang": "en",
-  "hash": "f5083c44c322bf65ba822f2c54ace869bed3ef78d99a225c416f40a9224be474",
+  "hash": "6ec2fee33ebf097221696b497312fe418a5f6e440cf5566c39643a44f459519a",
   "skeleton": 5,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-16",
+  "updated": "2026-12-25",
   "sections": [
     {
-      "id": "par-the-subset-lattice-and-subspace-lattice",
-      "title": "The subset lattice and subspace lattice",
-      "kind": "paragraph",
+      "id": "sec-3-2-1",
+      "title": "3.2.1. The subset lattice and subspace lattice",
+      "kind": "subsection",
       "level": 2,
-      "source": "f290cf7855737b8913075083666f130b3ce1df5fbe13f8f690e9c22e847dfd49",
+      "source": "788c01f230e0a3b0dba87b9ce60a02a88a07714483ecfe6fee07c86141f8a7ab",
       "skip": null,
-      "file": "par-the-subset-lattice-and-subspace-lattice.md",
+      "file": "sec-3-2-1.md",
       "current": true,
       "edited": false,
-      "words": 78,
+      "words": 79,
       "math": 6
     },
     {
@@ -113,16 +113,16 @@
       "math": 26
     },
     {
-      "id": "par-galois-connections-between-the-two-lattices",
-      "title": "Galois connections between the two lattices",
-      "kind": "paragraph",
+      "id": "sec-3-2-2",
+      "title": "3.2.2. Galois connections between the two lattices",
+      "kind": "subsection",
       "level": 2,
-      "source": "517add5bb21a9994e93c1042ab308046c76d0a56ae32b3f5b3671624328f83ed",
+      "source": "319c1f93827ac9a1f1c32b978a0d542dc1fe06c3db855a87003d82af1cbd37c9",
       "skip": null,
-      "file": "par-galois-connections-between-the-two-lattices.md",
+      "file": "sec-3-2-2.md",
       "current": true,
       "edited": false,
-      "words": 75,
+      "words": 76,
       "math": 2
     },
     {
@@ -243,16 +243,16 @@
       "math": 7
     },
     {
-      "id": "par-dimension-as-a-rank-function",
-      "title": "Dimension as a rank function",
-      "kind": "paragraph",
+      "id": "sec-3-2-3",
+      "title": "3.2.3. Dimension as a rank function",
+      "kind": "subsection",
       "level": 2,
-      "source": "67ae92cfe8e01b4ecb06e94050f8dc7e171eb1ce2cba46b8ad2096d19a53fae1",
+      "source": "026ec6e46dd36b76d90eee215c3744d6694f5a0a9b3f2d4a1286fe9d6b3d8215",
       "skip": null,
-      "file": "par-dimension-as-a-rank-function.md",
+      "file": "sec-3-2-3.md",
       "current": true,
       "edited": false,
-      "words": 118,
+      "words": 119,
       "math": 3
     },
     {

@@ -1,399 +1,411 @@
 WEBVTT
 
-NOTE page 0428e64d561df1600ddc8ae9d63259cdab269965f1e3e4a9779020388e1956b9, transcript v1
+NOTE page 9ca128d533bfc24655dc5503ab7427a1486dbd6040cbf6c9baa4f2cd102f26f7, transcript v1
 
-00:00:00.000 --> 00:00:02.625
+00:00:00.000 --> 00:00:01.109
+1.2.1.
+
+00:00:01.109 --> 00:00:04.751
 Closed sets and the duality principle.
 
-00:00:02.625 --> 00:00:09.018
+00:00:05.351 --> 00:00:11.703
 The axioms of a topology single out a particular collection of subsets of a set X, namely the open sets.
 
-00:00:09.018 --> 00:00:15.467
+00:00:11.703 --> 00:00:18.112
 By taking complements, we obtain another distinguished collection, whose elements are called closed sets.
 
-00:00:15.467 --> 00:00:24.428
+00:00:18.112 --> 00:00:27.016
 The significance of this construction lies in the fact that complementation reverses the inclusion order while interchanging openness and closedness.
 
-00:00:24.428 --> 00:00:33.959
+00:00:27.016 --> 00:00:36.487
 As we shall see, this structural correspondence allows us to derive statements about closed sets from corresponding statements about open sets, and vice versa.
 
-00:00:35.159 --> 00:00:36.874
+00:00:37.687 --> 00:00:39.402
 Definition 1.2.1.
 
-00:00:36.874 --> 00:00:39.548
+00:00:39.402 --> 00:00:42.076
 Let X T be a topological space.
 
-00:00:39.548 --> 00:00:45.652
+00:00:42.076 --> 00:00:48.180
 A subset F of X is called a closed set if F complement belongs to the topology T.
 
-00:00:46.853 --> 00:00:48.673
+00:00:49.380 --> 00:00:51.200
 Proposition 1.2.2.
 
-00:00:48.673 --> 00:00:52.383
+00:00:51.200 --> 00:00:54.910
 Let Y be a subspace of a topological space X.
 
-00:00:52.383 --> 00:01:00.222
+00:00:54.910 --> 00:01:02.749
 A subset F of Y is closed in Y if and only if G intersect Y equals F for some G in the closed sets of X.
 
-00:01:01.422 --> 00:01:02.306
+00:01:03.949 --> 00:01:04.833
 Proof.
 
-00:01:02.306 --> 00:01:10.583
+00:01:04.833 --> 00:01:13.110
 Since Y is a topological space, F belongs to the closed sets of Y if and only if Y minus F belongs to the topology T sub Y.
 
-00:01:10.583 --> 00:01:23.092
+00:01:13.110 --> 00:01:25.619
 By Definition 1.1.15, Y minus F belongs to the topology T sub Y if and only if there exists U belonging to the topology T sub X such that U intersect Y equals Y minus F.
 
-00:01:23.092 --> 00:01:40.529
+00:01:25.619 --> 00:01:43.056
 Since U intersect Y equals Y minus F if and only if U complement intersect Y equals F, and U complement belongs to the closed sets of X, F belongs to the closed sets of Y if and only if there exists G belonging to the closed sets of X such that G intersect Y equals F.
 
-00:01:40.529 --> 00:01:42.614
+00:01:43.056 --> 00:01:45.141
 This completes the proof.
 
-00:01:43.814 --> 00:01:45.449
+00:01:46.341 --> 00:01:47.976
 Proposition 1.2.3.
 
-00:01:45.449 --> 00:01:52.302
+00:01:47.976 --> 00:01:54.829
 Let X with topology T be a topological space, and let C be the collection of all closed subsets of X.
 
-00:01:52.302 --> 00:02:08.082
+00:01:54.829 --> 00:02:10.609
 The complementation map, the map c from the power set of X to the power set of X, sending S to S complement, is an order anti-isomorphism satisfying c of the topology T equals the closed sets C and c of the closed sets C equals the topology T.
 
-00:02:08.082 --> 00:02:18.267
+00:02:10.609 --> 00:02:20.794
 In particular, its restriction to the topology T is an order anti-isomorphism between the topology T and the closed sets C, both ordered by set inclusion.
 
-00:02:19.467 --> 00:02:20.402
+00:02:21.994 --> 00:02:22.929
 Proof.
 
-00:02:20.402 --> 00:02:26.009
+00:02:22.929 --> 00:02:28.536
 Since c composed with c equals identity on P of X, the map c is a bijection.
 
-00:02:26.009 --> 00:02:37.826
+00:02:28.536 --> 00:02:40.353
 Moreover, for any S and T in P of X, we have, S is contained in T if and only if T complement is contained in S complement, if and only if c of T is contained in c of S.
 
-00:02:38.426 --> 00:02:41.698
+00:02:40.953 --> 00:02:44.225
 Thus c is an order anti-isomorphism.
 
-00:02:41.698 --> 00:02:48.318
+00:02:44.225 --> 00:02:50.845
 By Definition 1.2.1, c of T equals C; applying c once more gives c of C equals T.
 
-00:02:48.318 --> 00:02:53.450
+00:02:50.845 --> 00:02:55.977
 The assertion concerning the restriction follows immediately.
 
-00:02:53.450 --> 00:02:55.904
+00:02:55.977 --> 00:02:58.431
 This completes the proof.
 
-00:02:57.104 --> 00:02:59.450
+00:02:59.631 --> 00:03:01.977
 Theorem 1.2.4, Duality principle.
 
-00:02:59.450 --> 00:03:13.868
+00:03:01.977 --> 00:03:16.395
 Let X with the topology T be a topological space, and let phi of S one through S n be a first-order formula in the language of posets augmented by unary predicates for openness and closedness, with all variables ranging over the power set of X.
 
-00:03:13.868 --> 00:03:21.478
+00:03:16.395 --> 00:03:24.005
 Define its dual formula phi dual by reversing the order relation and interchanging the predicates of openness and closedness.
 
-00:03:21.478 --> 00:03:30.918
+00:03:24.005 --> 00:03:33.445
 Then, for any S one through S n in the power set of X, we have, phi of S one through S n, if and only if phi dual of S one complement through S n complement.
 
-00:03:31.518 --> 00:03:36.676
+00:03:34.045 --> 00:03:39.203
 In particular, a sentence is true if and only if its dual is true.
 
-00:03:37.875 --> 00:03:38.708
+00:03:40.402 --> 00:03:41.235
 Proof.
 
-00:03:38.708 --> 00:04:02.142
+00:03:41.235 --> 00:04:04.669
 Let C be the collection of all closed subsets of X, and consider the structures, the structure X equals the power set of X, the subset relation, the topology T, the closed sets C; and the dual structure X equals the power set of X, the superset relation, the closed sets C, the topology T, where the last two components interpret the predicates of openness and closedness, respectively.
 
-00:04:02.142 --> 00:04:14.751
+00:04:04.669 --> 00:04:17.278
 For every formula psi in this language and every variable assignment s, we have the semantic duality, the structure X satisfies psi under s, if and only if the dual structure X satisfies psi dual under s.
 
-00:04:15.351 --> 00:04:18.559
+00:04:17.878 --> 00:04:21.086
 This follows by structural induction on psi.
 
-00:04:18.559 --> 00:04:25.467
+00:04:21.086 --> 00:04:27.994
 The atomic cases follow directly from the definitions of the dual structure X and syntactic dualization.
 
-00:04:25.467 --> 00:04:37.619
+00:04:27.994 --> 00:04:40.146
 The induction steps for logical connectives follow because dualization leaves those connectives unchanged, and the steps for quantifiers follow because both structures have the same domain.
 
-00:04:37.619 --> 00:04:46.748
+00:04:40.146 --> 00:04:49.275
 By Proposition 1.2.3, the complementation map is an isomorphism, the map c, from the dual structure X to the structure X, is an isomorphism.
 
-00:04:47.348 --> 00:05:07.060
+00:04:49.875 --> 00:05:09.587
 Consequently, semantic duality and invariance of truth under isomorphisms give, the structure X satisfies phi under S one through S n, if and only if the dual structure X satisfies phi dual under S one through S n, if and only if the structure X satisfies phi dual under S one complement through S n complement.
 
-00:05:07.060 --> 00:05:14.043
+00:05:09.587 --> 00:05:16.570
 The assertion concerning sentences follows because their truth is independent of the variable assignment.
 
-00:05:14.043 --> 00:05:16.082
+00:05:16.570 --> 00:05:18.609
 This completes the proof.
 
-00:05:17.283 --> 00:05:18.815
+00:05:19.810 --> 00:05:21.342
 Corollary 1.2.5.
 
-00:05:18.815 --> 00:05:22.581
+00:05:21.342 --> 00:05:25.108
 Let X, with the topology T, be a topological space.
 
-00:05:22.581 --> 00:05:28.197
+00:05:25.108 --> 00:05:30.724
 Then the following hold: First, the empty set and X belong to the closed sets C.
 
-00:05:28.197 --> 00:05:37.005
+00:05:30.724 --> 00:05:39.532
 Second, if F i belongs to the closed sets C for all i in I, then the intersection over i in I of F i belongs to the closed sets C.
 
-00:05:37.005 --> 00:05:46.324
+00:05:39.532 --> 00:05:48.851
 Third, if I is finite and F i belongs to the closed sets C for all i in I, then the union over i in I of F i belongs to the closed sets C.
 
-00:05:47.524 --> 00:05:48.408
+00:05:50.051 --> 00:05:50.935
 Proof.
 
-00:05:48.408 --> 00:05:55.420
+00:05:50.935 --> 00:05:57.947
 Applying the duality principle to the statements in Definition 1.1.1, we obtain the desired statements.
 
-00:05:55.420 --> 00:05:57.504
+00:05:57.947 --> 00:06:00.031
 This completes the proof.
 
-00:05:58.704 --> 00:06:00.550
+00:06:01.231 --> 00:06:02.143
+1.2.2.
+
+00:06:02.143 --> 00:06:04.358
 Local equivalence of sets.
 
-00:06:00.550 --> 00:06:06.683
+00:06:04.958 --> 00:06:11.506
 So far, our discussion has concerned relations among subsets of X without reference to individual points.
 
-00:06:06.683 --> 00:06:10.483
+00:06:11.506 --> 00:06:15.563
 We now turn to the local behavior of subsets at a given point.
 
-00:06:10.483 --> 00:06:15.694
+00:06:15.563 --> 00:06:21.126
 Two subsets may differ globally and yet agree throughout some neighborhood of a point x.
 
-00:06:15.694 --> 00:06:22.859
+00:06:21.126 --> 00:06:28.775
 From the local perspective at x, their differences are therefore irrelevant, and the two sets may be regarded as equivalent.
 
-00:06:22.859 --> 00:06:28.938
+00:06:28.775 --> 00:06:35.265
 This motivates the following relation, which, as we shall see, is compatible with finite set operations.
 
-00:06:30.138 --> 00:06:31.793
+00:06:36.465 --> 00:06:38.120
 Definition 1.2.6.
 
-00:06:31.793 --> 00:06:35.566
+00:06:38.120 --> 00:06:41.893
 Let X with the topology T be a topological space.
 
-00:06:35.566 --> 00:06:48.475
+00:06:41.893 --> 00:06:54.802
 Define the local equivalence relation at x in X by, S is locally equivalent at x to T if and only if there exists N in the neighborhoods of x such that S intersect N equals T intersect N.
 
-00:06:49.675 --> 00:06:57.582
+00:06:56.002 --> 00:07:03.909
 The relation locally equivalent at x is reflexive because X is a neighborhood of x, and it is symmetric by the symmetry of equality.
 
-00:06:57.582 --> 00:07:07.014
+00:07:03.909 --> 00:07:13.341
 For transitivity, suppose S and T agree on N one, which belongs to the neighborhoods of x, and T and R agree on N two, which belongs to the neighborhoods of x.
 
-00:07:07.014 --> 00:07:14.638
+00:07:13.341 --> 00:07:20.965
 Each N i contains an open neighborhood U i of x, so N one intersect N two contains the open neighborhood U one intersect U two.
 
-00:07:14.638 --> 00:07:20.625
+00:07:20.965 --> 00:07:26.952
 Restricting both equalities to N one intersect N two shows that S is locally equivalent to R at x.
 
-00:07:21.825 --> 00:07:23.305
+00:07:28.152 --> 00:07:29.632
 Theorem 1.2.7.
 
-00:07:23.305 --> 00:07:32.051
+00:07:29.632 --> 00:07:38.378
 Let X with the topology T be a topological space, let x belong to X, and let S, S prime, T, and T prime be contained in X.
 
-00:07:32.051 --> 00:07:57.012
+00:07:38.378 --> 00:08:03.339
 If S is locally equivalent at x to S prime, and T is locally equivalent at x to T prime, then S union T is locally equivalent at x to S prime union T prime; S intersect T is locally equivalent at x to S prime intersect T prime; S setminus T is locally equivalent at x to S prime setminus T prime; and S complement is locally equivalent at x to S prime complement.
 
-00:07:58.212 --> 00:07:59.053
+00:08:04.539 --> 00:08:05.380
 Proof.
 
-00:07:59.053 --> 00:08:09.267
+00:08:05.380 --> 00:08:15.594
 Choose N one and N two in the neighborhoods of x such that S intersect N one equals S prime intersect N one, and T intersect N two equals T prime intersect N two.
 
-00:08:09.267 --> 00:08:11.850
+00:08:15.594 --> 00:08:18.177
 Put N equals N one intersect N two.
 
-00:08:11.850 --> 00:08:22.845
+00:08:18.177 --> 00:08:29.172
 Then N belongs to the neighborhoods of x, and restricting the two equalities to N gives S intersect N equals S prime intersect N, and T intersect N equals T prime intersect N.
 
-00:08:22.845 --> 00:09:02.439
+00:08:29.172 --> 00:09:08.766
 Hence, the quantity S union T, intersect N, equals the quantity S intersect N, union the quantity T intersect N, which equals the quantity S prime union T prime, intersect N; the quantity S intersect T, intersect N, equals the quantity S intersect N, intersect the quantity T intersect N, which equals the quantity S prime intersect T prime, intersect N; the quantity S setminus T, intersect N, equals the quantity S intersect N, setminus the quantity T intersect N, which equals the quantity S prime setminus T prime, intersect N; and S complement intersect N equals N setminus the quantity S intersect N, which equals S prime complement intersect N.
 
-00:09:02.439 --> 00:09:05.623
+00:09:08.766 --> 00:09:11.950
 Thus N witnesses all four local equivalences.
 
-00:09:05.623 --> 00:09:07.606
+00:09:11.950 --> 00:09:13.933
 This completes the proof.
 
-00:09:08.806 --> 00:09:10.537
+00:09:15.133 --> 00:09:16.460
+1.2.3.
+
+00:09:16.460 --> 00:09:19.210
 Interior and closure.
 
-00:09:10.537 --> 00:09:24.270
+00:09:19.810 --> 00:09:34.049
 The distinction between open and closed sets gives rise to two natural extremal constructions associated with an arbitrary subset S of X: the greatest open set contained in S and, dually, the least closed set containing S.
 
-00:09:24.270 --> 00:09:31.733
+00:09:34.049 --> 00:09:41.787
 Although these constructions are formulated in purely order-theoretic terms, they also admit local characterizations.
 
-00:09:32.933 --> 00:09:34.570
+00:09:42.987 --> 00:09:44.624
 Definition 1.2.8.
 
-00:09:34.570 --> 00:09:37.908
+00:09:44.624 --> 00:09:47.962
 Let S be a subset of a topological space X.
 
-00:09:37.908 --> 00:09:43.734
+00:09:47.962 --> 00:09:53.788
 The interior of S is the union of all open sets contained in S, denoted by int S.
 
-00:09:43.734 --> 00:09:50.411
+00:09:53.788 --> 00:10:00.465
 Dually, the closure of S is the intersection of all closed sets containing S, denoted by cl S.
 
-00:09:51.611 --> 00:10:03.300
+00:10:01.664 --> 00:10:13.353
 It immediately follows from definitions that the interior of S is open and the closure of S is closed, and that, the interior of S is contained in S, which is contained in the closure of S.
 
-00:10:03.300 --> 00:10:11.785
+00:10:13.353 --> 00:10:21.838
 Hence, S is open if and only if S is contained in the interior of S, and S is closed if and only if the closure of S is contained in S.
 
-00:10:12.985 --> 00:10:15.008
+00:10:23.039 --> 00:10:25.062
 Proposition 1.2.9.
 
-00:10:15.008 --> 00:10:19.132
+00:10:25.062 --> 00:10:29.186
 Let Y be a subspace of a topological space X.
 
-00:10:19.132 --> 00:10:26.990
+00:10:29.186 --> 00:10:37.044
 Then, for any subset S of Y, the closure of S in Y, equals the closure of S in X intersect Y.
 
-00:10:28.190 --> 00:10:29.006
+00:10:38.244 --> 00:10:39.060
 Proof.
 
-00:10:29.006 --> 00:10:37.053
+00:10:39.060 --> 00:10:47.107
 By Definition 1.2.8, the closure of S in X equals the intersection of all F in the closed sets of X such that S is contained in F.
 
-00:10:37.053 --> 00:11:03.292
+00:10:47.107 --> 00:11:13.346
 Then, by Proposition 1.2.2, the intersection of the closure of S in X with Y, equals the intersection with Y of the intersection of all F in the closed sets of X such that S is contained in F, which equals the intersection of all F intersect Y such that S is contained in F and F belongs to the closed sets of X, which equals the intersection of all G in the closed sets of Y such that S is contained in G, which equals the closure of S in Y.
 
-00:11:03.292 --> 00:11:05.216
+00:11:13.346 --> 00:11:15.270
 This completes the proof.
 
-00:11:06.416 --> 00:11:08.765
+00:11:16.470 --> 00:11:18.819
 Theorem 1.2.10.
 
-00:11:08.765 --> 00:11:12.113
+00:11:18.819 --> 00:11:22.167
 Let X with the topology T be a topological space.
 
-00:11:12.113 --> 00:11:19.219
+00:11:22.167 --> 00:11:29.273
 Then, the following hold: First, x belongs to the interior of S if and only if S is locally equivalent at x to X.
 
-00:11:19.219 --> 00:11:25.738
+00:11:29.273 --> 00:11:35.792
 Second, x belongs to the closure of S if and only if S is not locally equivalent at x to the empty set.
 
-00:11:26.937 --> 00:11:27.821
+00:11:36.991 --> 00:11:37.875
 Proof.
 
-00:11:27.821 --> 00:11:28.894
+00:11:37.875 --> 00:11:38.948
 Part one.
 
-00:11:28.894 --> 00:11:36.596
+00:11:38.948 --> 00:11:46.650
 By Definitions 1.1.6 and 1.2.8, x belongs to the interior of S if and only if S belongs to the neighborhoods of x.
 
-00:11:36.596 --> 00:11:43.855
+00:11:46.650 --> 00:11:53.909
 If S is a neighborhood of x, then S intersect S equals X intersect S, so S is locally equivalent to X at x.
 
-00:11:43.855 --> 00:11:54.145
+00:11:53.909 --> 00:12:04.199
 Conversely, if S is locally equivalent to X at x, there exists N belonging to the neighborhoods of x such that S intersect N equals X intersect N equals N.
 
-00:11:54.145 --> 00:11:58.059
+00:12:04.199 --> 00:12:08.113
 Thus N is contained in S, so S is a neighborhood of x.
 
-00:11:58.659 --> 00:11:59.738
+00:12:08.713 --> 00:12:09.792
 Part two.
 
-00:11:59.738 --> 00:12:06.402
+00:12:09.792 --> 00:12:16.456
 By the duality principle, the closure of S equals the complement of the interior of S complement.
 
-00:12:06.402 --> 00:12:23.665
+00:12:16.456 --> 00:12:33.719
 Hence, by part one and Theorem 1.2.7, x belongs to the closure of S if and only if x does not belong to the interior of S complement, if and only if S complement is not locally equivalent to X at x, if and only if S is not locally equivalent to the empty set at x.
 
-00:12:23.665 --> 00:12:25.759
+00:12:33.719 --> 00:12:35.813
 This completes the proof.
 
-00:12:26.959 --> 00:12:35.755
+00:12:37.013 --> 00:12:45.809
 Thus an interior point of S is a point at which S locally fills the space, and a closure point of S is a point at which S is locally nonempty.
 
-00:12:35.755 --> 00:12:48.714
+00:12:45.809 --> 00:12:58.768
 Therefore, the two sets the interior of S and the closure of S, obtained by order-theoretic extremal constructions, can each be characterized as the set of points at which S takes on the corresponding local state.
 
-00:12:48.714 --> 00:12:54.519
+00:12:58.768 --> 00:13:04.573
 Note that S is locally empty at x if and only if x belongs to the interior of S complement.
 
-00:12:54.519 --> 00:13:09.413
+00:13:04.573 --> 00:13:19.467
 Indeed, by Theorem 1.2.7 and Theorem 1.2.10, part one, we have, S is locally equivalent at x to the empty set, if and only if S complement is locally equivalent at x to X, if and only if x belongs to the interior of S complement.
 
-00:13:10.613 --> 00:13:13.365
+00:13:20.667 --> 00:13:23.419
 Example 1.2.11.
 
-00:13:13.365 --> 00:13:29.429
+00:13:23.419 --> 00:13:39.483
 Let X equals the set consisting of x, y, and z consist of three distinct points and give it the topology T equals the collection consisting of the empty set, the singleton x, the set consisting of x and y, the set consisting of x and z, and X.
 
-00:13:29.429 --> 00:13:36.277
+00:13:39.483 --> 00:13:46.331
 Every neighborhood of y contains the set consisting of x and y and therefore meets the singleton x.
 
-00:13:36.277 --> 00:13:40.629
+00:13:46.331 --> 00:13:50.683
 It follows that y belongs to the closure of the singleton x.
 
-00:13:40.629 --> 00:13:45.877
+00:13:50.683 --> 00:13:55.931
 Since y does not belong to the singleton x, the singleton x is not closed.
 
-00:13:47.077 --> 00:13:49.505
+00:13:57.131 --> 00:13:58.256
+1.2.4.
+
+00:13:58.256 --> 00:14:01.550
 Limit points and isolated points.
 
-00:13:49.505 --> 00:13:54.066
+00:14:02.150 --> 00:14:06.516
 A closure point of a set S is a point at which S is locally nonempty.
 
-00:13:54.066 --> 00:14:04.786
+00:14:06.516 --> 00:14:16.780
 This condition, however, does not distinguish whether the local nonemptiness of S is attributable solely to the presence of the point itself or persists independently of it.
 
-00:14:04.786 --> 00:14:11.894
+00:14:16.780 --> 00:14:23.585
 To make this distinction, we consider whether S is locally equivalent to the singleton consisting of that point.
 
-00:14:11.894 --> 00:14:17.994
+00:14:23.585 --> 00:14:29.426
 This leads to a further classification of closure points into limit points and isolated points.
 
-00:14:19.195 --> 00:14:22.120
+00:14:30.626 --> 00:14:33.551
 Definition 1.2.12.
 
-00:14:22.120 --> 00:14:25.363
+00:14:33.551 --> 00:14:36.794
 Let S be a subset of a topological space X.
 
-00:14:25.363 --> 00:14:39.163
+00:14:36.794 --> 00:14:50.594
 Then, x belongs to the closure of S is called a limit point of S if S is not locally equivalent at x to the singleton x, and is called an isolated point of S if S is locally equivalent at x to the singleton x.
 
-00:14:39.163 --> 00:14:43.487
+00:14:50.594 --> 00:14:54.918
 The derived set S prime is the set of all limit points of S.
 
-00:14:44.686 --> 00:14:47.773
+00:14:56.118 --> 00:14:59.205
 Proposition 1.2.13.
 
-00:14:47.773 --> 00:14:50.987
+00:14:59.205 --> 00:15:02.419
 Let S be a subset of a topological space X.
 
-00:14:50.987 --> 00:14:56.090
+00:15:02.419 --> 00:15:07.522
 Then the following hold: First, the closure of S, equals S union S prime.
 
-00:14:56.090 --> 00:15:00.438
+00:15:07.522 --> 00:15:11.870
 Second, S is closed if and only if S prime is contained in S.
 
-00:15:01.638 --> 00:15:02.245
+00:15:13.070 --> 00:15:13.677
 Proof.
 
-00:15:02.845 --> 00:15:07.225
+00:15:14.277 --> 00:15:18.657
 First, if x in X is an isolated point of S, then x belongs to S.
 
-00:15:07.225 --> 00:15:12.335
+00:15:18.657 --> 00:15:23.767
 Since every isolated point is contained in S, x belongs to the closure of S.
 
-00:15:12.335 --> 00:15:20.305
+00:15:23.767 --> 00:15:31.737
 Since x is a closure point if and only if x is a limit point or an isolated point, the closure of S equals S union S prime.
 
-00:15:20.905 --> 00:15:25.648
+00:15:32.337 --> 00:15:37.080
 Second, the set S is closed if and only if the closure of S is contained in S.
 
-00:15:25.648 --> 00:15:32.873
+00:15:37.080 --> 00:15:44.305
 Since the closure of S equals S union S prime, the closure of S is contained in S if and only if S prime is contained in S.
 
-00:15:32.873 --> 00:15:34.693
+00:15:44.305 --> 00:15:46.125
 This completes the proof.

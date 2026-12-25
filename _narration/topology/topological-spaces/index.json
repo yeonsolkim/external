@@ -2,23 +2,23 @@
   "url": "/topology/topological-spaces/",
   "title": "1.1 Topological Spaces",
   "lang": "en",
-  "hash": "9011ebf5d164dc2f438559df2e292022de30f0c03ab3cbb0f42f411ff7c0bcb4",
+  "hash": "4c09623e9a0b8289f20979f1c21bf9a5c4302136d4ea426e2dcb4c6ee4314538",
   "skeleton": 5,
   "prompt": "lecture-v5",
   "model": "gpt-5.5",
-  "updated": "2026-12-09",
+  "updated": "2026-12-25",
   "sections": [
     {
-      "id": "par-topologies-and-bases",
-      "title": "Topologies and bases",
-      "kind": "paragraph",
+      "id": "sec-1-1-1",
+      "title": "1.1.1. Topologies and bases",
+      "kind": "subsection",
       "level": 2,
-      "source": "1789039035385a06a073317f9dc11b76e66e9a2a8ebcb08236bb776385d67dea",
+      "source": "41839b05760cd007f38ff53ef50bcd0133162721ebf944b9b5a41ca456b7df1e",
       "skip": null,
-      "file": "par-topologies-and-bases.md",
+      "file": "sec-1-1-1.md",
       "current": true,
       "edited": false,
-      "words": 61,
+      "words": 62,
       "math": 4
     },
     {
@@ -122,7 +122,7 @@
       "file": "proof-proposition-1-1-4.md",
       "current": true,
       "edited": false,
-      "words": 287,
+      "words": 290,
       "math": 26
     },
     {
@@ -148,20 +148,20 @@
       "file": "example-1-1-5.md",
       "current": true,
       "edited": false,
-      "words": 169,
+      "words": 170,
       "math": 14
     },
     {
-      "id": "par-neighborhoods-and-local-bases",
-      "title": "Neighborhoods and local bases",
-      "kind": "paragraph",
+      "id": "sec-1-1-2",
+      "title": "1.1.2. Neighborhoods and local bases",
+      "kind": "subsection",
       "level": 2,
-      "source": "b6a178204030b0395a8a0572c16856ab6ef9643301fe0d2a8f2d988ff1e887b1",
+      "source": "95d83362293c4fdb710c8abf09f66b452a5d110509cb07921efe5121c97c1e9c",
       "skip": null,
-      "file": "par-neighborhoods-and-local-bases.md",
+      "file": "sec-1-1-2.md",
       "current": true,
       "edited": false,
-      "words": 230,
+      "words": 242,
       "math": 24
     },
     {
@@ -174,7 +174,7 @@
       "file": "definition-1-1-6.md",
       "current": true,
       "edited": false,
-      "words": 131,
+      "words": 136,
       "math": 13
     },
     {
@@ -226,7 +226,7 @@
       "file": "definition-1-1-8.md",
       "current": true,
       "edited": false,
-      "words": 72,
+      "words": 73,
       "math": 8
     },
     {
@@ -269,29 +269,29 @@
       "math": 25
     },
     {
-      "id": "par-an-overview",
-      "title": "An overview",
-      "kind": "paragraph",
+      "id": "sec-1-1-3",
+      "title": "1.1.3. An overview",
+      "kind": "subsection",
       "level": 2,
-      "source": "2133a64b58e9b1d45115a933926e5f507a673b7976fd810fa08a3e42f22afda8",
+      "source": "ef1d970ad4c49d7c6403ae4c29fc0b4964e5beaad3c9263f2c628e60fc4adf4d",
       "skip": null,
-      "file": "par-an-overview.md",
+      "file": "sec-1-1-3.md",
       "current": true,
       "edited": false,
-      "words": 90,
+      "words": 91,
       "math": 0
     },
     {
-      "id": "par-comparison-of-topologies",
-      "title": "Comparison of topologies",
-      "kind": "paragraph",
+      "id": "sec-1-1-4",
+      "title": "1.1.4. Comparison of topologies",
+      "kind": "subsection",
       "level": 2,
-      "source": "c83453bb9445645e5b7a5b3a57caeb0c0b690be486f61379c81a75ce1e162d5e",
+      "source": "e6ad8f762e335430f8bebe7bb712ac553cd271b29d58baf9958af4b2107fcf68",
       "skip": null,
-      "file": "par-comparison-of-topologies.md",
+      "file": "sec-1-1-4.md",
       "current": true,
       "edited": false,
-      "words": 70,
+      "words": 71,
       "math": 4
     },
     {
@@ -304,7 +304,7 @@
       "file": "definition-1-1-10.md",
       "current": true,
       "edited": false,
-      "words": 153,
+      "words": 139,
       "math": 17
     },
     {
@@ -395,20 +395,20 @@
       "file": "theorem-1-1-14.md",
       "current": true,
       "edited": false,
-      "words": 110,
+      "words": 116,
       "math": 8
     },
     {
-      "id": "par-subspaces",
-      "title": "Subspaces",
-      "kind": "paragraph",
+      "id": "sec-1-1-5",
+      "title": "1.1.5. Subspaces",
+      "kind": "subsection",
       "level": 2,
-      "source": "5e234ad72bde8a8766ed741107886b24919c07a1e8ec01b1438e5052d69ee17a",
+      "source": "e19b0f27e92e24670b34f0dfa0da8259b7857f88161cfa5b63ab591e5b8ecd4e",
       "skip": null,
-      "file": "par-subspaces.md",
+      "file": "sec-1-1-5.md",
       "current": true,
       "edited": false,
-      "words": 102,
+      "words": 103,
       "math": 9
     },
     {
@@ -421,7 +421,7 @@
       "file": "definition-1-1-15.md",
       "current": true,
       "edited": false,
-      "words": 65,
+      "words": 67,
       "math": 6
     },
     {
@@ -434,7 +434,7 @@
       "file": "proposition-1-1-16.md",
       "current": true,
       "edited": false,
-      "words": 56,
+      "words": 57,
       "math": 5
     },
     {
@@ -447,7 +447,7 @@
       "file": "proof-proposition-1-1-16.md",
       "current": true,
       "edited": false,
-      "words": 131,
+      "words": 137,
       "math": 14
     },
     {

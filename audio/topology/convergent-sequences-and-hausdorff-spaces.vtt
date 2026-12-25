@@ -1,381 +1,387 @@
 WEBVTT
 
-NOTE page 10023298d955e796ac9643efc180a691b4356fffaf849049351ce8582131e98b, transcript v1
+NOTE page d173114b92b0f2d5cb0f05faa49f873ee3d7bcbc5860f3985a2f7b1160369914, transcript v1
 
-00:00:00.000 --> 00:00:01.787
+00:00:00.000 --> 00:00:01.379
+1.3.1.
+
+00:00:01.379 --> 00:00:04.234
 Convergent sequences.
 
-00:00:01.787 --> 00:00:10.289
+00:00:04.834 --> 00:00:13.763
 The notion of neighborhoods, without any further structures, allows us to describe the asymptotic behavior of sequences of points.
 
-00:00:11.489 --> 00:00:13.124
+00:00:14.964 --> 00:00:16.599
 Definition 1.3.1.
 
-00:00:13.124 --> 00:00:15.543
+00:00:16.599 --> 00:00:19.018
 Let X be a topological space.
 
-00:00:15.543 --> 00:00:31.238
+00:00:19.018 --> 00:00:34.713
 A sequence x n of points of X is said to converge to a point x of X if, for every N in the neighborhoods of x, there exists n naught in the positive integers such that n is greater than or equal to n naught implies x n belongs to N.
 
-00:00:31.838 --> 00:00:38.001
+00:00:35.313 --> 00:00:41.476
 In this case, we say that x is a limit of the sequence x n, and we write x n converges to x.
 
-00:00:39.201 --> 00:00:49.094
+00:00:42.677 --> 00:00:52.570
 In the case of local equivalence, once the defining condition holds on some neighborhood of a point, it continues to hold upon restriction to any smaller neighborhood of that point.
 
-00:00:49.094 --> 00:00:54.590
+00:00:52.570 --> 00:00:58.066
 Thus, it suffices to require the existence of a single neighborhood on which the condition holds.
 
-00:00:54.590 --> 00:01:03.017
+00:00:58.066 --> 00:01:06.493
 In contrast, the fact that a sequence is eventually contained in a neighborhood does not imply that it is eventually contained in a smaller neighborhood.
 
-00:01:03.017 --> 00:01:11.968
+00:01:06.493 --> 00:01:15.444
 Indeed, with respect to set inclusion, the condition defining local equivalence is downward closed, whereas the condition of eventual containment is upward closed.
 
-00:01:11.968 --> 00:01:24.583
+00:01:15.444 --> 00:01:28.059
 This order-theoretic asymmetry explains why, in the case of local equivalence, finding a single neighborhood yields information about all smaller neighborhoods contained in it, whereas the same is not true in the case of convergence.
 
-00:01:25.783 --> 00:01:27.831
+00:01:29.258 --> 00:01:31.306
 Proposition 1.3.2.
 
-00:01:27.831 --> 00:01:30.745
+00:01:31.306 --> 00:01:34.220
 Let X be a topological space.
 
-00:01:30.745 --> 00:01:38.305
+00:01:34.220 --> 00:01:41.780
 If a sequence x n in X converges to x in X, then every subsequence x n k converges to x.
 
-00:01:39.504 --> 00:01:40.322
+00:01:42.980 --> 00:01:43.798
 Proof.
 
-00:01:40.322 --> 00:01:43.069
+00:01:43.798 --> 00:01:46.545
 Let N belong to the neighborhoods of x.
 
-00:01:43.069 --> 00:01:52.127
+00:01:46.545 --> 00:01:55.603
 Since x n converges to x, there exists n naught in the positive integers such that n is greater than or equal to n naught implies x n belongs to N.
 
-00:01:52.127 --> 00:01:58.146
+00:01:55.603 --> 00:02:01.622
 Choose k naught in the positive integers so that k naught is greater than or equal to n naught.
 
-00:01:58.146 --> 00:02:03.055
+00:02:01.622 --> 00:02:06.531
 Then, k is greater than or equal to k naught implies x sub n k belongs to N.
 
-00:02:03.055 --> 00:02:05.334
+00:02:06.531 --> 00:02:08.810
 Hence x sub n k converges to x.
 
-00:02:05.334 --> 00:02:07.263
+00:02:08.810 --> 00:02:10.739
 This completes the proof.
 
-00:02:08.464 --> 00:02:10.296
+00:02:11.939 --> 00:02:13.771
 Proposition 1.3.3.
 
-00:02:10.296 --> 00:02:19.317
+00:02:13.771 --> 00:02:22.792
 Let x n be a sequence in a topological space X, and let A equal the set of x n such that n belongs to positive integers.
 
-00:02:19.317 --> 00:02:22.841
+00:02:22.792 --> 00:02:26.316
 Let x belong to X and S be contained in X.
 
-00:02:23.441 --> 00:02:28.937
+00:02:26.916 --> 00:02:32.412
 First, if x n converges to x, then x belongs to the closure of A.
 
-00:02:29.537 --> 00:02:40.296
+00:02:33.012 --> 00:02:43.771
 Second, if x n converges to x and x n belongs to S minus the set containing x for every n in positive integers, then x belongs to S prime.
 
-00:02:41.495 --> 00:02:42.279
+00:02:44.971 --> 00:02:45.755
 Proof.
 
-00:02:42.279 --> 00:02:46.254
+00:02:45.755 --> 00:02:49.730
 First, let the neighborhood N belong to the neighborhoods of x.
 
-00:02:46.254 --> 00:02:54.932
+00:02:49.730 --> 00:02:58.408
 Since x n converges to x, there exists n naught in the positive integers such that n is greater than or equal to n naught implies x n belongs to N.
 
-00:02:54.932 --> 00:02:58.515
+00:02:58.408 --> 00:03:01.991
 It follows that x sub n naught belongs to A intersect N.
 
-00:02:58.515 --> 00:03:04.058
+00:03:01.991 --> 00:03:07.534
 Thus every neighborhood of x meets A, so A is not locally equivalent at x to the empty set.
 
-00:03:04.058 --> 00:03:08.649
+00:03:07.534 --> 00:03:12.125
 By Theorem 1.2.10, part 2, x belongs to the closure of A.
 
-00:03:08.649 --> 00:03:13.912
+00:03:12.125 --> 00:03:17.388
 Second, by First, x belongs to the closure of A, so every neighborhood N of x meets A.
 
-00:03:13.912 --> 00:03:24.269
+00:03:17.388 --> 00:03:27.745
 Since A is contained in S set minus the set consisting of x, it follows that x belongs to the closure of S and that S intersect N contains a point other than x for every such N.
 
-00:03:24.269 --> 00:03:32.275
+00:03:27.745 --> 00:03:35.751
 Thus S is not locally equivalent at x to the set consisting of x, and Definition 1.2.12 gives x belongs to S prime.
 
-00:03:32.275 --> 00:03:34.123
+00:03:35.751 --> 00:03:37.599
 This completes the proof.
 
-00:03:35.323 --> 00:03:37.301
+00:03:38.799 --> 00:03:40.777
 Proposition 1.3.4.
 
-00:03:37.301 --> 00:03:43.769
+00:03:40.777 --> 00:03:47.245
 Let Y be a subspace of a topological space X, and let y n be a sequence in Y.
 
-00:03:43.769 --> 00:03:50.770
+00:03:47.245 --> 00:03:54.246
 Then, y n converges to y in Y if and only if y n converges to y in X for any y in Y.
 
-00:03:51.970 --> 00:03:52.845
+00:03:55.445 --> 00:03:56.320
 Proof.
 
-00:03:52.845 --> 00:03:55.659
+00:03:56.320 --> 00:03:59.134
 Suppose that y n converges to y in Y.
 
-00:03:55.659 --> 00:03:59.724
+00:03:59.134 --> 00:04:03.199
 Let the neighborhood N belong to neighborhoods of y in X.
 
-00:03:59.724 --> 00:04:13.357
+00:04:03.199 --> 00:04:16.832
 Since N intersect Y belongs to neighborhoods of y in Y, there exists n naught in positive integers such that n is greater than or equal to n naught implies y n belongs to N intersect Y, which is contained in N.
 
-00:04:13.357 --> 00:04:15.733
+00:04:16.832 --> 00:04:19.208
 Hence y n converges to y in X.
 
-00:04:15.733 --> 00:04:19.297
+00:04:19.208 --> 00:04:22.772
 Conversely, suppose that y n converges to y in X.
 
-00:04:19.297 --> 00:04:23.362
+00:04:22.772 --> 00:04:26.837
 Let the neighborhood N belong to neighborhoods of y in Y.
 
-00:04:23.362 --> 00:04:36.244
+00:04:26.837 --> 00:04:39.719
 Then, M intersect Y equals N for some M belonging to neighborhoods of y in X and there exists n naught in positive integers such that n is greater than or equal to n naught implies y n belongs to M.
 
-00:04:36.244 --> 00:04:43.873
+00:04:39.719 --> 00:04:47.348
 Since y n belongs to Y, y n belongs to M intersect Y, which equals N, for all n greater than or equal to n naught.
 
-00:04:43.873 --> 00:04:46.249
+00:04:47.348 --> 00:04:49.724
 Hence y n converges to y in Y.
 
-00:04:46.249 --> 00:04:48.313
+00:04:49.724 --> 00:04:51.788
 This completes the proof.
 
-00:04:49.513 --> 00:04:52.106
+00:04:52.988 --> 00:04:53.990
+1.3.2.
+
+00:04:53.990 --> 00:04:56.994
 T one spaces and Hausdorff spaces.
 
-00:04:52.106 --> 00:04:58.958
+00:04:57.594 --> 00:05:03.877
 The definition of convergence does not by itself ensure that a sequence converges to at most one point.
 
-00:04:58.958 --> 00:05:07.847
+00:05:03.877 --> 00:05:12.027
 Indeed, if every neighborhood of a point y contains another point x, then the constant sequence x converges not only to x but also to y.
 
-00:05:07.847 --> 00:05:17.785
+00:05:12.027 --> 00:05:21.139
 The underlying issue is that the distinction between two points as elements of a set need not be reflected in the local structure of a topological space.
 
-00:05:17.785 --> 00:05:23.835
+00:05:21.139 --> 00:05:26.686
 In the situation described above, no matter how far we localize at x, we cannot exclude y.
 
-00:05:23.835 --> 00:05:31.736
+00:05:26.686 --> 00:05:33.931
 A natural condition to consider, therefore, is that any point can be excluded from some neighborhood of any other point.
 
-00:05:32.936 --> 00:05:34.599
+00:05:35.131 --> 00:05:36.794
 Definition 1.3.5.
 
-00:05:34.599 --> 00:05:47.572
+00:05:36.794 --> 00:05:49.767
 A topological space X is called a T one space if, for all x and y in X, x is not equal to y implies there exists the neighborhood N in neighborhoods of y such that x does not belong to N.
 
-00:05:48.772 --> 00:05:57.663
+00:05:50.968 --> 00:05:59.859
 In terms of local equivalence, the T one condition requires that every singleton be locally equivalent to the empty set at every point outside it.
 
-00:05:57.663 --> 00:06:05.400
+00:05:59.859 --> 00:06:07.596
 This observation suggests a connection between the T one condition and closedness, as the following proposition makes precise.
 
-00:06:06.600 --> 00:06:08.629
+00:06:08.796 --> 00:06:10.825
 Proposition 1.3.6.
 
-00:06:08.629 --> 00:06:15.573
+00:06:10.825 --> 00:06:17.769
 A topological space X is T one if and only if every finite subset of X is closed.
 
-00:06:16.773 --> 00:06:17.637
+00:06:18.969 --> 00:06:19.833
 Proof.
 
-00:06:17.637 --> 00:06:19.613
+00:06:19.833 --> 00:06:21.809
 Suppose that X is T one.
 
-00:06:19.613 --> 00:06:30.234
+00:06:21.809 --> 00:06:32.430
 If x and y are in X and x is not equal to y, then the set containing x intersect N, equals the empty set intersect N, for some neighborhood N in neighborhoods of y.
 
-00:06:30.234 --> 00:06:39.806
+00:06:32.430 --> 00:06:42.002
 By Definition 1.2.6, the set containing x is locally equivalent at y to the empty set, so y does not belong to the closure of the set containing x.
 
-00:06:39.806 --> 00:06:47.277
+00:06:42.002 --> 00:06:49.473
 Hence every point other than x is not a closure point of the set containing x, so the set containing x is closed.
 
-00:06:47.277 --> 00:06:53.699
+00:06:49.473 --> 00:06:55.895
 Since every singleton is closed, by Corollary 1.2.5, part 3, every finite subset of X is closed.
 
-00:06:53.699 --> 00:06:57.898
+00:06:55.895 --> 00:07:00.094
 Conversely, suppose that every finite subset of X is closed.
 
-00:06:57.898 --> 00:07:01.789
+00:07:00.094 --> 00:07:03.985
 Then, every singleton, the set containing x, is closed.
 
-00:07:01.789 --> 00:07:07.099
+00:07:03.985 --> 00:07:09.295
 Hence every point other than x is not a closure point of the set containing x.
 
-00:07:07.099 --> 00:07:13.953
+00:07:09.295 --> 00:07:16.149
 That is, if y is not equal to x, then the set containing x is locally equivalent at y to the empty set.
 
-00:07:13.953 --> 00:07:21.857
+00:07:16.149 --> 00:07:24.053
 Hence the set containing x intersect N, equals the empty set intersect N, for some neighborhood N in neighborhoods of y.
 
-00:07:21.857 --> 00:07:24.327
+00:07:24.053 --> 00:07:26.523
 By Definition 1.3.5, X is T one.
 
-00:07:24.327 --> 00:07:26.365
+00:07:26.523 --> 00:07:28.561
 This completes the proof.
 
-00:07:27.565 --> 00:07:29.209
+00:07:29.761 --> 00:07:31.405
 Proposition 1.3.7.
 
-00:07:29.209 --> 00:07:32.055
+00:07:31.405 --> 00:07:34.251
 Let S be a subset of a T one space X.
 
-00:07:32.055 --> 00:07:40.087
+00:07:34.251 --> 00:07:42.283
 Then, x belongs to X is a limit point of S if and only if every neighborhood of x contains infinitely many points of S.
 
-00:07:41.288 --> 00:07:42.065
+00:07:43.483 --> 00:07:44.260
 Proof.
 
-00:07:42.065 --> 00:07:50.947
+00:07:44.260 --> 00:07:53.142
 Suppose, for contradiction, that x belongs to S prime and there exists a neighborhood N in neighborhoods of x containing a finite number of points of S.
 
-00:07:50.947 --> 00:07:54.999
+00:07:53.142 --> 00:07:57.194
 Let S naught consist of all points of N intersect S other than x.
 
-00:07:54.999 --> 00:07:58.718
+00:07:57.194 --> 00:08:00.913
 Since X is T one, by Proposition 1.3.6, S naught is closed.
 
-00:07:58.718 --> 00:08:05.935
+00:08:00.913 --> 00:08:08.130
 Hence, M equals N set minus S naught, belongs to neighborhoods of x, and S intersect M equals the singleton x intersect M.
 
-00:08:05.935 --> 00:08:13.984
+00:08:08.130 --> 00:08:16.179
 By Definition 1.2.6, we have S is locally equivalent at x to the singleton x, which contradicts the assumption that x belongs to S prime.
 
-00:08:13.984 --> 00:08:20.034
+00:08:16.179 --> 00:08:22.229
 Therefore if x belongs to S prime, then every neighborhood of x contains infinitely many points of S.
 
-00:08:20.034 --> 00:08:25.252
+00:08:22.229 --> 00:08:27.447
 Conversely, suppose that every neighborhood of x contains infinitely many points of S.
 
-00:08:25.252 --> 00:08:28.972
+00:08:27.447 --> 00:08:31.167
 Then every neighborhood of x has a point of S other than x.
 
-00:08:28.972 --> 00:08:37.298
+00:08:31.167 --> 00:08:39.493
 Hence S is not locally equivalent at x to the empty set and S is not locally equivalent at x to the singleton x, proving x belongs to S prime.
 
-00:08:37.298 --> 00:08:39.130
+00:08:39.493 --> 00:08:41.325
 This completes the proof.
 
-00:08:40.330 --> 00:08:51.638
+00:08:42.525 --> 00:08:53.833
 Although the T one condition allows us to exclude either of two distinct points from a neighborhood of the other, it does not guarantee that the neighborhoods themselves can be chosen to be disjoint.
 
-00:08:51.638 --> 00:08:58.849
+00:08:53.833 --> 00:09:01.044
 In other words, the ability to exclude a point by localization is not the same as the ability to separate two local regions.
 
-00:08:58.849 --> 00:09:03.110
+00:09:01.044 --> 00:09:05.305
 This distinction leads us to consider a stronger separation condition.
 
-00:09:04.310 --> 00:09:05.808
+00:09:06.505 --> 00:09:08.003
 Definition 1.3.8.
 
-00:09:05.808 --> 00:09:08.025
+00:09:08.003 --> 00:09:10.220
 Let X be a topological space.
 
-00:09:08.025 --> 00:09:20.850
+00:09:10.220 --> 00:09:23.045
 Two points x and y of X are said to be separated by neighborhoods if there exist the neighborhood N in the neighborhoods of x and the neighborhood M in the neighborhoods of y such that N and M are disjoint.
 
-00:09:20.850 --> 00:09:29.000
+00:09:23.045 --> 00:09:31.195
 We say that X is a Hausdorff space if, for all x and y in X, x is not equal to y implies x and y are separated by neighborhoods.
 
-00:09:30.200 --> 00:09:32.627
+00:09:32.395 --> 00:09:34.822
 Proposition 1.3.9.
 
-00:09:32.627 --> 00:09:36.267
+00:09:34.822 --> 00:09:38.462
 Every Hausdorff space is T one.
 
-00:09:37.467 --> 00:09:38.362
+00:09:39.662 --> 00:09:40.557
 Proof.
 
-00:09:38.362 --> 00:09:42.454
+00:09:40.557 --> 00:09:44.649
 Let X be a Hausdorff space, and let x and y belong to X.
 
-00:09:42.454 --> 00:09:52.427
+00:09:44.649 --> 00:09:54.622
 If x is not equal to y, by Definition 1.3.8, there exist N in the neighborhoods of x and M in the neighborhoods of y such that N and M are disjoint.
 
-00:09:52.427 --> 00:09:57.414
+00:09:54.622 --> 00:09:59.609
 Since x belongs to N, x does not belong to M, proving that X is T one.
 
-00:09:57.414 --> 00:09:59.524
+00:09:59.609 --> 00:10:01.719
 This completes the proof.
 
-00:10:00.724 --> 00:10:04.145
+00:10:02.920 --> 00:10:06.341
 We now return to the question of uniqueness of limits.
 
-00:10:04.145 --> 00:10:13.634
+00:10:06.341 --> 00:10:15.830
 While the T one condition ensures that a constant sequence converges only to its constant value, it does not guarantee uniqueness of limits for arbitrary sequences.
 
-00:10:13.634 --> 00:10:24.503
+00:10:15.830 --> 00:10:26.699
 If a sequence converges to both x and y, it must eventually be contained in every neighborhood of x and every neighborhood of y, and hence in the intersection of any two such neighborhoods.
 
-00:10:24.503 --> 00:10:30.793
+00:10:26.699 --> 00:10:32.989
 The Hausdorff condition provides precisely a way of ruling out this possibility when x and y are distinct.
 
-00:10:31.993 --> 00:10:34.420
+00:10:34.189 --> 00:10:36.616
 Theorem 1.3.10.
 
-00:10:34.420 --> 00:10:39.967
+00:10:36.616 --> 00:10:42.163
 If X is a Hausdorff space, then every sequence in X converges to at most one point of X.
 
-00:10:41.167 --> 00:10:42.017
+00:10:43.363 --> 00:10:44.213
 Proof.
 
-00:10:42.017 --> 00:10:53.011
+00:10:44.213 --> 00:10:55.207
 Suppose, for the sake of contradiction, that the sequence x n is a sequence in X such that x n converges to x and x n converges to y, where x and y are distinct points of X.
 
-00:10:53.011 --> 00:11:01.271
+00:10:55.207 --> 00:11:03.467
 Then there exist N belonging to the neighborhoods of x and M belonging to the neighborhoods of y such that N and M are disjoint.
 
-00:11:01.271 --> 00:11:11.293
+00:11:03.467 --> 00:11:13.489
 Since x n converges to x, there exists n naught belonging to the positive integers such that n is greater than or equal to n naught implies x n belongs to N.
 
-00:11:11.293 --> 00:11:21.193
+00:11:13.489 --> 00:11:23.389
 Since N and M are disjoint, if n is greater than or equal to n naught, then x n does not belong to M, contradicting the assumption that x n converges to y.
 
-00:11:21.193 --> 00:11:25.506
+00:11:23.389 --> 00:11:27.702
 Hence, every sequence in X converges to at most one point of X.
 
-00:11:25.506 --> 00:11:27.510
+00:11:27.702 --> 00:11:29.706
 This completes the proof.
 
-00:11:28.710 --> 00:11:36.647
+00:11:30.905 --> 00:11:38.842
 Since neighborhoods in a subspace can be obtained by restricting neighborhoods in the ambient space, separation by neighborhoods is hereditary.
 
-00:11:36.647 --> 00:11:40.537
+00:11:38.842 --> 00:11:42.732
 Hausdorffness, therefore, is hereditary with respect to subspaces.
 
-00:11:41.737 --> 00:11:44.955
+00:11:43.932 --> 00:11:47.150
 Proposition 1.3.11.
 
-00:11:44.955 --> 00:11:50.210
+00:11:47.150 --> 00:11:52.405
 If X is a Hausdorff space and Y is a subspace of X, then Y is Hausdorff.
 
-00:11:51.410 --> 00:11:52.269
+00:11:53.606 --> 00:11:54.465
 Proof.
 
-00:11:52.269 --> 00:11:55.584
+00:11:54.465 --> 00:11:57.780
 Suppose that x and y are distinct points of Y.
 
-00:11:55.584 --> 00:12:05.344
+00:11:57.780 --> 00:12:07.540
 Since Y is contained in X and X is Hausdorff, there exist N in neighborhoods of x in X and M in neighborhoods of y in X such that N and M are disjoint.
 
-00:12:05.344 --> 00:12:15.227
+00:12:07.540 --> 00:12:17.423
 Since N intersect Y belongs to neighborhoods of x in Y and M intersect Y belongs to neighborhoods of y in Y, x and y are separated by neighborhoods in Y.
 
-00:12:15.227 --> 00:12:17.928
+00:12:17.423 --> 00:12:20.124
 By Definition 1.3.8, Y is Hausdorff.
 
-00:12:17.928 --> 00:12:19.954
+00:12:20.124 --> 00:12:22.150
 This completes the proof.

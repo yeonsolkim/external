@@ -5,40 +5,40 @@
   "guid": "https://yeonsolkim.com/linear-algebra/lattices/",
   "description": "An order relation tells us when one element lies below another, but it does not specify how many steps separate them.",
   "published_at": "2026-11-03T15:00:00+00:00",
-  "audio": "https://audio.yeonsolkim.com/o/05239e66de343a88d92e9f71e7587a143bd08612ff1c9900fb3b21d00fe92211.mp3",
+  "audio": "https://audio.yeonsolkim.com/o/7f4739ef75e35398b4bb2e1648eb6fd9006786494271fa70be62d054eea2d48d.mp3",
   "stable": "https://audio.yeonsolkim.com/linear-algebra/lattices.mp3",
   "chapters_url": "https://audio.yeonsolkim.com/linear-algebra/lattices.chapters.json",
-  "duration": 1459.81,
-  "bytes": 23358487,
+  "duration": 1468.8,
+  "bytes": 23502292,
   "voice": "cedar",
-  "page_key": "05239e66de343a88d92e9f71e7587a143bd08612ff1c9900fb3b21d00fe92211",
-  "skeleton_hash": "82540834a6473e2ae2c7c11b29a4c508a02934d16a5c1cb62bfbaae4d68eb4ad",
-  "generated": "2026-12-23",
+  "page_key": "7f4739ef75e35398b4bb2e1648eb6fd9006786494271fa70be62d054eea2d48d",
+  "skeleton_hash": "ef64f7c22dd8f8b7f96cfd41794fff744881f65e28567dbc0cf62119adcb9cad",
+  "generated": "2026-12-25",
   "podcast": true,
   "sections": [
     {
-      "id": "par-the-length-of-a-poset",
-      "title": "The length of a poset",
-      "kind": "paragraph",
+      "id": "sec-1-3-1",
+      "title": "1.3.1. The length of a poset",
+      "kind": "subsection",
       "level": 2,
       "start": 0.0,
-      "duration": 21.224,
-      "source": "fc1706f4e78c5b7be8df48fa86148cd36fadb8ad9e52fbc563fe07c3a014525b",
-      "audio": "2da4d78eb97997e3d2dad1805d5997bae6c29a6d7772ad8f4a0201afb23ccbcb",
+      "duration": 21.353,
+      "source": "99ede9246ca063aeef5d67a6701c033307c17b8446f7cb7e66e355a75f3f833a",
+      "audio": "b58df77300fd9ae0e5df4498f567fa47ee6f7078e385ca57afe62696f2d52b17",
       "parent": null,
       "proves": null,
-      "span": 164.072
+      "span": 164.202
     },
     {
       "id": "definition-1-3-1",
       "title": "Definition 1.3.1",
       "kind": "definition",
       "level": 3,
-      "start": 22.424,
+      "start": 22.553,
       "duration": 28.635,
       "source": "cb2abb6f211dcb5ab48ab67ad3a479d792dbb39d328463ffbfe4f33e1d55b308",
       "audio": "eae596f4f77155b3bbaeb2ef62263649d9fad6031efb3a5f94c438104ba2e6d0",
-      "parent": "par-the-length-of-a-poset",
+      "parent": "sec-1-3-1",
       "proves": null
     },
     {
@@ -46,11 +46,11 @@
       "title": "Definition 1.3.2",
       "kind": "definition",
       "level": 3,
-      "start": 52.259,
+      "start": 52.388,
       "duration": 19.7,
       "source": "7990ed5f110478370e55156f247119a12bed7df814e2c9310da0b34bd6e9a4c2",
       "audio": "b1eaf6af74f584eff77815e5166eacabcfc3b8dd9a25244eba732d8cba789b79",
-      "parent": "par-the-length-of-a-poset",
+      "parent": "sec-1-3-1",
       "proves": null
     },
     {
@@ -58,11 +58,11 @@
       "title": "Proposition 1.3.3",
       "kind": "proposition",
       "level": 3,
-      "start": 73.159,
+      "start": 73.288,
       "duration": 9.145,
       "source": "e57eb2f43fad48c91c873ad0805dca33c289a0bc73029fd76175c127b417ec16",
       "audio": "9510692ba0d9b6ea0420d3658b429655d577312162373ef9211f2e536562266c",
-      "parent": "par-the-length-of-a-poset",
+      "parent": "sec-1-3-1",
       "proves": null
     },
     {
@@ -70,11 +70,11 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 83.503,
+      "start": 83.633,
       "duration": 42.03,
       "source": "e9e7212654853acc4388036d75055f49431c8d7991881c3b084ec21bfbfab94b",
       "audio": "a73ae639f60ffbd302390328da03e757f4c53a80437e0a90ec3372bf451938c9",
-      "parent": "par-the-length-of-a-poset",
+      "parent": "sec-1-3-1",
       "proves": "proposition-1-3-3"
     },
     {
@@ -82,11 +82,11 @@
       "title": "Definition 1.3.4",
       "kind": "definition",
       "level": 3,
-      "start": 126.734,
+      "start": 126.863,
       "duration": 13.53,
       "source": "894a7c576807b15382164902a69a1047cade444c5823e38753f41c3373c15e66",
       "audio": "b5cc2859b3f52d987ba6501f7cf01a6006ffd925261440ba2463b25699613e89",
-      "parent": "par-the-length-of-a-poset",
+      "parent": "sec-1-3-1",
       "proves": null
     },
     {
@@ -94,36 +94,36 @@
       "title": "Definition 1.3.5",
       "kind": "definition",
       "level": 3,
-      "start": 141.463,
+      "start": 141.593,
       "duration": 22.609,
       "source": "176f52961c2f3a62f398c134d91a8a8e7add28e93bfef4756e064da1bab864ba",
       "audio": "2ef3ec951fd11a1a4a3cd1325b8b8ab3f27ef2ca8b65f68f51e762e05716b2d2",
-      "parent": "par-the-length-of-a-poset",
+      "parent": "sec-1-3-1",
       "proves": null
     },
     {
-      "id": "par-semilattices-and-lattices",
-      "title": "Semilattices and lattices",
-      "kind": "paragraph",
+      "id": "sec-1-3-2",
+      "title": "1.3.2. Semilattices and lattices",
+      "kind": "subsection",
       "level": 2,
-      "start": 165.272,
-      "duration": 29.85,
-      "source": "3dbef03e9806b3e97101d92bdc3732340c7dcb89bdef629087f24c793043484b",
-      "audio": "1a77337a670ad1778498ba67c427d3ab394130d9a359c6e91cbe143661c3972b",
+      "start": 165.402,
+      "duration": 31.772,
+      "source": "eae64deedce7695afb4170ddfb6097187bd138c765732c9241f6bf577eb5e547",
+      "audio": "aa0d27dfb42ad7f21867605ad8f94dfff2e10927852d70f356c77a9fefaf5cd1",
       "parent": null,
       "proves": null,
-      "span": 429.158
+      "span": 431.078
     },
     {
       "id": "definition-1-3-6",
       "title": "Definition 1.3.6",
       "kind": "definition",
       "level": 3,
-      "start": 196.322,
+      "start": 198.373,
       "duration": 12.378,
       "source": "1562bc89bf0b8ee0ae6249ee0bc72aed2f67b1ba42ac166c37a8af2622480aad",
       "audio": "c19e95bd3ffd2a02a18748a1067f57d02a64d8b7f4ff7c62a8affd51e84313ad",
-      "parent": "par-semilattices-and-lattices",
+      "parent": "sec-1-3-2",
       "proves": null
     },
     {
@@ -131,11 +131,11 @@
       "title": "Proposition 1.3.7",
       "kind": "proposition",
       "level": 3,
-      "start": 209.9,
+      "start": 211.951,
       "duration": 30.389,
       "source": "28144d4da91f20118d955c56852700c0081c8270795e2d8633bc53e1d52cb909",
       "audio": "14ae8aeef3b97938aa32624f75a1e5c3ef68037eb6d572fb4be592384aff4802",
-      "parent": "par-semilattices-and-lattices",
+      "parent": "sec-1-3-2",
       "proves": null
     },
     {
@@ -143,11 +143,11 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 241.49,
+      "start": 243.54,
       "duration": 76.398,
       "source": "87ba0b6d124f57fe4a9374583969afeef64d12c178cabde28235e3edf97cc4f8",
       "audio": "1955cfb5528d2920545f57778932caf2fa6b95edd5b14250eb2f8314aeb6f41b",
-      "parent": "par-semilattices-and-lattices",
+      "parent": "sec-1-3-2",
       "proves": "proposition-1-3-7"
     },
     {
@@ -155,11 +155,11 @@
       "title": "Definition 1.3.8",
       "kind": "definition",
       "level": 3,
-      "start": 319.087,
+      "start": 321.138,
       "duration": 28.725,
       "source": "4c35348482025de10fc75c9bfa0a546af9202706f3fcad44d14d2597b9095301",
       "audio": "4383b31661a4bb62a82b3684f526afe1301daa95b6e528096b03db73fb07a23f",
-      "parent": "par-semilattices-and-lattices",
+      "parent": "sec-1-3-2",
       "proves": null
     },
     {
@@ -167,11 +167,11 @@
       "title": "Definition 1.3.9",
       "kind": "definition",
       "level": 3,
-      "start": 349.012,
+      "start": 351.063,
       "duration": 27.165,
       "source": "b228f424c0d06132c4354322116da440061dedfe8503dad3fcec4cd1aa1c29b7",
       "audio": "fec3c10bcd73b644563f99bce84f2328d6832663274ecb60ea3b6bb07272a084",
-      "parent": "par-semilattices-and-lattices",
+      "parent": "sec-1-3-2",
       "proves": null
     },
     {
@@ -179,11 +179,11 @@
       "title": "In a lattice …, the join and meet operations each determine…",
       "kind": "prose",
       "level": 3,
-      "start": 377.377,
+      "start": 379.427,
       "duration": 29.547,
       "source": "6952dd919e99922da5ba87b2023eb62c1c13ac88fb096102fdcfd514afa27677",
       "audio": "a085020e5092a6524c6ec2afabe1107e0d3d70c4adeebfb3e33eb9e283daf7c5",
-      "parent": "par-semilattices-and-lattices",
+      "parent": "sec-1-3-2",
       "proves": null
     },
     {
@@ -191,11 +191,11 @@
       "title": "Example 1.3.10",
       "kind": "example",
       "level": 3,
-      "start": 408.124,
+      "start": 410.174,
       "duration": 33.331,
       "source": "dab31181bb241fe719a8b93b2cea0c0da035f80ba074631e0d8af794a536235a",
       "audio": "81d21ae4aae8b982f9e5ff269c17466ed058c228e0034973ba9374cfc444a8fa",
-      "parent": "par-semilattices-and-lattices",
+      "parent": "sec-1-3-2",
       "proves": null
     },
     {
@@ -203,11 +203,11 @@
       "title": "A function … is an order isomorphism if and only if it is a…",
       "kind": "prose",
       "level": 3,
-      "start": 442.655,
+      "start": 444.706,
       "duration": 23.283,
       "source": "e82013f4569dfd24922c3d8a64f025417188775e843453f04d38b6e1448d3690",
       "audio": "2661b89c2dba4fbe50b0b9f52626221f7be058051db24bd0cb9297ad8c827cb7",
-      "parent": "par-semilattices-and-lattices",
+      "parent": "sec-1-3-2",
       "proves": null
     },
     {
@@ -215,11 +215,11 @@
       "title": "Theorem 1.3.11",
       "kind": "theorem",
       "level": 3,
-      "start": 467.138,
+      "start": 469.189,
       "duration": 19.755,
       "source": "6c9529d6e3a585f6ebeaca48fa36b91a1ea5dfe08ac5700734a0b4bec9f2a168",
       "audio": "3c11279d8132551cebb218052c4d52bfa63bebc98591c26ed60cf2d5547faafc",
-      "parent": "par-semilattices-and-lattices",
+      "parent": "sec-1-3-2",
       "proves": null
     },
     {
@@ -227,11 +227,11 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 488.093,
+      "start": 490.144,
       "duration": 30.53,
       "source": "c405bf932c6150230f65fbf470092408b6eb01158e86924cd9b143b1c53e012c",
       "audio": "51c1ffe03b8edc1de5a36f996a3a461d26f599c43ef6e2e9f56b107fd7871570",
-      "parent": "par-semilattices-and-lattices",
+      "parent": "sec-1-3-2",
       "proves": "theorem-1-3-11"
     },
     {
@@ -239,11 +239,11 @@
       "title": "The distributive laws need not hold in an arbitrary lattice.",
       "kind": "prose",
       "level": 3,
-      "start": 519.823,
+      "start": 521.874,
       "duration": 10.6,
       "source": "a511dc1eddceb9b03f0e7aaf5aea51974a53f19020de24f75c50221c4514f1b5",
       "audio": "081c96489b6585e26acbd4610c4bd100ae9f28fbd046bc7fe9e905da2bbf6c0d",
-      "parent": "par-semilattices-and-lattices",
+      "parent": "sec-1-3-2",
       "proves": null
     },
     {
@@ -251,11 +251,11 @@
       "title": "Corollary 1.3.12",
       "kind": "corollary",
       "level": 3,
-      "start": 531.623,
+      "start": 533.674,
       "duration": 20.5,
       "source": "c8f464e697ed50f40c8138d565cc7fc56374e5154b8515480924575b30ac9b2d",
       "audio": "39717fe5674c47782d2ca24ea44c68c37e4af5097a135a3d502ae085c452a742",
-      "parent": "par-semilattices-and-lattices",
+      "parent": "sec-1-3-2",
       "proves": null
     },
     {
@@ -263,36 +263,36 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 553.323,
+      "start": 555.373,
       "duration": 41.107,
       "source": "eb5ca29245719215dc79459cb09bf30d8e3bca03e2e37eceaa3126e673ab71d0",
       "audio": "1c45ffb4817a2d852ead7fde603a503f012952afda28800bf828eea71f314867",
-      "parent": "par-semilattices-and-lattices",
+      "parent": "sec-1-3-2",
       "proves": "corollary-1-3-12"
     },
     {
-      "id": "par-modular-lattices",
-      "title": "Modular lattices",
-      "kind": "paragraph",
+      "id": "sec-1-3-3",
+      "title": "1.3.3. Modular lattices",
+      "kind": "subsection",
       "level": 2,
-      "start": 595.63,
-      "duration": 57.927,
-      "source": "9490763c4f71ee1951bb0576a6c2e390e0c2b9cbd3f0938a886538f6f33efb0c",
-      "audio": "3e1ef32343e2e7e422e17b3221456dbce3fa9f6bf3d4ff6a144d8f16bc379d2c",
+      "start": 597.68,
+      "duration": 61.675,
+      "source": "6e2cf2a7a901f6b93795fe04c42b6406ff12a887207f7a48f901d2bcee4b438b",
+      "audio": "6f75bb4bb44523fef91799f8f4afd49379f25428e39e62893374293098184ffe",
       "parent": null,
       "proves": null,
-      "span": 207.677
+      "span": 211.426
     },
     {
       "id": "definition-1-3-13",
       "title": "Definition 1.3.13",
       "kind": "definition",
       "level": 3,
-      "start": 654.757,
+      "start": 660.556,
       "duration": 15.844,
       "source": "d059abd15626869f5dcfd77e37cf08e3e15b679697e29d6f4e29225afdfebfcf",
       "audio": "0f90ac535f6a593ad95aa714a22a97825c4361af41ce1feb53cbe6a0de7132be",
-      "parent": "par-modular-lattices",
+      "parent": "sec-1-3-3",
       "proves": null
     },
     {
@@ -300,11 +300,11 @@
       "title": "Theorem 1.3.14",
       "kind": "theorem",
       "level": 3,
-      "start": 671.8,
+      "start": 677.599,
       "duration": 14.667,
       "source": "b758dd764fbea8e6ad27ee69894d11cc951df3d90089edbb29fe470003b0b2af",
       "audio": "4874904979d9db4bba1a75180e0efcf311fe00b1dbde188b172a0eb8dfa20445",
-      "parent": "par-modular-lattices",
+      "parent": "sec-1-3-3",
       "proves": null
     },
     {
@@ -312,11 +312,11 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 687.667,
+      "start": 693.466,
       "duration": 72.222,
       "source": "8a5bdf861a9fc413826c50ec68870356843f5cf18885055fd42e2c0840ba0bde",
       "audio": "8d5990a19ee1fda26868c51859c8adfe883a2d405bec64914006cc4549fb98d9",
-      "parent": "par-modular-lattices",
+      "parent": "sec-1-3-3",
       "proves": "theorem-1-3-14"
     },
     {
@@ -324,11 +324,11 @@
       "title": "The interval isomorphism in Theorem 1.3.14 preserves…",
       "kind": "prose",
       "level": 3,
-      "start": 761.089,
+      "start": 766.888,
       "duration": 18.942,
       "source": "77ab0b56983895f6067c22a863c4961b0b2e015de337a2824bb4ceaff7a9375b",
       "audio": "56ef8c008df4aad2df07fec0f1693933395d4ba9f5e286f431014181654ed985",
-      "parent": "par-modular-lattices",
+      "parent": "sec-1-3-3",
       "proves": null
     },
     {
@@ -336,36 +336,36 @@
       "title": "Definition 1.3.15",
       "kind": "definition",
       "level": 3,
-      "start": 781.231,
+      "start": 787.03,
       "duration": 22.076,
       "source": "28382f56c568f3165d2c3a8373e33a53baa7506ef1ce30b53e9d2dc85d326a83",
       "audio": "354b7b81fabb01d656ea26755645d9b6060c98ee02993a096c7c1a028208716f",
-      "parent": "par-modular-lattices",
+      "parent": "sec-1-3-3",
       "proves": null
     },
     {
-      "id": "par-rank-functions-and-graded-lattices",
-      "title": "Rank functions and graded lattices",
-      "kind": "paragraph",
+      "id": "sec-1-3-4",
+      "title": "1.3.4. Rank functions and graded lattices",
+      "kind": "subsection",
       "level": 2,
-      "start": 804.507,
-      "duration": 32.506,
-      "source": "186aaf13f3d591895d38a3bcee9432d6cb9c5cce64c1bd08012262f4e8da2544",
-      "audio": "3ee0bb4758908025af8f9f62cf33af2070b7a4d445515c18d735ad73eabf9554",
+      "start": 810.306,
+      "duration": 35.697,
+      "source": "dc5c88b1460ec530603d5d326834fe175936ddaaad3f85efda2762c194401a70",
+      "audio": "c7c320a3bfa0d823cd7ddaa4e38e431ca8aeb09b7027e4f608626d1a833b974a",
       "parent": null,
       "proves": null,
-      "span": 655.303
+      "span": 658.494
     },
     {
       "id": "definition-1-3-16",
       "title": "Definition 1.3.16",
       "kind": "definition",
       "level": 3,
-      "start": 838.213,
+      "start": 847.203,
       "duration": 26.039,
       "source": "8482101f9411d136457d40039b3b836b87697e0f4368da9bd562506dfe2d2504",
       "audio": "259cb5d6afd437b3f38fb79940d4360d09d0585826d9e58c2c291e0871e3e1eb",
-      "parent": "par-rank-functions-and-graded-lattices",
+      "parent": "sec-1-3-4",
       "proves": null
     },
     {
@@ -373,11 +373,11 @@
       "title": "Proposition 1.3.17",
       "kind": "proposition",
       "level": 3,
-      "start": 865.453,
+      "start": 874.443,
       "duration": 26.22,
       "source": "0d43d844f1c7b90075114f462f0f44e5bb2abd261a89ffa883dd6de9aa16c8b3",
       "audio": "9c9eab414ee5a8d4cf177101d702d031b1d10317f297b280431c0019e8aaaf2d",
-      "parent": "par-rank-functions-and-graded-lattices",
+      "parent": "sec-1-3-4",
       "proves": null
     },
     {
@@ -385,11 +385,11 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 892.872,
+      "start": 901.862,
       "duration": 101.699,
       "source": "4c5d9c2aea66962db71ba97f5c7478c287e99aea75965091568115a03faa6cfa",
       "audio": "7e280f0132ede717cd845f01edef395001420874338151e9ec3ceb426c0f6e20",
-      "parent": "par-rank-functions-and-graded-lattices",
+      "parent": "sec-1-3-4",
       "proves": "proposition-1-3-17"
     },
     {
@@ -397,11 +397,11 @@
       "title": "In a graded lattice, rank differences measure the lengths…",
       "kind": "prose",
       "level": 3,
-      "start": 995.771,
+      "start": 1004.761,
       "duration": 15.175,
       "source": "5eca3f1183cfd2b621a750a039da17775c76475393947f0eec15d8888352fad7",
       "audio": "73fbda755bfeadad93d3633113c7c4566cccdb012de40171e4181d175eb22211",
-      "parent": "par-rank-functions-and-graded-lattices",
+      "parent": "sec-1-3-4",
       "proves": null
     },
     {
@@ -409,11 +409,11 @@
       "title": "Definition 1.3.18",
       "kind": "definition",
       "level": 3,
-      "start": 1012.146,
+      "start": 1021.136,
       "duration": 38.403,
       "source": "3119312adf24a8a848c114a85d9a465f5e8d303f952acab89752a942e56b6985",
       "audio": "778dc6df44beb7db262736b2c55bc64e5dd201826fdddcec0ed9f80bafe1f764",
-      "parent": "par-rank-functions-and-graded-lattices",
+      "parent": "sec-1-3-4",
       "proves": null
     },
     {
@@ -421,11 +421,11 @@
       "title": "Theorem 1.3.19",
       "kind": "theorem",
       "level": 3,
-      "start": 1051.749,
+      "start": 1060.739,
       "duration": 9.796,
       "source": "588ece37977ffaa4ce54a7de5fb0ea95916dece66d2877234aab2a6f8903df9d",
       "audio": "2eced2217b33d8c9c81d91877b8ee37f15c0f8ec6439dddb4d352f96af5d91e0",
-      "parent": "par-rank-functions-and-graded-lattices",
+      "parent": "sec-1-3-4",
       "proves": null
     },
     {
@@ -433,11 +433,11 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 1062.745,
+      "start": 1071.735,
       "duration": 257.479,
       "source": "07e811bba2cac75dbdbc2188441022746ad991bb9d8574a3116b19e4825ad9db",
       "audio": "8cc45e426d1231e857cc465562bf6ebd68844756f1cf4a1503f4d0ca57e4636b",
-      "parent": "par-rank-functions-and-graded-lattices",
+      "parent": "sec-1-3-4",
       "proves": "theorem-1-3-19"
     },
     {
@@ -445,11 +445,11 @@
       "title": "Theorem 1.3.20",
       "kind": "theorem",
       "level": 3,
-      "start": 1321.424,
+      "start": 1330.413,
       "duration": 8.634,
       "source": "11960d950d79c043067a0b7eb3a34e21f822bcb96d95e8955d939a93ed5c5d59",
       "audio": "7c8cffcbd05b30ac4c2f88fe96e8dd76b731be6ea3318cee4ac47ffca0429acf",
-      "parent": "par-rank-functions-and-graded-lattices",
+      "parent": "sec-1-3-4",
       "proves": null
     },
     {
@@ -457,38 +457,38 @@
       "title": "Proof",
       "kind": "proof",
       "level": 3,
-      "start": 1331.258,
+      "start": 1340.248,
       "duration": 128.552,
       "source": "19149b8391d9c39eb697df6cd8d8006f853b9d213ba8bf77d2d603a8c4a509dc",
       "audio": "cdd74dd4300cc1183e67c42bc565b059c434453cb7d8ad55205adfad8f338573",
-      "parent": "par-rank-functions-and-graded-lattices",
+      "parent": "sec-1-3-4",
       "proves": "theorem-1-3-20"
     }
   ],
   "chapters": [
     {
-      "id": "par-the-length-of-a-poset",
-      "title": "The length of a poset",
+      "id": "sec-1-3-1",
+      "title": "1.3.1. The length of a poset",
       "start": 0.0,
-      "end": 165.272
+      "end": 165.402
     },
     {
-      "id": "par-semilattices-and-lattices",
-      "title": "Semilattices and lattices",
-      "start": 165.272,
-      "end": 595.63
+      "id": "sec-1-3-2",
+      "title": "1.3.2. Semilattices and lattices",
+      "start": 165.402,
+      "end": 597.68
     },
     {
-      "id": "par-modular-lattices",
-      "title": "Modular lattices",
-      "start": 595.63,
-      "end": 804.507
+      "id": "sec-1-3-3",
+      "title": "1.3.3. Modular lattices",
+      "start": 597.68,
+      "end": 810.306
     },
     {
-      "id": "par-rank-functions-and-graded-lattices",
-      "title": "Rank functions and graded lattices",
-      "start": 804.507,
-      "end": 1459.81
+      "id": "sec-1-3-4",
+      "title": "1.3.4. Rank functions and graded lattices",
+      "start": 810.306,
+      "end": 1468.8
     }
   ],
   "transcript_url": "https://yeonsolkim.com/audio/linear-algebra/lattices.vtt"
