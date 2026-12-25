@@ -357,7 +357,7 @@ module ExternalDocumentStructure
          .map { |name, value| %( #{name}="#{value.to_s.gsub('"', "&quot;")}") }.join
   end
 
-  def transform(html, warnings, exercise_page: false)
+  def transform(html, warnings, exercise_page: false, post_number: nil)
     blocks = with_captions(split_blocks(html), warnings)
     root = Unit.new(:root)
     stack = [root]
@@ -410,7 +410,11 @@ module ExternalDocumentStructure
           close_units.call
           close_to.call(->(unit) { unit.role == :section && unit.depth >= RUN_IN_DEPTH })
         when :section
-          depth = descriptor[:number].count(".") + 1
+          # In a full number like 1.2.1, the post title already accounts for 1.2.
+          number = descriptor[:number]
+          local_number = post_number ? number.delete_prefix("#{post_number}.") : number
+          depth = local_number.count(".") + 1
+          level = (depth + (local_number == number ? 2 : 1)).clamp(2, 6)
           close_units.call
           close_to.call(->(unit) { unit.role == :section && unit.depth >= depth })
         when :environment, :proof
@@ -462,8 +466,6 @@ module ExternalDocumentStructure
                                  "role" => "heading",
                                  "aria-level" => level.to_s)
       when :section
-        number = descriptor[:number]
-        depth = number.count(".") + 1
         check_sequence(seen_numbers, :section, number, warnings)
         id = "sec-#{number.tr('.', '-')}"
         unit = Unit.new(:section, {
@@ -472,7 +474,7 @@ module ExternalDocumentStructure
           "data-number" => number,
           "data-title" => descriptor[:title],
           "id" => "unit-#{id}",
-          :level => (depth + 2).clamp(2, 6)
+          :level => level
         }, depth)
         last_statement = nil            # a proof in this part proves the part, until a statement opens
         stack.push(unit)
@@ -480,7 +482,7 @@ module ExternalDocumentStructure
                                  "id" => id,
                                  "class" => "math-label-anchor doc-heading",
                                  "role" => "heading",
-                                 "aria-level" => (depth + 2).clamp(2, 6).to_s)
+                                 "aria-level" => level.to_s)
       when :environment
         environment_counter += 1
         kind = descriptor[:kind]
@@ -655,7 +657,11 @@ module ExternalDocumentStructure
 
     warnings = []
     exercise_page = document.data["title"].to_s.match?(EXERCISE_TITLE_RE)
-    document.content = transform(document.content, warnings, exercise_page: exercise_page)
+    path = document.data["category_path"]
+    if Array(path).first == "1. Mathematics"
+      post_number = Jekyll::CategoryLabels.hierarchical_post_number(document.data["title"], path)
+    end
+    document.content = transform(document.content, warnings, exercise_page: exercise_page, post_number: post_number)
     document.data["document_structure"] = true
     warnings.each do |warning|
       Jekyll.logger.warn "Structure:", "#{document.relative_path}: #{warning}"

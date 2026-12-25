@@ -455,6 +455,10 @@ class PostWriter:
         if label is None:
             return self.blocks(section.children, unit=False)
         title = self.inline(label.children, references=False).strip()
+        # The book supplies the subsection counter. Keep the full number in the anchor.
+        number = section.get("data-number") or ""
+        if section.get("data-doc") == "subsection" and re.fullmatch(r"\d+\.\d+\.\d+", number):
+            title = title.removeprefix(number + ". ")
         anchor = "\\unitlabel{%s:%s}" % (self.key, label.get("id")) if label.get("id") else ""
         return "\\bookruninhead{%s}%s\n%s" % (title, anchor, self.blocks(children, unit=False))
 

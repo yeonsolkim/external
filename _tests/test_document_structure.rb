@@ -76,6 +76,16 @@ check("the label becomes a heading") do
   nested.include?('role="heading"') && nested.include?('aria-level="3"') && nested.include?('id="sec-1-1"')
 end
 
+full_numbers = D.transform(<<~HTML, [], post_number: "1.2")
+  <p><strong>1.2.1. Categories.</strong> Consider a function.</p>
+  <p><strong>Definition 1.2.1.</strong> A category.</p>
+  <p><strong>1.2.2. Morphisms.</strong> Fix a morphism.</p>
+HTML
+check("full subsection numbers are relative to the post and independent of statements") do
+  tree(full_numbers) == ["subsection 1.2.1", "  definition 1.2.1", "subsection 1.2.2"] &&
+    full_numbers.include?('id="sec-1-2-1"') && full_numbers.include?('aria-level="2">1.2.1. Categories.')
+end
+
 heading = build(%(<p>Intro.</p><h2 id="references">References</h2><ol class="reference"><li>x</li></ol>))
 check("a heading opens its own section and the intro stays outside") do
   tree(heading) == ["section"] && heading.index("<p>Intro.</p>") < heading.index("<section")

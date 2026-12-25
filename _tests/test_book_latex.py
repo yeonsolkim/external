@@ -151,6 +151,12 @@ class ParagraphTests(unittest.TestCase):
             latex, "\\bookruninhead{Span as a closure operator.}\\unitlabel{post:span-as-closure}\n"
             "A function maps inputs to outputs.")
 
+    def test_full_subsection_number_is_not_repeated_in_the_book_title(self):
+        latex, _ = convert(
+            '<section class="doc-section doc-section--numbered" data-doc="subsection" data-number="1.2.1">'
+            '<p><strong class="doc-heading" id="sec-1-2-1">1.2.1. Categories.</strong> Consider a map.</p></section>')
+        self.assertEqual(latex, "\\bookruninhead{Categories.}\\unitlabel{post:sec-1-2-1}\nConsider a map.")
+
     def test_h2_uses_the_subsection_interface_before_an_exercise_list(self):
         latex, _ = convert('<section class="doc-section doc-section--heading" data-doc="subsection">'
                            '<h2 id="exercises">Exercises</h2><ol><li>Prove it.</li></ol></section>')
