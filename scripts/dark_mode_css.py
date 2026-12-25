@@ -34,6 +34,7 @@ NAMED = {"black": (0, 0, 0), "white": (255, 255, 255), "red": (255, 0, 0), "blue
 # the fainter #202020 dark mode has always drawn the page dividers in (#2c2c2c at 74% opacity).
 # The posts' running text (--body-text-color in post.css) is black and inverts to white as it
 # is: white on the black page reads as black on the white one does (APCA Lc 108 against 106).
+# So does the touch screens' #1f1f1f, to #e0e0e0.
 ADJUSTED = {"#0000ff": "#7070ff", "#2c2c2c": "#202020"}
 
 COLOR_LITERAL = re.compile(r"#[0-9a-fA-F]{3,8}\b|rgba?\([^)]*\)|\b(?:" + "|".join(NAMED) + r")\b")

@@ -492,7 +492,9 @@ takes no arguments, and one may use another.
   `assets/js/mathjax-config.js` are 0). The running text is black
   (`--body-text-color` in `assets/css/post.css`): the text of a LaTeX PDF in
   the same font (`scripts/book/external-book.cls`) has the same stems, while a
-  PDF viewer on a Mac thickens it as font smoothing would.
+  PDF viewer on a Mac thickens it as font smoothing would. On an iPhone or an
+  iPad (`pointer: coarse`) it is `#1f1f1f` instead, `#e0e0e0` in dark mode; a
+  narrow window on a Mac stays black.
 - MathJax stretches a tall delimiter with a length of bar between its ends,
   and where the font's bar is a lone rectangle (a bracket's, a parenthesis's,
   a brace's, an arrow's) it is drawn as two halves that meet across it
