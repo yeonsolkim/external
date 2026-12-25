@@ -8,7 +8,7 @@ require "rexml/document"
 require "tmpdir"
 
 module ExternalTikzcdRenderer
-  CACHE_VERSION = "8"
+  CACHE_VERSION = "9"
   DEFAULT_CACHE_DIR = ".jekyll-cache/tikzcd"
   # The diagrams' 10pt math size in the SVG user unit, the big point.
   TEX_EM_BP = 10 * 72 / 72.27
@@ -43,10 +43,12 @@ module ExternalTikzcdRenderer
     \usetikzlibrary{positioning}
     \tikzset{
       hasse/.style={
+        x=1.15cm, y=1.15cm,
         baseline={([yshift=-.25em]current bounding box.center)},
         dot/.style={circle, fill, inner sep=0pt, minimum size=3pt},
       },
     }
+    \tikzcdset{column sep/normal=2.8em, row sep/normal=2.1em}
   LATEX
 
   # What a document with a matrix of nicematrix adds: the package, with the TikZ library its

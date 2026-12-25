@@ -7,7 +7,7 @@ const path = require("node:path");
 const { promisify } = require("node:util");
 
 const execFileAsync = promisify(execFile);
-const CACHE_VERSION = "2";
+const CACHE_VERSION = "3";
 const SVG_SCALE = 1.2;
 // One diagram environment and nothing else: the body may not end another one.
 const TIKZ_ENVIRONMENT_PATTERN =
@@ -29,10 +29,12 @@ const TIKZ_PREAMBLE = String.raw`
 \usetikzlibrary{positioning}
 \tikzset{
   hasse/.style={
+    x=1.15cm, y=1.15cm,
     baseline={([yshift=-.25em]current bounding box.center)},
     dot/.style={circle, fill, inner sep=0pt, minimum size=3pt},
   },
 }
+\tikzcdset{column sep/normal=2.8em, row sep/normal=2.1em}
 `;
 // What a document with a matrix of nicematrix adds: the package, with the TikZ
 // library its \Hbrace and \Vbrace need, and what MathJax has of its own,
@@ -556,9 +558,12 @@ module.exports = class MathPreviewPlugin extends Plugin {
     return null;
   }
 
+  // Reading view renders the sections out of view before it puts them in the
+  // page, and nothing calls the plugin when it does: an element needs a parent
+  // to be replaced in, not a place in the page.
   replaceWithTikz(mathEl, environment) {
     if (
-      !mathEl?.isConnected ||
+      !mathEl?.parentNode ||
       mathEl.dataset.tikzcdProcessed === "true" ||
       mathEl.closest?.(".math-preview")
     ) {
