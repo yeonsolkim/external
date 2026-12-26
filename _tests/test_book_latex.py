@@ -172,6 +172,15 @@ class ParagraphTests(unittest.TestCase):
             '<p data-paragraph-continuation="structural">New.</p>'))
         self.assertIn("Let\n\\[\nx=y\n\\]\nhold.\n\\[\nz\n\\]\n\nNew.\n\\end{statement}", latex)
 
+    def test_a_list_in_the_body_continues_its_paragraph_unless_two_blank_lines_followed(self):
+        latex, _ = convert(
+            "<p>Consider</p>\n\n<ul>\n<li>one.</li>\n</ul>\n\n<p>Both\nhold.</p>\n\n"
+            "<ul>\n<li>two.</li>\n</ul>\n\n"
+            '<div class="post-structural-continuation" aria-hidden="true"></div>\n\n<p>New.</p>')
+        self.assertEqual(
+            latex, "Consider\n\\begin{itemize}\n\\item one.\n\\end{itemize}\nBoth\n\nhold.\n"
+            "\\begin{itemize}\n\\item two.\n\\end{itemize}\n\nNew.")
+
     def test_a_soft_line_is_a_paragraph_in_the_body_not_in_a_list_item(self):
         latex, _ = convert("<p>One\nTwo</p>\n<ol>\n<li>Three\nfour</li>\n</ol>")
         self.assertEqual(latex, "One\n\nTwo\n\\begin{enumerate}\n\\item Three four\n\\end{enumerate}")

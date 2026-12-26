@@ -11,7 +11,7 @@ What the browser adds on top of the HTML (assets/js/main.js, mathjax-config.js) 
 mirrored here, since it is part of how a post reads:
 
 - a source soft line in a paragraph of the body or of a unit is a paragraph of its own;
-- one blank line after display math continues the paragraph, two start a new one
+- one blank line after display math or a list continues the paragraph, two start a new one
   (the `post-structural-continuation` marker);
 - ordered lists are labelled (1), (a), (i), (A) by depth, with their `marker-prefix`;
 - `Theorem 2.1.6` in prose links to that statement when the book has it, and a bare
@@ -221,14 +221,12 @@ class PostWriter:
     def write(self, body: Node) -> str:
         for note in body.find_all(lambda n: n.tag == "li" and (n.get("id") or "").startswith("fn:")):
             self.footnotes[note.get("id")] = note
-        return self.blocks(body.children, unit=False)
+        return self.blocks(body.children)
 
     # -- blocks ---------------------------------------------------------------------
-    def blocks(self, nodes: List[Node], unit: bool, soft_lines: bool = True) -> str:
+    def blocks(self, nodes: List[Node], soft_lines: bool = True) -> str:
         """Block content: paragraphs, displays, lists and units, joined the way the page
-        sets them. `unit` is True inside a statement, a proof or a list item, whose
-        paragraphs are flush after a list (post.css); in the body such a paragraph is
-        indented. `soft_lines` makes each source line of a paragraph a paragraph of its
+        sets them. `soft_lines` makes each source line of a paragraph a paragraph of its
         own, which main.js does in the body and in units, not in list items or footnotes."""
         parts: List[Tuple[str, str, str]] = []  # (kind, LaTeX, how it was separated)
         marked = False  # a two- or three-blank-line marker came before the next paragraph
@@ -279,7 +277,7 @@ class PostWriter:
             elif node.tag == "pre":
                 parts.append(("display", self.preformatted(node), ""))
             elif node.tag == "blockquote":
-                inner = self.blocks(node.children, unit=False)
+                inner = self.blocks(node.children)
                 parts.append(("unit", "\\begin{quote}\n%s\n\\end{quote}" % inner, ""))
             elif node.tag in HEADING_TAGS:
                 parts.append(("unit", self.heading(node), ""))
@@ -288,13 +286,13 @@ class PostWriter:
             elif node.tag == "table":
                 parts.append(("unit", self.table(node), ""))
             else:  # a <div> of something else: its content
-                inner = self.blocks(node.children, unit=unit, soft_lines=soft_lines)
+                inner = self.blocks(node.children, soft_lines=soft_lines)
                 if inner.strip():
                     parts.append(("unit", inner, ""))
         flush_inline()
-        return self.join(parts, unit)
+        return self.join(parts)
 
-    def join(self, parts: List[Tuple[str, str, str]], unit: bool) -> str:
+    def join(self, parts: List[Tuple[str, str, str]]) -> str:
         out = ""
         previous = None
         for kind, text, separated in parts:
@@ -302,10 +300,8 @@ class PostWriter:
                 separator = ""
             elif kind in ("display", "list") and previous in ("par", "display", "list"):
                 separator = "\n"  # a display or a list belongs to the paragraph before it
-            elif kind == "par" and not separated and previous == "display":
-                separator = "\n"  # one blank line after display math continues the sentence
-            elif kind == "par" and not separated and previous == "list" and unit:
-                separator = "\n"
+            elif kind == "par" and not separated and previous in ("display", "list"):
+                separator = "\n"  # one blank line after either continues the paragraph
             elif kind == "par" and previous == "par" and not separated and not self.line_indent:
                 separator = "\n\n\\medskip\n"  # line_indent: false keeps a line between paragraphs
             else:
@@ -341,14 +337,14 @@ class PostWriter:
     def unit(self, section: Node) -> str:
         classes = section.classes()
         if "doc-section--heading" in classes:
-            return self.blocks(section.children, unit=False)
+            return self.blocks(section.children)
         if "doc-section--run-in" in classes or "doc-section--numbered" in classes:
             return self.run_in_section(section)
         if section.get("data-doc") == "proof":
             return self.proof(section)
         if "math-environment" in classes:
             return self.statement(section)
-        return self.blocks(section.children, unit=False)
+        return self.blocks(section.children)
 
     def opening(self, section: Node, is_label: Callable[[Node], bool], *, consume_period: bool = False):
         """The unit's label, and the unit's children with the label taken out of the
@@ -391,7 +387,7 @@ class PostWriter:
 
         definition = section.get("data-doc") == "definition"
         self.definition_depth += definition
-        body = self.blocks(children, unit=True)
+        body = self.blocks(children)
         self.definition_depth -= definition
 
         begin = "\\begin{statement}{%s}{%s}" % (style, escape_text(head))
@@ -435,7 +431,7 @@ class PostWriter:
             is not None or any(TAG_QED_RE.search(n.text) for n in section.iter() if n.is_text)
 
         self.proof_depth += 1
-        body = self.blocks(children, unit=True)
+        body = self.blocks(children)
         self.proof_depth -= 1
 
         environment = "subproof" if kind == "Subproof" else "proof"
@@ -453,14 +449,14 @@ class PostWriter:
         label, children = self.opening(
             section, lambda n: n.tag in ("strong", "b") and n.has_class("doc-heading"))
         if label is None:
-            return self.blocks(section.children, unit=False)
+            return self.blocks(section.children)
         title = self.inline(label.children, references=False).strip()
         # The book supplies the subsection counter. Keep the full number in the anchor.
         number = section.get("data-number") or ""
         if section.get("data-doc") == "subsection" and re.fullmatch(r"\d+\.\d+\.\d+", number):
             title = title.removeprefix(number + ". ")
         anchor = "\\unitlabel{%s:%s}" % (self.key, label.get("id")) if label.get("id") else ""
-        return "\\bookruninhead{%s}%s\n%s" % (title, anchor, self.blocks(children, unit=False))
+        return "\\bookruninhead{%s}%s\n%s" % (title, anchor, self.blocks(children))
 
     def heading(self, heading: Node) -> str:
         level = int(heading.tag[1])
@@ -492,7 +488,7 @@ class PostWriter:
         items = []
         for child in node.children:
             if not child.is_text and child.tag == "li":
-                body = self.blocks(child.children, unit=True, soft_lines=False)
+                body = self.blocks(child.children, soft_lines=False)
                 items.append("\\item %s" % self.item_body(body))
         return "\\begin{%s}%s\n%s\n\\end{%s}" % (
             environment, "[%s]" % ", ".join(options) if options else "", "\n".join(items), environment)
@@ -660,7 +656,7 @@ class PostWriter:
             return ""
         saved = self.definition_depth
         self.definition_depth = 0  # a footnote defines nothing for the index
-        text = self.blocks(note.children, unit=False, soft_lines=False)
+        text = self.blocks(note.children, soft_lines=False)
         self.definition_depth = saved
         return "\\footnote{%s}" % text.replace("\n\n", "\\par ")
 

@@ -730,6 +730,13 @@ text-indent: 1em;
 text-indent: 0;
 }
 
+/* So does one after a list; two start a new, indented one (the post-structural-continuation
+   marker then stands between them). */
+.post-body[data-semantic-units="true"] .doc-section > :is(ol, ul) + p.semantic-paragraph,
+.post-body[data-semantic-units="true"] > :is(ol, ul) + p.semantic-paragraph {
+text-indent: 0;
+}
+
 .post-body[data-semantic-units="true"] .doc-section > p.semantic-paragraph--section-opening,
 .post-body[data-semantic-units="true"] > p.semantic-paragraph--section-opening {
 text-indent: 0;
