@@ -7,12 +7,12 @@ title: "Sets: Categorical Viewpoint"
 permalink: /mathematics/sets-categorical-viewpoint/
 date: 2026-09-27 00:00:00 +0900
 created_at: 2026-09-27 16:02:08 +0900
-last_modified_at: 2026-12-23 10:01:33 +0900
+last_modified_at: 2026-12-27 12:46:26 +0900
 narration: false
 published: true
 source_note: "The presentation in this section draws in part on Aluffi, *Algebra: Chapter 0* (2009)."
 ---
-**1. Set-functions.** Let $X$ and $Y$ be sets. If $f$ is a function from $X$ to $Y$, we draw 
+**Set-functions.** Let $X$ and $Y$ be sets. If $f$ is a function from $X$ to $Y$, we draw 
 
 $$
 \begin{tikzcd}
@@ -22,7 +22,7 @@ X \ar[r, "f"] & Y
 $$
 
 
-**2. Composition of functions.** Let $f\colon X \to Y$ and $g\colon Y \to Z$ be given. If $g \circ f\colon X \to Z$ is the composite of $f$ and $g$, we may draw diagrams such as 
+**Composition of functions.** Let $f\colon X \to Y$ and $g\colon Y \to Z$ be given. If $g \circ f\colon X \to Z$ is the composite of $f$ and $g$, we may draw diagrams such as 
 
 $$
 \begin{tikzcd}
@@ -73,7 +73,7 @@ commute.
 
 
 
-**3.  Surjectivity and injectivity.** Let $f\colon X \to Y$ be a function. A function $g\colon Y \to X$ is called a *left-inverse* of $f$ if $g \circ f = \mathrm{id}_{X}$; the following diagram commutes:
+**Surjectivity and injectivity.** Let $f\colon X \to Y$ be a function. A function $g\colon Y \to X$ is called a *left-inverse* of $f$ if $g \circ f = \mathrm{id}_{X}$; the following diagram commutes:
 
 $$
 \begin{tikzcd}
@@ -98,7 +98,7 @@ If a function from $Y$ to $X$ is both a left-inverse and right-inverse of $f$, t
 2. The function $f$ is surjective if and only if it has a right-inverse.
 
 
-**4. Cartesian product.**
+**Cartesian product.**
 
 $$
 \begin{tikzcd}[row sep=large, column sep=huge]
