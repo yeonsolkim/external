@@ -4,7 +4,7 @@ title: Example 3.4.4
 kind: example
 document: 3.4 Limit Superior and Limit Inferior
 url: /2026/09/12/4.-Limit-Superior-and-Limit-Inferior.html
-source: 571a78739c247b890c7a3186fc5e6354c8d0211d01fda7b13add5a637b9088b1
+source: a770309aa92ed899cd16beade41cd9eb08ff1b7f60088e63ab0602c38eb1453f
 skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5

@@ -1,7 +1,7 @@
 ---
 document: 3.4 Limit Superior and Limit Inferior
 url: /2026/09/12/4.-Limit-Superior-and-Limit-Inferior.html
-source: 9b3233103adb042f85f82794d565c30a72c2eebdac6c0dcec4c1ff79fb762d5d
+source: 6a834ad085b631a0be18f57e52c394ce99430deeb0959c41ee0f6466fd9e4ca7
 prompt: lecture-v4
 model: gpt-5.5
 generated: 2026-10-08

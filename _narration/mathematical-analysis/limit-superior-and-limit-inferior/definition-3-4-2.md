@@ -4,7 +4,7 @@ title: Definition 3.4.2
 kind: definition
 document: 3.4 Limit Superior and Limit Inferior
 url: /2026/09/12/4.-Limit-Superior-and-Limit-Inferior.html
-source: 2b59d149f7b91691c71f48f8f6787136b5c9b1e90ea95d1672cf958572916875
+source: 69d454edcb75392c742e4b02646c5fd4a5bd0ff3295c13638ad815aa61aff3ad
 skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5

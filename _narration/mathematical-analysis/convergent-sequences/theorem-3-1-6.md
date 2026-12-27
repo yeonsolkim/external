@@ -4,7 +4,7 @@ title: Theorem 3.1.6
 kind: theorem
 document: 3.1 Convergent Sequences
 url: /mathematical-analysis/convergent-sequences/
-source: f455b65877401a004497933ff378055f468f517aa192917f52c61cf437e9f020
+source: 3b9fc8b4b352453139163da4684a7b9d990b6f1176b34f996139a162d8df9010
 skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5

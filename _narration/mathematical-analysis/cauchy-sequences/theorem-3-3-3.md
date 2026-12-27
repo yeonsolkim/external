@@ -4,7 +4,7 @@ title: Theorem 3.3.3
 kind: theorem
 document: 3.3 Cauchy Sequences
 url: /2026/09/09/3.-Cauchy-Sequences.html
-source: 859712b56dca6c4b0aa1bc288f9055ee2bbed640e3e0f75fd841c4e682081092
+source: f05ffdc63e1eb731827bf02003ece8bf5eae24601411cdc7b4928dd4d4c2a181
 skeleton: 5
 prompt: lecture-v5
 model: gpt-5.5

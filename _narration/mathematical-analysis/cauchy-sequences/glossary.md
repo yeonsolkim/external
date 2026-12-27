@@ -1,7 +1,7 @@
 ---
 document: 3.3 Cauchy Sequences
 url: /2026/09/09/3.-Cauchy-Sequences.html
-source: 16ddcc9d01c81debb6d09d8cc3dcfa54083fa8614bca14f49f5a8a1fc5a4c634
+source: a40517e88d473402d1b540f19a492b1e86bcc304e440c68ae23d9ed0526ff17c
 prompt: lecture-v4
 model: gpt-5.5
 generated: 2026-10-08

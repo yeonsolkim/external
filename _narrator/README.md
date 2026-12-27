@@ -84,7 +84,8 @@ equations / 3 726 words / document hash `42afca76…`. If a change to this modul
 script would be out of date, and written and recorded again — on purpose only: bump `SKELETON_VERSION`,
 update the golden, and stamp the scripts that are current with their page (`source:`, and the glossary's)
 with the hash the new version gives that page. Version 5, which took the layout of formulas out of the
-hash, was stamped that way on 2026-12-10, and no script was written again.
+hash, was stamped that way on 2026-12-10, and no script was written again. So were, on 2026-12-27, the
+scripts of the formulas that lost braces when `format_math.py` began to take out those that do nothing.
 
 ## Stage 2 — script
 
