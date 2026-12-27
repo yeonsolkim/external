@@ -13,7 +13,9 @@ Set the TeX of the posts' formulas in one standard layout, without changing what
 
 The layout:
 
-- A sub- or superscript and the argument of a command stand in braces.
+- A sub- or superscript and the argument of a command stand in braces, and in one pair of them:
+  \\overset{{\\mathrm{op}}}{\\circ} is what a macro leaves whose own text is in braces. A symbol by
+  itself, as in \\inf {S} or {F}_{n}, needs none. Braces that do something stay (is_idle).
 - Spaces go where TeX sets space: around a binary operation or a relation, after a comma, after
   \\sum or \\sup. A sign is no operation, so -1 and (-x) stay together. Between two ordinary
   symbols, where TeX sets none, a space the author typed stays.
@@ -26,12 +28,13 @@ The layout:
 - Where the author broke a line, the break stays, unless it leaves an operator at the end of its
   line or alone on it: the operator then opens the next line. Blank lines go.
 
-Only white space and braces that TeX does not see ever change. Each formula is read again after it
-is laid out, and kept as it was written unless the two have the same tokens (`signature`) and the
+Only white space and braces that do nothing ever change. Each formula is read again after it is
+laid out, and kept as it was written unless the two have the same tokens (`signature`) and the
 narration reads them alike (_narrator/skeleton.py), so that laying a formula out never costs a
-recording. A formula the script cannot read (an unbalanced brace, a comment, an environment it does
-not know) stays as it is, and so does a post in which a `$$` is not closed, where nothing tells the
-formulas from the text between them. A diagram and a matrix of nicematrix are laid out by hand.
+recording. Taking its braces out may, where a section was recorded with them: Publish does it first.
+A formula the script cannot read (an unbalanced brace, a comment, an environment it does not know)
+stays as it is, and so does a post in which a `$$` is not closed, where nothing tells the formulas
+from the text between them. A diagram and a matrix of nicematrix are laid out by hand.
 
 Before the layout, a macro of the posts gives way to the TeX it stands for, in every formula,
 diagrams and formulas left as typed included: `$\\dom f\\seq\\R$` ->
@@ -52,7 +55,7 @@ from pathlib import Path
 import re
 import sys
 import traceback
-from typing import Dict, Iterable, List, NamedTuple, Optional, Tuple
+from typing import Callable, Dict, Iterable, List, NamedTuple, Optional, Tuple
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -89,8 +92,8 @@ RELATIONS = words("""
     precnapprox succnapprox mid nmid shortmid nshortmid parallel nparallel shortparallel
     nshortparallel perp models vdash dashv vDash Vdash Vvdash nvdash nvDash nVdash nVDash
     trianglelefteq trianglerighteq ntriangleleft ntriangleright ntrianglelefteq ntrianglerighteq
-    vartriangleleft vartriangleright blacktriangleleft blacktriangleright bowtie Join smile frown
-    smallsmile smallfrown between pitchfork backepsilon therefore because
+    vartriangle vartriangleleft vartriangleright blacktriangleleft blacktriangleright bowtie Join smile
+    frown smallsmile smallfrown between pitchfork backepsilon therefore because
     to gets leftarrow rightarrow leftrightarrow Leftarrow Rightarrow Leftrightarrow longleftarrow
     longrightarrow longleftrightarrow Longleftarrow Longrightarrow Longleftrightarrow mapsto
     longmapsto hookleftarrow hookrightarrow iff implies impliedby uparrow downarrow updownarrow
@@ -141,7 +144,7 @@ ORDINARIES = words("""
     Delta Theta Lambda Xi Pi Sigma Upsilon Phi Psi Omega varGamma varDelta varTheta varLambda varXi
     varPi varSigma varUpsilon varPhi varPsi varOmega infty emptyset varnothing partial nabla ell
     hbar hslash imath jmath Re Im wp aleph beth gimel daleth top bot angle measuredangle
-    sphericalangle triangle triangledown vartriangle blacktriangle blacktriangledown square Box
+    sphericalangle triangle triangledown blacktriangle blacktriangledown square Box
     blacksquare Diamond lozenge blacklozenge bigstar natural flat sharp clubsuit diamondsuit
     heartsuit spadesuit prime backprime neg lnot surd mho eth Finv Game complement Bbbk backslash
     checkmark maltese circledR circledS yen diagup diagdown mathstrut strut vdots ddots adots S P
@@ -292,7 +295,7 @@ class Script:
     def text(self) -> str:
         if self.nodes is None:
             return self.mark
-        return self.mark + (flat(self.nodes) if self.bare else "{%s}" % script(self.nodes))
+        return self.mark + (flat(self.nodes) if self.bare else in_braces(script(self.nodes)))
 
 
 class Symbol(Node):
@@ -307,9 +310,10 @@ class Symbol(Node):
 
 
 class Group(Node):
-    def __init__(self, nodes: List[Node]) -> None:
+    def __init__(self, nodes: List[Node], braces: Tuple[int, int]) -> None:
         super().__init__()
         self.nodes = nodes
+        self.braces = braces  # where the two stand in the source
 
     def body(self, broken: bool) -> List[str]:
         return braced(self.nodes, broken)
@@ -339,7 +343,7 @@ class Command(Node):
             if letter in "ml":
                 piece = braced(nodes, broken, tight=letter == "l")
             elif letter == "s":
-                piece = ["{%s}" % script(nodes)]
+                piece = [in_braces(script(nodes))]
             elif letter == "O":
                 piece = ["[%s]" % script(nodes)]
             else:
@@ -370,6 +374,7 @@ class Fence(Node):
                 return [left] + [INDENT + line for line in inner] + [right]
         inside = flat(self.nodes)
         before, after = (" " if inside and WORD_RE.match(delimiter) else "" for delimiter in (self.left, self.right))
+        before = before or apart(left, inside)
         return [left + before + inside + after + right]
 
     def children(self) -> Iterable[Node]:
@@ -529,7 +534,8 @@ class Reader:
 
     def character(self, token: str) -> Node:
         if token == "{":
-            return Group(self.group())
+            start = self.at
+            return Group(self.group(), (start, self.at - 1))
         if token in ("}", "&"):
             raise Unreadable("a %s that belongs to nothing" % token)
         number = NUMBER_RE.match(self.tex, self.at)
@@ -752,11 +758,191 @@ def settle(nodes: List[Node], after_ampersand: bool = False) -> None:
             bar.kind = "ord"
 
 
+# == braces that do nothing ===========================================================================
+# TeX sets a group as one ordinary atom. So its braces do nothing where it is all there is of an argument, a
+# script or another group, as in \overset{{\mathrm{op}}}{\to}, or holds one ordinary atom, as in \inf {S},
+# {F}_{n} and 1/{n^{a}}. Those of a{=}b, A/{\sim} and \sup {\{x\}} change a space, and those of {a + b} keep a
+# line from breaking: they stay. So do those that matter to a font, to LaTeX or to MathJax alone, each named
+# below: what goes was set the same by MathJax 3 and 4, by LaTeX and by LuaLaTeX (2026-12-27).
+ACCENTS = words("hat widehat check tilde widetilde acute grave dot ddot dddot ddddot breve bar vec mathring")
+ACCENT_RE = re.compile(r"\\(?:%s)(?![A-Za-z])" % "|".join(ACCENTS))
+LINES = words("overline underline")
+WORD_FONTS = words("mathbf mathit mathrm mathsf mathtt")
+LETTER_FONTS = words("mathbb mathcal mathfrak mathscr")
+# The commands that make an ordinary atom, as a letter is.
+ATOMS = set(ACCENTS + LINES + WORD_FONTS + LETTER_FONTS + words("frac binom sqrt mathord"))
+# Symbols that the layout takes for ordinary, but MathJax does not, or that are none.
+UNSURE_RE = re.compile(r"\\(?:[vda]dots|surd|(?:math)?strut)\Z")
+# The commands that put their argument into the formula around them, where its class shows. The others set it
+# by itself, as a script is set.
+SHOWN = set(words("""
+    cancel bcancel xcancel enclose bbox mathmakebox boldsymbol bm pmb pmod pod mod cfrac
+    underbrace overbrace underparen overparen lowparen
+"""))
+# The pairs that a math font sets closer together unless a brace stands between them: d f, 1/A, \mathrm{VA}.
+KERNED_RE = re.compile(r"(?:d|\\partial) (?:[A-Za-z]|\\[a-z])|i j|/ (?:[AMNYZ]|\\Delta)|"
+                       r"\\math(?:bf|it|normal|rm|sf|tt)\{[^{}]*\} |\\mathcal\{[A-Z]\} \\prime")
+# What a brace kept apart: \alpha{b}, 1{2}, and .{5}, since MathJax reads .5 as one number.
+TOUCHING_RE = re.compile(r"(?:[^\W_]{2}|\d\.|\.\d|\\[A-Za-z]+\\)\Z")
+
+
+def without_idle_braces(tex: str) -> str:
+    """The TeX without the braces that do nothing; where one kept two words apart, a space does. Once a pair
+    is gone, one inside it may do nothing either, so it is done again until none is found."""
+    while True:
+        idle: List[Tuple[int, int]] = []
+        idle_groups(Reader(tex).read(), idle)
+        if not idle:
+            return tex
+        cuts = []  # each brace, with the white space inside it: $x$ and not $ x $ is left of ${ x }$
+        for start, end in idle:
+            cuts.append((start, WHITE_RE.match(tex, start + 1).end()))
+            last = len(tex[:end].rstrip())
+            cuts.append((last + (last < end and tex[last - 1] == "\\"), end + 1))
+        out, start = "", 0
+        for cut, after in sorted(cuts) + [(len(tex), len(tex))]:
+            if start < cut:
+                out += " " * bool(TOUCHING_RE.search(out + tex[start])) + tex[start:cut]
+            start = max(start, after)
+        tex = out
+
+
+def idle_groups(nodes: List[Node], idle: List[Tuple[int, int]],
+                lone: Optional[Callable[[List[Node]], bool]] = None, shown: bool = False) -> None:
+    """Adds to `idle` the places of the braces that do nothing, in a list and in the lists inside it. `lone`,
+    for a list that is an argument, a script or a group, says of a group that is all of it whether its braces
+    do nothing; `shown`, that what stands beside the list in the formula sees into it."""
+    for index, node in enumerate(nodes):
+        for place, tail in enumerate(node.tail):
+            # LaTeX sets the 2 of f'^{2} beside the prime.
+            primes = [Symbol(r"\prime", "ord") for other in node.tail[:place] if other.mark == "'" and tail.mark == "^"]
+            idle_groups(primes + (tail.nodes or []), idle, is_closed)
+        if isinstance(node, Group):
+            if index and nodes[index - 1].kind == "macro":
+                continue  # it may be the argument
+            if lone and len(nodes) == 1 and not node.tail:
+                found = lone(node.nodes)
+            else:
+                found = is_idle(node, nodes[:index], nodes[index + 1:], lone is not None, shown)
+            if found:
+                idle.append(node.braces)
+            idle_groups(node.nodes, idle, is_closed)
+        elif isinstance(node, Fence):
+            idle_groups(node.nodes, idle)
+        elif isinstance(node, Environment):
+            for row in node.rows:
+                for cell in row.cells:
+                    idle_groups(cell, idle)
+        elif isinstance(node, Command) and not is_double_accent(node):
+            name = node.name[1:]
+            for letter, inner, _ in node.arguments:
+                if letter == "O" and "]" in flat(inner):
+                    continue  # braces keep it from closing the argument
+                if name in SHOWN or letter == "m" and COMMANDS[name][1] == "base":
+                    idle_groups(inner, idle, shown=True)
+                elif letter == "l":
+                    idle_groups(inner, idle, is_word if name in WORD_FONTS else is_letter)
+                else:
+                    idle_groups(inner, idle, is_plain)
+
+
+def is_idle(group: Group, before: List[Node], after: List[Node], inside: bool, shown: bool) -> bool:
+    """Whether the braces of a group among others do nothing: it holds one ordinary atom, which has scripts or
+    may take those of the group. `inside`: the list is an argument, a script or a group."""
+    if len(group.nodes) != 1 or not is_ordinary(group.nodes[0]):
+        return False
+    atom = group.nodes[0]
+    if group.tail and (atom.tail or is_root(atom) or any(tail.mark not in "^_'" for tail in group.tail)):
+        return False
+    if shown and (atom.tail or not isinstance(atom, Symbol)):
+        return False
+    previous, following = (next((node for node in beside if node.kind not in ("space", "thin")), None)
+                           for beside in (reversed(before), after))
+    if previous is None:
+        # LuaTeX moves the first letter of a script towards the letter that has the script.
+        return not (inside and (atom.tail or is_command(atom, LINES))) and is_spaced(atom, following)
+    while isinstance(previous, Group) and len(previous.nodes) == 1 and not previous.tail:
+        previous = previous.nodes[0]
+    if previous.kind == "style" or is_double_accent(previous):
+        return False  # in \bf {x} it may be the argument; MathJax sets a = \displaystyle {b} with another space
+    if atom.tail and KERNED_RE.match(previous.lines()[0] + " " + atom.lines()[0]):
+        return False
+    return is_spaced(atom, following)
+
+
+def is_spaced(atom: Node, following: Optional[Node]) -> bool:
+    """Whether MathJax sets the space after an atom as TeX does: it sets none between \\frac{1}{2} and \\log."""
+    return (not is_command(atom, ["frac"]) or following is None
+            or isinstance(following, Symbol) and following.kind in ("bin", "rel", "close", "punct", "stop"))
+
+
+def is_command(node: Node, names: Iterable[str]) -> bool:
+    return isinstance(node, Command) and node.name[1:] in names
+
+
+def is_ordinary(node: Node) -> bool:
+    """Whether TeX and MathJax both set an atom as an ordinary one, whether it stands in braces or not."""
+    if isinstance(node, Symbol):  # not 12, whose scripts go to the 2
+        return own_kind(node) == "ord" and bool(re.fullmatch(r"[^\W_]|\\[A-Za-z]+", node.text)) and not (
+            UNSURE_RE.match(node.text))
+    if not is_command(node, ATOMS):
+        return False
+    inner = node.arguments[-1].nodes
+    if is_command(node, WORD_FONTS):
+        return is_word(inner)
+    if is_command(node, LETTER_FONTS):
+        return is_letter(inner)
+    if is_command(node, LINES):
+        return holds_ordinary(inner)
+    return not is_double_accent(node)
+
+
+def is_closed(nodes: List[Node]) -> bool:
+    """Whether nothing in a formula reaches past its braces, as a change of style or an \\over does, or the dots
+    of amsmath, which are set by what comes next."""
+    return bool(nodes) and nodes[-1].kind != "dots" and not any(
+        node.kind in ("style", "infix", "row", "line", "tag") for node in nodes)
+
+
+def is_plain(nodes: List[Node]) -> bool:
+    """The same of one that is no operator where TeX sets it by itself."""
+    return is_closed(nodes) and holds_ordinary(nodes) and not (len(nodes) == 1 and is_root(nodes[0]))
+
+
+def holds_ordinary(nodes: List[Node]) -> bool:
+    """Whether a formula has an ordinary atom. To MathJax, one without is the operator it holds, as in
+    \\overline{=} and in \\overline{\\text{if} =}, for it counts a text as white space."""
+    return any(is_ordinary(node) for node in nodes) or len(nodes) == 1 and nodes[0].kind == "text"
+
+
+def is_word(nodes: List[Node]) -> bool:
+    return bool(nodes) and all(isinstance(node, Symbol) and own_kind(node) == "ord" and not node.tail for node in nodes)
+
+
+def is_letter(nodes: List[Node]) -> bool:
+    return is_word(nodes) and len(nodes) == 1 and is_ordinary(nodes[0])
+
+
+def is_root(node: Node) -> bool:
+    """\\sqrt[n]{x}, which MathJax 3 sets off its place in \\frac{\\sqrt[n]{x}}{2} and before a script."""
+    return node.lines()[0].startswith(r"\sqrt[")
+
+
+def is_double_accent(node: Node) -> bool:
+    """An accent over another, which amsmath sets, with the letter that comes next, by rules of its own."""
+    return is_command(node, ACCENTS) and bool(ACCENT_RE.search(flat(node.children())))
+
+
+def own_kind(node: Symbol) -> str:
+    """What a symbol is by itself, whatever stands beside it: the - of -x is an operation."""
+    return CHARACTERS.get(node.text) or CONTROL_SYMBOLS.get(node.text) or KINDS.get(node.text[1:]) or node.kind
+
+
 # == the formula, printed ============================================================================
 def gap(left: Node, right: Node, tight: bool) -> str:
     """The space between two neighbours."""
     before, after = left.lines()[-1], right.lines()[0]
-    found = space_between(left, right, before, after, tight)
+    found = space_between(left, right, before, after, tight) or apart(before, after)
     if not found and ENDS_IN_WORD_RE.search(before) and after[:1].isalpha():
         return " "  # \alpha b is not \alphab
     return found
@@ -772,8 +958,8 @@ def space_between(left: Node, right: Node, before: str, after: str, tight: bool)
         return typed
     if "row" in (one, other) or "infix" in (one, other) or other in ("tag", "mod") or one in ("tag", "line"):
         return " "
-    if other in ("punct", "stop"):
-        return ""
+    if other in ("punct", "stop"):  # MathJax reads 2. as one number, and 2 . as two symbols
+        return typed if other == "stop" and before[-1].isdigit() else ""
     if one == "open":
         return " " if left.worded and other != "close" else ""
     if other == "close":
@@ -853,8 +1039,17 @@ def braced(nodes: List[Node], broken: bool, tight: bool = False) -> List[str]:
     """An argument or a group: on one line, unless it holds a matrix that takes several."""
     if broken and holds_broken_grid(nodes):
         return ["{"] + [INDENT + line for line in layout(nodes)] + ["}"]
-    inner = flat(nodes, tight)
-    return ["{%s%s}" % (inner, "" if not inner.endswith("\\") else " ")]
+    return [in_braces(flat(nodes, tight))]
+
+
+def in_braces(inner: str) -> str:
+    return "{%s%s%s}" % (apart("{", inner), inner, " " if inner.endswith("\\") else "")
+
+
+def apart(before: str, after: str) -> str:
+    """The space between two braces that open one right after the other. Jekyll's Liquid, which reads a
+    display before MathJax does, takes {{ for its own and everything up to }} out of the page."""
+    return " " if before.endswith("{") and after.startswith("{") else ""
 
 
 def layout(nodes: List[Node]) -> List[str]:
@@ -1245,6 +1440,10 @@ def column(line: str) -> int:
     return len(expanded) - len(expanded.lstrip())
 
 
+def tokens(tex: str) -> List[str]:
+    return [token for token in signature(tex) if token not in ("{", "}", " ")]
+
+
 def same_result(old: str, new: str, display: bool) -> bool:
     return signature(old) == signature(new) and reading_key(old, display) == reading_key(new, display)
 
@@ -1256,6 +1455,8 @@ class Result(NamedTuple):
 
 
 MACROS = tex_macros.load()
+# A script in braces twice, as x^{\op} is once its macro is written out: for the diagrams, which nothing else reads.
+SCRIPT_TWICE_RE = re.compile(r"([_^]\s*)\{\s*(\{(?:[^{}\\]|\\.|\{(?:[^{}\\]|\\.)*\})*\})\s*\}", re.S)
 
 
 def format_text(text: str) -> Result:
@@ -1281,16 +1482,21 @@ def format_text(text: str) -> Result:
         old = body[formula.start:formula.end]
         written = tex_macros.expand(old, MACROS)  # a macro is an abbreviation, not a layout: no check
         new = written
-        if not DIAGRAM_RE.search(written) and (formula.display or not is_text(written)):  # laid out by hand
+        if DIAGRAM_RE.search(written):  # laid out by hand
+            new = SCRIPT_TWICE_RE.sub(r"\1\2", written)
+        elif formula.display or not is_text(written):
             try:
                 if is_text(written):
                     raise Unreadable("words outside \\text")
-                new = laid_out(written, formula)
-                if not same_result(written, new, formula.display):
+                plain = without_idle_braces(written)
+                new = laid_out(plain, formula)
+                if tokens(written) != tokens(plain) or not same_result(plain, new, formula.display):
                     raise Unreadable("its tokens would change")
             except (Unreadable, RecursionError) as error:
                 new = written
                 left.append((line_of(formula.start), str(error)))
+            if formula.display and "{{" in new:
+                left.append((line_of(formula.start), "{{, which Liquid takes for its own: put a space between the two"))
         pieces += [body[at:formula.start], new]
         changed += new != old
         at = formula.end

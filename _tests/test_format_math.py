@@ -40,7 +40,7 @@ class Inline(unittest.TestCase):
             (r"\mathbb Z^+", r"\mathbb{Z}^{+}"), (r"\mathcal P(X)", r"\mathcal{P}(X)"), (r"\hat0", r"\hat{0}"),
             (r"\frac12", r"\frac{1}{2}"), (r"\frac \varepsilon 2", r"\frac{\varepsilon}{2}"), (r"\sqrt[n]a", r"\sqrt[n]{a}"),
             (r"[\sigma]^\mathrm{A}_{\mathrm{B}}", r"[\sigma]^{\mathrm{A}}_{\mathrm{B}}"), (r"\operatorname {cl} S", r"\operatorname{cl} S"),
-            ("f'_n", "f'_{n}"), ("x_{{a}}", "x_{{a}}"),
+            ("f'_n", "f'_{n}"),
         ])
 
     def test_spaces_go_where_tex_sets_space(self):
@@ -83,9 +83,44 @@ class Inline(unittest.TestCase):
         self.check([
             (r"\mathbf A \mathbf B", r"\mathbf{A} \mathbf{B}"), (r"\mathbf{A}\mathbf{B}", r"\mathbf{A}\mathbf{B}"), ("a_i b_j", "a_{i} b_{j}"),
             (r"y>0\text{ such that }y^n=x", r"y > 0 \text{ such that } y^{n} = x"), (r"\mathcal L\text{-structure}", r"\mathcal{L}\text{-structure}"),
-            (r"\text{a  b}", r"\text{a  b}"), (r"[\tau]^{B}_A", r"[\tau]^{B}_{A}"), (r"\limsup_n{x_n}", r"\limsup_{n} {x_{n}}"), ("1 2", "1 2"), ("12", "12"),
+            (r"\text{a  b}", r"\text{a  b}"), (r"[\tau]^{B}_A", r"[\tau]^{B}_{A}"), ("1 2", "1 2"), ("12", "12"), ("2 . x", "2 . x"),
             (r"\overline V^{\raise{-0.5em}{A}}", r"\overline{V}^{\raise{-0.5em}{A}}"), (r"\mymacro{a+b} c", r"\mymacro{a+b} c"),
         ])
+
+    def test_braces_around_braces_go(self):
+        self.check([
+            (r"f \overset{{\mathrm{op}}}{\circ} g", r"f \overset{\mathrm{op}}{\circ} g"), (r"\mathcal{C}^{{\mathrm{op}}}", r"\mathcal{C}^{\mathrm{op}}"),
+            ("x^{{-1}}", "x^{-1}"), ("x_{{{a}}}", "x_{a}"), ("{{x}}", "x"), (r"\frac{{a+b}}{ {c} }", r"\frac{a + b}{c}"), (r"\mathcal{{F}}", r"\mathcal{F}"),
+            (r"\xrightarrow[{n}]{{f}}", r"\xrightarrow[n]{f}"), (r"\sqrt[{n}]{x}", r"\sqrt[n]{x}"), (r"\overset{{\text{def}}}{=}", r"\overset{\text{def}}{=}"),
+        ])
+
+    def test_braces_around_one_ordinary_symbol_go(self):
+        self.check([
+            (r"\inf {S}", r"\inf S"), ("{F}_n[x]", "F_{n}[x]"), (r"\limsup_n{x_n}", r"\limsup_{n} x_{n}"), ("1/{n^a}", "1/n^{a}"),
+            (r"\lim_n {\frac1n}=0", r"\lim_{n} \frac{1}{n} = 0"), (r"\operatorname{diam}{\overline{E_k}}", r"\operatorname{diam} \overline{E_{k}}"),
+            (r"X^{{\mathrm{op}}\times Y}", r"X^{\mathrm{op} \times Y}"), (r"\alpha{b}", r"\alpha b"), ("{a}{b}", "a b"), ("a.{3}", "a. 3"), ("{ x }", "x"),
+            ("{{d}} {f_1}", "d {f_{1}}"),
+        ])
+
+    def test_braces_that_change_the_result_stay(self):
+        for tex in ["a{=}b", "1{,}000", r"A/{\sim}", r"\sup {\{x_{n}\}}", "{a + b}", "{}_{a}", "{x_{1}}^{2}", r"{\sum_{n} a_{n}}", r"{\displaystyle x}",
+                    r"\sqrt[{[x]}]{y}", r"\mymacro{{a}}", r"\bf {x}", r"\limsup {\log} x",
+                    r"\partial {f_{1}}", "1/{A^{2}}", r"\mathrm{V} {\mathrm{A}_{1}}",  # a kern in TeX's fonts
+                    r"{\overline{=}} b", r"{\frac{1}{2}} \log x", r"a = \displaystyle {b}", r"\boldsymbol{ {x_{1}}}'",  # MathJax
+                    r"\frac{ {\sqrt[n]{x}}}{2}", "F_{ {x_{1}} y}",  # MathJax 3, LuaTeX
+                    r"{\hat{\hat{x}}}'", r"\boxed{ {n \cdots}}", r"f'^{ {\log}}"]:  # amsmath, LaTeX
+            with self.subTest(tex):
+                self.assertEqual(inline(tex), tex)
+
+    def test_two_braces_never_open_side_by_side(self):
+        # {{ is Liquid's, which reads a display before MathJax does: \overset{{=}}{x} would leave the page.
+        for typed, laid_out in [(r"\overset{{=}}{x}", r"\overset{ {=}}{x}"), ("x^{{a+b}c}", "x^{ {a + b}c}"), (r"\left\{{a+b}\right\}", r"\left\{ {a + b}\right\}"),
+                                (r"\{{a+b}\}", r"\{ {a + b}\}"), ("{{a+b}c}", "{ {a + b}c}")]:
+            with self.subTest(typed):
+                self.assertEqual(display("$$%s$$" % typed), "$$ %s $$" % laid_out)
+                self.assertEqual(display("$$ %s $$" % laid_out), "$$ %s $$" % laid_out)
+        result = format_text(r"$$\foo a+% {{x}}$$")
+        self.assertIn("Liquid", result.left[-1][1])
 
     def test_unreadable_formulas_stay_with_a_reason(self):
         for tex, reason in [("a^{b", "no } at the end"), ("a+b}", "belongs to nothing"), (r"\left(a+b", r"no \right at the end"), ("a^", "without its argument"),
@@ -156,6 +191,10 @@ class Display(unittest.TestCase):
         result = format_text(text)
         self.assertEqual((result.text, result.left), (text, []))
 
+    def test_a_script_in_two_pairs_of_braces_loses_one_in_a_diagram_too(self):
+        text = '$$\n\\begin{tikzcd}\n\\mathcal{C}^{%s} \\ar[r, "{F_{%s}, G}"] & |[xshift={{1cm}}]| Y\n\\end{tikzcd}\n$$\n'
+        self.assertEqual(display(text % (r"{\mathrm{op}}", "{ij}")), text % (r"\mathrm{op}", "ij"))
+
 
 class Posts(unittest.TestCase):
     def test_only_formulas_change(self):
@@ -195,16 +234,19 @@ class SameResult(unittest.TestCase):
         pick = random.Random(0).choice
         symbols = (r"a b x 1 2 12 \alpha \infty + - * = < : , ; ! ' | \| / . ( ) [ ] \{ \} \in \le \cup \setminus \ast \to \colon "
                    r"\sum \lim \sup \log \dots \forall \quad \, \; \! \mathbb{R} \text{if } \mathrm{T} \frac{a+b}2 \sqrt2 \not\in "
-                   r"\left(a+b\right) \begin{bmatrix}1&-x\\y_1&2\end{bmatrix} \begin{cases}a+b&c\\d\end{cases} {} {a+b}").split(" ")
+                   r"\left(a+b\right) \begin{bmatrix}1&-x\\y_1&2\end{bmatrix} \begin{cases}a+b&c\\d\end{cases} {} {a+b} "
+                   r"{x} {{a}} {x_1} {\mathrm{op}} {=} \overset{{a}}{=} \frac{{a+b}}{{x}} \hat{{x}}").split(" ")
+        letters = lambda tex: [token for token in signature(tex) if token not in ("{", "}", " ")]
         for _ in range(1500):
             tex = ""
             for _ in range(pick(range(1, 9))):
-                tex += pick(["", " ", "\n"]) + pick(symbols) + pick(["", "", "", "_1", "^n", "_{i\\in I}", "^{n+1}", "^ \\ast", "_{i,j}"])
+                tex += pick(["", " ", "\n"]) + pick(symbols) + pick(["", "", "", "_1", "^n", "_{i\\in I}", "^{n+1}", "^ \\ast", "_{i,j}", "^{{n}}", "_{{a}b}"])
                 tex = tex.replace("'^", "^") + pick(["", " "])
             text = "$$%s$$" % tex
             result = format_text(text)
             if not result.left:
-                self.assertEqual(signature(tex), signature(result.text[2:-2]), text)
+                self.assertEqual(letters(tex), letters(result.text[2:-2]), text)
+                self.assertNotIn("{{", result.text, text)
             self.assertEqual(format_text(result.text).text, result.text, text)
             self.assertFalse([reason for _, reason in result.left if "tokens" in reason], text)
 

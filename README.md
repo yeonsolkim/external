@@ -787,6 +787,10 @@ The TeX of the posts' formulas is laid out in one form that typesets the same
 - Scripts and the arguments of commands stand in braces. Spaces go where TeX sets space:
   around an operation or a relation, after a comma, after `\sum` or `\sup`. A script of a few
   symbols stays one word: `x_{n+1}`, `\sum_{k=1}^{n}`, but `\sum_{i \in I}`.
+- Braces that do nothing go: a pair around another, as in `\overset{{\mathrm{op}}}{\circ}`,
+  which is what `\overset{\op}{\circ}` becomes when the macro is written out, and one around a
+  single symbol, as in `\inf {S}` or `{F}_{n}`. Braces that change a space or a line break stay,
+  as in `a{=}b`, `A/{\sim}` or `\sup {\{x\}}`.
 - A display on several lines has its `$$` on lines of their own, each row of an environment on
   a line, and what the environment holds indented. The columns of a matrix or of `cases` line
   up; a matrix typed on one line stays on it.
@@ -794,7 +798,8 @@ The TeX of the posts' formulas is laid out in one form that typesets the same
   operator alone on its line, or at the end of one, goes to the line after it.
 
 A formula changes only when its tokens stay the same to TeX and to the narration, whose hashes
-leave the layout out (`_narrator/README.md`), so a new layout never costs a recording. One the
+leave the layout out (`_narrator/README.md`), so a new layout never costs a recording. The hashes
+do see most braces, but Publish takes the idle ones out before a post is recorded. A formula the
 script cannot read (an unbalanced brace, a comment, an unknown environment) stays as typed and
 is named in `site.log`; so does a whole post in which a `$$` is not closed. Diagrams are left
 alone, and `last_modified_at` does not move. `python3 scripts/format_math.py --diff` shows what
