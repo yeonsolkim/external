@@ -20,7 +20,7 @@ Obsidian writes each macro out in a post when the post comes into Reading view (
 \newcommand{\ker}{\operatorname{ker}}
 \newcommand{\im}{\operatorname{im}}
 \newcommand{\dom}{\operatorname{dom}}
-\newcommand{\end}{\operatorname{End}}
+\newcommand{\End}{\operatorname{End}}
 \newcommand{\sub}{\operatorname{Sub}}
 \newcommand{\tr}{\operatorname{tr}}
 \newcommand{\sgn}{\operatorname{sgn}}
@@ -34,19 +34,19 @@ Obsidian writes each macro out in a post when the post comes into Reading view (
 \newcommand{\ord}{\operatorname{ord}}
 \newcommand{\lcm}{\operatorname{lcm}}
 \newcommand{\gl}{\operatorname{GL}}
-\newcommand{\aut}{\operatorname{Aut}}
-\newcommand{\inn}{\operatorname{Inn}}
-\newcommand{\sym}{\operatorname{Sym}}
-\newcommand{\stab}{\operatorname{Stab}}
-\newcommand{\orb}{\operatorname{Orb}}
-\newcommand{\syl}{\operatorname{Syl}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\Inn}{\operatorname{Inn}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Stab}{\operatorname{Stab}}
+\newcommand{\Orb}{\operatorname{Orb}}
+\newcommand{\Syl}{\operatorname{Syl}}
 \newcommand{\cod}{\operatorname{cod}}
 \newcommand{\colim}{\operatorname{colim}}
-\newcommand{\nat}{\operatorname{Nat}}
-\newcommand{\fun}{\operatorname{Fun}}
-\newcommand{\fv}{\operatorname{FV}}
-\newcommand{\th}{\operatorname{Th}}
-\newcommand{\var}{\operatorname{Var}}
+\newcommand{\Nat}{\operatorname{Nat}}
+\newcommand{\Fun}{\operatorname{Fun}}
+\newcommand{\FV}{\operatorname{FV}}
+\newcommand{\Th}{\operatorname{Th}}
+\newcommand{\Var}{\operatorname{Var}}
 \newcommand{\Mod}{\operatorname{Mod}}
 \newcommand{\Top}{\operatorname{Top}}
 ```
@@ -62,8 +62,8 @@ Obsidian writes each macro out in a post when the post comes into Reading view (
 \newcommand{\F}{\mathbb{F}}
 \newcommand{\pint}{\mathbb Z^{+}}
 \newcommand{\inv}{{-1}}
-\newcommand{\op}{{\mathrm{op}}}
-\newcommand{\tp}{{\mathsf{T}}}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\tp}{\mathsf{T}}
 \newcommand{\pt}{\mathrm{pt}}
 ```
 
